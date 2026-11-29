@@ -48,16 +48,16 @@
   "position": 4
  },
  {
-  "query": "sfdx hardis",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 6
- },
- {
   "query": "salesforce dx mcp end of life",
   "clicks": 0,
   "impressions": 4,
   "position": 8
+ },
+ {
+  "query": "sfdx hardis",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6
  },
  {
   "query": "flex credits salesforce verbrauch kosten",
@@ -78,28 +78,28 @@
   "position": 6
  },
  {
-  "query": "veränderungskurve kühn-rosch",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
- },
- {
   "query": "salesforce fehlende sicht berechtigung",
   "clicks": 0,
   "impressions": 3,
   "position": 10
  },
  {
-  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
+  "query": "veränderungskurve kühn-rosch",
   "clicks": 0,
   "impressions": 3,
-  "position": 3.3
+  "position": 6
  },
  {
   "query": "well architected framework salesforce",
   "clicks": 0,
   "impressions": 3,
   "position": 6.3
+ },
+ {
+  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 3.3
  },
  {
   "query": "change-kurve y-achse, kompetenz, energie",
@@ -138,10 +138,10 @@
   "position": 9
  },
  {
-  "query": "changekonzept nach lewin",
+  "query": "暴食后第二天轻断食有用吗",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
+  "position": 4
  },
  {
   "query": "brauch salesforce voice flex credits",
@@ -150,13 +150,13 @@
   "position": 10
  },
  {
-  "query": "暴食后第二天轻断食有用吗",
+  "query": "salesforce well architected framework architect agent",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 7
  },
  {
-  "query": "scheduling console salesforce",
+  "query": "changekonzept nach lewin",
   "clicks": 0,
   "impressions": 2,
   "position": 8
@@ -168,10 +168,10 @@
   "position": 8
  },
  {
-  "query": "salesforce well architected framework architect agent",
+  "query": "scheduling console salesforce",
   "clicks": 0,
   "impressions": 2,
-  "position": 7
+  "position": 8
  },
  {
   "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
@@ -184,6 +184,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 7.5
+ },
+ {
+  "query": "sfdx hardis badges",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
  },
  {
   "query": "what is an fk in salesforce?",
@@ -210,12 +216,6 @@
   "position": 6
  },
  {
-  "query": "comparison between change management models lewin kotter adkar",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
   "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
   "clicks": 0,
   "impressions": 2,
@@ -228,10 +228,22 @@
   "position": 2
  },
  {
-  "query": "sfdx hardis badges",
+  "query": "comparison between change management models lewin kotter adkar",
   "clicks": 0,
   "impressions": 2,
   "position": 10
+ },
+ {
+  "query": "fk solution design",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "was ist salesforce b2b ecommerce lwr?",
@@ -246,10 +258,10 @@
   "position": 9
  },
  {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "query": "salesforce dx mcp is end of life?",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 6
  },
  {
   "query": "mcp server personenbezogene daten",
@@ -258,45 +270,33 @@
   "position": 28
  },
  {
-  "query": "salesforce dx mcp is end of life?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
- },
- {
-  "query": "fk solution design",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
   "query": "salesforce well-architected framework",
   "clicks": 0,
   "impressions": 2,
   "position": 9
  },
  {
-  "query": "meshmesh beta salesforce",
+  "query": "3 dimensionale stakeholdermatrix",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
+  "position": 9
+ },
+ {
+  "query": "salesforce well-architected principles",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "query": "wei sollte eine stakeholder analyse aussehen",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
  },
  {
   "query": "stakeholder analyse spinnennetz",
   "clicks": 0,
   "impressions": 2,
   "position": 3
- },
- {
-  "query": "stakeholder analyse kreis",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "query": "veränderungskurfe bei menschen  bei veränderungen",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
  }
 ]
