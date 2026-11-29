@@ -8,32 +8,32 @@
  {
   "query": "manufacturing cloud",
   "clicks": 0,
-  "impressions": 85,
+  "impressions": 87,
   "position": 42.9
  },
  {
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "clicks": 0,
-  "impressions": 73,
-  "position": 5.5
+  "impressions": 74,
+  "position": 5.4
  },
  {
   "query": "salesforce commerce product data",
   "clicks": 0,
-  "impressions": 70,
-  "position": 41
+  "impressions": 72,
+  "position": 40.2
  },
  {
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
-  "impressions": 70,
+  "impressions": 72,
   "position": 7
  },
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 62,
-  "position": 60.9
+  "impressions": 64,
+  "position": 61.1
  },
  {
   "query": "how to automate technician scheduling and dispatch?",
@@ -42,16 +42,16 @@
   "position": 37.8
  },
  {
+  "query": "click field service management software",
+  "clicks": 0,
+  "impressions": 49,
+  "position": 59.7
+ },
+ {
   "query": "field engineer scheduling",
   "clicks": 0,
   "impressions": 49,
   "position": 94.5
- },
- {
-  "query": "click field service management software",
-  "clicks": 0,
-  "impressions": 47,
-  "position": 60
  },
  {
   "query": "fertigung salesforce",
@@ -62,14 +62,14 @@
  {
   "query": "salesforce manufacturing cloud",
   "clicks": 0,
-  "impressions": 40,
-  "position": 53.6
+  "impressions": 41,
+  "position": 53.1
  },
  {
   "query": "field service management cloud",
   "clicks": 0,
-  "impressions": 38,
-  "position": 65.2
+  "impressions": 40,
+  "position": 65
  },
  {
   "query": "field service shift planning",
@@ -126,16 +126,22 @@
   "position": 75.9
  },
  {
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 27,
+  "position": 83.7
+ },
+ {
   "query": "erp field service",
   "clicks": 0,
   "impressions": 26,
   "position": 72.5
  },
  {
-  "query": "ki chatbot audit trail",
+  "query": "salesforce nearshore development",
   "clicks": 0,
   "impressions": 25,
-  "position": 82.9
+  "position": 49.9
  },
  {
   "query": "cad vertriebsdaten",
@@ -154,12 +160,6 @@
   "clicks": 0,
   "impressions": 24,
   "position": 47.1
- },
- {
-  "query": "salesforce nearshore development",
-  "clicks": 0,
-  "impressions": 23,
-  "position": 51
  },
  {
   "query": "salesforce release schedule",
@@ -210,22 +210,22 @@
   "position": 9.9
  },
  {
-  "query": "service pro vs ptc servicemax",
-  "clicks": 0,
-  "impressions": 17,
-  "position": 8.5
- },
- {
   "query": "cpq upgraden",
   "clicks": 0,
-  "impressions": 16,
-  "position": 34.7
+  "impressions": 17,
+  "position": 35.4
  },
  {
   "query": "salesforce manufacturing cloud partner",
   "clicks": 0,
-  "impressions": 16,
-  "position": 51.7
+  "impressions": 17,
+  "position": 51.1
+ },
+ {
+  "query": "service pro vs ptc servicemax",
+  "clicks": 0,
+  "impressions": 17,
+  "position": 8.5
  },
  {
   "query": "salesforce zertifizierte experten",
@@ -250,6 +250,12 @@
   "clicks": 0,
   "impressions": 15,
   "position": 28.3
+ },
+ {
+  "query": "sfdx hardis",
+  "clicks": 2,
+  "impressions": 14,
+  "position": 7.8
  },
  {
   "query": "advanced field service",
@@ -278,14 +284,20 @@
  {
   "query": "click field service",
   "clicks": 0,
-  "impressions": 13,
-  "position": 61
+  "impressions": 14,
+  "position": 60.3
  },
  {
   "query": "cloud field service management",
   "clicks": 0,
-  "impressions": 13,
-  "position": 60.8
+  "impressions": 14,
+  "position": 59.9
+ },
+ {
+  "query": "salesforce manufacturing cloud implementation",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 70
  },
  {
   "query": "devops release management",
@@ -294,10 +306,22 @@
   "position": 55.5
  },
  {
+  "query": "epicor kinetic salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 14.6
+ },
+ {
   "query": "field service schedule",
   "clicks": 0,
   "impressions": 13,
   "position": 87.2
+ },
+ {
+  "query": "predictive maintenance salesforce",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 13.1
  },
  {
   "query": "salesforce core edition",
@@ -312,28 +336,16 @@
   "position": 23.4
  },
  {
-  "query": "salesforce manufacturing cloud implementation",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 71.1
- },
- {
   "query": "what software manages preferred supplier lists in field service?",
   "clicks": 0,
   "impressions": 13,
   "position": 40
  },
  {
-  "query": "sfdx hardis",
-  "clicks": 2,
-  "impressions": 12,
-  "position": 7.8
- },
- {
-  "query": "epicor kinetic salesforce warranty claim handoff",
+  "query": "erp field service management",
   "clicks": 0,
   "impressions": 12,
-  "position": 14.8
+  "position": 82.8
  },
  {
   "query": "field service app",
@@ -354,10 +366,10 @@
   "position": 78.2
  },
  {
-  "query": "predictive maintenance salesforce",
+  "query": "salesforce maschinenbau",
   "clicks": 0,
   "impressions": 12,
-  "position": 13.8
+  "position": 29.8
  },
  {
   "query": "sap order in mulesoft",
@@ -382,12 +394,6 @@
   "clicks": 0,
   "impressions": 11,
   "position": 88.2
- },
- {
-  "query": "erp field service management",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 84.6
  },
  {
   "query": "field service erp",
@@ -426,6 +432,12 @@
   "position": 62.2
  },
  {
+  "query": "click field service management",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 64.7
+ },
+ {
   "query": "dealer ecommerce portal",
   "clicks": 0,
   "impressions": 10,
@@ -462,10 +474,22 @@
   "position": 68.7
  },
  {
-  "query": "salesforce maschinenbau",
+  "query": "salesforce beratung maschinenbau",
   "clicks": 0,
   "impressions": 10,
-  "position": 28.7
+  "position": 10.3
+ },
+ {
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 66
+ },
+ {
+  "query": "salesforce nearshore pdo",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 82.9
  },
  {
   "query": "b2b checkout",
@@ -478,12 +502,6 @@
   "clicks": 0,
   "impressions": 9,
   "position": 62.3
- },
- {
-  "query": "click field service management",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 66.2
  },
  {
   "query": "clicksoftware field service",
@@ -510,6 +528,12 @@
   "position": 73
  },
  {
+  "query": "proalpha anbindung salesforce",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 37.3
+ },
+ {
   "query": "revenue cloud advanced vs revenue cloud",
   "clicks": 0,
   "impressions": 9,
@@ -522,16 +546,10 @@
   "position": 25.9
  },
  {
-  "query": "salesforce custom development nearshore",
+  "query": "symfony salesforce integration",
   "clicks": 0,
   "impressions": 9,
-  "position": 66.4
- },
- {
-  "query": "salesforce nearshore pdo",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 83.1
+  "position": 75.7
  },
  {
   "query": "click field service edge",
@@ -562,18 +580,6 @@
   "clicks": 0,
   "impressions": 8,
   "position": 23.8
- },
- {
-  "query": "proalpha anbindung salesforce",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 37.5
- },
- {
-  "query": "salesforce beratung maschinenbau",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 11.3
  },
  {
   "query": "salesforce release management tools",
@@ -642,12 +648,6 @@
   "position": 24.7
  },
  {
-  "query": "symfony salesforce integration",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 75
- },
- {
   "query": "unbilled revenue iot",
   "clicks": 0,
   "impressions": 7,
@@ -694,6 +694,12 @@
   "clicks": 0,
   "impressions": 6,
   "position": 21.2
+ },
+ {
+  "query": "field service crm",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 30.7
  },
  {
   "query": "field services",
@@ -762,16 +768,16 @@
   "position": 16.6
  },
  {
+  "query": "click software field service",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 47.4
+ },
+ {
   "query": "cpq revenue cloud migration",
   "clicks": 0,
   "impressions": 5,
   "position": 37.4
- },
- {
-  "query": "field service crm",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 33.6
  },
  {
   "query": "field service kpi",
@@ -900,12 +906,6 @@
   "position": 62.3
  },
  {
-  "query": "click software field service",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 57.5
- },
- {
   "query": "clm salesforce",
   "clicks": 0,
   "impressions": 4,
@@ -940,6 +940,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 27.8
+ },
+ {
+  "query": "field service data",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 24
  },
  {
   "query": "field service mobile solutions",
@@ -1368,6 +1374,12 @@
   "position": 18.5
  },
  {
+  "query": "agentforce preise",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 27.5
+ },
+ {
   "query": "are all salesforce devops tools basically the same?",
   "clicks": 0,
   "impressions": 2,
@@ -1486,12 +1498,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 49
- },
- {
-  "query": "field service data",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 23
  },
  {
   "query": "field service lightning scheduling",
@@ -1840,12 +1846,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 52
- },
- {
-  "query": "agentforce preise",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 31
  },
  {
   "query": "agents factory",
@@ -2464,6 +2464,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 99
+ },
+ {
+  "query": "manufacturing cloud for sales",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 49
  },
  {
   "query": "manufacturing cloud saudi arabia",
