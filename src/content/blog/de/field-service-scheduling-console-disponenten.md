@@ -1,9 +1,9 @@
 ---
 title: "Scheduling Console im Field Service: Disponenten umstellen?"
-metaTitle: "Scheduling Console vs. Dispatcher Console im Field Service"
-description: "Sollen Disponenten von der alten Dispatcher Console, heute Classic Dispatch Console, auf die Scheduling Console wechseln? Voraussetzungen, Lücken, Testplan."
+metaTitle: "Scheduling Console im Field Service: schrittweise umstellen"
+description: "Stellen Sie Disponenten schrittweise um: Die Scheduling Console braucht Enhanced Scheduling und kann noch nicht alles der alten Console. Mit Testplan."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: de
 slug: field-service-scheduling-console-disponenten
 translationKey: field-service-scheduling-console

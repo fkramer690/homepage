@@ -1,8 +1,9 @@
 ---
 title: "Copado, Gearset and Provar AI agents: a client check"
-description: "Copado Agentia, Gearset's agent Cam and Provar MCP bring AI into the Salesforce pipeline. What each does, its status and what to ask before you pay for it."
+metaTitle: "Copado Agentia, Gearset Cam, Provar MCP: what they do"
+description: "Copado Agentia comes with the Advanced and Pro editions, Gearset sells Cam by quote, Provar MCP is free for Provar users. Four questions to ask before you pay."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: en
 slug: copado-gearset-provar-ai-agents
 translationKey: devops-ai-agents-copado-gearset

@@ -1,8 +1,9 @@
 ---
 title: "Bevor Sie MeshMesh mit Ihrer Salesforce-Org verbinden"
-metaTitle: "MeshMesh Salesforce: Checkliste vor dem Beta-Test"
-description: "MeshMesh von Salesforce ist in der offenen Beta. Was die Dokumentation zu Rechten, Datenregion, Deploy und Health Check sagt und was Sie vor dem Test klären."
+metaTitle: "MeshMesh Salesforce Beta: 5 Punkte vor dem Test"
+description: "MeshMesh arbeitet mit den Rechten des angemeldeten Benutzers. Klären Sie vor dem Beta-Test fünf Punkte: Benutzer, Umgebung, Pipeline, Datenregion, Health Check."
 pubDate: 2026-11-11
+updatedDate: 2026-11-30
 lang: de
 slug: meshmesh-salesforce-org-pruefen
 translationKey: meshmesh-salesforce-checklist

@@ -1,9 +1,9 @@
 ---
 title: "Salesforce Service Documents: is Document Builder enough?"
-metaTitle: "Salesforce Document Builder for Field Service reports"
-description: "What Salesforce Service Documents and Document Builder do in Field Service, what they cost, where the limits are and when manufacturers need another tool."
+metaTitle: "Salesforce Document Builder: free with Field Service"
+description: "Document Builder comes with the Field Service licenses and covers the service report on site, even offline. When you need Document Generation or another tool."
 pubDate: 2026-10-23
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: en
 slug: salesforce-service-documents-document-builder
 translationKey: service-documents-document-builder

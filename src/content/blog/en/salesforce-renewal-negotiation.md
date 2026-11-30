@@ -1,8 +1,9 @@
 ---
 title: "Salesforce renewal negotiation: start early"
-metaTitle: "Salesforce Renewal Negotiation: Licenses, Terms, Timing"
-description: "Renewing a Salesforce contract: what the Main Services Agreement says about notice, reductions and prices, and how to negotiate licenses before renewal."
+metaTitle: "Salesforce renewal: negotiate 4 to 6 months before the end"
+description: "Start negotiating your Salesforce renewal four to six months before the contract ends. What the Main Services Agreement says on notice, reductions, prices."
 pubDate: 2026-11-23
+updatedDate: 2026-11-30
 lang: en
 slug: salesforce-renewal-negotiation
 translationKey: salesforce-renewal-negotiation

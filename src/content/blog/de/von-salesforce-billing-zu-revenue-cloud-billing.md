@@ -1,8 +1,9 @@
 ---
 title: "Von Salesforce Billing zu Revenue Cloud Billing"
-description: "Was mit offenen Rechnungen, Abrechnungsplänen und Zahlungen passiert, wenn Sie vom Paket Salesforce Billing zu Revenue Cloud Billing wechseln, und wer freigibt."
+metaTitle: "Von Salesforce Billing zu Revenue Cloud Billing: Umzug"
+description: "Eine Umstellung des blng-Pakets auf Revenue Cloud Billing gibt es nicht. Wechseln Sie zum Periodenende, je offener Rechnung gilt: migrieren oder auslaufen."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: de
 slug: von-salesforce-billing-zu-revenue-cloud-billing
 translationKey: salesforce-billing-to-revenue-cloud-billing

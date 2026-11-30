@@ -2,7 +2,7 @@
 title: "How to choose a Salesforce implementation partner"
 description: "How manufacturers choose a Salesforce implementation partner: warning signs in the proposal, pitch questions and why references say little about quality."
 pubDate: 2026-11-06
-updatedDate: 2026-11-10
+updatedDate: 2026-11-30
 lang: en
 slug: how-to-choose-a-salesforce-implementation-partner
 translationKey: choose-salesforce-implementation-partner
@@ -25,6 +25,8 @@ faq:
     a: "A fixed price protects you when the discovery knows the edge cases of your processes and the proposal lists its assumptions, exclusions and acceptance criteria. Otherwise the risk comes back to you through change requests."
   - q: "What if the partner replaces key people after the project starts?"
     a: "Settle it in the contract beforehand: named key roles, your consent to any swap, an equivalent replacement and a handover period paid by the partner. Without that rule, you usually notice the change only when quality suffers."
+  - q: "How do you compare Salesforce implementation proposals fairly?"
+    a: "Give every partner the same criteria, the same questions and the same three cases from your own program: an edge case from your process, a second partner joining and a key person leaving. Then compare the evidence that comes with each proposal: key roles by name, the list of special cases from the discovery and the assumptions behind the price. In my view a fixed price without that list cannot be compared, because nobody knows what it covers."
 draft: false
 ---
 

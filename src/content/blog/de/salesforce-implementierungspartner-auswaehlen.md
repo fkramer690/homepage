@@ -3,7 +3,7 @@ title: "Salesforce-Implementierungspartner auswählen"
 metaTitle: "Salesforce-Implementierungspartner auswählen: Prüffragen"
 description: "Wie Hersteller einen Salesforce-Implementierungspartner auswählen: Warnsignale im Angebot, Fragen im Pitch und warum Referenzen wenig über Qualität verraten."
 pubDate: 2026-11-06
-updatedDate: 2026-11-10
+updatedDate: 2026-11-30
 lang: de
 slug: salesforce-implementierungspartner-auswaehlen
 translationKey: choose-salesforce-implementation-partner
@@ -26,6 +26,8 @@ faq:
     a: "Ein Festpreis schützt Sie, wenn die Discovery die Randfälle Ihrer Prozesse erfasst und das Angebot Annahmen, Ausschlüsse und Abnahmekriterien nennt. Sonst verlagert sich das Risiko über Change Requests zurück zu Ihnen."
   - q: "Was tun, wenn der Partner nach dem Projektstart Schlüsselpersonen austauscht?"
     a: "Regeln Sie das vorher im Vertrag: benannte Schlüsselrollen, Austausch nur mit Ihrer Zustimmung, gleichwertiger Ersatz und eine Übergabezeit auf Kosten des Partners. Ohne diese Regel merken Sie den Wechsel meist erst an der Qualität."
+  - q: "Wie vergleicht man Angebote von Salesforce-Partnern fair?"
+    a: "Geben Sie allen Partnern dieselben Kriterien, dieselben Fragen und dieselben drei Fälle aus Ihrem Programm: einen Randfall aus Ihrem Prozess, einen zweiten Partner, der einsteigt, und eine Schlüsselperson, die geht. Vergleichen Sie dann die Belege, die mit dem Angebot kommen: Schlüsselrollen mit Namen, die Liste der Sonderfälle aus der Discovery und die Annahmen hinter dem Preis. Ein Festpreis ohne diese Liste ist aus meiner Sicht nicht vergleichbar, weil niemand weiß, was er abdeckt."
 draft: false
 ---
 
