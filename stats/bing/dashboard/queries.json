@@ -90,28 +90,28 @@
   "position": 6
  },
  {
-  "query": "well architected framework salesforce",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6.3
- },
- {
   "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
   "clicks": 0,
   "impressions": 3,
   "position": 3.3
  },
  {
-  "query": "change-kurve y-achse, kompetenz, energie",
+  "query": "well architected framework salesforce",
   "clicks": 0,
   "impressions": 3,
-  "position": 3
+  "position": 6.3
  },
  {
   "query": "fk solution design gmbh",
   "clicks": 0,
   "impressions": 3,
   "position": 1
+ },
+ {
+  "query": "change-kurve y-achse, kompetenz, energie",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 3
  },
  {
   "query": "salesforce meshmesh",
@@ -138,22 +138,10 @@
   "position": 9
  },
  {
-  "query": "暴食后第二天轻断食有用吗",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
   "query": "brauch salesforce voice flex credits",
   "clicks": 0,
   "impressions": 2,
   "position": 10
- },
- {
-  "query": "salesforce well architected framework architect agent",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
  },
  {
   "query": "changekonzept nach lewin",
@@ -174,10 +162,22 @@
   "position": 8
  },
  {
+  "query": "salesforce well architected framework architect agent",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
   "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
   "clicks": 0,
   "impressions": 2,
   "position": 2
+ },
+ {
+  "query": "暴食后第二天轻断食有用吗",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
@@ -186,7 +186,31 @@
   "position": 7.5
  },
  {
+  "query": "fk-sd.de",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
+  "query": "sfdxhardis training",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
   "query": "sfdx hardis badges",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "query": "comparison between change management models lewin kotter adkar",
   "clicks": 0,
   "impressions": 2,
   "position": 10
@@ -196,12 +220,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 8
- },
- {
-  "query": "sfdxhardis training",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5
  },
  {
   "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
@@ -216,22 +234,10 @@
   "position": 6
  },
  {
-  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
- },
- {
-  "query": "fk-sd.de",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
-  "query": "comparison between change management models lewin kotter adkar",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
+  "position": 4
  },
  {
   "query": "fk solution design",
@@ -240,10 +246,10 @@
   "position": 2
  },
  {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "query": "mcp server personenbezogene daten",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 28
  },
  {
   "query": "was ist salesforce b2b ecommerce lwr?",
@@ -264,28 +270,10 @@
   "position": 6
  },
  {
-  "query": "mcp server personenbezogene daten",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 28
- },
- {
   "query": "salesforce well-architected framework",
   "clicks": 0,
   "impressions": 2,
   "position": 9
- },
- {
-  "query": "3 dimensionale stakeholdermatrix",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 9
- },
- {
-  "query": "salesforce well-architected principles",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
  },
  {
   "query": "wei sollte eine stakeholder analyse aussehen",
@@ -294,9 +282,21 @@
   "position": 7
  },
  {
-  "query": "stakeholder analyse spinnennetz",
+  "query": "veränderungskurfe bei menschen  bei veränderungen",
   "clicks": 0,
   "impressions": 2,
-  "position": 3
+  "position": 8
+ },
+ {
+  "query": "veränderungskurve streich",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "query": "3 dimensionale stakeholdermatrix",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
  }
 ]

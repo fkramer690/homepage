@@ -8,32 +8,32 @@
  {
   "query": "manufacturing cloud",
   "clicks": 0,
-  "impressions": 87,
-  "position": 42.9
+  "impressions": 92,
+  "position": 42.8
+ },
+ {
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
+  "impressions": 76,
+  "position": 6.9
  },
  {
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "clicks": 0,
-  "impressions": 74,
+  "impressions": 76,
   "position": 5.4
  },
  {
   "query": "salesforce commerce product data",
   "clicks": 0,
-  "impressions": 72,
-  "position": 40.2
- },
- {
-  "query": "what does a typical salesforce devops rollout look like?",
-  "clicks": 0,
-  "impressions": 72,
-  "position": 7
+  "impressions": 73,
+  "position": 39.8
  },
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 64,
-  "position": 61.1
+  "impressions": 67,
+  "position": 61.4
  },
  {
   "query": "how to automate technician scheduling and dispatch?",
@@ -44,8 +44,8 @@
  {
   "query": "click field service management software",
   "clicks": 0,
-  "impressions": 49,
-  "position": 59.7
+  "impressions": 51,
+  "position": 59.4
  },
  {
   "query": "field engineer scheduling",
@@ -60,16 +60,16 @@
   "position": 27.8
  },
  {
-  "query": "salesforce manufacturing cloud",
-  "clicks": 0,
-  "impressions": 41,
-  "position": 53.1
- },
- {
   "query": "field service management cloud",
   "clicks": 0,
-  "impressions": 40,
+  "impressions": 42,
   "position": 65
+ },
+ {
+  "query": "salesforce manufacturing cloud",
+  "clicks": 0,
+  "impressions": 42,
+  "position": 52.6
  },
  {
   "query": "field service shift planning",
@@ -120,16 +120,22 @@
   "position": 88.3
  },
  {
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 29,
+  "position": 84
+ },
+ {
   "query": "services scheduling dispatch",
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
  },
  {
-  "query": "ki chatbot audit trail",
+  "query": "salesforce nearshore development",
   "clicks": 0,
   "impressions": 27,
-  "position": 83.7
+  "position": 49.4
  },
  {
   "query": "erp field service",
@@ -142,12 +148,6 @@
   "clicks": 0,
   "impressions": 25,
   "position": 46.9
- },
- {
-  "query": "salesforce nearshore development",
-  "clicks": 0,
-  "impressions": 25,
-  "position": 49.9
  },
  {
   "query": "cad vertriebsdaten",
@@ -192,6 +192,12 @@
   "position": 66.9
  },
  {
+  "query": "cpq upgraden",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 33.8
+ },
+ {
   "query": "field service dispatch",
   "clicks": 0,
   "impressions": 18,
@@ -210,16 +216,10 @@
   "position": 9.9
  },
  {
-  "query": "cpq upgraden",
-  "clicks": 0,
-  "impressions": 17,
-  "position": 35.4
- },
- {
   "query": "salesforce manufacturing cloud partner",
   "clicks": 0,
-  "impressions": 17,
-  "position": 51.1
+  "impressions": 18,
+  "position": 50.5
  },
  {
   "query": "salesforce zertifizierte experten",
@@ -240,10 +240,34 @@
   "position": 81.3
  },
  {
+  "query": "change management salesforce projekt",
+  "clicks": 0,
+  "impressions": 15,
+  "position": 11.5
+ },
+ {
+  "query": "click field service",
+  "clicks": 0,
+  "impressions": 15,
+  "position": 59.5
+ },
+ {
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 15,
+  "position": 59
+ },
+ {
   "query": "field software",
   "clicks": 0,
   "impressions": 15,
   "position": 70.3
+ },
+ {
+  "query": "salesforce manufacturing cloud implementation",
+  "clicks": 0,
+  "impressions": 15,
+  "position": 69.1
  },
  {
   "query": "stakeholder analysis matrix",
@@ -276,34 +300,22 @@
   "position": 22.6
  },
  {
-  "query": "change management salesforce projekt",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 11.8
- },
- {
-  "query": "click field service",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 60.3
- },
- {
-  "query": "cloud field service management",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 59.9
- },
- {
-  "query": "salesforce manufacturing cloud implementation",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 70
- },
- {
   "query": "devops release management",
   "clicks": 0,
-  "impressions": 13,
-  "position": 55.5
+  "impressions": 14,
+  "position": 54.5
+ },
+ {
+  "query": "predictive maintenance salesforce",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 13.2
+ },
+ {
+  "query": "salesforce maschinenbau",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 30.5
  },
  {
   "query": "epicor kinetic salesforce warranty claim handoff",
@@ -312,16 +324,16 @@
   "position": 14.6
  },
  {
+  "query": "erp field service management",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 81.2
+ },
+ {
   "query": "field service schedule",
   "clicks": 0,
   "impressions": 13,
   "position": 87.2
- },
- {
-  "query": "predictive maintenance salesforce",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 13.1
  },
  {
   "query": "salesforce core edition",
@@ -342,16 +354,16 @@
   "position": 40
  },
  {
-  "query": "erp field service management",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 82.8
- },
- {
   "query": "field service app",
   "clicks": 0,
   "impressions": 12,
   "position": 51.8
+ },
+ {
+  "query": "field service erp",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 68.5
  },
  {
   "query": "headless commerce solutions for b2b",
@@ -372,10 +384,10 @@
   "position": 62.1
  },
  {
-  "query": "salesforce maschinenbau",
+  "query": "salesforce nearshore pdo",
   "clicks": 0,
   "impressions": 12,
-  "position": 29.8
+  "position": 81.7
  },
  {
   "query": "sap order in mulesoft",
@@ -396,22 +408,40 @@
   "position": 37.9
  },
  {
+  "query": "click field service management",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 63.3
+ },
+ {
   "query": "dispatching field service",
   "clicks": 0,
   "impressions": 11,
   "position": 88.2
  },
  {
-  "query": "field service erp",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 69
- },
- {
   "query": "field service mobile flow limitations",
   "clicks": 0,
   "impressions": 11,
   "position": 5.2
+ },
+ {
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 64.2
+ },
+ {
+  "query": "proalpha anbindung salesforce",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 35.3
+ },
+ {
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 65.5
  },
  {
   "query": "scalable b2b headless commerce",
@@ -432,12 +462,6 @@
   "position": 62.2
  },
  {
-  "query": "click field service management",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 64.7
- },
- {
   "query": "dealer ecommerce portal",
   "clicks": 0,
   "impressions": 10,
@@ -456,12 +480,6 @@
   "position": 81.3
  },
  {
-  "query": "manufacturing cloud implementeren",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 64.1
- },
- {
   "query": "manufacturing cloud vs service cloud",
   "clicks": 0,
   "impressions": 10,
@@ -474,22 +492,16 @@
   "position": 68.7
  },
  {
+  "query": "revenue cloud advanced vs revenue cloud",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 35.9
+ },
+ {
   "query": "salesforce beratung maschinenbau",
   "clicks": 0,
   "impressions": 10,
   "position": 10.3
- },
- {
-  "query": "salesforce custom development nearshore",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 66
- },
- {
-  "query": "salesforce nearshore pdo",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 82.9
  },
  {
   "query": "b2b checkout",
@@ -522,22 +534,16 @@
   "position": 78.8
  },
  {
+  "query": "field service planning",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 78.6
+ },
+ {
   "query": "field service scheduling dispatch software",
   "clicks": 0,
   "impressions": 9,
   "position": 73
- },
- {
-  "query": "proalpha anbindung salesforce",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 37.3
- },
- {
-  "query": "revenue cloud advanced vs revenue cloud",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 35.4
  },
  {
   "query": "salesforce b2b commerce headless",
@@ -568,12 +574,6 @@
   "clicks": 0,
   "impressions": 8,
   "position": 75.6
- },
- {
-  "query": "field service planning",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 79.6
  },
  {
   "query": "gearset vs copado",
@@ -616,6 +616,12 @@
   "clicks": 0,
   "impressions": 7,
   "position": 16.1
+ },
+ {
+  "query": "how do you compare salesforce implementation proposals fairly?",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 2.6
  },
  {
   "query": "projekte in salesforce verwalten",
@@ -756,6 +762,12 @@
   "position": 89.3
  },
  {
+  "query": "sx.e salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 10.8
+ },
+ {
   "query": "syteline salesforce warranty claim handoff",
   "clicks": 0,
   "impressions": 6,
@@ -852,12 +864,6 @@
   "position": 40.8
  },
  {
-  "query": "sx.e salesforce warranty claim handoff",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 10.2
- },
- {
   "query": "wo kann ich eine demo für f&e software anfragen",
   "clicks": 0,
   "impressions": 5,
@@ -892,6 +898,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 62.3
+ },
+ {
+  "query": "are all salesforce devops tools basically the same?",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 9
  },
  {
   "query": "b2b commerce pricing",
@@ -970,12 +982,6 @@
   "clicks": 0,
   "impressions": 4,
   "position": 62.8
- },
- {
-  "query": "how do you compare salesforce implementation proposals fairly?",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 3
  },
  {
   "query": "key user training",
@@ -1062,10 +1068,28 @@
   "position": 74.5
  },
  {
+  "query": "salesforce lizenz-verlängerung",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6
+ },
+ {
+  "query": "salesforce lizenzen verlängern",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 8.3
+ },
+ {
   "query": "salesforce revenue cloud",
   "clicks": 0,
   "impressions": 4,
   "position": 43.8
+ },
+ {
+  "query": "schedule salesforce help content publish and expire dates",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 17.5
  },
  {
   "query": "search by keyword/part number",
@@ -1230,6 +1254,12 @@
   "position": 7.7
  },
  {
+  "query": "salesforce architecture planning",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 66
+ },
+ {
   "query": "salesforce architektur bonn",
   "clicks": 0,
   "impressions": 3,
@@ -1258,18 +1288,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 39.3
- },
- {
-  "query": "salesforce lizenz-verlängerung",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
- },
- {
-  "query": "salesforce lizenzen verlängern",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 8.3
  },
  {
   "query": "salesforce middleware",
@@ -1302,12 +1320,6 @@
   "position": 19.3
  },
  {
-  "query": "schedule salesforce help content publish and expire dates",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 17
- },
- {
   "query": "servicemax integration with salesforce",
   "clicks": 0,
   "impressions": 3,
@@ -1318,6 +1330,12 @@
   "clicks": 0,
   "impressions": 3,
   "position": 12.3
+ },
+ {
+  "query": "visual remote assistance zanus",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 20.7
  },
  {
   "query": "visual remote assistant",
@@ -1392,16 +1410,16 @@
   "position": 27.5
  },
  {
-  "query": "are all salesforce devops tools basically the same?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7.5
- },
- {
   "query": "b2b kundeportal",
   "clicks": 0,
   "impressions": 2,
   "position": 32.5
+ },
+ {
+  "query": "b2b plattform handel",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 72.5
  },
  {
   "query": "b2b product data exchange",
@@ -1620,6 +1638,12 @@
   "position": 47
  },
  {
+  "query": "proalpha schnittstelle salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 54.5
+ },
+ {
   "query": "release management devops",
   "clicks": 0,
   "impressions": 2,
@@ -1636,12 +1660,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 41.5
- },
- {
-  "query": "salesforce architecture planning",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 86
  },
  {
   "query": "salesforce architektur dortmund",
@@ -1675,6 +1693,12 @@
  },
  {
   "query": "salesforce key user training",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 15
+ },
+ {
+  "query": "salesforce lizenzen kaufen",
   "clicks": 0,
   "impressions": 2,
   "position": 15
@@ -1920,6 +1944,12 @@
   "position": 94
  },
  {
+  "query": "b2b händlerplattform",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
+ },
+ {
   "query": "b2b händlerportal",
   "clicks": 0,
   "impressions": 1,
@@ -1930,12 +1960,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 83
- },
- {
-  "query": "b2b plattform handel",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 72
  },
  {
   "query": "b2b reorder portal ecommerce",
@@ -2388,6 +2412,12 @@
   "position": 10
  },
  {
+  "query": "how many salesforce releases per year",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 33
+ },
+ {
   "query": "how to choose a salesforce partner",
   "clicks": 0,
   "impressions": 1,
@@ -2554,12 +2584,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 19
- },
- {
-  "query": "proalpha schnittstelle salesforce",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 87
  },
  {
   "query": "quote to cash process sap",
@@ -2790,12 +2814,6 @@
   "position": 36
  },
  {
-  "query": "salesforce lizenzen kaufen",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 16
- },
- {
   "query": "salesforce lizenzen verwalten",
   "clicks": 0,
   "impressions": 1,
@@ -2868,6 +2886,12 @@
   "position": 18
  },
  {
+  "query": "salesforce release",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 24
+ },
+ {
   "query": "salesforce release date",
   "clicks": 0,
   "impressions": 1,
@@ -2878,6 +2902,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 38
+ },
+ {
+  "query": "salesforce release schedule 2026",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "query": "salesforce release update",
