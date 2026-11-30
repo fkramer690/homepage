@@ -45,6 +45,11 @@
   "visits": 50
  },
  {
+  "page": "/en/blog/manufacturing-cloud-global-rollout/",
+  "pageviews": 50,
+  "visits": 50
+ },
+ {
   "page": "/blog/account-forecasting-absatzprognose-vertrieb/",
   "pageviews": 40,
   "visits": 40
@@ -58,11 +63,6 @@
   "page": "/masterclass/ki-salesforce/begriffe-und-landkarte/",
   "pageviews": 40,
   "visits": 0
- },
- {
-  "page": "/en/blog/manufacturing-cloud-global-rollout/",
-  "pageviews": 40,
-  "visits": 40
  },
  {
   "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",

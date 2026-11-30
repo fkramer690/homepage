@@ -26,14 +26,14 @@
  {
   "query": "salesforce commerce product data",
   "clicks": 0,
-  "impressions": 73,
-  "position": 39.8
+  "impressions": 74,
+  "position": 39.4
  },
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 67,
-  "position": 61.4
+  "impressions": 68,
+  "position": 61.2
  },
  {
   "query": "how to automate technician scheduling and dispatch?",
@@ -56,8 +56,14 @@
  {
   "query": "fertigung salesforce",
   "clicks": 0,
-  "impressions": 44,
-  "position": 27.8
+  "impressions": 45,
+  "position": 27.6
+ },
+ {
+  "query": "salesforce manufacturing cloud",
+  "clicks": 0,
+  "impressions": 43,
+  "position": 52.2
  },
  {
   "query": "field service management cloud",
@@ -66,22 +72,16 @@
   "position": 65
  },
  {
-  "query": "salesforce manufacturing cloud",
-  "clicks": 0,
-  "impressions": 42,
-  "position": 52.6
+  "query": "sfdx-hardis",
+  "clicks": 1,
+  "impressions": 37,
+  "position": 10.6
  },
  {
   "query": "field service shift planning",
   "clicks": 0,
   "impressions": 37,
   "position": 74.8
- },
- {
-  "query": "sfdx-hardis",
-  "clicks": 1,
-  "impressions": 36,
-  "position": 10.5
  },
  {
   "query": "field service scheduling and dispatch",
@@ -146,8 +146,8 @@
  {
   "query": "nearshore teams",
   "clicks": 0,
-  "impressions": 25,
-  "position": 46.9
+  "impressions": 26,
+  "position": 46.8
  },
  {
   "query": "cad vertriebsdaten",
@@ -164,13 +164,13 @@
  {
   "query": "salesforce release schedule",
   "clicks": 0,
-  "impressions": 22,
-  "position": 24.6
+  "impressions": 24,
+  "position": 24.1
  },
  {
   "query": "salesforce release dates",
   "clicks": 0,
-  "impressions": 21,
+  "impressions": 22,
   "position": 21.2
  },
  {
@@ -220,6 +220,12 @@
   "clicks": 0,
   "impressions": 18,
   "position": 50.5
+ },
+ {
+  "query": "salesforce maschinenbau",
+  "clicks": 0,
+  "impressions": 17,
+  "position": 28.2
  },
  {
   "query": "salesforce zertifizierte experten",
@@ -312,12 +318,6 @@
   "position": 13.2
  },
  {
-  "query": "salesforce maschinenbau",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 30.5
- },
- {
   "query": "epicor kinetic salesforce warranty claim handoff",
   "clicks": 0,
   "impressions": 13,
@@ -336,6 +336,12 @@
   "position": 87.2
  },
  {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 62.5
+ },
+ {
   "query": "salesforce core edition",
   "clicks": 0,
   "impressions": 13,
@@ -346,6 +352,12 @@
   "clicks": 0,
   "impressions": 13,
   "position": 23.4
+ },
+ {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 12.6
  },
  {
   "query": "what software manages preferred supplier lists in field service?",
@@ -378,22 +390,10 @@
   "position": 78.2
  },
  {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 62.1
- },
- {
   "query": "salesforce nearshore pdo",
   "clicks": 0,
   "impressions": 12,
   "position": 81.7
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 12.6
  },
  {
   "query": "\"agentforce\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -546,6 +546,18 @@
   "position": 73
  },
  {
+  "query": "gearset alternative",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 12.9
+ },
+ {
+  "query": "gearset vs copado",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 22
+ },
+ {
   "query": "salesforce b2b commerce headless",
   "clicks": 0,
   "impressions": 9,
@@ -556,6 +568,12 @@
   "clicks": 0,
   "impressions": 9,
   "position": 75.7
+ },
+ {
+  "query": "can agentforce agents be tested and monitored before going live?",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 3.6
  },
  {
   "query": "click field service edge",
@@ -574,12 +592,6 @@
   "clicks": 0,
   "impressions": 8,
   "position": 75.6
- },
- {
-  "query": "gearset vs copado",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 23.8
  },
  {
   "query": "salesforce release management tools",
@@ -606,16 +618,16 @@
   "position": 55
  },
  {
-  "query": "can agentforce agents be tested and monitored before going live?",
+  "query": "copado alternative",
   "clicks": 0,
   "impressions": 7,
-  "position": 3.7
+  "position": 14.6
  },
  {
-  "query": "gearset alternative",
+  "query": "fit gap analyse",
   "clicks": 0,
   "impressions": 7,
-  "position": 16.1
+  "position": 19.9
  },
  {
   "query": "how do you compare salesforce implementation proposals fairly?",
@@ -684,10 +696,10 @@
   "position": 65.8
  },
  {
-  "query": "copado alternative",
+  "query": "copado alternatives",
   "clicks": 0,
   "impressions": 6,
-  "position": 15.8
+  "position": 26.5
  },
  {
   "query": "copado vs gearset",
@@ -714,12 +726,6 @@
   "position": 61
  },
  {
-  "query": "fit gap analyse",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 19.5
- },
- {
   "query": "kundeportal b2b",
   "clicks": 0,
   "impressions": 6,
@@ -742,6 +748,12 @@
   "clicks": 0,
   "impressions": 6,
   "position": 35
+ },
+ {
+  "query": "salesforce architektur klagenfurt",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 17
  },
  {
   "query": "salesforce release cycle",
@@ -828,10 +840,10 @@
   "position": 51.6
  },
  {
-  "query": "salesforce architektur klagenfurt",
+  "query": "salesforce architektur",
   "clicks": 0,
   "impressions": 5,
-  "position": 17.4
+  "position": 21.4
  },
  {
   "query": "salesforce contracts",
@@ -844,6 +856,18 @@
   "clicks": 0,
   "impressions": 5,
   "position": 35.4
+ },
+ {
+  "query": "salesforce lizenz-verlängerung",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 5.8
+ },
+ {
+  "query": "salesforce lizenzen verlängern",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 8.4
  },
  {
   "query": "salesforce pim",
@@ -978,6 +1002,12 @@
   "position": 79.3
  },
  {
+  "query": "gearset alternatives",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 14.3
+ },
+ {
   "query": "headless commerce b2b",
   "clicks": 0,
   "impressions": 4,
@@ -1020,10 +1050,16 @@
   "position": 59.5
  },
  {
-  "query": "salesforce architektur",
+  "query": "salesforce architecture planning",
   "clicks": 0,
   "impressions": 4,
-  "position": 23.5
+  "position": 56.5
+ },
+ {
+  "query": "salesforce architektur linz",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 10.8
  },
  {
   "query": "salesforce b2b commerce sap",
@@ -1066,18 +1102,6 @@
   "clicks": 0,
   "impressions": 4,
   "position": 74.5
- },
- {
-  "query": "salesforce lizenz-verlängerung",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 6
- },
- {
-  "query": "salesforce lizenzen verlängern",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 8.3
  },
  {
   "query": "salesforce revenue cloud",
@@ -1152,12 +1176,6 @@
   "position": 46.3
  },
  {
-  "query": "copado alternatives",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 17.3
- },
- {
   "query": "core edition salesforce",
   "clicks": 0,
   "impressions": 3,
@@ -1212,12 +1230,6 @@
   "position": 58.7
  },
  {
-  "query": "gearset alternatives",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 11
- },
- {
   "query": "headless commerce solution with advanced b2b account hierarchies.",
   "clicks": 0,
   "impressions": 3,
@@ -1254,22 +1266,10 @@
   "position": 7.7
  },
  {
-  "query": "salesforce architecture planning",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 66
- },
- {
   "query": "salesforce architektur bonn",
   "clicks": 0,
   "impressions": 3,
   "position": 8.7
- },
- {
-  "query": "salesforce architektur linz",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 8
  },
  {
   "query": "salesforce ben neuste artikel",
@@ -1404,6 +1404,12 @@
   "position": 18.5
  },
  {
+  "query": "agentforce kosten",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 15.5
+ },
+ {
   "query": "agentforce preise",
   "clicks": 0,
   "impressions": 2,
@@ -1426,6 +1432,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 93
+ },
+ {
+  "query": "beratung anlagenbau",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 81.5
  },
  {
   "query": "can salesforce handle asset-heavy maintenance like maximo? in 2026",
@@ -1608,6 +1620,12 @@
   "position": 22
  },
  {
+  "query": "juliane winterscheid",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7.5
+ },
+ {
   "query": "kaufteile datenbank",
   "clicks": 0,
   "impressions": 2,
@@ -1686,6 +1704,12 @@
   "position": 6.5
  },
  {
+  "query": "salesforce change management",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 43
+ },
+ {
   "query": "salesforce cpq revenue cloud",
   "clicks": 0,
   "impressions": 2,
@@ -1710,6 +1734,12 @@
   "position": 22.5
  },
  {
+  "query": "salesforce manufacturing cloud pricing",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 33.5
+ },
+ {
   "query": "salesforce manufacturing cloud roi",
   "clicks": 0,
   "impressions": 2,
@@ -1720,6 +1750,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 61.5
+ },
+ {
+  "query": "salesforce release date",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 17
  },
  {
   "query": "salesforce revenue cloud usage-based billing software",
@@ -1860,10 +1896,10 @@
   "position": 59
  },
  {
-  "query": "agentforce kosten",
+  "query": "agentforce flex credits",
   "clicks": 0,
   "impressions": 1,
-  "position": 20
+  "position": 33
  },
  {
   "query": "agentforce operations",
@@ -2340,6 +2376,12 @@
   "position": 2
  },
  {
+  "query": "flex credits agentforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 28
+ },
+ {
   "query": "flosum certification",
   "clicks": 0,
   "impressions": 1,
@@ -2458,12 +2500,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 45
- },
- {
-  "query": "juliane winterscheid",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 13
  },
  {
   "query": "key user schulung",
@@ -2694,12 +2730,6 @@
   "position": 83
  },
  {
-  "query": "salesforce change management",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 38
- },
- {
   "query": "salesforce change management consulting",
   "clicks": 0,
   "impressions": 1,
@@ -2734,6 +2764,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 51
+ },
+ {
+  "query": "salesforce core advanced max",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
  },
  {
   "query": "salesforce data architecture and management designer certification",
@@ -2826,12 +2862,6 @@
   "position": 10
  },
  {
-  "query": "salesforce manufacturing cloud pricing",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 23
- },
- {
   "query": "salesforce max",
   "clicks": 0,
   "impressions": 1,
@@ -2890,12 +2920,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 24
- },
- {
-  "query": "salesforce release date",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 18
  },
  {
   "query": "salesforce release management",
