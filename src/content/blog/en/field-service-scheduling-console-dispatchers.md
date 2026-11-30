@@ -1,9 +1,9 @@
 ---
 title: "Field Service Scheduling Console: move dispatchers now?"
-metaTitle: "Field Service Scheduling Console vs. Dispatcher Console"
-description: "Should dispatchers move from the old Dispatcher Console, now Classic Dispatch Console, to the Field Service Scheduling Console? Requirements, gaps, test plan."
+metaTitle: "Field Service Scheduling Console: move dispatchers in steps"
+description: "Move dispatchers step by step: the Scheduling Console needs Enhanced Scheduling and is not at parity with the Dispatcher Console yet. Test plan."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: en
 slug: field-service-scheduling-console-dispatchers
 translationKey: field-service-scheduling-console

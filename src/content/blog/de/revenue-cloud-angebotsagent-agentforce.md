@@ -1,8 +1,9 @@
 ---
 title: "Angebotsagent in Revenue Cloud: Was er heute kann"
-description: "Was der Agentforce-Angebotsagent in Revenue Cloud für den Vertriebsinnendienst leistet, was vorher stehen muss, was er kostet und wo er an Grenzen stößt."
+metaTitle: "Revenue Cloud Angebotsagent: Angebote aus Klartext"
+description: "Der Angebotsagent in Revenue Cloud macht aus einer Anfrage in Klartext ein bepreistes Angebot innerhalb der Rabattgrenzen. Was er braucht, wo er endet."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: de
 slug: revenue-cloud-angebotsagent-agentforce
 translationKey: revenue-cloud-quoting-agent

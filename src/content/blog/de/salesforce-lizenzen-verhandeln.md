@@ -1,8 +1,9 @@
 ---
 title: "Salesforce-Lizenzen verhandeln vor der Verlängerung"
-metaTitle: "Salesforce-Lizenzen verhandeln: Renewal richtig vorbereiten"
-description: "Salesforce-Vertrag verlängern: was der Rahmenvertrag zu Kündigung, Reduzierung und Preisen regelt und wie Sie Lizenzen vor dem Renewal verhandeln."
+metaTitle: "Salesforce-Lizenzen verlängern: früh genug verhandeln"
+description: "Verhandeln Sie die Salesforce-Verlängerung vier bis sechs Monate vor Vertragsende. Was der Rahmenvertrag zu Kündigung, Reduzierung und Preisen regelt."
 pubDate: 2026-11-23
+updatedDate: 2026-11-30
 lang: de
 slug: salesforce-lizenzen-verhandeln
 translationKey: salesforce-renewal-negotiation

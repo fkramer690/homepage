@@ -1,8 +1,9 @@
 ---
 title: "From Salesforce Billing to Revenue Cloud Billing"
-description: "What happens to open invoices, billing schedules and payments when you move from the Salesforce Billing package to Revenue Cloud Billing, and who signs off."
+metaTitle: "Salesforce Billing to Revenue Cloud Billing: the cut-over"
+description: "There is no in-place conversion from the blng package to Revenue Cloud Billing. Cut over at a period end and decide per open invoice: migrate or let it run off."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: en
 slug: from-salesforce-billing-to-revenue-cloud-billing
 translationKey: salesforce-billing-to-revenue-cloud-billing

@@ -1,8 +1,9 @@
 ---
 title: "Salesforce Field Service Mobile: Führung und Sprache"
-description: "Geführte Abläufe, Formulare aus Papiervorlagen und Spracheingabe: was die Funktionen der Field Service App für Hersteller mit Außendienst bedeuten."
+metaTitle: "Salesforce Field Service Mobile: Voice to Form und Führung"
+description: "Voice to Form und geführte Abläufe sind mit Lizenzen dokumentiert, das Headless-Setup gab es nur in der Demo. Was das für Techniker bei Herstellern ändert."
 pubDate: 2026-10-23
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: de
 slug: salesforce-field-service-mobile-aussendienst
 translationKey: field-service-mobile-guided-voice

@@ -1,8 +1,9 @@
 ---
 title: "Produktkatalog in Revenue Cloud: Varianten abbilden"
-description: "Wie Maschinenbauer Varianten, Optionen und Ersatzteile im Revenue-Cloud-Katalog mit Klassifizierungen, Attributen und Bundles abbilden, ohne SAP zu kopieren."
+metaTitle: "Revenue Cloud Katalog: Maschinenvarianten ohne SAP-Kopie"
+description: "Bilden Sie die Vertriebssicht ab, nicht den SAP-Materialstamm: eine Klassifizierung je Maschinenfamilie, Optionen als Attribute, Zubehör als Bundle-Komponenten."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: de
 slug: revenue-cloud-produktkatalog-varianten
 translationKey: revenue-cloud-product-catalog-variants

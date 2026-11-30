@@ -1,8 +1,9 @@
 ---
 title: "Revenue Cloud product catalog: modeling machine variants"
-description: "How machine builders model variants, options and spare parts in the Revenue Cloud catalog with classifications, attributes and bundles, without copying SAP."
+metaTitle: "Revenue Cloud catalog: machine variants without SAP copies"
+description: "Model the sales view, not the SAP material master: one classification per machine family, options as attributes, accessories as bundle components."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: en
 slug: revenue-cloud-product-catalog-variants
 translationKey: revenue-cloud-product-catalog-variants

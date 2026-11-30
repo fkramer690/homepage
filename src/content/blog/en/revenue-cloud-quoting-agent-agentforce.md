@@ -1,8 +1,9 @@
 ---
 title: "Revenue Cloud quoting agent: what it can do today"
-description: "What the Agentforce quoting agent in Revenue Cloud does for an internal sales desk, what has to be in place first, what it costs and where it stops."
+metaTitle: "Revenue Cloud quoting agent: quotes from plain language"
+description: "The Agentforce quoting agent turns a plain-language request into a priced quote within discount guardrails. What it needs first and where it stops for machines."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: en
 slug: revenue-cloud-quoting-agent-agentforce
 translationKey: revenue-cloud-quoting-agent

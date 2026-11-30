@@ -1,8 +1,9 @@
 ---
 title: "Salesforce Field Service mobile: guided work and voice"
-description: "Guided workflows, forms from paper templates and voice input: what the Salesforce Field Service mobile features mean for manufacturers with field service."
+metaTitle: "Salesforce Field Service mobile: voice to form, guided work"
+description: "Voice to Form and guided workflows are documented with licenses; the headless setup was only shown in a demo. What it changes for technicians at manufacturers."
 pubDate: 2026-10-23
-updatedDate: 2026-11-09
+updatedDate: 2026-11-30
 lang: en
 slug: salesforce-field-service-mobile-guided-voice
 translationKey: field-service-mobile-guided-voice
