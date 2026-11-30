@@ -1,0 +1,2562 @@
+{
+  "generatedAt": "2026-11-30T06:00:53.596Z",
+  "domain": "fk-sd.de",
+  "location": "Germany",
+  "depth": 50,
+  "balanceBefore": 97.809519,
+  "cost": 1.2745,
+  "quality": {
+    "googleResolved": 4484,
+    "googleDropped": 0,
+    "googleSamples": [
+      {
+        "keyword": "salesforce berater",
+        "rank": 1,
+        "url": "https://google.com/goto?url=CAESdgHEIkXX909dab7fGobypRP0MczyYrzPpTPh7pIDmuxwayID",
+        "title": "2",
+        "breadcrumb": "https://www.salesforceben.com › ...",
+        "websiteName": "Salesforce Ben",
+        "fields": [
+          "type",
+          "rank_group",
+          "rank_absolute",
+          "page",
+          "position",
+          "xpath",
+          "domain",
+          "title",
+          "url",
+          "cache_url",
+          "related_search_url",
+          "breadcrumb",
+          "website_name",
+          "is_image",
+          "is_video",
+          "is_featured_snippet",
+          "is_malicious",
+          "is_web_story",
+          "checks",
+          "description",
+          "pre_snippet",
+          "extended_snippet",
+          "images",
+          "amp_version",
+          "rating",
+          "price",
+          "highlighted",
+          "links",
+          "faq",
+          "extended_people_also_search",
+          "about_this_result",
+          "related_result",
+          "timestamp",
+          "rectangle"
+        ]
+      },
+      {
+        "keyword": "salesforce freelancer",
+        "rank": 1,
+        "url": "https://google.com/goto?url=CAESpQEBxCJF17F-5vxkVF4_E3JvM_GCVqXdlrKCILUeBqtcFTyw",
+        "title": "Beitrag von Arian Hintringer",
+        "breadcrumb": "Ca. 20 Reaktionen  ·  vor 10 Monaten",
+        "websiteName": "LinkedIn · Arian Hintringer",
+        "fields": [
+          "type",
+          "rank_group",
+          "rank_absolute",
+          "page",
+          "position",
+          "xpath",
+          "domain",
+          "title",
+          "url",
+          "cache_url",
+          "related_search_url",
+          "breadcrumb",
+          "website_name",
+          "is_image",
+          "is_video",
+          "is_featured_snippet",
+          "is_malicious",
+          "is_web_story",
+          "checks",
+          "description",
+          "pre_snippet",
+          "extended_snippet",
+          "images",
+          "amp_version",
+          "rating",
+          "price",
+          "highlighted",
+          "links",
+          "faq",
+          "extended_people_also_search",
+          "about_this_result",
+          "related_result",
+          "timestamp",
+          "rectangle"
+        ]
+      },
+      {
+        "keyword": "salesforce architekt freelancer",
+        "rank": 1,
+        "url": "https://google.com/goto?url=CAEShwEBxCJF18QSB4aJ6TnT0Y7kJvcKoNwjVBBYWaGNb_muaImS",
+        "title": "Salesforce Solution Architect zzp & freelance opdrachten",
+        "breadcrumb": "https://ubuntujobs.nl › salesforce-...",
+        "websiteName": "UbuntuJobs",
+        "fields": [
+          "type",
+          "rank_group",
+          "rank_absolute",
+          "page",
+          "position",
+          "xpath",
+          "domain",
+          "title",
+          "url",
+          "cache_url",
+          "related_search_url",
+          "breadcrumb",
+          "website_name",
+          "is_image",
+          "is_video",
+          "is_featured_snippet",
+          "is_malicious",
+          "is_web_story",
+          "checks",
+          "description",
+          "pre_snippet",
+          "extended_snippet",
+          "images",
+          "amp_version",
+          "rating",
+          "price",
+          "highlighted",
+          "links",
+          "faq",
+          "extended_people_also_search",
+          "about_this_result",
+          "related_result",
+          "timestamp",
+          "rectangle"
+        ]
+      },
+      {
+        "keyword": "salesforce solution architect",
+        "rank": 1,
+        "url": "https://google.com/goto?url=CAEStAEBxCJF17AM18AHrUgB5Mki8X2rsdiRPemdT47cf29Sh-QM",
+        "title": "https://messemuenchen.wd103.myworkdayjobs.com/de-D...",
+        "breadcrumb": "https://messemuenchen.wd103.myworkdayjobs.com › ...",
+        "websiteName": "myworkdayjobs.com",
+        "fields": [
+          "type",
+          "rank_group",
+          "rank_absolute",
+          "page",
+          "position",
+          "xpath",
+          "domain",
+          "title",
+          "url",
+          "cache_url",
+          "related_search_url",
+          "breadcrumb",
+          "website_name",
+          "is_image",
+          "is_video",
+          "is_featured_snippet",
+          "is_malicious",
+          "is_web_story",
+          "checks",
+          "description",
+          "pre_snippet",
+          "extended_snippet",
+          "images",
+          "amp_version",
+          "rating",
+          "price",
+          "highlighted",
+          "links",
+          "faq",
+          "extended_people_also_search",
+          "about_this_result",
+          "related_result",
+          "timestamp",
+          "rectangle"
+        ]
+      },
+      {
+        "keyword": "salesforce beratung mittelstand",
+        "rank": 1,
+        "url": "https://google.com/goto?url=CAEScQHEIkXXgY68HPbQ8CIlY1VDq4kJKV6M7Pi8RY19fHKgXo4O",
+        "title": "Salesforce CRM Plattform",
+        "breadcrumb": "https://www.factory42.com › solutions › salesforce-crm",
+        "websiteName": "factory42",
+        "fields": [
+          "type",
+          "rank_group",
+          "rank_absolute",
+          "page",
+          "position",
+          "xpath",
+          "domain",
+          "title",
+          "url",
+          "cache_url",
+          "related_search_url",
+          "breadcrumb",
+          "website_name",
+          "is_image",
+          "is_video",
+          "is_featured_snippet",
+          "is_malicious",
+          "is_web_story",
+          "checks",
+          "description",
+          "pre_snippet",
+          "extended_snippet",
+          "images",
+          "amp_version",
+          "rating",
+          "price",
+          "highlighted",
+          "links",
+          "faq",
+          "extended_people_also_search",
+          "about_this_result",
+          "related_result",
+          "timestamp",
+          "rectangle"
+        ]
+      }
+    ],
+    "droppedSamples": [],
+    "failed": [
+      "salesforce beratung maschinenbau"
+    ]
+  },
+  "de": [
+    {
+      "keyword": "salesforce berater",
+      "position": null,
+      "url": null,
+      "volume": 90,
+      "cpc": 8.58,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "comselect.de",
+        "artemis-innovations.de",
+        "lufthansa-industry-solutions.com",
+        "aviando.io",
+        "freonit.com"
+      ],
+      "questions": [
+        "Ist CRM Salesforce?",
+        "Welche Aufgaben hat ein Sales Consultant?",
+        "Wie viel verdient man bei Salesforce?",
+        "Was braucht man, um Consultant zu werden?"
+      ],
+      "top3": [
+        "www.salesforceben.com",
+        "talents.studysmarter.de",
+        "mind-force.de"
+      ]
+    },
+    {
+      "keyword": "salesforce freelancer",
+      "position": null,
+      "url": null,
+      "volume": 30,
+      "cpc": 3.82,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "freelancermap.de",
+        "google.com",
+        "trailhead.salesforce.com",
+        "freelance.de",
+        "youtube.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.linkedin.com",
+        "www.freelance.de",
+        "www.it-projekte.de"
+      ]
+    },
+    {
+      "keyword": "salesforce architekt freelancer",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": false,
+      "aiCited": false,
+      "aiSources": [],
+      "questions": [],
+      "top3": [
+        "ubuntujobs.nl",
+        "mx.jooble.org",
+        "wk.wd3.myworkdayjobs.com"
+      ]
+    },
+    {
+      "keyword": "salesforce solution architect",
+      "position": null,
+      "url": null,
+      "volume": 20,
+      "cpc": 0.88,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "youtube.com",
+        "salesforce.com",
+        "salesforceben.com",
+        "trailhead.salesforce.com",
+        "google.com"
+      ],
+      "questions": [
+        "Is Salesforce still in demand in 2026?",
+        "How much does a Salesforce architect earn?",
+        "Will AI replace solution architect?",
+        "Which skill is required for Salesforce?"
+      ],
+      "top3": [
+        "messemuenchen.wd103.myworkdayjobs.com",
+        "www.cooljobs.eu",
+        "dealhub.io"
+      ]
+    },
+    {
+      "keyword": "salesforce beratung mittelstand",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "google.com",
+        "bc-advisory.de",
+        "factory42.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.factory42.com",
+        "comselect.de",
+        "www.bc-advisory.de"
+      ]
+    },
+    {
+      "keyword": "salesforce partnersteuerung",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "aquilliance.de",
+        "youtube.com",
+        "resources.rework.com",
+        "google.com",
+        "salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.dotsource.de",
+        "help.salesforce.com",
+        "nortal.com"
+      ]
+    },
+    {
+      "keyword": "salesforce devops beratung",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "nortal.com"
+      ],
+      "questions": [],
+      "top3": [
+        "trailhead.salesforce.com",
+        "help.salesforce.com",
+        "www.nbs-consulting.net"
+      ]
+    },
+    {
+      "keyword": "salesforce release management",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "trailhead.salesforce.com",
+        "google.com",
+        "jayakrishnasfdc.wordpress.com",
+        "youtube.com",
+        "slideshare.net"
+      ],
+      "questions": [],
+      "top3": [
+        "www.janbask.com",
+        "www.pantherschools.com",
+        "trailhead.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "sfdx-hardis",
+      "position": null,
+      "url": null,
+      "volume": 40,
+      "cpc": 38.83,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "github.com",
+        "google.com",
+        "sfdx-hardis.cloudity.com",
+        "open-vsx.org"
+      ],
+      "questions": [],
+      "top3": [
+        "sfdx-hardis.cloudity.com",
+        "www.reddit.com",
+        "sfdx-hardis.cloudity.com"
+      ]
+    },
+    {
+      "keyword": "salesforce devops center",
+      "position": null,
+      "url": null,
+      "volume": 30,
+      "cpc": 13.18,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "help.salesforce.com",
+        "salesforce.com",
+        "google.com",
+        "youtube.com",
+        "salesforcedictionary.com"
+      ],
+      "questions": [
+        "Is COPADO only for Salesforce?",
+        "What is a DevOps pipeline?",
+        "Does Salesforce use DevOps?",
+        "How to create dev.org in Salesforce?"
+      ],
+      "top3": [
+        "qualityclouds.com",
+        "www.reddit.com",
+        "www.youtube.com"
+      ]
+    },
+    {
+      "keyword": "salesforce nearshore",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "nearpartner.com",
+        "google.com",
+        "reddit.com",
+        "lupus-sourcing.com",
+        "barc.com"
+      ],
+      "questions": [],
+      "top3": [
+        "lupus-sourcing.com",
+        "www.tecla.io",
+        "www.reddit.com"
+      ]
+    },
+    {
+      "keyword": "salesforce lizenzen",
+      "position": null,
+      "url": null,
+      "volume": 30,
+      "cpc": 18.5,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "thecrmfirm.com",
+        "google.com",
+        "projecleo.com",
+        "help.salesforce.com"
+      ],
+      "questions": [
+        "Ist Salesforce kostenlos?",
+        "Wo befinden sich die Salesforce-Standorte in Deutschland?",
+        "Welche Firmen arbeiten mit Salesforce?",
+        "Auf welcher Cloud läuft Salesforce?"
+      ],
+      "top3": [
+        "www.minusculetechnologies.com",
+        "snakconsultancy.com",
+        "www.eesel.ai"
+      ]
+    },
+    {
+      "keyword": "salesforce field service",
+      "position": null,
+      "url": null,
+      "volume": 140,
+      "cpc": 18.6,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "salesforce.com",
+        "apps.apple.com"
+      ],
+      "questions": [
+        "What are professional services at Salesforce?",
+        "What does field usage mean in Salesforce?",
+        "What is field service management?",
+        "What is a field service management platform?"
+      ],
+      "top3": [
+        "apkpure.com",
+        "help.salesforce.com",
+        "aprika.com"
+      ]
+    },
+    {
+      "keyword": "salesforce field service einführung",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "getapp.de",
+        "salesforce.com",
+        "capterra.com.de"
+      ],
+      "questions": [],
+      "top3": [
+        "mind-force.de",
+        "www.getapp.de",
+        "trailhead.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "field service lizenzen salesforce",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "trailhead.salesforce.com",
+        "help.salesforce.com",
+        "salesforce.com",
+        "nsiqinfotech.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.salesforce.com",
+        "help.salesforce.com",
+        "trailhead.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce manufacturing cloud",
+      "position": 32,
+      "url": "https://www.fk-sd.de/masterclass",
+      "volume": 30,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "google.com",
+        "youtube.com",
+        "help.salesforce.com",
+        "developer.salesforce.com"
+      ],
+      "questions": [
+        "What is manufacturing cloud in Salesforce?",
+        "Does Salesforce do manufacturing?",
+        "What is the difference between Salesforce and SFMc?",
+        "What is SFMc called now?"
+      ],
+      "top3": [
+        "www.salesforce.com",
+        "help.salesforce.com",
+        "www.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "manufacturing cloud funktionen",
+      "position": 36,
+      "url": "https://www.fk-sd.de/masterclass",
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "youtube.com",
+        "industrieanzeiger.industrie.de",
+        "blogs.zeiss.com",
+        "google.com",
+        "myfactory.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.appshark.com",
+        "industrieanzeiger.industrie.de",
+        "bigdata.in.net"
+      ]
+    },
+    {
+      "keyword": "salesforce revenue cloud",
+      "position": null,
+      "url": null,
+      "volume": 110,
+      "cpc": 15.98,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "apexhours.com",
+        "google.com",
+        "youtube.com",
+        "reddit.com"
+      ],
+      "questions": [],
+      "top3": [
+        "cloudity.com",
+        "nebulaconsulting.co.uk",
+        "www.linkedin.com"
+      ]
+    },
+    {
+      "keyword": "salesforce cpq revenue cloud",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "de.linkedin.com",
+        "google.com",
+        "turbodocx.com",
+        "salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "de.linkedin.com",
+        "de.linkedin.com",
+        "sourceforge.net"
+      ]
+    },
+    {
+      "keyword": "salesforce cpq end of sale",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "turbodocx.com",
+        "salesforceben.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.linkedin.com",
+        "sedintechnologies.com",
+        "gettectonic.com"
+      ]
+    },
+    {
+      "keyword": "salesforce b2b commerce",
+      "position": null,
+      "url": null,
+      "volume": 20,
+      "cpc": 2.03,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "salesforce.com",
+        "help.salesforce.com",
+        "artemis-innovations.de",
+        "youtube.com"
+      ],
+      "questions": [],
+      "top3": [
+        "titandxp.com",
+        "www.salesforce.com",
+        "www.capterra.com.de"
+      ]
+    },
+    {
+      "keyword": "b2b commerce preise salesforce",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "swell.is",
+        "uncap.com",
+        "salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "digitalstratify.co",
+        "www.topadvisor.com",
+        "www.eesel.ai"
+      ]
+    },
+    {
+      "keyword": "agentforce hersteller",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "google.com",
+        "karesources.com",
+        "de.linkedin.com",
+        "salesfuchs.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.heute.at",
+        "architect.salesforce.com",
+        "www.zoominfo.com"
+      ]
+    },
+    {
+      "keyword": "agentforce kosten",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesfive.com",
+        "google.com",
+        "de.linkedin.com",
+        "cloudconsultings.com"
+      ],
+      "questions": [
+        "Ist Salesforce kostenlos?",
+        "Was ist Agentforce Salesforce?",
+        "Welche Salesforce-Zertifizierungen gibt es?",
+        "Was ist Trailhead?"
+      ],
+      "top3": [
+        "www.linkedin.com",
+        "www.linkedin.com",
+        "www.eesel.ai"
+      ]
+    },
+    {
+      "keyword": "flex credits agentforce",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "salesforce.com",
+        "omidsaffari.com",
+        "help.salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.salesforce.com",
+        "www.salesforceben.com",
+        "help.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce sap integration",
+      "position": null,
+      "url": null,
+      "volume": 40,
+      "cpc": 11.14,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "comselect.de",
+        "community.sap.com",
+        "blog.sap-press.com",
+        "sap.com",
+        "google.com"
+      ],
+      "questions": [
+        "What integrations does Salesforce have?",
+        "What is the meaning of integration in SAP?",
+        "Is SAP bigger than Salesforce?",
+        "Who is Salesforce's biggest client?"
+      ],
+      "top3": [
+        "hubbroker.com",
+        "www.ranosys.com",
+        "de.linkedin.com"
+      ]
+    },
+    {
+      "keyword": "salesforce document builder",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "help.salesforce.com",
+        "google.com",
+        "youtube.com",
+        "appexchange.salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "trailhead.salesforce.com",
+        "documentation.agilepoint.com",
+        "help.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce well-architected",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": 21.96,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "architect.salesforce.com",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "architect.salesforce.com",
+        "medium.com",
+        "architect.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "sap to salesforce",
+      "position": null,
+      "url": null,
+      "volume": 170,
+      "cpc": 10.27,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "google.com",
+        "developer.salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.pixelconsulting.io",
+        "matellio.com",
+        "www.codleo.com"
+      ]
+    },
+    {
+      "keyword": "salesforce implementation partner",
+      "position": null,
+      "url": null,
+      "volume": 30,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "bc-advisory.de",
+        "google.com",
+        "salesfive.com",
+        "360degreecloud.com",
+        "codleo.com"
+      ],
+      "questions": [
+        "Where can I find the Salesforce partner directory?",
+        "Who is bigger, SAP or Salesforce?",
+        "Who are SAP Successfactors implementation partners?",
+        "What does a Salesforce consultant do?"
+      ],
+      "top3": [
+        "emizentech.com",
+        "www.anavcloudsoftwares.com",
+        "www.codleo.com"
+      ]
+    },
+    {
+      "keyword": "salesforce partner deutschland",
+      "position": null,
+      "url": null,
+      "volume": 20,
+      "cpc": 52.99,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "de.wikipedia.org",
+        "artemis-innovations.de",
+        "myerp.guru",
+        "cloudely.com",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.youtube.com",
+        "blog.gyde.ai",
+        "crm.consulting"
+      ]
+    },
+    {
+      "keyword": "salesforce lizenz kosten",
+      "position": null,
+      "url": null,
+      "volume": 30,
+      "cpc": 5.95,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "google.com"
+      ],
+      "questions": [
+        "Wie viel verdient man bei Salesforce?",
+        "Ist Trailhead kostenlos?",
+        "Was kostet ein CRM-Programm?",
+        "Was ist besser, SAP oder Salesforce?"
+      ],
+      "top3": [
+        "digitalstratify.co",
+        "technanosoft.com",
+        "sonary.com"
+      ]
+    },
+    {
+      "keyword": "was ist agentforce",
+      "position": null,
+      "url": null,
+      "volume": 20,
+      "cpc": 16.4,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "google.com",
+        "youtube.com",
+        "comselect.de",
+        "globant.com"
+      ],
+      "questions": [
+        "Was sind agentische KI-Systeme?",
+        "Was ist Salesforce und was zeichnet es aus?",
+        "Ist Salesforce wie SAP?",
+        "Wofür steht die Abkürzung Salesforce?"
+      ],
+      "top3": [
+        "www.salesforce.com",
+        "mind-force.de",
+        "artemis-innovations.de"
+      ]
+    },
+    {
+      "keyword": "salesforce field service license",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": 11.01,
+      "competition": "HIGH",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "help.salesforce.com",
+        "fieldservicesoftware.io",
+        "google.com",
+        "scribd.com",
+        "stackingo.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.capterra.com.de",
+        "muncly.com",
+        "help.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce manufacturing cloud vs sales cloud",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "google.com",
+        "youtube.com"
+      ],
+      "questions": [],
+      "top3": [
+        "technanosoft.com",
+        "www.softwareworld.co",
+        "www.xavor.com"
+      ]
+    },
+    {
+      "keyword": "salesforce manufacturing cloud pricing",
+      "position": 43,
+      "url": "https://www.fk-sd.de/masterclass",
+      "volume": 10,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "enterprisedna.co",
+        "google.com",
+        "c1.sfdcstatic.com",
+        "dgt27.com"
+      ],
+      "questions": [],
+      "top3": [
+        "snakconsultancy.com",
+        "help.salesforce.com",
+        "technanosoft.com"
+      ]
+    },
+    {
+      "keyword": "salesforce cpq end of life",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": 28.48,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "turbodocx.com",
+        "linkedin.com",
+        "google.com",
+        "novus-cpq-podcast.libsyn.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.broadn.io",
+        "www.linkedin.com",
+        "novus-cpq-podcast.libsyn.com"
+      ]
+    },
+    {
+      "keyword": "salesforce field service implementation guide",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": 7.05,
+      "competition": "HIGH",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "trailhead.salesforce.com",
+        "google.com",
+        "itransition.com",
+        "developer.salesforce.com",
+        "cirriussolutions.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.freecram.net",
+        "audit9.blog",
+        "www.fieldax.com"
+      ]
+    },
+    {
+      "keyword": "salesforce change management",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": 3.86,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "pletratech.com",
+        "google.com",
+        "ittoolkit.com"
+      ],
+      "questions": [],
+      "top3": [
+        "pctechmag.com",
+        "www.itechcloudsolution.com",
+        "www.ksolves.com"
+      ]
+    },
+    {
+      "keyword": "change management beratung",
+      "position": null,
+      "url": null,
+      "volume": 210,
+      "cpc": 13.86,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "komm-passion.de",
+        "google.com",
+        "consulting.cab",
+        "staerkentrainer.de"
+      ],
+      "questions": [
+        "Was ist Change Management?",
+        "Was macht eine Managementberatung?",
+        "Ist Organisationsentwicklung und Change Management das Gleiche?",
+        "Welche 4 Handlungsfelder gibt es im Change Management?"
+      ],
+      "top3": [
+        "agentur-fuer-freundlichkeit.de",
+        "www.staerkentrainer.de",
+        "eggers-partner.de"
+      ]
+    },
+    {
+      "keyword": "change management crm",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "online.ewu.edu",
+        "google.com"
+      ],
+      "questions": [
+        "What are the top 3 CRM tools?",
+        "What is change management in ServiceNow?",
+        "What are the 5 principles of change management?",
+        "What are some real-life examples of change management?"
+      ],
+      "top3": [
+        "www.insightly.com",
+        "www.b2b-expertise.com",
+        "www.avidlyagency.com"
+      ]
+    },
+    {
+      "keyword": "crm einführung",
+      "position": null,
+      "url": null,
+      "volume": 50,
+      "cpc": 15.88,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "youtube.com",
+        "vtiger.de",
+        "google.com",
+        "visioneleven.com",
+        "smc-it.de"
+      ],
+      "questions": [],
+      "top3": [
+        "www.mittelstand-heute.com",
+        "www.sellmore.de",
+        "www.tbnpr.de"
+      ]
+    },
+    {
+      "keyword": "adkar modell",
+      "position": null,
+      "url": null,
+      "volume": 720,
+      "cpc": 1.13,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "haufe-akademie.de",
+        "google.com",
+        "open-next.de"
+      ],
+      "questions": [
+        "Was ist das ADKAR-Prinzip?",
+        "Welche Methoden gibt es im Change Management?",
+        "Was sind die 8 Stufen des Kotter-Modells?",
+        "Welche 7 Phasen der Veränderung gibt es?"
+      ],
+      "top3": [
+        "www.shutterstock.com",
+        "initiative101.canalblog.com",
+        "www.tlf-oac.com"
+      ]
+    },
+    {
+      "keyword": "change management masterclass",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "manager-institut.de",
+        "google.com",
+        "schlicht-leadership-development.com",
+        "youtube.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.manager-institut.de",
+        "www.managerseminare.de",
+        "www.innovativelearning.eu"
+      ]
+    },
+    {
+      "keyword": "key user aufgaben",
+      "position": null,
+      "url": null,
+      "volume": 140,
+      "cpc": 0.18,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "de.indeed.com",
+        "google.com",
+        "erp-management.de"
+      ],
+      "questions": [
+        "Was bedeutet \"Key-User\"?",
+        "Wie viel verdient ein SAP Key-User?",
+        "Welche Aufgaben hat ein ERP-System?",
+        "Welche Schulungen gibt es für SAP Key-Users?"
+      ],
+      "top3": [
+        "www.redpoint.swiss",
+        "blog.prodwaregroup.com",
+        "www.inwerken.de"
+      ]
+    },
+    {
+      "keyword": "hypercare phase",
+      "position": null,
+      "url": null,
+      "volume": 720,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "insights.tt-s.com",
+        "google.com",
+        "digital-dna.de",
+        "expertplace.de"
+      ],
+      "questions": [
+        "Was bedeutet hypercare auf Deutsch?"
+      ],
+      "top3": [
+        "www.salesforce.com",
+        "www.reddit.com",
+        "ceinterim.com"
+      ]
+    },
+    {
+      "keyword": "juliane winterscheid",
+      "position": 2,
+      "url": "https://www.fk-sd.de/Partner",
+      "volume": 10,
+      "cpc": 2.09,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "de.linkedin.com",
+        "google.com",
+        "fratch.io",
+        "linkedin.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.instagram.com",
+        "www.fk-sd.de",
+        "music.amazon.com"
+      ]
+    },
+    {
+      "keyword": "change management",
+      "position": null,
+      "url": null,
+      "volume": 8100,
+      "cpc": 4.35,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "de.wikipedia.org",
+        "google.com",
+        "esmt.berlin",
+        "studyflix.de",
+        "haufe-akademie.de"
+      ],
+      "questions": [
+        "Was ist Change Management?",
+        "Ist Organisationsentwicklung und Change Management das Gleiche?",
+        "Welche 7 Phasen der Veränderung gibt es?",
+        "Welche 4 Handlungsfelder gibt es im Change Management?"
+      ],
+      "top3": [
+        "hiral.de",
+        "digitales-unternehmertum.de",
+        "hrtalk.de"
+      ]
+    },
+    {
+      "keyword": "change management definition",
+      "position": null,
+      "url": null,
+      "volume": 720,
+      "cpc": 2.53,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "esmt.berlin",
+        "google.com",
+        "de.wikipedia.org",
+        "iph-hannover.de"
+      ],
+      "questions": [
+        "Was ist Change Management einfach erklärt?",
+        "Welche 4 Handlungsfelder gibt es im Change Management?",
+        "Welche 7 Phasen der Veränderung gibt es?",
+        "Was ist das Change Management-Modell nach Lewin und wie funktioniert es?"
+      ],
+      "top3": [
+        "www.sis-consulting.com",
+        "blog.kenjo.io",
+        "www.mental-austria.com"
+      ]
+    },
+    {
+      "keyword": "was ist change management",
+      "position": null,
+      "url": null,
+      "volume": 590,
+      "cpc": 2.13,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "de.wikipedia.org",
+        "google.com",
+        "esmt.berlin",
+        "wirtschaftslexikon.gabler.de",
+        "youtube.com"
+      ],
+      "questions": [
+        "Welche 7 Phasen der Veränderung gibt es?",
+        "Welche 4 Handlungsfelder gibt es im Change Management?",
+        "Was ist der Unterschied zwischen Change Management und Transformation?",
+        "Was ist das 3-Phasen-Modell im Change Management?"
+      ],
+      "top3": [
+        "hiral.de",
+        "digitales-unternehmertum.de",
+        "www.hoorayhr.io"
+      ]
+    },
+    {
+      "keyword": "change management modelle",
+      "position": null,
+      "url": null,
+      "volume": 170,
+      "cpc": 10.25,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "haufe-akademie.de",
+        "freshworks.com",
+        "sharpist.com",
+        "lucid.co",
+        "google.com"
+      ],
+      "questions": [
+        "Was ist Change Management?",
+        "Welche 7 Phasen der Veränderung gibt es?",
+        "Welche Arten von Changes gibt es?",
+        "Welche 4 Handlungsfelder gibt es im Change Management?"
+      ],
+      "top3": [
+        "www.taplowgroup.com",
+        "www.effivity.com",
+        "site.xmind.com"
+      ]
+    },
+    {
+      "keyword": "stakeholder analyse",
+      "position": null,
+      "url": null,
+      "volume": 2400,
+      "cpc": 11.77,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "orghandbuch.de",
+        "inloox.de",
+        "google.com",
+        "studyflix.de",
+        "projektmagazin.de"
+      ],
+      "questions": [
+        "Wie definiert man Stakeholder?",
+        "Was ist das Interesse von Stakeholdern?",
+        "Was ist die Definition von Stakeholdermanagement?",
+        "Welche Arten von Stakeholdern gibt es?"
+      ],
+      "top3": [
+        "support.minitab.com",
+        "edworking.com",
+        "de.pinterest.com"
+      ]
+    },
+    {
+      "keyword": "stakeholder analyse vorlage",
+      "position": null,
+      "url": null,
+      "volume": 70,
+      "cpc": 2.44,
+      "competition": "LOW",
+      "aiOverview": false,
+      "aiCited": false,
+      "aiSources": [],
+      "questions": [],
+      "top3": [
+        "www.orghandbuch.de",
+        "de.smartsheet.com",
+        "www.digitale-verwaltung.de"
+      ]
+    },
+    {
+      "keyword": "change kurve",
+      "position": null,
+      "url": null,
+      "volume": 880,
+      "cpc": 2.25,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "fritz.tips",
+        "boldcollective.de",
+        "ekrfoundation.org"
+      ],
+      "questions": [
+        "Welche sieben Phasen der Veränderung gibt es?",
+        "Was ist Change-Management einfach erklärt?",
+        "Welche 4 Handlungsfelder gibt es im Change-Management?",
+        "Was ist der Unterschied zwischen Change-Management und Transformation?"
+      ],
+      "top3": [
+        "www.linkedin.com",
+        "coaching-your-change.com",
+        "mychange.solutions"
+      ]
+    },
+    {
+      "keyword": "veränderungskurve",
+      "position": null,
+      "url": null,
+      "volume": 480,
+      "cpc": 2.8,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "de.wikipedia.org",
+        "andreasklement.de",
+        "google.com",
+        "fritz.tips"
+      ],
+      "questions": [
+        "Was ist Change Management einfach erklärt?",
+        "Was ist die Veränderungskurve nach Kübler-Ross?",
+        "Was sind die 8 Schritte von Kotter's Modell?",
+        "Was ist die Veränderungsformel?"
+      ],
+      "top3": [
+        "www.forsterklevenz.com",
+        "hiral.de",
+        "www.pureconsultant.de"
+      ]
+    },
+    {
+      "keyword": "kommunikationsplan",
+      "position": null,
+      "url": null,
+      "volume": 480,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "wrike.com",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.pinterest.com",
+        "www.appvizer.de",
+        "clickup.com"
+      ]
+    },
+    {
+      "keyword": "kommunikationsplan vorlage",
+      "position": null,
+      "url": null,
+      "volume": 90,
+      "cpc": 0.9,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "omr.com",
+        "google.com",
+        "blog.hubspot.de",
+        "de.smartsheet.com"
+      ],
+      "questions": [],
+      "top3": [
+        "ca.pinterest.com",
+        "www.pinterest.com",
+        "site.xmind.com"
+      ]
+    },
+    {
+      "keyword": "gearset alternative",
+      "position": 1,
+      "url": "https://www.fk-sd.de/Blog",
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.fk-sd.de",
+        "webcatalog.io",
+        "www.reddit.com"
+      ]
+    },
+    {
+      "keyword": "copado alternative",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "getclientell.com",
+        "google.com",
+        "gearset.com",
+        "salesforceben.com",
+        "reddit.com"
+      ],
+      "questions": [],
+      "top3": [
+        "slashdot.org",
+        "www.glassdoor.com",
+        "www.topbestalternatives.com"
+      ]
+    },
+    {
+      "keyword": "salesforce partner wechseln",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "fortimize.com",
+        "discoverypartners.co",
+        "google.com",
+        "linkedin.com"
+      ],
+      "questions": [],
+      "top3": [
+        "appfrontier.my.site.com",
+        "www.bcloud55.com",
+        "trailhead.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce projekt retten",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "fr.linkedin.com"
+      ],
+      "questions": [],
+      "top3": [
+        "trailhead.salesforce.com",
+        "trailhead.salesforce.com",
+        "fr.linkedin.com"
+      ]
+    },
+    {
+      "keyword": "salesforce beratung maschinenbau",
+      "error": "serp/google/organic/live/advanced: Internal SE Server Error."
+    },
+    {
+      "keyword": "salesforce architekt freiberuflich",
+      "position": 15,
+      "url": "https://www.fk-sd.de/Partner",
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "freelancermap.de",
+        "consultingheads.com",
+        "vb-analyst.de",
+        "valantic.com",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.freelance.de",
+        "www.freelancermap.de",
+        "www.malt.com"
+      ]
+    },
+    {
+      "keyword": "salesforce field service berater",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "fratch.io",
+        "routine-automation.com",
+        "trailhead.salesforce.com",
+        "talents.studysmarter.de",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "talents.studysmarter.de",
+        "fratch.io",
+        "talents.studysmarter.de"
+      ]
+    },
+    {
+      "keyword": "salesforce lizenzberatung",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "mind-force.de",
+        "google.com",
+        "comselect.de"
+      ],
+      "questions": [],
+      "top3": [
+        "comselect.de",
+        "mind-force.de",
+        "trailhead.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce sap integration berater",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "youtube.com",
+        "career.indivhr.com",
+        "google.com",
+        "glassdoor.de",
+        "bc-advisory.de"
+      ],
+      "questions": [],
+      "top3": [
+        "jobs.womenforhire.com",
+        "career.indivhr.com",
+        "clouderia.digital"
+      ]
+    },
+    {
+      "keyword": "salesforce implementierungspartner auswählen",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com"
+      ],
+      "questions": [
+        "Ist Salesforce kostenlos?",
+        "Was verdient man als Salesforce Consultant?",
+        "Wer sind Konkurrenten von Salesforce?",
+        "Was ist besser, SAP oder Salesforce?"
+      ],
+      "top3": [
+        "magicfuse.co",
+        "crm.consulting",
+        "blog.gyde.ai"
+      ]
+    },
+    {
+      "keyword": "salesforce freelancer oder agentur",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "youtube.com",
+        "google.com"
+      ],
+      "questions": [
+        "Ist Salesforce kostenlos?",
+        "Wer sind Konkurrenten von Salesforce?",
+        "Wie viel Umsatz macht Salesforce?",
+        "Was ist Salesforce und was zeichnet es aus?"
+      ],
+      "top3": [
+        "cta-redirect.hubspot.com",
+        "trailhead.salesforce.com",
+        "www.reddit.com"
+      ]
+    }
+  ],
+  "en": [
+    {
+      "keyword": "salesforce solution architect freelance",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforceben.com",
+        "google.com",
+        "resourceondemand.com",
+        "peopleperhour.com",
+        "remoterocketship.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.jobistart.fr",
+        "www.itechcloudsolution.com",
+        "www.brainslinks.com"
+      ]
+    },
+    {
+      "keyword": "salesforce consultant germany",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesfive.com",
+        "de.linkedin.com",
+        "google.com",
+        "trailhead.salesforce.com",
+        "jobs.pwc.de"
+      ],
+      "questions": [],
+      "top3": [
+        "www.salesfive.com",
+        "www.salesforce.com",
+        "jobs.pwc.de"
+      ]
+    },
+    {
+      "keyword": "salesforce partner governance",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "omnivodigital.com",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.salesforce.com",
+        "www.salesforce.com",
+        "omnivodigital.com"
+      ]
+    },
+    {
+      "keyword": "salesforce devops consulting",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "youtube.com",
+        "google.com",
+        "trailhead.salesforce.com",
+        "glassdoor.de"
+      ],
+      "questions": [],
+      "top3": [
+        "www.dropbox.com",
+        "www.salesforce.com",
+        "www.anavcloudsoftwares.com"
+      ]
+    },
+    {
+      "keyword": "sfdx-hardis",
+      "position": null,
+      "url": null,
+      "volume": 40,
+      "cpc": 38.83,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforceway.com",
+        "google.com",
+        "sfdx-hardis.cloudity.com",
+        "open-vsx.org"
+      ],
+      "questions": [],
+      "top3": [
+        "appexchange.salesforce.com",
+        "www.reddit.com",
+        "www.oschina.net"
+      ]
+    },
+    {
+      "keyword": "sfdx-hardis vs devops center",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "marketplace.visualstudio.com",
+        "google.com",
+        "hyphenxsolutions.com",
+        "reddit.com",
+        "sfdx-hardis.cloudity.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.quora.com",
+        "www.reddit.com",
+        "faun.dev"
+      ]
+    },
+    {
+      "keyword": "salesforce field service implementation",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "help.salesforce.com",
+        "salesforce.com",
+        "youtube.com",
+        "australia.viseo.com"
+      ],
+      "questions": [],
+      "top3": [
+        "help.salesforce.com",
+        "www.salesforce.com",
+        "www.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce manufacturing cloud features",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "youtube.com",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.youtube.com",
+        "sptechusa.com",
+        "twopirconsulting.com"
+      ]
+    },
+    {
+      "keyword": "salesforce revenue cloud pricing",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "salesforce.com",
+        "stackingo.com",
+        "stackintelligence.com",
+        "withorb.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.youtube.com",
+        "gearset.com",
+        "www.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce cpq vs revenue cloud",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com"
+      ],
+      "questions": [
+        "Is Salesforce revenue Cloud the same as CPQ?",
+        "What is replacing CPQ in Salesforce?",
+        "Is Salesforce still selling CPQ?",
+        "What is the revenue Cloud called now?"
+      ],
+      "top3": [
+        "www.apexhours.com",
+        "www.everstage.com",
+        "www.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce b2b commerce pricing",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "salesforce.com",
+        "swell.is",
+        "uncap.com",
+        "reddit.com"
+      ],
+      "questions": [],
+      "top3": [
+        "softwarecompare.de",
+        "help.salesforce.com",
+        "www.capterra.com"
+      ]
+    },
+    {
+      "keyword": "agentforce flex credits",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.eesel.ai",
+        "www.artiflare.com",
+        "www.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce document builder limitations",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "help.salesforce.com",
+        "google.com",
+        "trailhead.salesforce.com",
+        "savvydocgen.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.sage.com",
+        "solutions4sf.com",
+        "trailhead.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce well-architected framework",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "architect.salesforce.com",
+        "salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.itechcloudsolution.com",
+        "de.linkedin.com",
+        "www.slideshare.net"
+      ]
+    },
+    {
+      "keyword": "salesforce change management",
+      "position": 46,
+      "url": "https://www.fk-sd.de/Blog",
+      "volume": 10,
+      "cpc": 3.86,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforce.com",
+        "aviando.io",
+        "google.com",
+        "trailhead.salesforce.com",
+        "youtube.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.salesforce.com",
+        "trailhead.salesforce.com",
+        "www.salesforce.com"
+      ]
+    },
+    {
+      "keyword": "salesforce change management consulting",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "appexchange.salesforce.com",
+        "google.com",
+        "codleo.com"
+      ],
+      "questions": [],
+      "top3": [
+        "appexchange.salesforce.com",
+        "pctechmag.com",
+        "www.orangemantra.com"
+      ]
+    },
+    {
+      "keyword": "adkar model",
+      "position": null,
+      "url": null,
+      "volume": 260,
+      "cpc": 4.38,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "6sigma.us",
+        "researchgate.net",
+        "indeed.com",
+        "google.com",
+        "youtube.com"
+      ],
+      "questions": [
+        "What is the ADKAR model for change?",
+        "What is Kotter's change management model and what are its key components?",
+        "What is a change management framework?",
+        "What are the 7 steps of change management?"
+      ],
+      "top3": [
+        "medium.com",
+        "www.linkedin.com",
+        "www.tomspike.com"
+      ]
+    },
+    {
+      "keyword": "salesforce user adoption",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": 7.24,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "dotwork.com",
+        "google.com",
+        "cloudjohann.com",
+        "appexchange.salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "trailhead.salesforce.com",
+        "www.pixelconsulting.io",
+        "www.uneecops.com"
+      ]
+    },
+    {
+      "keyword": "salesforce adoption dashboard",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "s2-labs.com",
+        "google.com",
+        "youtube.com",
+        "solvd.cloud",
+        "cr.linkedin.com"
+      ],
+      "questions": [],
+      "top3": [
+        "trailhead.salesforce.com",
+        "stayrelevant.globant.com",
+        "www.linkedin.com"
+      ]
+    },
+    {
+      "keyword": "what is change management",
+      "position": null,
+      "url": null,
+      "volume": 260,
+      "cpc": 4.01,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "reddit.com",
+        "esmt.berlin",
+        "ibm.com",
+        "google.com",
+        "youtube.com"
+      ],
+      "questions": [
+        "What is meant by change management process?",
+        "What are the five concepts of management?",
+        "Is change management just HR?",
+        "What are the 5 principles of change management?"
+      ],
+      "top3": [
+        "hub.wpi.edu",
+        "www.culturemonkey.io",
+        "www.linkedin.com"
+      ]
+    },
+    {
+      "keyword": "change management models",
+      "position": null,
+      "url": null,
+      "volume": 70,
+      "cpc": 3.07,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "zendesk.com",
+        "freshworks.com",
+        "sharpist.com",
+        "uwaterloo.ca",
+        "aihr.com"
+      ],
+      "questions": [
+        "What are the stages of change management?",
+        "What are the 7 C's of change management?",
+        "What is Kotter's model of change?",
+        "What skills are needed for change management?"
+      ],
+      "top3": [
+        "www.amazon.de",
+        "flair.hr",
+        "site.xmind.com"
+      ]
+    },
+    {
+      "keyword": "stakeholder analysis template",
+      "position": null,
+      "url": null,
+      "volume": 210,
+      "cpc": 5.04,
+      "competition": "LOW",
+      "aiOverview": false,
+      "aiCited": false,
+      "aiSources": [],
+      "questions": [],
+      "top3": [
+        "miro.com",
+        "www.atlassian.com",
+        "tools4dev.org"
+      ]
+    },
+    {
+      "keyword": "change curve",
+      "position": null,
+      "url": null,
+      "volume": 390,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "ekrfoundation.org",
+        "bitesizelearning.co.uk",
+        "truemanchange.co.uk",
+        "google.com",
+        "linkedin.com"
+      ],
+      "questions": [
+        "What is the first step in managing change?",
+        "What is the change adoption curve?",
+        "What are the 5 principles of change management?",
+        "What are the four stages of change in the change curve model?"
+      ],
+      "top3": [
+        "journals.sagepub.com",
+        "www.linkedin.com",
+        "www.talentlms.com"
+      ]
+    },
+    {
+      "keyword": "change management communication plan",
+      "position": null,
+      "url": null,
+      "volume": 10,
+      "cpc": null,
+      "competition": "HIGH",
+      "aiOverview": false,
+      "aiCited": false,
+      "aiSources": [],
+      "questions": [],
+      "top3": [
+        "www.sowflow.io",
+        "thestrategystory.com",
+        "status.net"
+      ]
+    },
+    {
+      "keyword": "gearset alternatives",
+      "position": 22,
+      "url": "https://www.fk-sd.de/Blog",
+      "volume": 10,
+      "cpc": null,
+      "competition": "MEDIUM",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "forcetalks.com",
+        "linkedin.com",
+        "salesforceben.com",
+        "g2.com",
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.glassdoor.com",
+        "visualpathblogs.com",
+        "www.reddit.com"
+      ]
+    },
+    {
+      "keyword": "copado alternatives",
+      "position": 32,
+      "url": "https://www.fk-sd.de/Blog",
+      "volume": 10,
+      "cpc": null,
+      "competition": "LOW",
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "gartner.com",
+        "salesforceben.com",
+        "trustradius.com",
+        "google.com",
+        "appexchange.salesforce.com"
+      ],
+      "questions": [],
+      "top3": [
+        "slashdot.org",
+        "sfconnect.com",
+        "configo.com"
+      ]
+    },
+    {
+      "keyword": "salesforce project rescue",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com"
+      ],
+      "questions": [],
+      "top3": [
+        "eproxim.com",
+        "www.fosteringllc.com",
+        "www.linkedin.com"
+      ]
+    },
+    {
+      "keyword": "salesforce multi vendor governance",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "help.salesforce.com",
+        "google.com",
+        "dhruvsoft.com",
+        "developer.salesforce.com",
+        "ksolves.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.dqchannels.com",
+        "cdn.prod.website-files.com",
+        "www.facebook.com"
+      ]
+    },
+    {
+      "keyword": "how to choose a salesforce implementation partner",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "google.com",
+        "10kview.com",
+        "appexchange.salesforce.com",
+        "linkedin.com",
+        "ciowhitepapersreview.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.lucentasolutions.com",
+        "www.ciowhitepapersreview.com",
+        "hicglobalsolutions.com"
+      ]
+    },
+    {
+      "keyword": "independent salesforce architect",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "salesforceben.com",
+        "google.com",
+        "youtube.com",
+        "upwork.com",
+        "amazon.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.imarkinfotech.com",
+        "www.reddit.com",
+        "ecomia.com"
+      ]
+    },
+    {
+      "keyword": "salesforce field service consultant germany",
+      "position": null,
+      "url": null,
+      "volume": null,
+      "cpc": null,
+      "competition": null,
+      "aiOverview": true,
+      "aiCited": false,
+      "aiSources": [
+        "en.devjobs.de",
+        "cooljobs.eu",
+        "salesforce.com",
+        "google.com",
+        "glassdoor.com"
+      ],
+      "questions": [],
+      "top3": [
+        "www.cooljobs.eu",
+        "jobs.salesfive.com",
+        "jobs.salesfive.com"
+      ]
+    }
+  ],
+  "ranked": {
+    "de": [
+      {
+        "keyword": "agent force",
+        "position": 27,
+        "volume": 880,
+        "url": "https://www.fk-sd.de/en/blog/what-is-agentforce/"
+      },
+      {
+        "keyword": "agent f",
+        "position": 43,
+        "volume": 320,
+        "url": "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/"
+      },
+      {
+        "keyword": "field services software",
+        "position": 43,
+        "volume": 390,
+        "url": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/"
+      },
+      {
+        "keyword": "fk systembau",
+        "position": 49,
+        "volume": 320,
+        "url": "https://www.fk-sd.de/"
+      }
+    ]
+  }
+}

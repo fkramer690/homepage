@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "key": "de:agent force",
+  "lang": "DE",
+  "keyword": "agent force",
+  "position": 27,
+  "volume": 880,
+  "page": "/en/blog/what-is-agentforce/"
+ },
+ {
+  "key": "de:agent f",
+  "lang": "DE",
+  "keyword": "agent f",
+  "position": 43,
+  "volume": 320,
+  "page": "/blog/agentforce-ja-oder-nein-hersteller/"
+ },
+ {
+  "key": "de:field services software",
+  "lang": "DE",
+  "keyword": "field services software",
+  "position": 43,
+  "volume": 390,
+  "page": "/en/blog/field-service-management-software-selection/"
+ },
+ {
+  "key": "de:fk systembau",
+  "lang": "DE",
+  "keyword": "fk systembau",
+  "position": 49,
+  "volume": 320,
+  "page": "/"
+ }
+]
