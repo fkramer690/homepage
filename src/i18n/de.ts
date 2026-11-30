@@ -24,10 +24,16 @@ export const de: Dict = {
   hero: {
     eyebrow: 'FK Solution Design GmbH · Köln',
     title: 'Salesforce-Architektur für die Manufacturing-Branche, auf Kundenseite.',
-    focus: ['After-Sales', 'Service', 'Field Service', 'B2B-Vertrieb'],
+    focus: [
+      { text: 'After-Sales', path: 'salesforce-maschinenbau/' },
+      { text: 'Service', path: 'salesforce-maschinenbau/#areas' },
+      { text: 'Field Service', path: 'salesforce-field-service-berater/' },
+      { text: 'B2B-Vertrieb', path: 'masterclass/manufacturing-cloud/' },
+    ],
     lead: 'Die zentrale Architektur-Instanz zwischen Fachbereich, interner IT und Ihren Implementierungspartnern.',
     ctaPrimary: '30-Minuten-Gespräch vereinbaren',
     ctaSecondary: 'Referenzen ansehen',
+    ctaCheck: { text: 'KI-Readiness-Check zum Festpreis', path: 'salesforce-ki-readiness-check/' },
     mailSubject: 'Salesforce-Architektur: Erstgespräch',
   },
   proof: [
@@ -93,6 +99,10 @@ export const de: Dict = {
         title: 'Make-or-Buy & Lizenzprognosen',
         text: 'Gehört das überhaupt in Salesforce? Best-of-Breed-Alternativen und Lizenzkosten bewerte ich, bevor die Entscheidung fällt.',
       },
+      {
+        title: 'Projektrettung',
+        text: 'Ein Salesforce-Projekt, das bei Qualität oder Zeitplan aus dem Ruder läuft, gemeinsam mit Kunde und Partner zurück auf Kurs bringen.',
+      },
     ],
     more: 'Mehr erfahren',
     featured: 4,
@@ -103,13 +113,7 @@ export const de: Dict = {
       { order: 5, text: 'Salesforce mit ERP, Middleware und Telefonie verbinden.' },
       { order: 6, text: 'Programme planen und steuern, Nearshore-Teams koordinieren.' },
       { order: 7, text: 'Gehört das in Salesforce? Alternativen und Lizenzkosten vor der Entscheidung bewerten.' },
-    ],
-    focusLabel: 'Schwerpunkte',
-    focus: [
-      'After-Sales & Service',
-      'Field Service',
-      'Kunden- & Partnerportale',
-      'B2B-Vertrieb: Manufacturing Cloud, CPQ, B2B Commerce',
+      { order: 8, text: 'Ein Salesforce-Projekt, das aus dem Ruder läuft, zurück auf Kurs bringen.' },
     ],
   },
   references: {
@@ -187,19 +191,12 @@ export const de: Dict = {
     ],
   },
   firstCall: {
-    label: 'Erstgespräch',
-    title: 'Warum zuerst 30 Minuten?',
-    paragraphs: [
-      'Die meisten Salesforce-Programme haben zehn Probleme. Wer alle gleichzeitig angeht, löst keines davon dauerhaft.',
-      'Im ersten Gespräch finden wir heraus, welches Problem am meisten kostet und wo sich der erste Schritt lohnt. Und wir klären, was nötig ist, damit das Ergebnis hält. Ein Healthcheck mit Cleanup bringt wenig, wenn zwei Wochen später dieselben Probleme wieder entstehen.',
-    ],
     listTitle: 'Was wir im Gespräch klären',
     items: [
       'Startet das Projekt gerade, oder sind Sie schon live?',
       'Was kann Ihr Team selbst leisten, und wo fehlt Expertise?',
       'Brauchen Sie einen Sparringspartner und Ideengeber oder eine feste Rolle im Projekt?',
     ],
-    cta: '30-Minuten-Gespräch vereinbaren',
   },
   about: {
     label: 'Über mich',
@@ -213,11 +210,6 @@ export const de: Dict = {
         text: 'Ich arbeite als Architekt auf Kundenseite für Fertigungsunternehmen, die Vertrieb, Service und After-Sales in Salesforce führen. Was das im Maschinen- und Anlagenbau heißt, beschreibt die Seite',
         link: { text: 'Salesforce für Maschinen- und Anlagenbau', href: 'salesforce-maschinenbau/' },
         link2: { before: ', für den Außendienst mit Field Service die Seite', text: 'Salesforce-Field-Service-Berater', href: 'salesforce-field-service-berater/' },
-      },
-      {
-        head: 'Projekte',
-        text: 'Zuletzt habe ich vor allem für deutsche Hersteller mit globalem Geschäft gearbeitet. Fünf Beispiele stehen oben unter',
-        link: { text: 'Ausgewählte Projekte ↑', href: '#references' },
       },
       {
         head: 'Warum unabhängig',
@@ -234,6 +226,7 @@ export const de: Dict = {
       { label: 'Studium', text: 'M.Sc. Wirtschaftsinformatik, Universität Koblenz-Landau' },
     ],
     linkedin: 'LinkedIn-Profil',
+    appexchange: 'AppExchange-Profil',
     speaking: 'Vorträge & Events',
     certifications: 'Zertifizierungen',
     masterclass: 'Masterclasses: Salesforce in der Fertigung',
@@ -324,7 +317,11 @@ export const de: Dict = {
     searchPlaceholder: 'Suchen: Thema, Produkt, Frage …',
     searchPopular: 'Oft gesucht',
     searchPopularTerms: ['Agentforce', 'Lizenzen', 'Field Service', 'DevOps', 'Datenmodell', 'Partner'],
-    searchHits: 'Treffer für',
+    searchButton: 'Suchen',
+    searchHitsTitle: 'Treffer in Titeln, Beschreibungen und Schlagworten für',
+    searchHitsFull: 'Treffer im Volltext aller Artikel für',
+    searchPartial: 'Kein Artikel enthält alle Begriffe. Zuerst stehen die Artikel, die die meisten Begriffe enthalten.',
+    searchLoading: 'Artikeltexte werden durchsucht …',
     searchClear: 'Suche leeren',
     loadMore: 'Weitere Artikel laden',
     loadMoreCount: '{shown} von {total} Artikeln',
@@ -400,7 +397,7 @@ export const de: Dict = {
     ],
   },
   servicePage: {
-    engagement: 'Typischer Einsatz',
+    terms: 'Einsatz und Konditionen',
     engagementRows: [
       { t: 'Tagessatz', d: '1.200 Euro netto bei Arbeit remote. Für Einsätze vor Ort berechne ich zusätzlich eine Pauschale oder die Reisekosten.' },
       { t: 'Umfang', d: 'Mindestens 2 Tage pro Woche, zu Beginn eines Programms auch 5, je nach Projektsituation.' },
@@ -482,6 +479,7 @@ export const de: Dict = {
     articleCount: { one: '{n} Fachartikel', other: '{n} Fachartikel' },
     ctaTitle: 'Sie planen ein KI-Vorhaben auf Salesforce?',
     ctaText: 'Ein kurzes Gespräch klärt, wo Sie anfangen sollten und wo nicht.',
+    ctaOffer: { text: 'Für Salesforce-Teams, die mit KI-Agenten entwickeln wollen, biete ich einen Einstieg zum Festpreis an:', path: 'salesforce-ki-readiness-check/', linkText: 'KI-Readiness-Check in drei Tagen' },
     formSubject: 'Masterclass KI',
     back: 'Alle Kapitel',
     chapterEyebrow: 'Kapitel {nn} von {total} · Masterclass KI',

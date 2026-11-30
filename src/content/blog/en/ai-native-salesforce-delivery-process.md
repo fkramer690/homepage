@@ -1,8 +1,9 @@
 ---
 title: "AI-native Salesforce delivery process in 14 steps"
-description: "An AI-native delivery process for Salesforce from workshop to deployment: what the agent does, where people decide at five gates and what the pipeline checks."
+metaTitle: "AI-native Salesforce delivery: 14 steps, 5 human gates"
+description: "An agent does the legwork from workshop to pull request, the pipeline checks, and people decide at five gates. The process in 14 steps."
 pubDate: 2026-10-30
-updatedDate: 2026-11-12
+updatedDate: 2026-11-23
 lang: en
 slug: ai-native-salesforce-delivery-process
 translationKey: ai-native-delivery-process
@@ -25,6 +26,7 @@ faq:
   - q: "Who is responsible for the quality of the agent's output?"
     a: "The business analyst for the business content, the architect for technical quality through the rules file in the repository, and for the code the developer who reviews every pull request. The agent drafts and triggers reversible automated steps, but every binding decision needs a named person."
 draft: false
+contactBrief: ai-coding
 ---
 
 An AI-native delivery process for Salesforce turns the Jira ticket into an executable specification. An agent does the legwork from preparing the workshop to the pull request, the pipeline checks deterministically, and people decide at five fixed gates: minutes, spec, code review, bugs and change requests, release. The process has 14 steps from the first requirement to production. It maintains a chain that classic projects rarely manage: every deployed change traces back to an approved requirement, ideally to a decision confirmed by someone at the client. For manufacturers, one thing changes most: the business sees something that runs much earlier and, in return, has to confirm decisions more quickly.
@@ -56,11 +58,11 @@ lanes: People | Agent | Pipeline
 ticket: Jira
 Agent | Prepare the workshop | Org analysis, agenda, hypotheses
 People | Discovery workshop | Client, BA, architect; transcript runs
-Agent | Evaluation | Minutes, story drafts with timestamps | Stories created · agent
+Agent | Evaluation | Minutes, story drafts with timestamps | Stories created · Agent
 gate: Client confirms the minutes
 Agent | Prototype | In a scratch org, in hours
 People | Refinement on the prototype | Client clicks through, transcript runs
-Agent | Story diff and impact | Changes, test cases, metadata | Stories updated · agent
+Agent | Story diff and impact | Changes, test cases, metadata | Stories updated · Agent
 gate: BA and architect approve the story | Ready for Agent · BA
 ```
 
@@ -77,9 +79,9 @@ title: Phase 2 of 3 · Build
 lanes: People | Agent | Pipeline
 ticket: Jira
 start: 7 | 3
-Agent | Implementation | Plan, approval, code and tests | In progress · agent
-Agent | Pull request | Description, Jira link, AI review | In review · agent
-Pipeline | CI validation | Check deploy, tests, analyzer before merge | Validated · pipeline
+Agent | Implementation | Plan, approval, code and tests | In progress · Agent
+Agent | Pull request | Description, Jira link, AI review | In review · Agent
+Pipeline | CI validation | Check deploy, tests, analyzer before merge | Validated · Pipeline
 loop: Failure: agent reads the log and fixes, at most 2 attempts
 gate: Developer reviews and merges
 ```
@@ -97,14 +99,14 @@ title: Phase 3 of 3 · Release
 lanes: People | Agent | Pipeline
 ticket: Jira
 start: 10 | 4
-Pipeline | Deploy to UAT | Approved test scripts in the ticket | In UAT · pipeline
+Pipeline | Deploy to UAT | Approved test scripts in the ticket | In UAT · Pipeline
 People | Acceptance test | Client tests, BA supports
-Agent | Feedback triage | Bug, change request or question | Bug or CR created · agent
+Agent | Feedback triage | Bug, change request or question | Bug or CR created · Agent
 gate: BA and client decide on bugs and CRs
 loop: Bugs back to 07, change requests as a new story to 06
 Agent | Release notes and guide | Drafts, BA proofreads
-gate: Client approves the release | Approved · client
-Pipeline | Release to production | Validate in production, quick deploy | Done · pipeline
+gate: Client approves the release | Approved · Client
+Pipeline | Release to production | Validate in production, quick deploy | Done · Pipeline
 note: **Rule:** The agent has no access to production. Only the pipeline deploys there.
 ```
 

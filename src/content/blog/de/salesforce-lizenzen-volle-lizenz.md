@@ -1,9 +1,9 @@
 ---
 title: "Salesforce-Lizenzen: Braucht jeder eine volle Lizenz?"
-metaTitle: "Salesforce-Lizenzkosten: Braucht jeder eine volle Lizenz?"
-description: "Nicht jeder Nutzer braucht eine volle Salesforce-Lizenz. Welche Lizenztypen es gibt, was sie kosten und wie eine Lizenzprognose sechsstellig sparen kann."
+metaTitle: "Salesforce-Lizenzen: Nein, nicht jeder braucht die volle"
+description: "Nein, nicht jeder Nutzer braucht eine volle Salesforce-Lizenz. Welche günstigeren Lizenztypen es gibt, was sie kosten und wie Sie den Bedarf prüfen."
 pubDate: 2026-10-26
-updatedDate: 2026-11-09
+updatedDate: 2026-11-23
 lang: de
 slug: salesforce-lizenzen-volle-lizenz
 translationKey: salesforce-licence-types
@@ -109,7 +109,7 @@ Bei bestehenden Orgs hilft ein Blick auf die Login-Historie und die zuletzt bear
 
 Für seltene Nutzer gibt es außerdem eine nutzungsabhängige Variante: Salesforce verkauft [Platform-Logins](https://www.salesforce.com/platform/enterprise-app-development/pricing/) mit ungefähr denselben Rechten wie Platform Starter. Für Freigeber, die sich nur wenige Male im Jahr anmelden, lohnt der Vergleich mit benannten Lizenzen.
 
-Der Zeitpunkt zählt auch. Das [Geschäftsjahr von Salesforce](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Fourth-Quarter-Fiscal-2026-Results/default.aspx) endet am 31. Januar. Das kann den Zeitpunkt beeinflussen, Rabatte und Paketkonditionen sind aber kundenspezifisch. Roadmap-Produkte würde ich nur frühzeitig einbeziehen, wenn Startdaten, Reduktionsrechte und erwartete Nutzung den Gesamtvertrag günstiger machen; sonst werden sie Shelfware.
+Der Zeitpunkt zählt auch. Das [Geschäftsjahr von Salesforce](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Fourth-Quarter-Fiscal-2026-Results/default.aspx) endet am 31. Januar. Das kann den Zeitpunkt beeinflussen, Rabatte und Paketkonditionen sind aber kundenspezifisch. Roadmap-Produkte würde ich nur frühzeitig einbeziehen, wenn Startdaten, Reduktionsrechte und erwartete Nutzung den Gesamtvertrag günstiger machen; sonst werden sie Shelfware. Was der Rahmenvertrag zu Kündigung, Reduzierung und Neubepreisung regelt, steht in [Salesforce-Lizenzen verhandeln vor der Verlängerung](/blog/salesforce-lizenzen-verhandeln/).
 
 ## Wann ist die volle Lizenz trotzdem richtig?
 

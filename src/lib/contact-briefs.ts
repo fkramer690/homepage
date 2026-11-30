@@ -11,6 +11,8 @@ interface Brief {
   text: string;
   bring: string[];
   clarify: string[];
+  // Optional pointer to a fixed-price entry offer, shown under the checklists.
+  offer?: { text: string; path: string; linkText: string };
 }
 
 export const contactBriefs = {
@@ -71,6 +73,36 @@ export const contactBriefs = {
         'Which options are realistic and which you can drop',
         'Which follow-up costs each option brings over the coming years',
         'What you still need for a decision that holds',
+      ],
+    },
+  },
+  'project-rescue': {
+    de: {
+      title: 'Ihr Projekt läuft aus dem Ruder?',
+      text: 'In 30 Minuten ordnen wir ein, wo Ihr Projekt gerade steht und ob Sie bereit sind, die nötigen Entscheidungen zu treffen.',
+      bring: [
+        'Den aktuellen Projektstand: Termine, Budget und was bis zum Go-live noch offen ist',
+        'Zwei oder drei Beispiele, bei denen zuletzt Qualität oder Zeitplan nicht eingehalten wurden',
+        'Wer im Management das Projekt verantwortet und wie viel Zeit Ihre Fachbereiche dafür einplanen können',
+      ],
+      clarify: [
+        'Wo die Hauptprobleme liegen, bei Ihnen, beim Partner oder dazwischen',
+        'Ob ein oder zwei Schritte zurück reichen',
+        'Welche Rückendeckung aus dem Management nötig ist',
+      ],
+    },
+    en: {
+      title: 'Is your project going off track?',
+      text: 'In 30 minutes we sort out where your project stands and whether you are ready to take the decisions it needs.',
+      bring: [
+        'The current project status: dates, budget and what is still open until go-live',
+        'Two or three recent examples where quality or timeline was not met',
+        'Who in management owns the project and how much time your business teams can set aside for it',
+      ],
+      clarify: [
+        'Where the main problems are: with you, with the partner or in between',
+        'Whether one or two steps back are enough',
+        'Which backing from management is needed',
       ],
     },
   },
@@ -282,6 +314,38 @@ export const contactBriefs = {
         'Which running costs per action you have to expect',
         'Which data quality and which tests you need before go-live',
       ],
+    },
+  },
+  'ai-coding': {
+    de: {
+      title: 'Wie gut ist Ihr Salesforce-Team auf den Einsatz von KI-Agenten vorbereitet?',
+      text: 'In 30 Minuten klären wir, wie Ihr Team KI-Werkzeuge heute nutzt und welcher nächste Schritt sinnvoll ist.',
+      bring: [
+        'Wie viele Personen an Salesforce arbeiten und welche von ihnen heute KI-Werkzeuge nutzen',
+        'Wie Sie Änderungen heute ausliefern: mit Change Sets, einem Deployment-Tool oder einer Pipeline',
+        'Ob ein Implementierungspartner in Ihrer Org arbeitet',
+      ],
+      clarify: [
+        'Welche Voraussetzungen für den Einsatz von KI-Agenten erfüllt sind und welche fehlen',
+        'Welche Story aus Ihrem Backlog sich für die gemeinsame Umsetzung vor Ort eignet',
+        'Ob der KI-Readiness-Check für Ihre Situation sinnvoll ist',
+      ],
+      offer: { text: 'Angebot zum Festpreis:', path: 'salesforce-ki-readiness-check/', linkText: 'KI-Readiness-Check in drei Tagen' },
+    },
+    en: {
+      title: 'How well prepared is your Salesforce team to use AI agents?',
+      text: 'In 30 minutes, we clarify how your team uses AI tools today and what the sensible next step is.',
+      bring: [
+        'How many people work on Salesforce and which of them use AI tools today',
+        'How you deploy changes today: with change sets, a deployment tool or a pipeline',
+        'Whether an implementation partner works in your org',
+      ],
+      clarify: [
+        'Which prerequisites for using AI agents are in place and which are missing',
+        'Which backlog story is suitable for implementation during the on-site session',
+        'Whether the AI readiness check makes sense for your situation',
+      ],
+      offer: { text: 'Fixed-price offer:', path: 'salesforce-ai-readiness-check/', linkText: 'Three-day AI readiness check' },
     },
   },
   integration: {

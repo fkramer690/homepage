@@ -955,6 +955,26 @@ const drawings: Record<string, Drawing> = {
     ${check(170, 104)}${t(182, 110, l('lessons from failures', 'Lehren aus Fehlern'), { size: 7 })}
     ${tag(18, 132, 170, l('references: briefed by partner', 'Referenzen: vom Partner gebrieft'))}`,
 
+  'fit-gap-analysis-salesforce': (l) => `
+    ${t(18, 20, l('3 RATINGS · DECIDE EVERY GAP', '3 BEWERTUNGEN · JEDE LÜCKE ENTSCHEIDEN'), { fill: D, size: 7 })}
+    ${[['Fit', G], [l('Configuration', 'Konfiguration'), G], ['Gap', C]]
+      .map(([s, c], i) => box(18 + i * 96, 28, 88, 24, c) + t(62 + i * 96, 43, s, { size: 7.5, anchor: 'middle', fill: c })).join('')}
+    <path d="M18 66H302" stroke="${L}"/>
+    ${t(18, 82, l('SOLUTION PER GAP', 'LÖSUNGSWEG JE GAP'), { fill: D, size: 7 })}
+    ${[l('Process', 'Prozess'), 'AppExchange', l('Custom build', 'Eigenbau'), l('Other system', 'Fremdsystem')]
+      .map((s, i) => box(18 + i * 72, 90, 66, 22) + t(51 + i * 72, 104, s, { size: 7, anchor: 'middle' })).join('')}
+    ${tag(18, 128, 162, l('Edge cases before fixed price', 'Randfälle vor dem Festpreis'))}${t(188, 141, l('list exceptions per process', 'Ausnahmen je Prozess sammeln'), { size: 7 })}`,
+
+  'salesforce-renewal-negotiation': (l) => `
+    ${t(18, 20, l('RENEWAL · COUNT BACK FROM CONTRACT END', 'VERLÄNGERUNG · RÜCKWÄRTS VOM VERTRAGSENDE'), { fill: D, size: 7 })}
+    <path d="M30 50H290" stroke="${G}" stroke-width="1.2"/>
+    ${[[l('6 mo', '6 Mon.'), l('Stock', 'Bestand'), G], [l('4 mo', '4 Mon.'), l('Offer', 'Angebot'), G], [l('2 mo', '2 Mon.'), l('Negotiate', 'Verhandeln'), G], [l('30 days', '30 Tage'), l('Notice', 'Frist'), G], [l('End', 'Ende'), l('+1 year', '+1 Jahr'), C]]
+      .map(([a, b, c], i) => dot(34 + i * 63, 50, c) + t(34 + i * 63, 40, a, { size: 7, anchor: 'middle', fill: c }) + t(34 + i * 63, 66, b, { size: 7, anchor: 'middle', fill: c })).join('')}
+    <path d="M18 80H302" stroke="${L}"/>
+    ${cross(24, 96)}${t(36, 99, l('fewer licenses = new unit price', 'weniger Lizenzen = neuer Stückpreis'), { size: 7 })}
+    ${check(20, 108)}${t(36, 114, l('price cap in the order form', 'Preisobergrenze im Order Form'), { size: 7 })}
+    ${tag(18, 128, 130, l('FY end 31 January', 'FY-Ende 31. Januar'))}${t(158, 141, l('roadmap for 2 to 3 years', 'Roadmap für 2 bis 3 Jahre'), { size: 7 })}`,
+
   'switch-salesforce-partner': (l) => `
     ${t(18, 20, l('FOUR PHASES', 'VIER PHASEN'), { fill: D, size: 7 })}
     ${[[l('Secure', 'Sichern'), G], [l('Assess', 'Analysieren'), G], [l('Select', 'Auswählen'), G], [l('Hand over', 'Übergeben'), C]]
@@ -965,7 +985,7 @@ const drawings: Record<string, Drawing> = {
     ${check(18, 104)}${t(30, 110, l('pipeline on your licence', 'Pipeline auf eigener Lizenz'), { size: 7 })}
     ${check(170, 92)}${t(182, 98, l('own integration users', 'eigene Integrationsbenutzer'), { size: 7 })}
     ${check(170, 104)}${t(182, 110, l('decision log', 'Entscheidungslog'), { size: 7 })}
-    ${tag(18, 128, 170, l('4 to 8 weeks overlap', '4 bis 8 Wochen Überlappung'))}`,
+    ${tag(18, 128, 170, l('hard cut on a fixed date', 'harter Cut zum Stichtag'))}`,
 
   'salesforce-architect-or-system-integrator': (l) => `
     ${t(18, 20, l('SAME SKILLS, OTHER EMPLOYER', 'GLEICHES WISSEN, ANDERER AUFTRAG'), { fill: D, size: 7 })}
@@ -975,6 +995,12 @@ const drawings: Record<string, Drawing> = {
     ${t(182, 62, l('works for: client', 'arbeitet für: Kunde'), { size: 7 })}${t(182, 76, l('plans for 10 years', 'plant für 10 Jahre'), { size: 7 })}
     ${t(18, 110, l('scope · licences · repo · change requests', 'Umfang · Lizenzen · Repo · Change Requests'), { size: 7 })}
     ${tag(18, 122, 200, l('from 2 partners: own architect', 'ab 2 Partnern: eigener Architekt'))}`,
+
+  'gearset-copado-alternatives': (l) => `
+    ${t(18, 20, l('COST MODEL PER TOOL', 'KOSTENMODELL JE TOOL'), { fill: D, size: 7 })}
+    ${[['sfdx-hardis', l('open source, $0 licence', 'Open Source, 0 $ Lizenz'), C], ['Lifecycle Center', l('included in Salesforce', 'in Salesforce enthalten'), G], ['Gearset', l('from $215 per user/month', 'ab 215 $ je Nutzer/Monat'), G], ['Copado', l('Enterprise on request', 'Enterprise auf Anfrage'), G], ['Flosum', l('on request', 'auf Anfrage'), G]]
+      .map(([n, d, c], i) => dot(24, 34 + i * 16, c) + t(34, 37 + i * 16, n, { size: 7, fill: c === C ? C : D }) + t(130, 37 + i * 16, d, { size: 7, fill: c }) + `<path d="M34 ${42 + i * 16}H302" stroke="${L}"/>`).join('')}
+    ${tag(18, 122, 230, l('12 users on Gearset: $59,280 a year', '12 Nutzer mit Gearset: 59.280 $ im Jahr'))}`,
 
   'salesforce-freelancer-or-consultancy': (l) => `
     ${t(18, 20, l('WHO BUILDS, WHO DECIDES', 'WER BAUT, WER ENTSCHEIDET'), { fill: D, size: 7 })}
@@ -1981,6 +2007,19 @@ const drawings: Record<string, Drawing> = {
     ${check(226, 72, G)}${t(238, 78, l('stream delivers', 'Stream liefert'), { size: 7 })}
     ${check(226, 106)}${t(238, 112, l('client decides', 'Kunde entscheidet'), { fill: C, size: 7 })}
     ${cross(24, 140)}${t(36, 143, l('no new permissions in profiles', 'keine neuen Rechte im Profil'), { size: 7 })}`,
+
+  'salesforce-ui-testing-ai-agent': (l) => `
+    ${t(18, 20, l('SCREEN AND DATA · 17 TEST CASES', 'BILDSCHIRM UND DATEN · 17 TESTFÄLLE'), { fill: D, size: 7 })}
+    ${box(18, 32, 120, 62)}${t(28, 48, l('SCREEN', 'BILDSCHIRM'), { fill: D, size: 7.5 })}
+    ${check(28, 58, G)}${t(42, 64, l('page says saved', 'Seite: gespeichert'), { size: 7 })}
+    ${cross(32, 78)}${t(42, 82, l('2x old screen', '2x alter Screen'), { size: 7 })}
+    ${arrow(140, 62, 180, C)}
+    ${box(182, 32, 120, 62, C)}${t(192, 48, l('QUERY', 'ABFRAGE'), { fill: C, size: 7.5 })}
+    ${check(192, 58)}${t(206, 64, l('value in record', 'Wert im Datensatz'), { size: 7 })}
+    ${check(192, 76)}${t(206, 82, l('by: test user', 'von: Testnutzer'), { size: 7 })}
+    <path d="M18 108H302" stroke="${L}"/>
+    ${t(18, 124, l('rule tests as normal user, no bypass', 'Regeltests als normaler Nutzer, ohne Bypass'), { size: 7 })}
+    ${tag(18, 134, 120, l('cleanup by record Id', 'Aufräumen per Id'))}`,
 
   'salesforce-uat-business-testing': (l) => `
     ${t(18, 20, l('SYSTEM TEST BEFORE UAT · BUSINESS DECIDES', 'SYSTEMTEST VOR UAT · FACHBEREICH ENTSCHEIDET'), { fill: D, size: 7 })}
