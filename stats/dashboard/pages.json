@@ -1,8 +1,8 @@
 [
  {
   "page": "/",
-  "pageviews": 280,
-  "visits": 200
+  "pageviews": 270,
+  "visits": 190
  },
  {
   "page": "/en/blog/",
@@ -16,23 +16,23 @@
  },
  {
   "page": "/blog/",
-  "pageviews": 100,
+  "pageviews": 80,
   "visits": 20
  },
  {
-  "page": "/en/blog/salesforce-forward-deployed-engineer/",
-  "pageviews": 70,
-  "visits": 70
- },
- {
   "page": "/en/masterclass/ai-salesforce/",
-  "pageviews": 70,
-  "visits": 50
+  "pageviews": 80,
+  "visits": 60
  },
  {
   "page": "/en/blog/ai-native-salesforce-delivery-process/",
   "pageviews": 70,
   "visits": 50
+ },
+ {
+  "page": "/en/blog/salesforce-forward-deployed-engineer/",
+  "pageviews": 70,
+  "visits": 70
  },
  {
   "page": "/leistungen/change-management/",
@@ -65,27 +65,12 @@
   "visits": 0
  },
  {
-  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
-  "pageviews": 30,
-  "visits": 30
- },
- {
-  "page": "/masterclass/ki-salesforce/",
-  "pageviews": 30,
-  "visits": 0
- },
- {
-  "page": "/masterclass/b2b-commerce/",
-  "pageviews": 30,
-  "visits": 30
- },
- {
-  "page": "/masterclass/",
-  "pageviews": 30,
-  "visits": 10
- },
- {
   "page": "/en/services/change-management-salesforce/",
+  "pageviews": 30,
+  "visits": 30
+ },
+ {
+  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
   "pageviews": 30,
   "visits": 30
  },
@@ -95,8 +80,23 @@
   "visits": 30
  },
  {
-  "page": "/en/blog/ai-native-delivery-smaller-salesforce-teams/",
+  "page": "/masterclass/ki-salesforce/",
+  "pageviews": 30,
+  "visits": 0
+ },
+ {
+  "page": "/masterclass/",
+  "pageviews": 30,
+  "visits": 10
+ },
+ {
+  "page": "/masterclass/b2b-commerce/",
+  "pageviews": 30,
+  "visits": 30
+ },
+ {
+  "page": "/en/blog/salesforce-object-ownership-matrix/",
   "pageviews": 20,
-  "visits": 20
+  "visits": 0
  }
 ]
