@@ -1,0 +1,6851 @@
+{
+  "generatedAt": "2026-12-01T19:20:34.194Z",
+  "domain": "fk-sd.de",
+  "cost": 0.225,
+  "crawl": {
+    "pages": 568,
+    "stopReason": "empty_queue"
+  },
+  "domainChecks": {
+    "sitemap": true,
+    "robots_txt": true,
+    "start_page_deny_flag": false,
+    "ssl": true,
+    "http2": true,
+    "test_canonicalization": false,
+    "test_www_redirect": true,
+    "test_hidden_server_signature": true,
+    "test_page_not_found": true,
+    "test_directory_browsing": true,
+    "test_https_redirect": true
+  },
+  "metrics": {
+    "links_external": 5991,
+    "links_internal": 24986,
+    "duplicate_title": 0,
+    "duplicate_description": 0,
+    "duplicate_content": 44,
+    "broken_links": 0,
+    "broken_resources": 0,
+    "links_relation_conflict": 0,
+    "redirect_loop": 0,
+    "onpage_score": 97.08,
+    "non_indexable": 3,
+    "checks": {
+      "canonical": 568,
+      "duplicate_meta_tags": 0,
+      "no_description": 0,
+      "frame": 0,
+      "large_page_size": 0,
+      "irrelevant_description": 0,
+      "irrelevant_meta_keywords": 0,
+      "is_https": 568,
+      "is_http": 0,
+      "title_too_long": 0,
+      "low_content_rate": 568,
+      "small_page_size": 0,
+      "no_h1_tag": 0,
+      "recursive_canonical": 0,
+      "no_favicon": 0,
+      "no_image_alt": 515,
+      "no_image_title": 566,
+      "seo_friendly_url": 560,
+      "seo_friendly_url_characters_check": 568,
+      "seo_friendly_url_dynamic_check": 568,
+      "seo_friendly_url_keywords_check": 560,
+      "seo_friendly_url_relative_length_check": 568,
+      "title_too_short": 0,
+      "no_content_encoding": 0,
+      "high_waiting_time": 0,
+      "high_loading_time": 0,
+      "is_redirect": 0,
+      "is_broken": 0,
+      "is_4xx_code": 0,
+      "is_5xx_code": 0,
+      "is_www": 568,
+      "no_doctype": 0,
+      "no_encoding_meta_tag": 0,
+      "high_content_rate": 0,
+      "low_character_count": 1,
+      "high_character_count": 0,
+      "low_readability_rate": 3,
+      "irrelevant_title": 0,
+      "deprecated_html_tags": 0,
+      "duplicate_title_tag": 0,
+      "no_title": 0,
+      "flash": 0,
+      "lorem_ipsum": 0,
+      "has_misspelling": null,
+      "canonical_to_broken": 0,
+      "canonical_to_redirect": 0,
+      "has_links_to_redirects": 0,
+      "is_orphan_page": 0,
+      "has_meta_refresh_redirect": 0,
+      "meta_charset_consistency": 0,
+      "size_greater_than_3mb": 0,
+      "has_html_doctype": 568,
+      "https_to_http_links": 0,
+      "has_render_blocking_resources": 0,
+      "redirect_chain": 0,
+      "canonical_chain": 0,
+      "is_link_relation_conflict": 0
+    }
+  },
+  "counts": {
+    "low_content_rate": 568,
+    "low_readability_rate": 3,
+    "no_image_alt": 515,
+    "low_character_count": 1,
+    "duplicate_content": 44
+  },
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "duplicateContent": [
+    {
+      "page": "/en/blog/agent-script-deterministic-rules/",
+      "similar": [
+        {
+          "page": "/en/blog/change-management-global-salesforce-rollout/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/masterclass/change-management/change-management-rollout-countries/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-sap-order-status-mulesoft/",
+      "similar": [
+        {
+          "page": "/en/blog/legacy-erp-without-api-ai-agents/",
+          "similarity": 8
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/ai-partner-sales-assistant-dealer-quotes/",
+      "similar": [
+        {
+          "page": "/en/blog/installed-base-asset-milestones/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/rebate-management-dealer-rebates/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/warranty-claims-dealers-salesforce/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-buyer-agent-whatsapp-ordering/",
+      "similar": [
+        {
+          "page": "/en/masterclass/b2b-commerce/agentforce-migration-rollout/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/masterclass/b2b-commerce/erp-integration-stock-orders/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-checkout-purchase-order-card-invoice/",
+      "similar": [
+        {
+          "page": "/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-sap-data-flows/",
+      "similar": [
+        {
+          "page": "/en/masterclass/b2b-commerce/erp-integration-stock-orders/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-shop-kpis-after-go-live/",
+      "similar": [
+        {
+          "page": "/en/masterclass/b2b-commerce/erp-integration-stock-orders/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/botsitting-salesforce-projects-tools/",
+      "similar": [
+        {
+          "page": "/en/blog/salesforce-adoption-sales-team/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/change-management-global-salesforce-rollout/",
+      "similar": [
+        {
+          "page": "/en/blog/agent-script-deterministic-rules/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/masterclass/change-management/change-management-rollout-countries/",
+          "similarity": 8
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/change-management-salesforce-rollout/",
+      "similar": [
+        {
+          "page": "/en/blog/what-is-change-management/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/commerce-extensions-custom-code/",
+      "similar": [
+        {
+          "page": "/en/blog/spare-parts-shop-parts-per-machine/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/customer-prices-sap-conditions-or-salesforce-pricing/",
+      "similar": [
+        {
+          "page": "/en/blog/salesforce-forward-deployed-engineer/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/distributor-inventory-replenishment-agentforce/",
+      "similar": [
+        {
+          "page": "/en/blog/legacy-erp-without-api-ai-agents/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/rebate-management-dealer-rebates/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-ai-agents-what-works-today/",
+      "similar": [
+        {
+          "page": "/en/blog/predictive-maintenance-salesforce-data-needed/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/how-to-choose-a-salesforce-implementation-partner/",
+      "similar": [
+        {
+          "page": "/en/blog/switching-salesforce-implementation-partner/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/installed-base-asset-milestones/",
+      "similar": [
+        {
+          "page": "/en/blog/ai-partner-sales-assistant-dealer-quotes/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/rebate-management-dealer-rebates/",
+          "similarity": 8
+        },
+        {
+          "page": "/en/blog/warranty-claims-dealers-salesforce/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/legacy-erp-without-api-ai-agents/",
+      "similar": [
+        {
+          "page": "/en/blog/agentforce-sap-order-status-mulesoft/",
+          "similarity": 8
+        },
+        {
+          "page": "/en/blog/distributor-inventory-replenishment-agentforce/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-global-rollout/",
+      "similar": [
+        {
+          "page": "/en/blog/salesforce-global-template-country-deviations/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-sap-integration-data-flows/",
+      "similar": [
+        {
+          "page": "/en/masterclass/manufacturing-cloud/dealer-and-partner-channel/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/predictive-maintenance-salesforce-data-needed/",
+      "similar": [
+        {
+          "page": "/en/blog/field-service-ai-agents-what-works-today/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/rebate-management-dealer-rebates/",
+      "similar": [
+        {
+          "page": "/en/blog/ai-partner-sales-assistant-dealer-quotes/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/distributor-inventory-replenishment-agentforce/",
+          "similarity": 7
+        },
+        {
+          "page": "/en/blog/installed-base-asset-milestones/",
+          "similarity": 8
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-adoption-sales-team/",
+      "similar": [
+        {
+          "page": "/en/blog/botsitting-salesforce-projects-tools/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
+      "similar": [
+        {
+          "page": "/en/masterclass/revenue-cloud/revenue-cloud-overview/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-rollout/",
+      "similar": [
+        {
+          "page": "/en/masterclass/field-service/field-service-ai-agents-rollout/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-forward-deployed-engineer/",
+      "similar": [
+        {
+          "page": "/en/blog/customer-prices-sap-conditions-or-salesforce-pricing/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/masterclass/ai-salesforce/ai-agents-in-manufacturing/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-global-template-country-deviations/",
+      "similar": [
+        {
+          "page": "/en/blog/manufacturing-cloud-global-rollout/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/masterclass/change-management/change-management-rollout-countries/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-hosted-mcp-servers-data-access/",
+      "similar": [
+        {
+          "page": "/en/masterclass/ai-salesforce/mcp-and-interfaces/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/spare-parts-shop-parts-per-machine/",
+      "similar": [
+        {
+          "page": "/en/blog/commerce-extensions-custom-code/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/switching-salesforce-implementation-partner/",
+      "similar": [
+        {
+          "page": "/en/blog/how-to-choose-a-salesforce-implementation-partner/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/warranty-claims-dealers-salesforce/",
+      "similar": [
+        {
+          "page": "/en/blog/ai-partner-sales-assistant-dealer-quotes/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/installed-base-asset-milestones/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/blog/what-is-change-management/",
+      "similar": [
+        {
+          "page": "/en/blog/change-management-salesforce-rollout/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/masterclass/change-management/change-management-adkar-diagnosis/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/ai-agents-in-manufacturing/",
+      "similar": [
+        {
+          "page": "/en/blog/salesforce-forward-deployed-engineer/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/mcp-and-interfaces/",
+      "similar": [
+        {
+          "page": "/en/blog/salesforce-hosted-mcp-servers-data-access/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/agentforce-migration-rollout/",
+      "similar": [
+        {
+          "page": "/en/blog/b2b-buyer-agent-whatsapp-ordering/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/masterclass/b2b-commerce/erp-integration-stock-orders/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/erp-integration-stock-orders/",
+      "similar": [
+        {
+          "page": "/en/blog/b2b-buyer-agent-whatsapp-ordering/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/b2b-commerce-sap-data-flows/",
+          "similarity": 7
+        },
+        {
+          "page": "/en/blog/b2b-shop-kpis-after-go-live/",
+          "similarity": 7
+        },
+        {
+          "page": "/en/masterclass/b2b-commerce/agentforce-migration-rollout/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/change-management/change-management-rollout-countries/",
+      "similar": [
+        {
+          "page": "/en/blog/agent-script-deterministic-rules/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/blog/change-management-global-salesforce-rollout/",
+          "similarity": 8
+        },
+        {
+          "page": "/en/blog/salesforce-global-template-country-deviations/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+      "similar": [
+        {
+          "page": "/en/blog/b2b-checkout-purchase-order-card-invoice/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/field-service-ai-agents-rollout/",
+      "similar": [
+        {
+          "page": "/en/blog/salesforce-field-service-rollout/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/field-service-scheduling-dispatch/",
+      "similar": [
+        {
+          "page": "/en/masterclass/ai-salesforce/external-coding-agents/",
+          "similarity": 6
+        },
+        {
+          "page": "/en/services/make-or-buy-licences/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/manufacturing-cloud/dealer-and-partner-channel/",
+      "similar": [
+        {
+          "page": "/en/blog/manufacturing-cloud-sap-integration-data-flows/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/masterclass/revenue-cloud/revenue-cloud-overview/",
+      "similar": [
+        {
+          "page": "/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/services/make-or-buy-licences/",
+      "similar": [
+        {
+          "page": "/en/masterclass/field-service/field-service-scheduling-dispatch/",
+          "similarity": 7
+        }
+      ]
+    },
+    {
+      "page": "/en/services/partner-governance/",
+      "similar": [
+        {
+          "page": "/en/services/salesforce-architecture/",
+          "similarity": 6
+        }
+      ]
+    },
+    {
+      "page": "/en/services/salesforce-architecture/",
+      "similar": [
+        {
+          "page": "/en/services/partner-governance/",
+          "similarity": 6
+        }
+      ]
+    }
+  ],
+  "brokenLinks": [],
+  "redirectChains": [],
+  "nonIndexable": [
+    {
+      "page": "/datenschutz/",
+      "reason": "meta_tag"
+    },
+    {
+      "page": "/downloads/angebot-ai-native-delivery.pdf",
+      "reason": "robots_txt"
+    },
+    {
+      "page": "/impressum/",
+      "reason": "meta_tag"
+    }
+  ],
+  "microdata": [],
+  "issues": [
+    {
+      "page": "/",
+      "status": 200,
+      "title": "FK Solution Design | Salesforce-Architekt für die Fertigung",
+      "words": 989,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/blog/",
+      "status": 200,
+      "title": "Blog zur Salesforce-Architektur | FK Solution Design",
+      "words": 142,
+      "score": 95.98,
+      "checks": [
+        "low_content_rate",
+        "low_readability_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/account-forecasting-absatzprognose-vertrieb/",
+      "status": 200,
+      "title": "Account Forecasting: Absatzprognose im Vertrieb",
+      "words": 1986,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/account-manager-targets-vertriebsziele/",
+      "status": 200,
+      "title": "Account Manager Targets: Vertriebsziele pro Kunde",
+      "words": 1935,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/advanced-pricing-b2b-shop-revenue-cloud/",
+      "status": 200,
+      "title": "Advanced Pricing im B2B-Shop: Wann Revenue Cloud?",
+      "words": 1883,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agent-script-regeln-statt-llm/",
+      "status": 200,
+      "title": "Agent Script: Geschäftsregeln gehören nicht ins LLM",
+      "words": 2289,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-1-field-service-paket-rechnung/",
+      "status": 200,
+      "title": "Agentforce 1 Field Service: Wann rechnet sich das Paket?",
+      "words": 2022,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-a2a-mehrere-agenten-sap/",
+      "status": 200,
+      "title": "Agentforce A2A: Welcher Agent führt das Händlergespräch?",
+      "words": 2460,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-agent-api-eigene-apps/",
+      "status": 200,
+      "title": "Agentforce Agent API: Agenten in eigenen Händler-Apps",
+      "words": 2307,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-agenten-release-pipeline/",
+      "status": 200,
+      "title": "Agentforce-Agenten in der Release-Pipeline: Wer gibt frei?",
+      "words": 2327,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-agenten-testen-freigeben/",
+      "status": 200,
+      "title": "Agentforce-Agenten testen: wann ist einer produktionsreif?",
+      "words": 2467,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-business-value-datenqualitaet/",
+      "status": 200,
+      "title": "Agentforce-Piloten: Business Value und Datenqualität zuerst",
+      "words": 1869,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-eu-datenresidenz-modelle/",
+      "status": 200,
+      "title": "Agentforce Datenresidenz: Wo laufen die KI-Modelle?",
+      "words": 2432,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-ja-oder-nein-hersteller/",
+      "status": 200,
+      "title": "Agentforce für Hersteller: jetzt starten oder warten?",
+      "words": 2442,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-kennzahlen-nach-go-live/",
+      "status": 200,
+      "title": "Agentforce-Kennzahlen nach Go-live: lohnt sich der Agent?",
+      "words": 2399,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-llm-auswahl-eigenes-modell/",
+      "status": 200,
+      "title": "Agentforce LLM-Auswahl: Default, Claude oder eigenes Modell",
+      "words": 2429,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-sap-auftragsstatus/",
+      "status": 200,
+      "title": "Agentforce und SAP: Auftragsstatus über MuleSoft",
+      "words": 2272,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-vertriebsplanung-rahmenvertraege/",
+      "status": 200,
+      "title": "Agentforce Sales Planning: nicht Teil von Agentforce Sales",
+      "words": 2469,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/agentforce-vibes-claude-code-copilot-vergleich/",
+      "status": 200,
+      "title": "Agentforce Vibes, Claude Code, Codex oder Copilot?",
+      "words": 2359,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/aiforce-salesforce-in-claude-und-slack/",
+      "status": 200,
+      "title": "AIforce: Salesforce in Claude und Slack erklärt",
+      "words": 2418,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/altes-erp-ohne-api-ki-agenten/",
+      "status": 200,
+      "title": "Altes ERP ohne API: Helfen KI-Agenten trotzdem?",
+      "words": 2429,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/angebot-zu-sales-agreement-produktkonfigurator/",
+      "status": 200,
+      "title": "Vom Angebot zum Sales Agreement: der Konfigurator",
+      "words": 1701,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/api-67-apex-user-mode-weniger-datensaetze/",
+      "status": 200,
+      "title": "API 67.0: Warum Apex im User Mode weniger sieht",
+      "words": 2507,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/asset-service-lifecycle-management-zusatz/",
+      "status": 200,
+      "title": "Asset Service Lifecycle Management: Lohnt sich das Add-on?",
+      "words": 2513,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/audit-trail-ki-agenten-salesforce/",
+      "status": 200,
+      "title": "Audit-Trail für KI-Agenten in Salesforce: Welche Logs?",
+      "words": 2386,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-buyer-agent-whatsapp-bestellen/",
+      "status": 200,
+      "title": "B2B Buyer Agent: Bestellen per WhatsApp und SMS",
+      "words": 2064,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-checkout-bestellnummer-rechnung/",
+      "status": 200,
+      "title": "B2B-Checkout: Bestellnummer, Karte oder Rechnung?",
+      "words": 1945,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-commerce-lizenzen-kaeufer/",
+      "status": 200,
+      "title": "B2B Commerce Lizenzen für Käufer: Wer braucht welche?",
+      "words": 1911,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-commerce-oder-haendlerportal/",
+      "status": 200,
+      "title": "B2B Commerce oder Händlerportal: Wann lohnt sich ein Shop?",
+      "words": 1892,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-commerce-preise-gmv-modell/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce Preise: was das GMV-Modell kostet",
+      "words": 1832,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-commerce-sap-datenfluesse/",
+      "status": 200,
+      "title": "B2B Commerce und SAP: Welche Daten fließen wohin?",
+      "words": 2069,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-commerce-versionen-visualforce-aura-lwr/",
+      "status": 200,
+      "title": "B2B Commerce Versionen: Visualforce, Aura oder LWR?",
+      "words": 1976,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-shop-haendler-einfuehren/",
+      "status": 200,
+      "title": "B2B-Shop für Händler einführen: in welcher Reihenfolge?",
+      "words": 1986,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-shop-kennzahlen-nach-go-live/",
+      "status": 200,
+      "title": "B2B-Shop Kennzahlen: Was nach dem Go-live zählt",
+      "words": 2070,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-shop-suche-teilenummer/",
+      "status": 200,
+      "title": "B2B-Shop-Suche: Ersatzteile über die Teilenummer finden",
+      "words": 2143,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-store-aura-lwr-migrieren/",
+      "status": 200,
+      "title": "Von Aura zu LWR: einen B2B-Commerce-Store migrieren",
+      "words": 2144,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-store-laender-marken-haendler/",
+      "status": 200,
+      "title": "Ein B2B-Store oder mehrere: Länder, Marken, Händler",
+      "words": 2093,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/b2b-webshop-business-case-hersteller/",
+      "status": 200,
+      "title": "B2B-Webshop Business Case für Hersteller",
+      "words": 1887,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/bestand-b2b-shop-erp-live/",
+      "status": 200,
+      "title": "Bestand im B2B-Shop: live aus dem ERP oder kopiert?",
+      "words": 1692,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/botsitting-salesforce-projekt-tools/",
+      "status": 200,
+      "title": "Botsitting im Salesforce-Projekt: Miro und Figma streichen",
+      "words": 2085,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/buyer-groups-entitlements-sichtbarkeit/",
+      "status": 200,
+      "title": "Buyer Groups und Entitlements: Wer sieht welches Produkt?",
+      "words": 2108,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/change-kurve/",
+      "status": 200,
+      "title": "Change-Kurve: Phasen der Veränderung und was hilft",
+      "words": 1730,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/change-management-modelle/",
+      "status": 200,
+      "title": "Change-Management-Modelle: Lewin, Kotter, ADKAR",
+      "words": 1725,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/change-management-prozess-salesforce/",
+      "status": 200,
+      "title": "Change-Management-Prozess im Salesforce-Projekt",
+      "words": 1955,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/change-management-salesforce-einfuehrung/",
+      "status": 200,
+      "title": "Salesforce Change Management: warum Einführungen scheitern",
+      "words": 1796,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/change-management-weltweiter-rollout/",
+      "status": 200,
+      "title": "Change Management im weltweiten Salesforce-Rollout",
+      "words": 1757,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/commerce-extensions-eigenentwicklung/",
+      "status": 200,
+      "title": "Commerce Extensions: eigene Logik mit weniger Releaserisiko",
+      "words": 2153,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/community-mcp-server-salesforce-risiken/",
+      "status": 200,
+      "title": "Community-MCP-Server für Salesforce: was prüfen?",
+      "words": 2421,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/connected-apps-oauth-ki-integrationen/",
+      "status": 200,
+      "title": "Connected Apps und KI-Tools: Lehren aus Salesloft Drift",
+      "words": 2604,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/copado-gearset-provar-ki-agenten/",
+      "status": 200,
+      "title": "Copado Agentia, Gearset Cam, Provar MCP: was sie können",
+      "words": 2386,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/cpq-behalten-oder-revenue-cloud/",
+      "status": 200,
+      "title": "CPQ behalten oder zu Revenue Cloud wechseln?",
+      "words": 1842,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/cpq-migration-revenue-cloud-phasen/",
+      "status": 200,
+      "title": "CPQ zu Revenue Cloud migrieren: Phasen, Aufwand, Cutover",
+      "words": 2076,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/data-360-kosten-fuer-ki-agenten/",
+      "status": 200,
+      "title": "Data 360 Kosten für KI-Agenten: Kataloge und Handbücher",
+      "words": 2251,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/dora-metriken-salesforce-releases/",
+      "status": 200,
+      "title": "DORA-Metriken für Salesforce: Werden Releases besser?",
+      "words": 1713,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/e-rechnung-pflicht-2027-revenue-cloud/",
+      "status": 200,
+      "title": "E-Rechnung ab 2027: Was heißt das für Revenue Cloud?",
+      "words": 1960,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/einstein-bots-agentforce-umstellen/",
+      "status": 200,
+      "title": "Einstein Bot auf Agentforce umstellen oder Menü behalten?",
+      "words": 2407,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/einstein-trust-layer-was-er-schuetzt/",
+      "status": 200,
+      "title": "Einstein Trust Layer in Agentforce: Maskierung ist aus",
+      "words": 2317,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/entscheider-engpass-ki-salesforce-projekt/",
+      "status": 200,
+      "title": "Engpass Entscheider: KI-getriebene Salesforce-Projekte",
+      "words": 2089,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ersatzteile-seriennummer-ki-agent/",
+      "status": 200,
+      "title": "Ersatzteile per Seriennummer: Kann ein KI-Agent das?",
+      "words": 2365,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ersatzteilshop-teile-pro-maschine/",
+      "status": 200,
+      "title": "Ersatzteilshop: nur Teile zur eigenen Maschine zeigen",
+      "words": 2189,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/eu-ai-act-fristen-agentforce/",
+      "status": 200,
+      "title": "EU AI Act: Was die neuen Fristen für Agentforce bedeuten",
+      "words": 2575,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/festpreis-statt-aufwand-ki-salesforce/",
+      "status": 200,
+      "title": "Festpreis statt Aufwand: KI in Salesforce-Projekten",
+      "words": 2214,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-app-akzeptanz-techniker/",
+      "status": 200,
+      "title": "Field Service App: wie Techniker sie annehmen",
+      "words": 1847,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-app-offline-briefcase/",
+      "status": 200,
+      "title": "Field Service App offline: Welche Daten aufs Gerät?",
+      "words": 2176,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-app-updates-testen/",
+      "status": 200,
+      "title": "Field Service App Updates: jede Version vorher testen",
+      "words": 2030,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-asset-hierarchie-maschinen/",
+      "status": 200,
+      "title": "Asset-Hierarchie im Field Service: Wie tief pro Maschine?",
+      "words": 2048,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-bereitschaft-schichten/",
+      "status": 200,
+      "title": "Rufbereitschaft im Field Service: Schichten planen",
+      "words": 1976,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-case-zu-arbeitsauftrag/",
+      "status": 200,
+      "title": "Field Service Arbeitsauftrag: vom Case zum Techniker",
+      "words": 1756,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-data-capture-pruefprotokolle/",
+      "status": 200,
+      "title": "Field Service Data Capture: Prüfprotokolle ohne Papier",
+      "words": 1750,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-einrichtung-ki-assistent/",
+      "status": 200,
+      "title": "Field Service per KI-Assistent einrichten: Was prüfen?",
+      "words": 1866,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-enhanced-scheduling-umstellen/",
+      "status": 200,
+      "title": "Enhanced Scheduling and Optimization: jetzt umstellen?",
+      "words": 1751,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-kennzahlen-operations-home/",
+      "status": 200,
+      "title": "Field Service Kennzahlen nach dem Go-live: Was messen?",
+      "words": 2465,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-lizenzen-rollen-dispatcher-techniker/",
+      "status": 200,
+      "title": "Salesforce Field Service Lizenzen: Wer braucht welche?",
+      "words": 1831,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-management-software-auswahl/",
+      "status": 200,
+      "title": "Field Service Management Software für Hersteller",
+      "words": 2265,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
+      "status": 200,
+      "title": "Mehrtägige Field-Service-Einsätze: Inbetriebnahme und Crews",
+      "words": 2087,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-mobile-flows-grenzen/",
+      "status": 200,
+      "title": "Field Service Mobile Flows: Grenzen und Lücken in Winter '27",
+      "words": 2391,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-scheduling-console-disponenten/",
+      "status": 200,
+      "title": "Scheduling Console im Field Service: schrittweise umstellen",
+      "words": 2029,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/field-service-wartung-nach-betriebsstunden/",
+      "status": 200,
+      "title": "Wartung nach Betriebsstunden im Field Service einrichten",
+      "words": 2187,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/fit-gap-analyse-salesforce/",
+      "status": 200,
+      "title": "Fit-Gap-Analyse für Salesforce: Ablauf und Vorlage",
+      "words": 2233,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/flex-credits-agentforce-kosten-pro-aktion/",
+      "status": 200,
+      "title": "Agentforce-Preise 2026: 0,10 € pro Aktion, Rechenbeispiel",
+      "words": 3039,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/forward-deployed-engineer-salesforce/",
+      "status": 200,
+      "title": "Forward Deployed Engineer (FDE) bei Salesforce erklärt",
+      "words": 1910,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/garantie-pruefagent-winter-27/",
+      "status": 200,
+      "title": "Garantie-Prüfagent aus Winter '27: was vorher stehen muss",
+      "words": 2272,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/garantieansprueche-haendler-salesforce/",
+      "status": 200,
+      "title": "Garantieansprüche von Händlern in Salesforce prüfen",
+      "words": 1837,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/gearset-copado-alternativen/",
+      "status": 200,
+      "title": "Gearset- und Copado-Alternativen 2026 für Salesforce DevOps",
+      "words": 1845,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/haendlerbestand-nachschub-agentforce/",
+      "status": 200,
+      "title": "Kann Agentforce Händlerbestände prüfen und nachbestellen?",
+      "words": 2271,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/headless-b2b-commerce-eigenes-frontend/",
+      "status": 200,
+      "title": "Headless B2B Commerce: eigenes Frontend, Salesforce-Kern",
+      "words": 2053,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/hypercare-phase-salesforce-go-live/",
+      "status": 200,
+      "title": "Salesforce-Hypercare: Dauer, Ablauf und Exit-Kriterien",
+      "words": 2002,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/installierte-basis-asset-meilensteine/",
+      "status": 200,
+      "title": "Installierte Basis in Manufacturing Cloud: Assets",
+      "words": 1842,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-agenten-aussendienst-field-service/",
+      "status": 200,
+      "title": "KI-Agenten im Außendienst: Was Field Service heute kann",
+      "words": 2268,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-angebote-haendler-partner-sales-assistant/",
+      "status": 200,
+      "title": "KI-Angebote für Händler: Partner Sales Assistant",
+      "words": 2150,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-coding-betriebsrat-dsgvo/",
+      "status": 200,
+      "title": "KI-Coding-Tools in Deutschland: Betriebsrat und DSGVO",
+      "words": 2526,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-coding-kosten-salesforce-projekt/",
+      "status": 200,
+      "title": "KI-Coding-Kosten im Salesforce-Projekt: wer zahlt?",
+      "words": 2451,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-fehlersuche-handbuecher-aussendienst/",
+      "status": 200,
+      "title": "KI-Fehlersuche im Außendienst: erst die Handbücher",
+      "words": 2137,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-generierten-salesforce-code-pruefen/",
+      "status": 200,
+      "title": "KI-generierten Salesforce-Code als Kunde prüfen",
+      "words": 2234,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-kleinere-salesforce-teams-delivery/",
+      "status": 200,
+      "title": "KI-native Delivery: kleinere Salesforce-Teams",
+      "words": 2103,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-native-salesforce-delivery-prozess/",
+      "status": 200,
+      "title": "KI-native Salesforce-Delivery: 14 Schritte, 5 Tore",
+      "words": 3022,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-nutzen-salesforce-projekt-messen/",
+      "status": 200,
+      "title": "KI-Nutzen im Salesforce-Projekt messen | FK Solution Design",
+      "words": 2219,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-org-analyse-technische-schulden/",
+      "status": 200,
+      "title": "KI-Org-Analyse: technische Schulden vor dem Partnerwechsel",
+      "words": 2630,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ki-regeldatei-salesforce-repository/",
+      "status": 200,
+      "title": "KI-Regeldatei im Salesforce-Repository: wem gehört sie?",
+      "words": 2471,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/kommunikationsplan-change-management/",
+      "status": 200,
+      "title": "Kommunikationsplan im Change Management: mit Vorlage",
+      "words": 1791,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/kundenpreise-b2b-commerce-preisbuecher-erp/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce: SAP-Preise oder Preisbücher?",
+      "words": 1900,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/kundenpreise-sap-konditionen-oder-salesforce-pricing/",
+      "status": 200,
+      "title": "Kundenpreise: SAP-Konditionen oder Salesforce Pricing?",
+      "words": 1889,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/manufacturing-cloud-funktionen-ueberblick/",
+      "status": 200,
+      "title": "Manufacturing Cloud Funktionen: was enthalten ist",
+      "words": 2140,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/manufacturing-cloud-kundenportal/",
+      "status": 200,
+      "title": "Kundenportal in der Manufacturing Cloud: was Kunden sehen",
+      "words": 1713,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/manufacturing-cloud-sap-integration-datenfluesse/",
+      "status": 200,
+      "title": "Manufacturing Cloud und SAP: welche Daten wohin",
+      "words": 2247,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/manufacturing-cloud-service-oder-service-cloud/",
+      "status": 200,
+      "title": "Manufacturing Cloud vs. Service Cloud: 275 oder 195 Dollar?",
+      "words": 1834,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
+      "status": 200,
+      "title": "Manufacturing Cloud vs. Sales Cloud: Wann lohnt sie sich?",
+      "words": 2322,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/manufacturing-cloud-weltweit-ausrollen/",
+      "status": 200,
+      "title": "Manufacturing Cloud weltweit ausrollen: die Reihenfolge",
+      "words": 1700,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/manufacturing-cloud-zusatzkosten-add-ons/",
+      "status": 200,
+      "title": "Manufacturing Cloud Pricing: was die Add-ons extra kosten",
+      "words": 2306,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/mcp-salesforce-erklaert-it-leitung/",
+      "status": 200,
+      "title": "MCP in Salesforce: 4 Entscheidungen für die IT-Leitung",
+      "words": 2268,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/mehrsprachige-agentforce-agenten-export/",
+      "status": 200,
+      "title": "Mehrsprachige Agentforce-Agenten für Händler im Export",
+      "words": 2364,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/merchandising-agent-teilekatalog/",
+      "status": 200,
+      "title": "Salesforce Merchandising Agent: Funktionen und Grenzen",
+      "words": 2002,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/meshmesh-salesforce-org-pruefen/",
+      "status": 200,
+      "title": "MeshMesh Salesforce Beta: 5 Punkte vor dem Test",
+      "words": 2263,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/nachbestellen-b2b-shop-vorlagen/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce: Nachbestellen im Ersatzteilshop",
+      "words": 1918,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/nearshore-salesforce-teams-ki-agenten/",
+      "status": 200,
+      "title": "Nearshore-Salesforce-Teams mit KI-Agenten: was sich ändert",
+      "words": 2425,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/nearshore-teams-salesforce-acht-entwickler/",
+      "status": 200,
+      "title": "Nearshore-Teams für Salesforce: Warum höchstens acht?",
+      "words": 1901,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/object-ownership-matrix-salesforce/",
+      "status": 200,
+      "title": "Object Ownership Matrix: Wer ändert welches Objekt?",
+      "words": 1778,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/partner-ki-coding-regeln-vertrag/",
+      "status": 200,
+      "title": "Partner programmieren mit KI: Was in den Vertrag gehört",
+      "words": 2363,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/partner-visit-management-haendlerbesuche/",
+      "status": 200,
+      "title": "Partner Visit Management: Händlerbesuche mit KPIs",
+      "words": 1758,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/pay-per-use-maschinen-revenue-cloud/",
+      "status": 200,
+      "title": "Pay-per-Use für Maschinen mit Revenue Cloud abrechnen",
+      "words": 2114,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/penny-perfect-pricing-erp-preise/",
+      "status": 200,
+      "title": "Penny Perfect Pricing: Bleibt SAP der Preis-Master?",
+      "words": 2250,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/predictive-maintenance-salesforce-datenbasis/",
+      "status": 200,
+      "title": "Predictive Maintenance in Salesforce: die Datenbasis",
+      "words": 2371,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/produktdaten-b2b-commerce-pim-erp/",
+      "status": 200,
+      "title": "Produktdaten für B2B Commerce: PIM, ERP oder Salesforce?",
+      "words": 1843,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/programmgeschaeft-zulieferer-prognose/",
+      "status": 200,
+      "title": "Programmgeschäft: Prognosen für Zulieferer",
+      "words": 1829,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/prompt-builder-oder-agentforce-agent/",
+      "status": 200,
+      "title": "Prompt Builder oder Agentforce-Agent: wann was, und Kosten",
+      "words": 2232,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/prompt-injection-haendlerportal-agentforce/",
+      "status": 200,
+      "title": "Prompt Injection im Händlerportal: Agentforce schützen",
+      "words": 2424,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/quality-gates-ki-code-salesforce-pipeline/",
+      "status": 200,
+      "title": "Quality Gates für KI-Code in der Salesforce-Pipeline",
+      "words": 2498,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/rebate-management-haendlerboni/",
+      "status": 200,
+      "title": "Rebate Management: Händlerboni statt Excel",
+      "words": 1787,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/request-for-quote-b2b-shop-angebot/",
+      "status": 200,
+      "title": "Request for Quote im B2B-Shop: vom Warenkorb zum Angebot",
+      "words": 2005,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-angebotsagent-agentforce/",
+      "status": 200,
+      "title": "Revenue Cloud Angebotsagent: Angebote aus Klartext",
+      "words": 1954,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-assets-nachtraege-verlaengerungen/",
+      "status": 200,
+      "title": "Assets in Revenue Cloud: Nachträge und Verlängerungen",
+      "words": 2167,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-auftragsorchestrierung-sap/",
+      "status": 200,
+      "title": "Auftrag an SAP übergeben: Dynamic Revenue Orchestrator",
+      "words": 2288,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-billing-kosten/",
+      "status": 200,
+      "title": "Revenue Cloud Billing Preise: ein Billing Event je 50 Dollar",
+      "words": 1609,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-billing-oder-sap-rechnung/",
+      "status": 200,
+      "title": "Revenue Cloud Billing oder SAP: Wo entsteht die Rechnung?",
+      "words": 1932,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-editionen-preise/",
+      "status": 200,
+      "title": "Revenue Cloud Preise: Growth, Advanced und Add-ons",
+      "words": 1889,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-konfiguration-deployment/",
+      "status": 200,
+      "title": "Revenue Cloud Deployment: Konfiguration ist meist Daten",
+      "words": 2019,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-konfigurator-constraint-regeln/",
+      "status": 200,
+      "title": "Revenue Cloud Constraint-Regeln: wann sie sich lohnen",
+      "words": 2133,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-lohnt-sich-hersteller/",
+      "status": 200,
+      "title": "Revenue Cloud für Hersteller: Wann lohnt es sich?",
+      "words": 1677,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-manufacturing-cloud-commerce-abgrenzung/",
+      "status": 200,
+      "title": "Revenue Cloud, Manufacturing Cloud oder B2B Commerce?",
+      "words": 1860,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-preisprozeduren/",
+      "status": 200,
+      "title": "Revenue Cloud Pricing Procedures: So entsteht der Preis",
+      "words": 2137,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-produktkatalog-varianten/",
+      "status": 200,
+      "title": "Revenue Cloud Katalog: Maschinenvarianten ohne SAP-Kopie",
+      "words": 2119,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-produktnamen-rlm-rca/",
+      "status": 200,
+      "title": "Salesforce Revenue Cloud, RLM, RCA: Welcher Name gilt?",
+      "words": 1882,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-rabattfreigaben/",
+      "status": 200,
+      "title": "Rabattfreigaben in Revenue Cloud: Advanced Approvals",
+      "words": 1952,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/revenue-cloud-sap-quote-to-cash-aufteilung/",
+      "status": 200,
+      "title": "Revenue Cloud und SAP: Wer führt was im Quote-to-Cash?",
+      "words": 2063,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/rueckrufaktionen-service-kampagnen/",
+      "status": 200,
+      "title": "Rückrufaktionen in Salesforce: Servicekampagnen",
+      "words": 1939,
+      "score": 94.51,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/sales-agreements-abnahmemengen-erp/",
+      "status": 200,
+      "title": "Sales Agreements: Fehlende Abnahmemengen erkennen",
+      "words": 2209,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-agent-context-engine-erklaert/",
+      "status": 200,
+      "title": "Salesforce Agent Context Engine: einfach erklärt",
+      "words": 1901,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-akzeptanz-vertrieb/",
+      "status": 200,
+      "title": "Vertriebsteam nutzt Salesforce nicht? Ursachen und Lösungen",
+      "words": 1882,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-architekt-oder-systemintegrator/",
+      "status": 200,
+      "title": "Salesforce-Architekt oder Systemintegrator: wer entscheidet",
+      "words": 1856,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-architektur-entscheidungslog/",
+      "status": 200,
+      "title": "Entscheidungslog: Salesforce-Architektur nachvollziehbar",
+      "words": 1650,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-berechtigungskonzept-permission-sets/",
+      "status": 200,
+      "title": "Salesforce-Berechtigungskonzept mit Permission Sets",
+      "words": 1930,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-center-of-excellence-format/",
+      "status": 200,
+      "title": "Salesforce Center of Excellence: Format und Rhythmus",
+      "words": 2066,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-contracts-vertragsmanagement/",
+      "status": 200,
+      "title": "Vertragsmanagement in Salesforce: Contracts ab 50 €",
+      "words": 1954,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-cpq-revenue-cloud-unterschiede/",
+      "status": 200,
+      "title": "Salesforce CPQ vs. Revenue Cloud: Die echten Unterschiede",
+      "words": 2315,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-cpq-verkaufsende-status/",
+      "status": 200,
+      "title": "Salesforce CPQ End of Life: Was gilt wirklich?",
+      "words": 2006,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-document-builder-grenzen-workarounds/",
+      "status": 200,
+      "title": "Salesforce Document Builder: Grenzen und Workarounds",
+      "words": 1840,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-dubletten-stammdaten-bereinigen/",
+      "status": 200,
+      "title": "Dubletten in Salesforce bereinigen: 4 Schritte vor der KI",
+      "words": 1766,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-dx-mcp-server-ende/",
+      "status": 200,
+      "title": "Salesforce DX MCP Server eingestellt: was ihn ersetzt",
+      "words": 2419,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-editionen-core-advanced-max/",
+      "status": 200,
+      "title": "Salesforce Core, Advanced, Max: 195, 395 oder 550 €?",
+      "words": 2278,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-entwicklungsstandards-definition-of-done/",
+      "status": 200,
+      "title": "Salesforce-Entwicklungsstandards für mehrere Partner",
+      "words": 1786,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-einfuehrung/",
+      "status": 200,
+      "title": "Salesforce Field Service Einführung: Warum in Wellen?",
+      "words": 1879,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-ersatzteile-erp/",
+      "status": 200,
+      "title": "Salesforce Field Service Ersatzteile: ERP oder Salesforce?",
+      "words": 1853,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-lohnt-sich/",
+      "status": 200,
+      "title": "Lohnt sich Salesforce Field Service? Kriterien und Kosten",
+      "words": 1918,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-mobile-aussendienst/",
+      "status": 200,
+      "title": "Salesforce Field Service Mobile: Voice to Form und Führung",
+      "words": 1923,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-servicepartner/",
+      "status": 200,
+      "title": "Salesforce Field Service: Servicepartner einbinden",
+      "words": 1871,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-stammdaten/",
+      "status": 200,
+      "title": "Salesforce Field Service: Welche Daten braucht die Planung?",
+      "words": 1662,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-terminplanung-automatisieren/",
+      "status": 200,
+      "title": "Field Service: Terminplanung und Dispatch automatisieren",
+      "words": 1941,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-field-service-wartungsvertraege/",
+      "status": 200,
+      "title": "Salesforce Field Service: Wartungsverträge abbilden",
+      "words": 1944,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-freelancer-oder-agentur/",
+      "status": 200,
+      "title": "Salesforce-Freelancer oder Agentur: wann was passt",
+      "words": 1697,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-globales-template-laenderabweichungen/",
+      "status": 200,
+      "title": "Globales Salesforce-Template: wie viel Land verträgt es?",
+      "words": 1555,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-hosted-mcp-server-datenzugriff/",
+      "status": 200,
+      "title": "Salesforce Hosted MCP: KI liest, was der Benutzer darf",
+      "words": 2559,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-implementierungspartner-auswaehlen/",
+      "status": 200,
+      "title": "Salesforce-Implementierungspartner auswählen: Prüffragen",
+      "words": 2095,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-integrationsbenutzer-aufraeumen/",
+      "status": 200,
+      "title": "Salesforce Integration User: Adminrechte entziehen",
+      "words": 1833,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-key-user-netzwerk/",
+      "status": 200,
+      "title": "Salesforce Key User: Aufgaben, Auswahl und Zeitbedarf",
+      "words": 1708,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-lizenzen-verhandeln/",
+      "status": 200,
+      "title": "Salesforce-Lizenzen verlängern: früh genug verhandeln",
+      "words": 2182,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-lizenzen-volle-lizenz/",
+      "status": 200,
+      "title": "Salesforce-Lizenzen: Nein, nicht jeder braucht die volle",
+      "words": 1984,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-nutzung-messen-nach-go-live/",
+      "status": 200,
+      "title": "Salesforce-Nutzung nach dem Go-live messen",
+      "words": 1795,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-partner-wechseln/",
+      "status": 200,
+      "title": "Salesforce-Partner wechseln: Ablauf und Übergabe-Checkliste",
+      "words": 2432,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-passwort-integrationen-2027/",
+      "status": 200,
+      "title": "Salesforce Username-Password Flow: Ende Februar 2027",
+      "words": 2017,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-release-notes-termine-pruefen/",
+      "status": 200,
+      "title": "Salesforce-Release-Termine: Was die IT je Release prüft",
+      "words": 1978,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-release-updates-testen/",
+      "status": 200,
+      "title": "Salesforce Release Updates testen: Fristen bis 2027",
+      "words": 2648,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-releases-fachbereich-kommunizieren/",
+      "status": 200,
+      "title": "Salesforce-Releases an den Fachbereich kommunizieren",
+      "words": 1635,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-sandbox-strategie-mehrere-partner/",
+      "status": 200,
+      "title": "Salesforce-Sandbox-Strategie für mehrere Partner",
+      "words": 1874,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-schulungskonzept-einfuehrung/",
+      "status": 200,
+      "title": "Schulungskonzept für die Salesforce-Einführung",
+      "words": 1865,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-service-documents-document-builder-servicebericht/",
+      "status": 200,
+      "title": "Salesforce Document Builder: im Field Service inklusive",
+      "words": 2432,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-uat-abnahmetest-fachbereich/",
+      "status": 200,
+      "title": "Salesforce UAT: Wer testet vor dem Release?",
+      "words": 1764,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-ui-tests-ki-agent/",
+      "status": 200,
+      "title": "Salesforce UI-Tests mit KI-Agent: was funktioniert",
+      "words": 2577,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-well-architected-framework-neu/",
+      "status": 200,
+      "title": "Salesforce Well-Architected 2026: 5 Säulen und Checkliste",
+      "words": 2220,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/salesforce-winter-27-aenderungen-pipeline/",
+      "status": 200,
+      "title": "Salesforce Winter '27: Was sich für CI/CD-Pipelines ändert",
+      "words": 1995,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/sandbox-kundendaten-ki-coding-agenten/",
+      "status": 200,
+      "title": "Sandbox-Kundendaten: Was KI-Coding-Agenten lesen dürfen",
+      "words": 2066,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/service-cloud-casey-und-service-rep-assistant/",
+      "status": 200,
+      "title": "Salesforce Casey: Help Agent oder Service Rep Assistant?",
+      "words": 1806,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/servicemax-asset-360-field-service/",
+      "status": 200,
+      "title": "ServiceMax Asset 360: Lohnt sich die Ergänzung?",
+      "words": 1925,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/servicemax-oder-salesforce-field-service/",
+      "status": 200,
+      "title": "ServiceMax: Teil von Salesforce? Vergleich mit Field Service",
+      "words": 2095,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/setup-with-agentforce-admin-aenderungen/",
+      "status": 200,
+      "title": "Setup with Agentforce: Admin-KI in Produktion erlauben?",
+      "words": 2282,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/",
+      "status": 200,
+      "title": "sfdx-hardis: kostenloses Salesforce-DevOps-Toolkit erklärt",
+      "words": 1909,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/sfdx-hardis-kostenloses-devops-training/",
+      "status": 200,
+      "title": "Was ich aus dem kostenlosen sfdx-hardis-Training lernte",
+      "words": 1748,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/sfdx-hardis-oder-devops-center-vergleich/",
+      "status": 200,
+      "title": "sfdx-hardis oder DevOps Center: der Vergleich 2026",
+      "words": 2461,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/ship-and-debit-preisschutz-haendler/",
+      "status": 200,
+      "title": "Salesforce Ship and Debit: Ablauf, Kosten und Daten",
+      "words": 1983,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/shop-bestellungen-erp-auftrag/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce und SAP: Wer führt den Auftrag?",
+      "words": 1913,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/siemens-agentforce-lehren-mittelstand/",
+      "status": 200,
+      "title": "Siemens und Agentforce: Lehren für Maschinenbauer",
+      "words": 2348,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/stakeholder-analyse/",
+      "status": 200,
+      "title": "Stakeholder-Analyse: Matrix, Beispiel und Excel-Vorlage",
+      "words": 1932,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/standards-partner-verankern-reinforcement/",
+      "status": 200,
+      "title": "Reinforcement: Standards bei Partnern verankern",
+      "words": 1687,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/stoerungshotline-agentforce-voice-deutsch/",
+      "status": 200,
+      "title": "Störungshotline mit Agentforce Voice: erst die Triage",
+      "words": 2490,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
+      "status": 200,
+      "title": "Vibe Coding in Salesforce: Prototyp oder Produktion?",
+      "words": 2160,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/visual-remote-assistant-fernhilfe-statt-einsatz/",
+      "status": 200,
+      "title": "Visual Remote Assistance mit Salesforce: Video statt Einsatz",
+      "words": 2547,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/von-salesforce-billing-zu-revenue-cloud-billing/",
+      "status": 200,
+      "title": "Von Salesforce Billing zu Revenue Cloud Billing: Umzug",
+      "words": 2013,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/wartungsvertraege-wiederkehrend-abrechnen/",
+      "status": 200,
+      "title": "Wartungsverträge wiederkehrend abrechnen mit Revenue Cloud",
+      "words": 1945,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/warum-devops-salesforce-enterprise-projekte/",
+      "status": 200,
+      "title": "Salesforce DevOps für Großprojekte: die 6 Bausteine",
+      "words": 2046,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/warum-kunden-devops-tools-selbst-besitzen-sollten/",
+      "status": 200,
+      "title": "Warum Kunden ihre DevOps-Tools selbst besitzen sollten",
+      "words": 1899,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/warum-pull-request-reviews-pflicht-sind/",
+      "status": 200,
+      "title": "Warum Pull-Request-Reviews in Großprojekten Pflicht sind",
+      "words": 1953,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/was-ist-agentforce/",
+      "status": 200,
+      "title": "Was ist Agentforce? Erklärt für die IT-Leitung",
+      "words": 1843,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/blog/was-ist-change-management/",
+      "status": 200,
+      "title": "Was ist Change Management? Definition, Phasen, Beispiel",
+      "words": 1989,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/certifications/",
+      "status": 200,
+      "title": "Salesforce-Zertifizierungen | FK Solution Design",
+      "words": 1750,
+      "score": 97.44,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/",
+      "status": 200,
+      "title": "FK Solution Design | Salesforce architect for manufacturers",
+      "words": 1072,
+      "score": 97.44,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/blog/",
+      "status": 200,
+      "title": "Salesforce architecture blog | FK Solution Design",
+      "words": 140,
+      "score": 95.98,
+      "checks": [
+        "low_content_rate",
+        "low_character_count",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/account-forecasting-sales-volume-planning/",
+      "status": 200,
+      "title": "Account Forecasting: Sales Volume Planning",
+      "words": 2109,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/account-manager-targets-sales-targets/",
+      "status": 200,
+      "title": "Account manager targets: sales targets per customer",
+      "words": 2058,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/advanced-pricing-b2b-store-revenue-cloud/",
+      "status": 200,
+      "title": "Advanced Pricing in B2B stores: when Revenue Cloud?",
+      "words": 2014,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agent-script-deterministic-rules/",
+      "status": 200,
+      "title": "Agent Script: why business rules don't belong in the LLM",
+      "words": 2497,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-1-field-service-edition-worth-it/",
+      "status": 200,
+      "title": "Agentforce 1 Field Service: when does the bundle pay off?",
+      "words": 2071,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-a2a-multi-agent-sap-microsoft/",
+      "status": 200,
+      "title": "Agentforce A2A: which agent owns the dealer conversation?",
+      "words": 2558,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-agent-api-dealer-apps/",
+      "status": 200,
+      "title": "Agentforce Agent API: agents in your own dealer apps",
+      "words": 2434,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-agents-release-pipeline/",
+      "status": 200,
+      "title": "Agentforce agents in the release pipeline: who releases?",
+      "words": 2395,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-business-value-data-quality-first/",
+      "status": 200,
+      "title": "Agentforce pilots: business value and data quality first",
+      "words": 1998,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-eu-data-residency-models/",
+      "status": 200,
+      "title": "Agentforce EU data residency: where do models run?",
+      "words": 2568,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-kpis-after-go-live/",
+      "status": 200,
+      "title": "Agentforce KPIs after go-live: does the agent pay off?",
+      "words": 2543,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-llm-choice-bring-your-own/",
+      "status": 200,
+      "title": "Agentforce LLM choice: default, Claude or your own model",
+      "words": 2508,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-sales-planning-agreements-forecasts/",
+      "status": 200,
+      "title": "Agentforce Sales Planning: not included in Agentforce Sales",
+      "words": 2614,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-sap-order-status-mulesoft/",
+      "status": 200,
+      "title": "Agentforce and SAP: order status through MuleSoft",
+      "words": 2386,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-vibes-claude-code-copilot/",
+      "status": 200,
+      "title": "Agentforce Vibes, Claude Code, Codex or Copilot?",
+      "words": 2409,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/agentforce-yes-or-no-manufacturers/",
+      "status": 200,
+      "title": "Agentforce for manufacturers: start now or wait?",
+      "words": 2467,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ai-coding-costs-salesforce-project/",
+      "status": 200,
+      "title": "AI coding costs in a Salesforce project: who pays?",
+      "words": 2488,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ai-coding-tools-works-council-gdpr/",
+      "status": 200,
+      "title": "AI coding tools in Germany: works council and GDPR",
+      "words": 2646,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ai-native-delivery-smaller-salesforce-teams/",
+      "status": 200,
+      "title": "AI-native delivery: smaller Salesforce teams",
+      "words": 2228,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ai-native-salesforce-delivery-process/",
+      "status": 200,
+      "title": "AI-native Salesforce delivery: 14 steps, 5 human gates",
+      "words": 3184,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ai-org-assessment-technical-debt/",
+      "status": 200,
+      "title": "AI org assessment: technical debt before a partner change",
+      "words": 2698,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ai-partner-sales-assistant-dealer-quotes/",
+      "status": 200,
+      "title": "AI Partner Sales Assistant: dealer quotes with AI",
+      "words": 2275,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ai-rules-file-salesforce-repository/",
+      "status": 200,
+      "title": "AI rules file for Salesforce repos: who owns it?",
+      "words": 2546,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/aiforce-salesforce-in-claude-and-slack/",
+      "status": 200,
+      "title": "AIforce: Salesforce in Claude and Slack explained",
+      "words": 2534,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/api-67-apex-user-mode-fewer-records/",
+      "status": 200,
+      "title": "API 67.0 user mode: why Apex sees fewer records",
+      "words": 2568,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/asset-service-lifecycle-management-add-on/",
+      "status": 200,
+      "title": "Asset Service Lifecycle Management: worth the add-on?",
+      "words": 2690,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/audit-trail-ai-agents-salesforce/",
+      "status": 200,
+      "title": "Audit trail for AI agents in Salesforce: which logs?",
+      "words": 2548,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-buyer-agent-whatsapp-ordering/",
+      "status": 200,
+      "title": "B2B Buyer Agent: ordering through WhatsApp and SMS",
+      "words": 2187,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-checkout-purchase-order-card-invoice/",
+      "status": 200,
+      "title": "B2B checkout: purchase order, card or invoice?",
+      "words": 2156,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-buyer-licences/",
+      "status": 200,
+      "title": "B2B Commerce buyer licenses: who needs which one?",
+      "words": 2025,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-customer-prices-price-books-erp/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce: SAP prices or price books?",
+      "words": 2132,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-or-dealer-portal/",
+      "status": 200,
+      "title": "B2B Commerce or dealer portal: when a shop pays off",
+      "words": 2073,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-pricing-gmv-model/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce pricing: what the GMV model costs",
+      "words": 1976,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-product-data-pim-erp/",
+      "status": 200,
+      "title": "B2B Commerce product data: PIM, ERP or Salesforce?",
+      "words": 2016,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-reorder-order-templates/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce: reorders in a spare parts store",
+      "words": 2012,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-sap-data-flows/",
+      "status": 200,
+      "title": "B2B Commerce and SAP: which data flows where?",
+      "words": 2199,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-search-part-numbers/",
+      "status": 200,
+      "title": "B2B Commerce search: finding parts by part number",
+      "words": 2277,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
+      "status": 200,
+      "title": "B2B Commerce versions: Visualforce, Aura or LWR?",
+      "words": 2038,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-shop-dealer-rollout/",
+      "status": 200,
+      "title": "B2B shop rollout to dealers: in which order?",
+      "words": 2075,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-shop-kpis-after-go-live/",
+      "status": 200,
+      "title": "B2B shop KPIs: what to measure after go-live",
+      "words": 2176,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-store-aura-to-lwr-migration/",
+      "status": 200,
+      "title": "Aura to LWR: migrating a B2B Commerce store",
+      "words": 2219,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-store-orders-to-erp/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce and SAP: who owns the order?",
+      "words": 2029,
+      "score": 94.51,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-store-stock-availability-erp/",
+      "status": 200,
+      "title": "Stock in the B2B store: live from the ERP or copied?",
+      "words": 1828,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-stores-countries-brands-dealers/",
+      "status": 200,
+      "title": "One B2B store or several: countries, brands, dealers",
+      "words": 2269,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/b2b-webshop-business-case-manufacturers/",
+      "status": 200,
+      "title": "B2B webshop business case for manufacturers",
+      "words": 2073,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/botsitting-salesforce-projects-tools/",
+      "status": 200,
+      "title": "Botsitting in Salesforce projects: drop Miro and Figma",
+      "words": 2248,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/breakdown-hotline-agentforce-voice/",
+      "status": 200,
+      "title": "Breakdown hotline with Agentforce Voice: triage first",
+      "words": 2633,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/buyer-groups-entitlements-product-visibility/",
+      "status": 200,
+      "title": "Buyer groups and entitlements: who sees which product",
+      "words": 2260,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/change-curve/",
+      "status": 200,
+      "title": "The change curve: stages of change and what helps",
+      "words": 1839,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/change-management-communication-plan/",
+      "status": 200,
+      "title": "Change management communication plan with template",
+      "words": 1909,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/change-management-global-salesforce-rollout/",
+      "status": 200,
+      "title": "Change management in a global Salesforce rollout",
+      "words": 1835,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/change-management-models/",
+      "status": 200,
+      "title": "Change management models compared: which fits when?",
+      "words": 1761,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/change-management-process-salesforce/",
+      "status": 200,
+      "title": "Change management process in a Salesforce project",
+      "words": 2068,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/change-management-salesforce-rollout/",
+      "status": 200,
+      "title": "Salesforce change management: why rollouts fail",
+      "words": 1874,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/commerce-extensions-custom-code/",
+      "status": 200,
+      "title": "Commerce extensions: custom code with less release risk",
+      "words": 2240,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/community-mcp-servers-salesforce-risks/",
+      "status": 200,
+      "title": "Community MCP servers for Salesforce: what to check",
+      "words": 2529,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/connected-apps-oauth-ai-integrations/",
+      "status": 200,
+      "title": "Connected apps and AI tools: lessons from Salesloft Drift",
+      "words": 2716,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/copado-gearset-provar-ai-agents/",
+      "status": 200,
+      "title": "Copado Agentia, Gearset Cam, Provar MCP: what they do",
+      "words": 2505,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/cpq-to-revenue-cloud-migration-phases/",
+      "status": 200,
+      "title": "CPQ to Revenue Cloud migration: phases, effort, cutover",
+      "words": 2177,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/customer-prices-sap-conditions-or-salesforce-pricing/",
+      "status": 200,
+      "title": "Customer prices: SAP conditions or Salesforce Pricing?",
+      "words": 2026,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/data-360-costs-for-ai-agents/",
+      "status": 200,
+      "title": "Data 360 costs for AI agents: catalogs and manuals",
+      "words": 2358,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/decision-makers-bottleneck-ai-salesforce/",
+      "status": 200,
+      "title": "Client decisions slow AI-driven Salesforce projects",
+      "words": 2277,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/distributor-inventory-replenishment-agentforce/",
+      "status": 200,
+      "title": "Can Agentforce check distributor stock and reorder?",
+      "words": 2425,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/dora-metrics-salesforce-releases/",
+      "status": 200,
+      "title": "DORA metrics for Salesforce: are releases improving?",
+      "words": 1834,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/e-invoicing-germany-2027-revenue-cloud/",
+      "status": 200,
+      "title": "E-invoicing in Germany 2027: impact on Revenue Cloud",
+      "words": 2034,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/einstein-bots-to-agentforce-upgrade/",
+      "status": 200,
+      "title": "Einstein Bot to Agentforce: convert or keep the menu?",
+      "words": 2586,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/einstein-trust-layer-what-it-protects/",
+      "status": 200,
+      "title": "Einstein Trust Layer in Agentforce: masking is disabled",
+      "words": 2475,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/eu-ai-act-deadlines-agentforce/",
+      "status": 200,
+      "title": "EU AI Act deadlines: what they mean for Agentforce",
+      "words": 2757,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-ai-agents-what-works-today/",
+      "status": 200,
+      "title": "AI agents in Field Service: what works today?",
+      "words": 2400,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-ai-troubleshooting-manuals/",
+      "status": 200,
+      "title": "Field Service AI troubleshooting: fix the manuals first",
+      "words": 2322,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-app-technician-adoption/",
+      "status": 200,
+      "title": "Field Service app: getting technicians on board",
+      "words": 2008,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-asset-hierarchy-machines/",
+      "status": 200,
+      "title": "Field Service asset hierarchy: how deep for a machine?",
+      "words": 2264,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-case-to-work-order/",
+      "status": 200,
+      "title": "Field Service work orders: from case to technician",
+      "words": 1984,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-data-capture-inspection-forms/",
+      "status": 200,
+      "title": "Field Service Data Capture: inspection forms without paper",
+      "words": 1930,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-enhanced-scheduling-optimization-switch/",
+      "status": 200,
+      "title": "Enhanced Scheduling and Optimization: switch now?",
+      "words": 1859,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-headless-setup-ai-assistant/",
+      "status": 200,
+      "title": "Field Service setup by AI assistant: what to check",
+      "words": 1988,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-kpis-after-go-live/",
+      "status": 200,
+      "title": "Field Service KPIs after go-live: what to measure",
+      "words": 2692,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-licences-by-role/",
+      "status": 200,
+      "title": "Salesforce Field Service licenses: who needs which?",
+      "words": 2039,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-management-software-selection/",
+      "status": 200,
+      "title": "Field Service Management Software for Manufacturers",
+      "words": 2409,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-mobile-app-offline-data/",
+      "status": 200,
+      "title": "Field Service mobile offline: which data goes on the device?",
+      "words": 2361,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-mobile-app-updates-testing/",
+      "status": 200,
+      "title": "Field Service app updates: how to test each release",
+      "words": 2185,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-mobile-flow-limitations/",
+      "status": 200,
+      "title": "Field Service mobile flow limitations: Winter '27 status",
+      "words": 2505,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-multiday-jobs-crews-commissioning/",
+      "status": 200,
+      "title": "Field Service multiday jobs: commissioning and crews",
+      "words": 2271,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-on-call-shifts/",
+      "status": 200,
+      "title": "Field Service on-call duty: shifts beyond operating hours",
+      "words": 2167,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-scheduling-console-dispatchers/",
+      "status": 200,
+      "title": "Field Service Scheduling Console: move dispatchers in steps",
+      "words": 2176,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/field-service-usage-based-maintenance/",
+      "status": 200,
+      "title": "Usage-based maintenance in Field Service: hours, not dates",
+      "words": 2413,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/fit-gap-analysis-salesforce/",
+      "status": 200,
+      "title": "Fit-Gap Analysis for Salesforce: Process and Template",
+      "words": 2393,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/fixed-price-vs-time-and-materials-ai/",
+      "status": 200,
+      "title": "Fixed price vs time and materials: AI in Salesforce",
+      "words": 2365,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/flex-credits-agentforce-cost-per-action/",
+      "status": 200,
+      "title": "Agentforce pricing 2026: $0.10 per action, full cost example",
+      "words": 3260,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/from-salesforce-billing-to-revenue-cloud-billing/",
+      "status": 200,
+      "title": "Salesforce Billing to Revenue Cloud Billing: the cut-over",
+      "words": 2172,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/gearset-copado-alternatives/",
+      "status": 200,
+      "title": "Gearset and Copado Alternatives 2026 for Salesforce DevOps",
+      "words": 1935,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/headless-b2b-commerce-own-frontend/",
+      "status": 200,
+      "title": "Headless B2B Commerce: own frontend, Salesforce core",
+      "words": 2163,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/how-to-choose-a-salesforce-implementation-partner/",
+      "status": 200,
+      "title": "How to choose a Salesforce implementation partner",
+      "words": 2287,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/installed-base-asset-milestones/",
+      "status": 200,
+      "title": "Installed base in Manufacturing Cloud: asset data",
+      "words": 1984,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/keep-salesforce-cpq-or-revenue-cloud/",
+      "status": 200,
+      "title": "Keep Salesforce CPQ or move to Revenue Cloud?",
+      "words": 1929,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/legacy-erp-without-api-ai-agents/",
+      "status": 200,
+      "title": "Legacy ERP without an API: can AI agents still help?",
+      "words": 2600,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/maintenance-contracts-recurring-billing/",
+      "status": 200,
+      "title": "Maintenance contracts: recurring billing in Revenue Cloud",
+      "words": 2079,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-add-ons-extra-costs/",
+      "status": 200,
+      "title": "Manufacturing Cloud Pricing: what the add-ons cost extra",
+      "words": 2416,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-customer-portal/",
+      "status": 200,
+      "title": "Manufacturing Cloud Customer Portal: What to Show",
+      "words": 1825,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-features-overview/",
+      "status": 200,
+      "title": "Manufacturing Cloud features: what is in the box",
+      "words": 2278,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-global-rollout/",
+      "status": 200,
+      "title": "Rolling Out Manufacturing Cloud Globally: the Order",
+      "words": 1781,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-sap-integration-data-flows/",
+      "status": 200,
+      "title": "Manufacturing Cloud and SAP: which data flows where",
+      "words": 2287,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/manufacturing-cloud-service-vs-service-cloud/",
+      "status": 200,
+      "title": "Manufacturing Cloud vs Service Cloud: $275 vs $195 per user",
+      "words": 1901,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/mcp-salesforce-explained-for-it-leads/",
+      "status": 200,
+      "title": "MCP in Salesforce: 4 decisions for IT leadership",
+      "words": 2356,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/measuring-ai-productivity-salesforce-projects/",
+      "status": 200,
+      "title": "Measuring AI productivity in Salesforce projects",
+      "words": 2358,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/merchandising-agent-parts-catalog/",
+      "status": 200,
+      "title": "Salesforce Merchandising Agent: features and limits",
+      "words": 2129,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/meshmesh-salesforce-before-you-connect/",
+      "status": 200,
+      "title": "MeshMesh Salesforce beta: 5 things to settle before testing",
+      "words": 2389,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/multilingual-agentforce-agents-export-dealers/",
+      "status": 200,
+      "title": "Multilingual Agentforce agents for export dealers",
+      "words": 2510,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/nearshore-salesforce-teams-ai-agents/",
+      "status": 200,
+      "title": "Nearshore Salesforce teams with AI agents: what changes",
+      "words": 2476,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/partner-standards-reinforcement/",
+      "status": 200,
+      "title": "Reinforcement: making standards stick with partners",
+      "words": 1749,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/partner-visit-management-dealer-visits/",
+      "status": 200,
+      "title": "Partner visit management: dealer visits with KPIs",
+      "words": 1933,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/partners-using-ai-coding-contract-rules/",
+      "status": 200,
+      "title": "Partners coding with AI: what belongs in the contract",
+      "words": 2498,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/pay-per-use-machines-revenue-cloud/",
+      "status": 200,
+      "title": "Pay-per-use for machines: billing with Revenue Cloud",
+      "words": 2273,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/penny-perfect-pricing-erp-prices/",
+      "status": 200,
+      "title": "Penny Perfect Pricing: should SAP stay price master?",
+      "words": 2343,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/predictive-maintenance-salesforce-data-needed/",
+      "status": 200,
+      "title": "Predictive maintenance in Salesforce: what data you need",
+      "words": 2507,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/product-recalls-service-campaigns/",
+      "status": 200,
+      "title": "Product recalls in Salesforce: service campaigns",
+      "words": 2164,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/program-based-business-supplier-forecasts/",
+      "status": 200,
+      "title": "Program-based business: forecasts for suppliers",
+      "words": 1997,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/prompt-builder-or-agentforce-agent/",
+      "status": 200,
+      "title": "Prompt Builder vs Agentforce agent: which one, what it costs",
+      "words": 2358,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/prompt-injection-dealer-portals-agentforce/",
+      "status": 200,
+      "title": "Prompt injection in dealer portals: protect Agentforce",
+      "words": 2509,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/quality-gates-for-ai-code-salesforce-pipeline/",
+      "status": 200,
+      "title": "Quality gates for AI code in the Salesforce pipeline",
+      "words": 2586,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/quote-to-sales-agreement-product-configurator/",
+      "status": 200,
+      "title": "From Quote to Sales Agreement: the Configurator",
+      "words": 1831,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/rebate-management-dealer-rebates/",
+      "status": 200,
+      "title": "Rebate Management: Dealer Rebates Without Excel",
+      "words": 1912,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
+      "status": 200,
+      "title": "Request for Quote in B2B Commerce: cart to quote",
+      "words": 2123,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-assets-amendments-renewals/",
+      "status": 200,
+      "title": "Assets in Revenue Cloud: amendments and renewals",
+      "words": 2310,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-billing-costs/",
+      "status": 200,
+      "title": "Revenue Cloud Billing pricing: one billing event per $50",
+      "words": 1696,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-billing-or-sap-invoicing/",
+      "status": 200,
+      "title": "Revenue Cloud Billing or SAP: where should invoices live?",
+      "words": 2114,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-configuration-deployment/",
+      "status": 200,
+      "title": "Revenue Cloud deployment: most configuration is data",
+      "words": 2117,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-configurator-constraint-rules/",
+      "status": 200,
+      "title": "Revenue Cloud constraint rules: when they pay off",
+      "words": 2243,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-discount-approvals/",
+      "status": 200,
+      "title": "Discount approvals in Revenue Cloud: Advanced Approvals",
+      "words": 2045,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-editions-pricing/",
+      "status": 200,
+      "title": "Revenue Cloud pricing: Growth, Advanced and add-ons",
+      "words": 2000,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-order-orchestration-sap/",
+      "status": 200,
+      "title": "Handing orders to SAP: Dynamic Revenue Orchestrator",
+      "words": 2386,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-pricing-procedures-explained/",
+      "status": 200,
+      "title": "Revenue Cloud pricing procedures: how a price is built",
+      "words": 2313,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-product-catalog-variants/",
+      "status": 200,
+      "title": "Revenue Cloud catalog: machine variants without SAP copies",
+      "words": 2339,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-product-names-rlm-rca/",
+      "status": 200,
+      "title": "Salesforce Revenue Cloud, RLM, RCA: which name applies?",
+      "words": 2020,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-quoting-agent-agentforce/",
+      "status": 200,
+      "title": "Revenue Cloud quoting agent: quotes from plain language",
+      "words": 2093,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-sap-quote-to-cash-ownership/",
+      "status": 200,
+      "title": "Revenue Cloud and SAP: who owns what in quote to cash?",
+      "words": 2242,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-vs-manufacturing-cloud-b2b-commerce/",
+      "status": 200,
+      "title": "Revenue Cloud, Manufacturing Cloud or B2B Commerce?",
+      "words": 1952,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/revenue-cloud-worth-it-manufacturers/",
+      "status": 200,
+      "title": "Revenue Cloud for manufacturers: when is it worth it?",
+      "words": 1802,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/reviewing-ai-generated-salesforce-code/",
+      "status": 200,
+      "title": "Reviewing AI-generated Salesforce code as the client",
+      "words": 2323,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/sales-agreements-volume-shortfall-erp/",
+      "status": 200,
+      "title": "Sales Agreements: Spot Customers Behind on Volume",
+      "words": 2305,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-adoption-metrics-after-go-live/",
+      "status": 200,
+      "title": "Measuring Salesforce adoption after go-live",
+      "words": 1892,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-adoption-sales-team/",
+      "status": 200,
+      "title": "Sales team not using Salesforce? Causes and fixes",
+      "words": 2034,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-agent-context-engine-explained/",
+      "status": 200,
+      "title": "Salesforce Agent Context Engine explained",
+      "words": 2031,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-architect-vs-system-integrator/",
+      "status": 200,
+      "title": "Salesforce Architect vs System Integrator: Who Decides",
+      "words": 2025,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-architecture-decision-log/",
+      "status": 200,
+      "title": "Decision log: traceable Salesforce architecture",
+      "words": 1794,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-center-of-excellence-cadence/",
+      "status": 200,
+      "title": "Salesforce Center of Excellence: format and cadence",
+      "words": 2196,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-contracts-clm-revenue-cloud/",
+      "status": 200,
+      "title": "Salesforce Contracts CLM: enough from €50 per user?",
+      "words": 2031,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-cpq-end-of-sale-status/",
+      "status": 200,
+      "title": "Salesforce CPQ end of life: what actually applies",
+      "words": 2144,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
+      "status": 200,
+      "title": "Salesforce CPQ vs Revenue Cloud: the real differences",
+      "words": 2449,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-development-standards-definition-of-done/",
+      "status": 200,
+      "title": "Salesforce development standards for multiple partners",
+      "words": 1861,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
+      "status": 200,
+      "title": "Salesforce Document Builder limitations and workarounds",
+      "words": 1984,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-duplicates-master-data-cleanup/",
+      "status": 200,
+      "title": "Salesforce duplicates: 4 cleanup steps before AI agents",
+      "words": 1878,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+      "status": 200,
+      "title": "Salesforce DX MCP Server end of life: what replaces it",
+      "words": 2505,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-editions-core-advanced-max/",
+      "status": 200,
+      "title": "Salesforce Core vs Advanced vs Max: $195, $395 or $550?",
+      "words": 2365,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-maintenance-contracts/",
+      "status": 200,
+      "title": "Salesforce Field Service: Modeling Maintenance Contracts",
+      "words": 2095,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-master-data/",
+      "status": 200,
+      "title": "Salesforce Field Service: What Data Does Scheduling Need?",
+      "words": 1830,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-mobile-guided-voice/",
+      "status": 200,
+      "title": "Salesforce Field Service mobile: voice to form, guided work",
+      "words": 2061,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-rollout/",
+      "status": 200,
+      "title": "Salesforce Field Service Implementation: Why in Waves?",
+      "words": 2024,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-scheduling-automation/",
+      "status": 200,
+      "title": "Automate Salesforce Field Service scheduling and dispatch",
+      "words": 2056,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-service-partners/",
+      "status": 200,
+      "title": "Salesforce Field Service: Bringing In Service Partners",
+      "words": 2073,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-spare-parts-erp/",
+      "status": 200,
+      "title": "Salesforce Field Service Spare Parts: ERP or Salesforce?",
+      "words": 1997,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-field-service-worth-it/",
+      "status": 200,
+      "title": "Is Salesforce Field Service worth it? Criteria and costs",
+      "words": 2015,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-forward-deployed-engineer/",
+      "status": 200,
+      "title": "Salesforce Forward Deployed Engineer (FDE) explained",
+      "words": 2018,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-freelancer-or-consultancy/",
+      "status": 200,
+      "title": "Salesforce freelancer or consultancy: which fits when",
+      "words": 1874,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-global-template-country-deviations/",
+      "status": 200,
+      "title": "Global Salesforce template: how much country fits?",
+      "words": 1665,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-hosted-mcp-servers-data-access/",
+      "status": 200,
+      "title": "Salesforce hosted MCP: AI reads what the user can read",
+      "words": 2677,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-hypercare-after-go-live/",
+      "status": 200,
+      "title": "Salesforce hypercare plan: team, duration and exit criteria",
+      "words": 2137,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-integration-users-cleanup/",
+      "status": 200,
+      "title": "Salesforce Integration User: Remove Admin Access",
+      "words": 1937,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-key-user-network/",
+      "status": 200,
+      "title": "Salesforce key users: tasks, selection and time needed",
+      "words": 1795,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-licences-full-licence-needed/",
+      "status": 200,
+      "title": "Salesforce licenses: no, not everyone needs a full one",
+      "words": 2131,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-manufacturing-cloud-is-it-worth-it/",
+      "status": 200,
+      "title": "Manufacturing Cloud vs Sales Cloud: Is It Worth It?",
+      "words": 2474,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-nearshore-teams-eight-developers/",
+      "status": 200,
+      "title": "Salesforce Nearshore Teams: Why Eight Developers?",
+      "words": 2021,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-object-ownership-matrix/",
+      "status": 200,
+      "title": "Salesforce Object Ownership Matrix: Who Owns What?",
+      "words": 1834,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-password-integrations-end-2027/",
+      "status": 200,
+      "title": "Salesforce username-password flow retirement: Feb 20, 2027",
+      "words": 2075,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-permission-concept-permission-sets/",
+      "status": 200,
+      "title": "Salesforce permission concept with permission sets",
+      "words": 2075,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-release-communication-business/",
+      "status": 200,
+      "title": "Communicating Salesforce releases to the business",
+      "words": 1763,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-release-schedule-what-it-checks/",
+      "status": 200,
+      "title": "Salesforce Release Schedule and What IT Checks Each Time",
+      "words": 2037,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-release-updates-testing/",
+      "status": 200,
+      "title": "Salesforce Release Updates: Test Before Enforcement",
+      "words": 2788,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-renewal-negotiation/",
+      "status": 200,
+      "title": "Salesforce renewal: negotiate 4 to 6 months before the end",
+      "words": 2415,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-sandbox-strategy-multiple-partners/",
+      "status": 200,
+      "title": "Salesforce sandbox strategy for multiple partners",
+      "words": 1936,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-service-documents-document-builder/",
+      "status": 200,
+      "title": "Salesforce Document Builder: free with Field Service",
+      "words": 2539,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-training-plan-rollout/",
+      "status": 200,
+      "title": "Salesforce end user training plan for a rollout",
+      "words": 2015,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-uat-business-acceptance-testing/",
+      "status": 200,
+      "title": "Salesforce UAT: who tests before the release?",
+      "words": 1960,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-ui-testing-ai-agent/",
+      "status": 200,
+      "title": "Salesforce UI testing with an AI agent: what works",
+      "words": 2730,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-well-architected-framework-2026/",
+      "status": 200,
+      "title": "Salesforce Well-Architected 2026: 5 pillars and checklist",
+      "words": 2361,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/salesforce-winter-27-what-changes-for-your-pipeline/",
+      "status": 200,
+      "title": "Salesforce Winter '27: what changes for your CI/CD pipeline",
+      "words": 2023,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+      "status": 200,
+      "title": "Sandbox customer data: what AI coding agents may read",
+      "words": 2191,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/service-cloud-casey-service-rep-assistant/",
+      "status": 200,
+      "title": "Salesforce Casey: Help Agent vs Service Rep Assistant",
+      "words": 1892,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/servicemax-asset-360-salesforce-field-service/",
+      "status": 200,
+      "title": "ServiceMax Asset 360: worth adding to Field Service?",
+      "words": 2083,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/servicemax-vs-salesforce-field-service/",
+      "status": 200,
+      "title": "ServiceMax vs Salesforce Field Service: part of Salesforce?",
+      "words": 2247,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/setup-with-agentforce-admin-changes/",
+      "status": 200,
+      "title": "Setup with Agentforce: allow admin AI in production?",
+      "words": 2328,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/sfdx-hardis-free-devops-training/",
+      "status": 200,
+      "title": "What I learned from the free sfdx-hardis training",
+      "words": 1803,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+      "status": 200,
+      "title": "sfdx-hardis: free open-source Salesforce DevOps toolkit",
+      "words": 1995,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/sfdx-hardis-vs-devops-center-comparison/",
+      "status": 200,
+      "title": "sfdx-hardis vs DevOps Center: which one fits in 2026",
+      "words": 2560,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/ship-and-debit-price-protection-distributors/",
+      "status": 200,
+      "title": "Salesforce ship and debit: process, cost and data needed",
+      "words": 2133,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/siemens-agentforce-lessons-for-manufacturers/",
+      "status": 200,
+      "title": "Siemens and Agentforce: lessons for machine builders",
+      "words": 2503,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/spare-parts-by-serial-number-ai/",
+      "status": 200,
+      "title": "Spare parts by serial number: can an AI agent do it?",
+      "words": 2592,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/spare-parts-shop-parts-per-machine/",
+      "status": 200,
+      "title": "Spare parts shop: show only parts for each machine",
+      "words": 2384,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/stakeholder-analysis/",
+      "status": 200,
+      "title": "Stakeholder analysis: matrix, example and Excel template",
+      "words": 2068,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/switching-salesforce-implementation-partner/",
+      "status": 200,
+      "title": "Switch Salesforce Partner: Handover Checklist and Process",
+      "words": 2587,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/testing-agentforce-agents-before-go-live/",
+      "status": 200,
+      "title": "Testing Agentforce agents: when is one ready to go live?",
+      "words": 2655,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/vibe-coding-salesforce-prototype-vs-production/",
+      "status": 200,
+      "title": "Vibe coding in Salesforce: prototype or production?",
+      "words": 2299,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/visual-remote-assistant-remote-help-instead-of-visit/",
+      "status": 200,
+      "title": "Visual remote assistance with Salesforce: video or visit?",
+      "words": 2706,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/warranty-claims-adjudication-agent/",
+      "status": 200,
+      "title": "Warranty Claims Adjudication Agent: what to prepare",
+      "words": 2473,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/warranty-claims-dealers-salesforce/",
+      "status": 200,
+      "title": "Warranty Claims from Dealers in Salesforce",
+      "words": 1970,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/what-is-agentforce/",
+      "status": 200,
+      "title": "What Is Agentforce? Explained for IT Leaders",
+      "words": 2028,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/what-is-change-management/",
+      "status": 200,
+      "title": "What is change management? Definition, phases, example",
+      "words": 2033,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/why-clients-should-own-their-devops-tools/",
+      "status": 200,
+      "title": "Why clients should own their Salesforce DevOps tools",
+      "words": 1998,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/why-devops-matters-salesforce-enterprise/",
+      "status": 200,
+      "title": "Enterprise Salesforce DevOps: the 6 building blocks",
+      "words": 2154,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/blog/why-pull-request-reviews-are-a-must-in-enterprise-projects/",
+      "status": 200,
+      "title": "Why pull request reviews are a must in enterprise projects",
+      "words": 2032,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/certifications/",
+      "status": 200,
+      "title": "Salesforce certifications | FK Solution Design",
+      "words": 1831,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/freelance-salesforce-architect/",
+      "status": 200,
+      "title": "Freelance Salesforce Architect | FK Solution Design",
+      "words": 1068,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/",
+      "status": 200,
+      "title": "Masterclasses: Salesforce in manufacturing",
+      "words": 475,
+      "score": 97.44,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/",
+      "status": 200,
+      "title": "AI masterclass: Salesforce in manufacturing",
+      "words": 495,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/ai-agents-in-manufacturing/",
+      "status": 200,
+      "title": "AI agents in manufacturing: what works today",
+      "words": 2755,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/ai-code-best-practices/",
+      "status": 200,
+      "title": "AI code best practices for Salesforce programs",
+      "words": 2410,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/ai-tool-decision-matrix/",
+      "status": 200,
+      "title": "AI tool decision matrix: what to use when in Salesforce",
+      "words": 2138,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/aiforce-and-system-integrators/",
+      "status": 200,
+      "title": "AIforce and system integrators: what SI/AI Force means",
+      "words": 2120,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/costs-and-tokens/",
+      "status": 200,
+      "title": "AI costs in Salesforce: tokens, Flex Credits, budget",
+      "words": 2910,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/external-coding-agents/",
+      "status": 200,
+      "title": "Coding agents for Salesforce: Claude Code, Codex, Copilot",
+      "words": 2558,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/mcp-and-interfaces/",
+      "status": 200,
+      "title": "MCP and Salesforce interfaces for AI agents",
+      "words": 2356,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/salesforce-ai-development-tools/",
+      "status": 200,
+      "title": "Salesforce AI development tools: what exists, what it costs",
+      "words": 2889,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/teamwork-and-delivery/",
+      "status": 200,
+      "title": "Teamwork and delivery with AI in Salesforce programs",
+      "words": 2705,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/ai-salesforce/terms-and-map/",
+      "status": 200,
+      "title": "AI in Salesforce programs: terms and map",
+      "words": 2341,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce: costs, prices, ERP, rollout",
+      "words": 619,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/agentforce-migration-rollout/",
+      "status": 200,
+      "title": "B2B Commerce: agents, migration and rollout",
+      "words": 2546,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/b2b-commerce-worth-it-overview/",
+      "status": 200,
+      "title": "Is Salesforce B2B Commerce worth it for manufacturers?",
+      "words": 2079,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/catalog-search-entitlements/",
+      "status": 200,
+      "title": "B2B Commerce: catalog, search and entitlements",
+      "words": 2479,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/erp-integration-stock-orders/",
+      "status": 200,
+      "title": "B2B Commerce and the ERP: stock, prices and orders",
+      "words": 2282,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/b2b-commerce/prices-cart-checkout/",
+      "status": 200,
+      "title": "B2B Commerce: prices, cart and checkout",
+      "words": 2417,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/change-management/",
+      "status": 200,
+      "title": "Change management masterclass: ADKAR for Salesforce",
+      "words": 463,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/change-management/change-management-adkar-diagnosis/",
+      "status": 200,
+      "title": "ADKAR model: a diagnosis for Salesforce rollouts",
+      "words": 1691,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/change-management/change-management-rollout-countries/",
+      "status": 200,
+      "title": "Change management in a rollout across countries and teams",
+      "words": 1497,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/change-management/key-users-and-training/",
+      "status": 200,
+      "title": "Key users and training in a Salesforce rollout",
+      "words": 1608,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/change-management/measure-adoption-and-reinforce/",
+      "status": 200,
+      "title": "Measuring Salesforce adoption and reinforcing standards",
+      "words": 1538,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/change-management/sponsor-and-communication/",
+      "status": 200,
+      "title": "Sponsor and communication in a Salesforce rollout",
+      "words": 1569,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/",
+      "status": 200,
+      "title": "DevOps masterclass: Salesforce releases in manufacturing",
+      "words": 412,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/building-the-pipeline/",
+      "status": 200,
+      "title": "Building a Salesforce pipeline: from pull request to prod",
+      "words": 2610,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/data-and-configuration/",
+      "status": 200,
+      "title": "Data and configuration in the Salesforce pipeline",
+      "words": 2396,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/devops-tools-compared/",
+      "status": 200,
+      "title": "Salesforce DevOps tools compared: 2026 decision matrix",
+      "words": 2601,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/environments-and-branching/",
+      "status": 200,
+      "title": "Salesforce sandbox strategy and branching",
+      "words": 2358,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/operations-monitoring-backup/",
+      "status": 200,
+      "title": "Salesforce monitoring and backup after go-live",
+      "words": 2444,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/quality-tests-reviews/",
+      "status": 200,
+      "title": "Salesforce quality: tests, reviews and quality gates",
+      "words": 2608,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/release-management-basics/",
+      "status": 200,
+      "title": "Salesforce release management: the basics",
+      "words": 2480,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+      "status": 200,
+      "title": "Salesforce release planning: calendar and releases",
+      "words": 2487,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/release-process-ownership-roles/",
+      "status": 200,
+      "title": "Release process ownership, roles and approvals",
+      "words": 2467,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/devops-release-management/rollout-roadmap/",
+      "status": 200,
+      "title": "Salesforce DevOps rollout: roadmap and metrics",
+      "words": 2466,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/",
+      "status": 200,
+      "title": "Salesforce Field Service: licenses and implementation",
+      "words": 618,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/field-service-ai-agents-rollout/",
+      "status": 200,
+      "title": "Salesforce Field Service: AI agents, rollout, KPIs",
+      "words": 2673,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/field-service-assets-maintenance-parts/",
+      "status": 200,
+      "title": "Field Service assets: maintenance, parts and partners",
+      "words": 2706,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/field-service-business-case-licences/",
+      "status": 200,
+      "title": "Salesforce Field Service: business case and licenses",
+      "words": 2471,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/field-service-mobile-app-documents/",
+      "status": 200,
+      "title": "Field Service mobile app: offline, forms and reports",
+      "words": 2534,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/field-service/field-service-scheduling-dispatch/",
+      "status": 200,
+      "title": "Field Service scheduling: engine, console and rules",
+      "words": 2579,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/manufacturing-cloud/",
+      "status": 200,
+      "title": "Salesforce Manufacturing Cloud: features, costs, rollout",
+      "words": 635,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/manufacturing-cloud/agreements-and-forecasting/",
+      "status": 200,
+      "title": "Sales agreements and forecasting in Manufacturing Cloud",
+      "words": 2470,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/manufacturing-cloud/dealer-and-partner-channel/",
+      "status": 200,
+      "title": "Dealer and partner channel in Manufacturing Cloud",
+      "words": 2417,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/manufacturing-cloud/erp-ai-and-rollout/",
+      "status": 200,
+      "title": "Manufacturing Cloud: ERP integration, AI and rollout",
+      "words": 2419,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/manufacturing-cloud/scope-and-business-case/",
+      "status": 200,
+      "title": "Manufacturing Cloud: features, costs and business case",
+      "words": 2531,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/manufacturing-cloud/warranty-and-after-sales/",
+      "status": 200,
+      "title": "Warranty and after-sales in Manufacturing Cloud",
+      "words": 2499,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/revenue-cloud/",
+      "status": 200,
+      "title": "Revenue Cloud masterclass: quote to cash in manufacturing",
+      "words": 430,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/masterclass/revenue-cloud/billing-and-usage-based-pricing/",
+      "status": 200,
+      "title": "Revenue Cloud Billing and usage-based pricing",
+      "words": 2552,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/revenue-cloud/from-cpq-to-revenue-cloud/",
+      "status": 200,
+      "title": "From Salesforce CPQ and Billing to Revenue Cloud",
+      "words": 2477,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
+      "status": 200,
+      "title": "Revenue Cloud catalog, configurator and pricing",
+      "words": 2512,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/revenue-cloud/quote-contract-order/",
+      "status": 200,
+      "title": "Quote, contract, order in Revenue Cloud | FK Solution Design",
+      "words": 2563,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/masterclass/revenue-cloud/revenue-cloud-overview/",
+      "status": 200,
+      "title": "Revenue Cloud overview: scope, names, cost, SAP",
+      "words": 2487,
+      "score": 94.96,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/partners/",
+      "status": 200,
+      "title": "Partners for Salesforce programs | FK Solution Design",
+      "words": 474,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/partners/juliane-winterscheid/",
+      "status": 200,
+      "title": "Juliane Winterscheid: change management consultant",
+      "words": 1438,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/partners/recruiters/",
+      "status": 200,
+      "title": "Freelance Salesforce Architect for recruiters",
+      "words": 1129,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/questions/",
+      "status": 200,
+      "title": "Questions I ask in every Salesforce project",
+      "words": 713,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/salesforce-ai-readiness-check/",
+      "status": 200,
+      "title": "Salesforce AI Readiness Check: 3 Days, Fixed Price",
+      "words": 1945,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/salesforce-field-service-consultant/",
+      "status": 200,
+      "title": "Salesforce Field Service Implementation Consultant",
+      "words": 1844,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/salesforce-for-machinery-manufacturers/",
+      "status": 200,
+      "title": "Salesforce Consulting for Machinery Manufacturers",
+      "words": 1502,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/",
+      "status": 200,
+      "title": "Services: Salesforce architecture | FK Solution Design",
+      "words": 375,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/change-management-salesforce/",
+      "status": 200,
+      "title": "Salesforce change management consulting",
+      "words": 2345,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/en/services/devops-release-management/",
+      "status": 200,
+      "title": "Salesforce DevOps and release management consulting",
+      "words": 2333,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/make-or-buy-licences/",
+      "status": 200,
+      "title": "Salesforce license check, make-or-buy and forecasts",
+      "words": 1812,
+      "score": 97.88,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/partner-governance/",
+      "status": 200,
+      "title": "Salesforce implementation partner governance",
+      "words": 1929,
+      "score": 97.88,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/program-management-nearshore/",
+      "status": 200,
+      "title": "Salesforce program management and nearshore teams",
+      "words": 1630,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/salesforce-architecture/",
+      "status": 200,
+      "title": "Salesforce architecture and solution design",
+      "words": 1837,
+      "score": 97.88,
+      "checks": [
+        "duplicate_content",
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/salesforce-integration/",
+      "status": 200,
+      "title": "SAP to Salesforce integration, ERP interfaces and telephony",
+      "words": 1905,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/services/salesforce-project-rescue/",
+      "status": 200,
+      "title": "Salesforce project rescue when partner collaboration fails",
+      "words": 2069,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/en/speaking/",
+      "status": 200,
+      "title": "Salesforce speaker: talks and events | FK Solution Design",
+      "words": 715,
+      "score": 97.44,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/fragen/",
+      "status": 200,
+      "title": "Fragen, die ich in jedem Salesforce-Projekt stelle",
+      "words": 656,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/freiberuflicher-salesforce-architect/",
+      "status": 200,
+      "title": "Freiberuflicher Salesforce Architect | FK Solution Design",
+      "words": 974,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/",
+      "status": 200,
+      "title": "Leistungen: Salesforce-Architektur | FK Solution Design",
+      "words": 332,
+      "score": 98.9,
+      "checks": [
+        "low_content_rate",
+        "low_readability_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/change-management/",
+      "status": 200,
+      "title": "Change Management Beratung für Salesforce",
+      "words": 2188,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/leistungen/devops-und-release-management/",
+      "status": 200,
+      "title": "Salesforce DevOps und Release-Management Beratung",
+      "words": 2180,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/make-or-buy-lizenzen/",
+      "status": 200,
+      "title": "Salesforce-Lizenz-Check, Make-or-buy und Lizenzprognosen",
+      "words": 1667,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/partnersteuerung/",
+      "status": 200,
+      "title": "Salesforce-Partnersteuerung mit mehreren Dienstleistern",
+      "words": 1793,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/projektsteuerung-nearshore/",
+      "status": 200,
+      "title": "Salesforce-Programmsteuerung und Nearshore-Teams",
+      "words": 1499,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/salesforce-architektur/",
+      "status": 200,
+      "title": "Salesforce-Architektur und Solution Design",
+      "words": 1644,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/salesforce-projekt-retten/",
+      "status": 200,
+      "title": "Salesforce-Projektrettung, wenn die Zusammenarbeit stockt",
+      "words": 1910,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/leistungen/salesforce-schnittstellen/",
+      "status": 200,
+      "title": "Salesforce-SAP-Integration, ERP-Schnittstellen, Telefonie",
+      "words": 1759,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/",
+      "status": 200,
+      "title": "Masterclasses: Salesforce in der Fertigung",
+      "words": 454,
+      "score": 97.44,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/b2b-commerce/",
+      "status": 200,
+      "title": "Salesforce B2B Commerce: Kosten, Preise, ERP, Einführung",
+      "words": 586,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/b2b-commerce/agentforce-migration-einfuehrung/",
+      "status": 200,
+      "title": "B2B Commerce: Agenten, Migration und Einführung",
+      "words": 2352,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/b2b-commerce/b2b-commerce-lohnt-sich-ueberblick/",
+      "status": 200,
+      "title": "Lohnt sich Salesforce B2B Commerce für Hersteller?",
+      "words": 1950,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/b2b-commerce/erp-integration-bestand-auftraege/",
+      "status": 200,
+      "title": "B2B Commerce und ERP: Bestand, Preise und Aufträge",
+      "words": 2138,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/b2b-commerce/katalog-suche-sichtbarkeit/",
+      "status": 200,
+      "title": "B2B Commerce: Katalog, Suche und Sichtbarkeit",
+      "words": 2269,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/b2b-commerce/preise-warenkorb-checkout/",
+      "status": 200,
+      "title": "B2B Commerce: Preise, Warenkorb und Checkout",
+      "words": 2244,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/change-management/",
+      "status": 200,
+      "title": "Change Management Masterclass: ADKAR für Salesforce",
+      "words": 449,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/change-management/change-management-adkar-diagnose/",
+      "status": 200,
+      "title": "ADKAR-Modell: Diagnose für Salesforce-Einführungen",
+      "words": 1619,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/change-management/change-management-rollout-laender/",
+      "status": 200,
+      "title": "Change Management im Rollout über Länder und Teams",
+      "words": 1399,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/change-management/key-user-und-schulung/",
+      "status": 200,
+      "title": "Key User und Schulung in der Salesforce-Einführung",
+      "words": 1512,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/change-management/nutzung-messen-und-verankern/",
+      "status": 200,
+      "title": "Salesforce-Nutzung messen und Standards verankern",
+      "words": 1459,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/change-management/sponsor-und-kommunikation/",
+      "status": 200,
+      "title": "Sponsor und Kommunikation in der Salesforce-Einführung",
+      "words": 1448,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/",
+      "status": 200,
+      "title": "Masterclass DevOps: Salesforce-Releases in der Fertigung",
+      "words": 507,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/betrieb-monitoring-backup/",
+      "status": 200,
+      "title": "Salesforce Monitoring und Backup nach dem Go-live",
+      "words": 2324,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/daten-und-konfiguration/",
+      "status": 200,
+      "title": "Daten und Konfiguration in der Salesforce-Pipeline",
+      "words": 2199,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/devops-werkzeuge-vergleich/",
+      "status": 200,
+      "title": "Salesforce-DevOps-Werkzeuge im Vergleich: Matrix 2026",
+      "words": 2411,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/einfuehrung-fahrplan/",
+      "status": 200,
+      "title": "Salesforce DevOps einführen: Fahrplan und Messung",
+      "words": 2275,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/pipeline-aufbauen/",
+      "status": 200,
+      "title": "Salesforce-Pipeline aufbauen: vom Pull Request bis Prod",
+      "words": 2462,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/qualitaet-tests-reviews/",
+      "status": 200,
+      "title": "Salesforce-Qualität: Tests, Reviews und Quality Gates",
+      "words": 2427,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/release-management-grundlagen/",
+      "status": 200,
+      "title": "Release-Management für Salesforce: die Grundlagen",
+      "words": 2311,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/release-planung-salesforce-releases/",
+      "status": 200,
+      "title": "Release-Planung für Salesforce: Kalender und Releases",
+      "words": 2404,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/release-prozess-eigentum-rollen/",
+      "status": 200,
+      "title": "Release-Prozess: Eigentum, Rollen und Freigaben",
+      "words": 2291,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/devops-release-management/umgebungen-und-branching/",
+      "status": 200,
+      "title": "Sandbox-Strategie und Branching für Salesforce",
+      "words": 2177,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/field-service/",
+      "status": 200,
+      "title": "Salesforce Field Service: Lizenzen, Einführung, Betrieb",
+      "words": 580,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/field-service/field-service-assets-wartung-teile/",
+      "status": 200,
+      "title": "Field Service Assets: Wartung, Ersatzteile und Partner",
+      "words": 2652,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/field-service/field-service-ki-agenten-einfuehrung/",
+      "status": 200,
+      "title": "Field Service: KI-Agenten, Einführung und Kennzahlen",
+      "words": 2519,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/field-service/field-service-lohnt-sich-lizenzen/",
+      "status": 200,
+      "title": "Salesforce Field Service: Nutzen und Lizenzen",
+      "words": 2253,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/field-service/field-service-mobile-app-dokumente/",
+      "status": 200,
+      "title": "Field Service App: offline, Formulare und Berichte",
+      "words": 2353,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/field-service/field-service-terminplanung-disposition/",
+      "status": 200,
+      "title": "Terminplanung im Field Service: Engine, Konsole, Regeln",
+      "words": 2450,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/",
+      "status": 200,
+      "title": "Masterclass KI: Salesforce in der Fertigung",
+      "words": 469,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/aiforce-und-systemintegratoren/",
+      "status": 200,
+      "title": "AIforce und Systemintegratoren: was SI/AI Force heißt",
+      "words": 1983,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/begriffe-und-landkarte/",
+      "status": 200,
+      "title": "KI im Salesforce-Projekt: Begriffe und Landkarte",
+      "words": 2179,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/best-practices-ki-code/",
+      "status": 200,
+      "title": "Best Practices für KI-Code in Salesforce-Projekten",
+      "words": 2264,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/entscheidungsmatrix-ki-werkzeuge/",
+      "status": 200,
+      "title": "Entscheidungsmatrix KI-Werkzeuge: wann nutze ich was?",
+      "words": 1998,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/externe-coding-agenten/",
+      "status": 200,
+      "title": "Coding-Agenten für Salesforce: Claude Code, Codex, Copilot",
+      "words": 2399,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/ki-agenten-in-der-fertigung/",
+      "status": 200,
+      "title": "KI-Agenten in der Fertigung: was heute trägt",
+      "words": 2594,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/kosten-und-token/",
+      "status": 200,
+      "title": "KI-Kosten in Salesforce: Token, Flex Credits, Budget",
+      "words": 2901,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/mcp-und-schnittstellen/",
+      "status": 200,
+      "title": "MCP und Salesforce-Schnittstellen für KI-Agenten",
+      "words": 2275,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/salesforce-werkzeuge-ki-entwicklung/",
+      "status": 200,
+      "title": "Salesforce-Werkzeuge für KI-Entwicklung im Überblick",
+      "words": 2740,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/ki-salesforce/teamarbeit-und-delivery/",
+      "status": 200,
+      "title": "Teamarbeit und Delivery mit KI im Salesforce-Programm",
+      "words": 2484,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/manufacturing-cloud/",
+      "status": 200,
+      "title": "Salesforce Manufacturing Cloud: Funktionen, Kosten, Rollout",
+      "words": 599,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/manufacturing-cloud/einordnung-und-business-case/",
+      "status": 200,
+      "title": "Manufacturing Cloud: Funktionen, Kosten, Business Case",
+      "words": 2389,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/manufacturing-cloud/erp-ki-und-rollout/",
+      "status": 200,
+      "title": "Manufacturing Cloud: ERP-Anbindung, KI und Rollout",
+      "words": 2330,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/manufacturing-cloud/garantie-und-after-sales/",
+      "status": 200,
+      "title": "Garantie und After-Sales in Manufacturing Cloud",
+      "words": 2321,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/manufacturing-cloud/haendler-und-partnerkanal/",
+      "status": 200,
+      "title": "Händler und Partnerkanal in der Manufacturing Cloud",
+      "words": 2214,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/manufacturing-cloud/rahmenvertraege-und-prognosen/",
+      "status": 200,
+      "title": "Rahmenverträge und Prognosen in der Manufacturing Cloud",
+      "words": 2297,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/revenue-cloud/",
+      "status": 200,
+      "title": "Masterclass Revenue Cloud: Quote-to-Cash in der Fertigung",
+      "words": 408,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/masterclass/revenue-cloud/abrechnung-und-nutzungsbasierte-preise/",
+      "status": 200,
+      "title": "Revenue Cloud Billing und nutzungsbasierte Preise",
+      "words": 2372,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/revenue-cloud/angebot-vertrag-auftrag/",
+      "status": 200,
+      "title": "Angebot, Vertrag, Auftrag in Revenue Cloud",
+      "words": 2378,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/revenue-cloud/produktkatalog-konfigurator-preise/",
+      "status": 200,
+      "title": "Revenue Cloud: Produktkatalog, Konfigurator und Preise",
+      "words": 2271,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/revenue-cloud/revenue-cloud-ueberblick/",
+      "status": 200,
+      "title": "Revenue Cloud im Überblick: Umfang, Namen, Kosten, SAP",
+      "words": 2321,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/masterclass/revenue-cloud/von-cpq-zu-revenue-cloud/",
+      "status": 200,
+      "title": "Von Salesforce CPQ und Billing zu Revenue Cloud",
+      "words": 2374,
+      "score": 97.07,
+      "checks": [
+        "low_content_rate",
+        "no_image_alt"
+      ]
+    },
+    {
+      "page": "/partner/",
+      "status": 200,
+      "title": "Partner für Salesforce-Programme | FK Solution Design",
+      "words": 427,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/partner/juliane-winterscheid/",
+      "status": 200,
+      "title": "Juliane Winterscheid: Change-Managerin für Salesforce",
+      "words": 1324,
+      "score": 98.9,
+      "checks": [
+        "low_content_rate",
+        "low_readability_rate"
+      ]
+    },
+    {
+      "page": "/partner/recruiter/",
+      "status": 200,
+      "title": "Freiberuflicher Salesforce Architect für Recruiter",
+      "words": 1063,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/salesforce-field-service-berater/",
+      "status": 200,
+      "title": "Salesforce-Field-Service-Berater für die Einführung",
+      "words": 1638,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/salesforce-ki-readiness-check/",
+      "status": 200,
+      "title": "Salesforce-KI-Readiness-Check: 3 Tage zum Festpreis",
+      "words": 1789,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/salesforce-maschinenbau/",
+      "status": 200,
+      "title": "Salesforce-Beratung für Maschinen- und Anlagenbau",
+      "words": 1419,
+      "score": 100,
+      "checks": [
+        "low_content_rate"
+      ]
+    },
+    {
+      "page": "/speaking/",
+      "status": 200,
+      "title": "Salesforce-Vorträge und Events | FK Solution Design",
+      "words": 679,
+      "score": 97.44,
+      "checks": [
+        "low_content_rate"
+      ]
+    }
+  ]
+}
