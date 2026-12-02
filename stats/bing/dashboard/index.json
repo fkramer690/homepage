@@ -184,5 +184,11 @@
   "inIndex": 514,
   "crawledPages": 118,
   "crawlErrors": 0
+ },
+ {
+  "day": "2026-11-30",
+  "inIndex": 519,
+  "crawledPages": 80,
+  "crawlErrors": 0
  }
 ]

@@ -48,16 +48,16 @@
   "position": 4
  },
  {
-  "query": "sfdx hardis",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 6
- },
- {
   "query": "salesforce dx mcp end of life",
   "clicks": 0,
   "impressions": 4,
   "position": 8
+ },
+ {
+  "query": "sfdx hardis",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6
  },
  {
   "query": "flex credits salesforce verbrauch kosten",
@@ -90,28 +90,28 @@
   "position": 6
  },
  {
-  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 3.3
- },
- {
   "query": "well architected framework salesforce",
   "clicks": 0,
   "impressions": 3,
   "position": 6.3
  },
  {
-  "query": "fk solution design gmbh",
+  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
   "clicks": 0,
   "impressions": 3,
-  "position": 1
+  "position": 3.3
  },
  {
   "query": "change-kurve y-achse, kompetenz, energie",
   "clicks": 0,
   "impressions": 3,
   "position": 3
+ },
+ {
+  "query": "fk solution design gmbh",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 1
  },
  {
   "query": "salesforce meshmesh",
@@ -138,16 +138,10 @@
   "position": 9
  },
  {
-  "query": "salesforce well architected framework architect agent",
+  "query": "4-seiten-analyse nach stakeholder meetings",
   "clicks": 0,
   "impressions": 2,
-  "position": 7
- },
- {
-  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
+  "position": 8
  },
  {
   "query": "scheduling console salesforce",
@@ -156,13 +150,13 @@
   "position": 8
  },
  {
-  "query": "changekonzept nach lewin",
+  "query": "salesforce well architected framework architect agent",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
+  "position": 7
  },
  {
-  "query": "4-seiten-analyse nach stakeholder meetings",
+  "query": "changekonzept nach lewin",
   "clicks": 0,
   "impressions": 2,
   "position": 8
@@ -180,13 +174,19 @@
   "position": 10
  },
  {
+  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
   "clicks": 0,
   "impressions": 2,
   "position": 7.5
  },
  {
-  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "query": "what is an fk in salesforce?",
   "clicks": 0,
   "impressions": 2,
   "position": 8
@@ -198,22 +198,10 @@
   "position": 4
  },
  {
-  "query": "comparison between change management models lewin kotter adkar",
+  "query": "change kurve team",
   "clicks": 0,
   "impressions": 2,
-  "position": 10
- },
- {
-  "query": "what is an fk in salesforce?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "sfdxhardis training",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5
+  "position": 6
  },
  {
   "query": "fk-sd.de",
@@ -222,10 +210,16 @@
   "position": 2
  },
  {
-  "query": "change kurve team",
+  "query": "sfdxhardis training",
   "clicks": 0,
   "impressions": 2,
-  "position": 6
+  "position": 5
+ },
+ {
+  "query": "comparison between change management models lewin kotter adkar",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
  },
  {
   "query": "sfdx hardis badges",
@@ -234,10 +228,34 @@
   "position": 10
  },
  {
+  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "mcp server personenbezogene daten",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 28
+ },
+ {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
   "query": "fk solution design",
   "clicks": 0,
   "impressions": 2,
   "position": 2
+ },
+ {
+  "query": "salesforce dx mcp is end of life?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
  },
  {
   "query": "was ist salesforce b2b ecommerce lwr?",
@@ -252,51 +270,33 @@
   "position": 9
  },
  {
-  "query": "mcp server personenbezogene daten",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 28
- },
- {
-  "query": "salesforce dx mcp is end of life?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
- },
- {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
   "query": "salesforce well-architected framework",
   "clicks": 0,
   "impressions": 2,
   "position": 9
  },
  {
-  "query": "meshmesh beta salesforce",
+  "query": "open source sfdx hardis",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
+ },
+ {
+  "query": "stakeholder analyse kreis",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "query": "ship from stock and debit",
   "clicks": 0,
   "impressions": 2,
   "position": 8
- },
- {
-  "query": "stakeholder analyse spinnennetz",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 3
  },
  {
   "query": "veränderungskurfe bei menschen  bei veränderungen",
   "clicks": 0,
   "impressions": 2,
   "position": 8
- },
- {
-  "query": "veränderungskurve streich",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
  }
 ]

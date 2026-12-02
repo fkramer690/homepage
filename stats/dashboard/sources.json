@@ -1,8 +1,8 @@
 [
  {
   "source": "Direct",
-  "pageviews": 1420,
-  "visits": 1420
+  "pageviews": 1430,
+  "visits": 1430
  },
  {
   "source": "www.fk-sd.de",
@@ -41,6 +41,11 @@
  },
  {
   "source": "docs.google.com",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "source": "m.baidu.com",
   "pageviews": 10,
   "visits": 10
  }
