@@ -1,8 +1,8 @@
 [
  {
   "page": "/",
-  "pageviews": 270,
-  "visits": 190
+  "pageviews": 250,
+  "visits": 180
  },
  {
   "page": "/en/blog/",
@@ -10,14 +10,14 @@
   "visits": 20
  },
  {
-  "page": "/en/",
-  "pageviews": 100,
-  "visits": 40
- },
- {
   "page": "/blog/",
   "pageviews": 80,
   "visits": 20
+ },
+ {
+  "page": "/en/",
+  "pageviews": 80,
+  "visits": 30
  },
  {
   "page": "/en/masterclass/ai-salesforce/",
@@ -35,6 +35,11 @@
   "visits": 50
  },
  {
+  "page": "/en/blog/what-is-agentforce/",
+  "pageviews": 60,
+  "visits": 60
+ },
+ {
   "page": "/leistungen/change-management/",
   "pageviews": 60,
   "visits": 20
@@ -45,14 +50,9 @@
   "visits": 50
  },
  {
-  "page": "/en/blog/what-is-agentforce/",
-  "pageviews": 50,
-  "visits": 50
- },
- {
-  "page": "/masterclass/ki-salesforce/begriffe-und-landkarte/",
+  "page": "/blog/account-forecasting-absatzprognose-vertrieb/",
   "pageviews": 40,
-  "visits": 0
+  "visits": 40
  },
  {
   "page": "/fragen/",
@@ -60,12 +60,32 @@
   "visits": 0
  },
  {
-  "page": "/blog/account-forecasting-absatzprognose-vertrieb/",
+  "page": "/masterclass/ki-salesforce/begriffe-und-landkarte/",
   "pageviews": 40,
-  "visits": 40
+  "visits": 0
+ },
+ {
+  "page": "/masterclass/ki-salesforce/",
+  "pageviews": 30,
+  "visits": 0
+ },
+ {
+  "page": "/masterclass/",
+  "pageviews": 30,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "pageviews": 30,
+  "visits": 30
  },
  {
   "page": "/masterclass/b2b-commerce/",
+  "pageviews": 30,
+  "visits": 30
+ },
+ {
+  "page": "/leistungen/salesforce-schnittstellen/",
   "pageviews": 30,
   "visits": 30
  },
@@ -75,27 +95,7 @@
   "visits": 30
  },
  {
-  "page": "/masterclass/",
-  "pageviews": 30,
-  "visits": 10
- },
- {
-  "page": "/masterclass/ki-salesforce/",
-  "pageviews": 30,
-  "visits": 0
- },
- {
-  "page": "/leistungen/salesforce-schnittstellen/",
-  "pageviews": 30,
-  "visits": 30
- },
- {
-  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
-  "pageviews": 30,
-  "visits": 30
- },
- {
-  "page": "/en/masterclass/field-service/",
+  "page": "/en/blog/salesforce-object-ownership-matrix/",
   "pageviews": 20,
   "visits": 0
  }

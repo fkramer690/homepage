@@ -1,18 +1,18 @@
 [
  {
   "browser": "Chrome",
-  "pageviews": 960,
-  "visits": 440
+  "pageviews": 920,
+  "visits": 430
  },
  {
   "browser": "Unknown",
-  "pageviews": 830,
-  "visits": 730
+  "pageviews": 840,
+  "visits": 740
  },
  {
   "browser": "MobileSafari",
-  "pageviews": 210,
-  "visits": 60
+  "pageviews": 190,
+  "visits": 50
  },
  {
   "browser": "ChromeHeadless",

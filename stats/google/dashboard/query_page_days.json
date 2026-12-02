@@ -16769,6 +16769,30 @@
  },
  {
   "day": "2026-12-01",
+  "query": "pim salesforce commerce",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 19.8
+ },
+ {
+  "day": "2026-12-01",
+  "query": "grax vs gearset",
+  "page": "https://www.fk-sd.de/blog/gearset-copado-alternativen/",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 58.2
+ },
+ {
+  "day": "2026-12-01",
+  "query": "manufacturing cloud",
+  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 38.8
+ },
+ {
+  "day": "2026-12-01",
   "query": "field service application software",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -16777,11 +16801,19 @@
  },
  {
   "day": "2026-12-01",
-  "query": "grax vs gearset",
-  "page": "https://www.fk-sd.de/blog/gearset-copado-alternativen/",
+  "query": "field service management cloud",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 3,
-  "position": 58.3
+  "position": 60.7
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce commerce product data",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 9.7
  },
  {
   "day": "2026-12-01",
@@ -16809,14 +16841,6 @@
  },
  {
   "day": "2026-12-01",
-  "query": "field service management cloud",
-  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 61.5
- },
- {
-  "day": "2026-12-01",
   "query": "field service planning",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -16825,11 +16849,19 @@
  },
  {
   "day": "2026-12-01",
-  "query": "manufacturing cloud",
-  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+  "query": "salesforce custom development nearshore",
+  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
   "clicks": 0,
   "impressions": 2,
-  "position": 31
+  "position": 65.5
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce nearshore development",
+  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 46
  },
  {
   "day": "2026-12-01",
@@ -16905,11 +16937,27 @@
  },
  {
   "day": "2026-12-01",
+  "query": "cloud field service management",
+  "page": "https://www.fk-sd.de/blog/field-service-management-software-auswahl/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 54
+ },
+ {
+  "day": "2026-12-01",
   "query": "core edition salesforce",
   "page": "https://www.fk-sd.de/en/blog/salesforce-editions-core-advanced-max/",
   "clicks": 0,
   "impressions": 1,
   "position": 8
+ },
+ {
+  "day": "2026-12-01",
+  "query": "devops release management",
+  "page": "https://www.fk-sd.de/leistungen/devops-und-release-management/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 40
  },
  {
   "day": "2026-12-01",
@@ -16953,6 +17001,14 @@
  },
  {
   "day": "2026-12-01",
+  "query": "ki chatbot audit trail",
+  "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 89
+ },
+ {
+  "day": "2026-12-01",
   "query": "nearshore teamerweiterung",
   "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
   "clicks": 0,
@@ -16969,11 +17025,83 @@
  },
  {
   "day": "2026-12-01",
-  "query": "salesforce nearshore development",
+  "query": "proalpha anbindung salesforce",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 35
+ },
+ {
+  "day": "2026-12-01",
+  "query": "revenue cloud advanced vs revenue cloud",
+  "page": "https://www.fk-sd.de/masterclass/revenue-cloud/revenue-cloud-ueberblick/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce architecture",
+  "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 34
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce architecture planning",
+  "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 26
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce manufacturing cloud",
+  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 36
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce manufacturing cloud implementation",
+  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 37
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce manufacturing cloud partner",
+  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce maschinenbau",
+  "page": "https://www.fk-sd.de/masterclass/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 51
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce maschinenbau",
+  "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce nearshore pdo",
   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
   "clicks": 0,
   "impressions": 1,
-  "position": 41
+  "position": 80
  },
  {
   "day": "2026-12-01",
@@ -17009,6 +17137,14 @@
  },
  {
   "day": "2026-12-01",
+  "query": "schedule salesforce help content publish and expire dates",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-01",
   "query": "software für field service management",
   "page": "https://www.fk-sd.de/blog/field-service-management-software-auswahl/",
   "clicks": 0,
@@ -17017,10 +17153,34 @@
  },
  {
   "day": "2026-12-01",
+  "query": "switching salesforce partners",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 14
+ },
+ {
+  "day": "2026-12-01",
+  "query": "sx.e salesforce warranty claim handoff",
+  "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-01",
   "query": "vertragsmanagement mit salesforce",
   "page": "https://www.fk-sd.de/blog/salesforce-contracts-vertragsmanagement/",
   "clicks": 0,
   "impressions": 1,
   "position": 9
+ },
+ {
+  "day": "2026-12-01",
+  "query": "wechsel von cpq zu revenue cloud",
+  "page": "https://www.fk-sd.de/blog/cpq-migration-revenue-cloud-phasen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
  }
 ]
