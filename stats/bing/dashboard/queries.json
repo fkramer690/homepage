@@ -48,16 +48,16 @@
   "position": 4
  },
  {
-  "query": "sfdx hardis",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 6
- },
- {
   "query": "salesforce dx mcp end of life",
   "clicks": 0,
   "impressions": 4,
   "position": 8
+ },
+ {
+  "query": "sfdx hardis",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6
  },
  {
   "query": "flex credits salesforce verbrauch kosten",
@@ -78,16 +78,16 @@
   "position": 6
  },
  {
-  "query": "veränderungskurve kühn-rosch",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
- },
- {
   "query": "salesforce fehlende sicht berechtigung",
   "clicks": 0,
   "impressions": 3,
   "position": 10
+ },
+ {
+  "query": "veränderungskurve kühn-rosch",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 6
  },
  {
   "query": "well architected framework salesforce",
@@ -138,6 +138,24 @@
   "position": 9
  },
  {
+  "query": "salesforce well architected framework architect agent",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "query": "changekonzept nach lewin",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "brauch salesforce voice flex credits",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
   "query": "4-seiten-analyse nach stakeholder meetings",
   "clicks": 0,
   "impressions": 2,
@@ -150,16 +168,10 @@
   "position": 8
  },
  {
-  "query": "changekonzept nach lewin",
+  "query": "暴食后第二天轻断食有用吗",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
- },
- {
-  "query": "salesforce well architected framework architect agent",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
+  "position": 4
  },
  {
   "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
@@ -168,22 +180,34 @@
   "position": 2
  },
  {
-  "query": "暴食后第二天轻断食有用吗",
+  "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 7.5
  },
  {
-  "query": "brauch salesforce voice flex credits",
+  "query": "sfdxhardis training",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "query": "comparison between change management models lewin kotter adkar",
   "clicks": 0,
   "impressions": 2,
   "position": 10
  },
  {
-  "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
+  "query": "fk-sd.de",
   "clicks": 0,
   "impressions": 2,
-  "position": 7.5
+  "position": 2
+ },
+ {
+  "query": "what is an fk in salesforce?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
  },
  {
   "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
@@ -193,30 +217,6 @@
  },
  {
   "query": "sfdx hardis badges",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
-  "query": "what is an fk in salesforce?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "sfdxhardis training",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5
- },
- {
-  "query": "fk-sd.de",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
-  "query": "comparison between change management models lewin kotter adkar",
   "clicks": 0,
   "impressions": 2,
   "position": 10
@@ -234,24 +234,6 @@
   "position": 6
  },
  {
-  "query": "was ist salesforce b2b ecommerce lwr?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
-  "query": "architektur salesorce case grundlogik",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 9
- },
- {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
   "query": "fk solution design",
   "clicks": 0,
   "impressions": 2,
@@ -264,10 +246,28 @@
   "position": 6
  },
  {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
   "query": "mcp server personenbezogene daten",
   "clicks": 0,
   "impressions": 2,
   "position": 28
+ },
+ {
+  "query": "was ist salesforce b2b ecommerce lwr?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "query": "architektur salesorce case grundlogik",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
  },
  {
   "query": "salesforce well-architected framework",
@@ -276,27 +276,27 @@
   "position": 9
  },
  {
-  "query": "ship from stock and debit",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
   "query": "wei sollte eine stakeholder analyse aussehen",
   "clicks": 0,
   "impressions": 2,
   "position": 7
  },
  {
-  "query": "open source sfdx hardis",
+  "query": "ship from stock and debit",
   "clicks": 0,
   "impressions": 2,
-  "position": 6
+  "position": 8
  },
  {
-  "query": "veränderungskurve streich",
+  "query": "veränderungskurfe bei menschen  bei veränderungen",
   "clicks": 0,
   "impressions": 2,
-  "position": 10
+  "position": 8
+ },
+ {
+  "query": "stakeholder analyse spinnennetz",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 3
  }
 ]

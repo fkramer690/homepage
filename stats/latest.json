@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:48:01.932Z",
+  "generatedAt": "2026-12-03T05:03:08.391Z",
   "range": {
     "start": "2026-11-03",
     "end": "2026-12-03"
@@ -583,6 +583,15 @@
     {
       "count": 70,
       "dimensions": {
+        "requestPath": "/en/blog/ai-native-salesforce-delivery-process/"
+      },
+      "sum": {
+        "visits": 50
+      }
+    },
+    {
+      "count": 70,
+      "dimensions": {
         "requestPath": "/en/"
       },
       "sum": {
@@ -599,12 +608,12 @@
       }
     },
     {
-      "count": 70,
+      "count": 60,
       "dimensions": {
-        "requestPath": "/en/blog/ai-native-salesforce-delivery-process/"
+        "requestPath": "/leistungen/change-management/"
       },
       "sum": {
-        "visits": 50
+        "visits": 20
       }
     },
     {
@@ -614,15 +623,6 @@
       },
       "sum": {
         "visits": 60
-      }
-    },
-    {
-      "count": 60,
-      "dimensions": {
-        "requestPath": "/leistungen/change-management/"
-      },
-      "sum": {
-        "visits": 20
       }
     },
     {
@@ -637,7 +637,7 @@
     {
       "count": 40,
       "dimensions": {
-        "requestPath": "/masterclass/ki-salesforce/begriffe-und-landkarte/"
+        "requestPath": "/fragen/"
       },
       "sum": {
         "visits": 0
@@ -646,7 +646,7 @@
     {
       "count": 40,
       "dimensions": {
-        "requestPath": "/fragen/"
+        "requestPath": "/masterclass/ki-salesforce/begriffe-und-landkarte/"
       },
       "sum": {
         "visits": 0
@@ -659,6 +659,33 @@
       },
       "sum": {
         "visits": 40
+      }
+    },
+    {
+      "count": 30,
+      "dimensions": {
+        "requestPath": "/en/services/change-management-salesforce/"
+      },
+      "sum": {
+        "visits": 30
+      }
+    },
+    {
+      "count": 30,
+      "dimensions": {
+        "requestPath": "/en/blog/salesforce-dx-mcp-server-end-of-life/"
+      },
+      "sum": {
+        "visits": 30
+      }
+    },
+    {
+      "count": 30,
+      "dimensions": {
+        "requestPath": "/leistungen/salesforce-schnittstellen/"
+      },
+      "sum": {
+        "visits": 30
       }
     },
     {
@@ -682,34 +709,7 @@
     {
       "count": 30,
       "dimensions": {
-        "requestPath": "/en/blog/salesforce-dx-mcp-server-end-of-life/"
-      },
-      "sum": {
-        "visits": 30
-      }
-    },
-    {
-      "count": 30,
-      "dimensions": {
         "requestPath": "/masterclass/b2b-commerce/"
-      },
-      "sum": {
-        "visits": 30
-      }
-    },
-    {
-      "count": 30,
-      "dimensions": {
-        "requestPath": "/leistungen/salesforce-schnittstellen/"
-      },
-      "sum": {
-        "visits": 30
-      }
-    },
-    {
-      "count": 30,
-      "dimensions": {
-        "requestPath": "/en/services/change-management-salesforce/"
       },
       "sum": {
         "visits": 30
@@ -718,10 +718,10 @@
     {
       "count": 20,
       "dimensions": {
-        "requestPath": "/en/blog/salesforce-object-ownership-matrix/"
+        "requestPath": "/og/en/botsitting-salesforce-projects-tools.png"
       },
       "sum": {
-        "visits": 0
+        "visits": 20
       }
     }
   ],

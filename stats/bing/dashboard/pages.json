@@ -120,16 +120,16 @@
   "position": 4.5
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 5.5
- },
- {
   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
   "clicks": 0,
   "impressions": 4,
   "position": 4.5
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 5.5
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
@@ -168,12 +168,6 @@
   "position": 5.3
  },
  {
-  "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 4
- },
- {
   "page": "https://www.fk-sd.de/blog/kundenpreise-b2b-commerce-preisbuecher-erp/",
   "clicks": 0,
   "impressions": 3,
@@ -186,22 +180,28 @@
   "position": 6
  },
  {
+  "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 4
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
   "clicks": 0,
   "impressions": 3,
   "position": 7.3
  },
  {
-  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 8
- },
- {
   "page": "https://www.fk-sd.de/masterclass/ki-salesforce/kosten-und-token/",
   "clicks": 0,
   "impressions": 3,
   "position": 10
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8
  },
  {
   "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
@@ -228,16 +228,16 @@
   "position": 4
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5.5
- },
- {
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
   "clicks": 0,
   "impressions": 2,
   "position": 7
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5.5
  },
  {
   "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
@@ -252,10 +252,10 @@
   "position": 7
  },
  {
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
   "clicks": 0,
   "impressions": 2,
-  "position": 10
+  "position": 28
  },
  {
   "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
@@ -264,10 +264,10 @@
   "position": 9
  },
  {
-  "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
   "clicks": 0,
   "impressions": 2,
-  "position": 28
+  "position": 10
  },
  {
   "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
@@ -276,10 +276,10 @@
   "position": 5
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/ship-and-debit-price-protection-distributors/",
+  "page": "https://www.fk-sd.de/blog/salesforce-passwort-integrationen-2027/",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
+  "position": 4
  },
  {
   "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
@@ -288,15 +288,15 @@
   "position": 6
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/ship-and-debit-price-protection-distributors/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/copado-gearset-provar-ai-agents/",
   "clicks": 0,
   "impressions": 2,
   "position": 10
- },
- {
-  "page": "https://www.fk-sd.de/blog/salesforce-passwort-integrationen-2027/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
  }
 ]
