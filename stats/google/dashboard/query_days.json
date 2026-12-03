@@ -12916,13 +12916,6 @@
  },
  {
   "day": "2026-11-30",
-  "query": "händlerportal case",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 20
- },
- {
-  "day": "2026-11-30",
   "query": "manufacturing cloud implementeren",
   "clicks": 0,
   "impressions": 1,
@@ -13210,6 +13203,13 @@
  },
  {
   "day": "2026-12-01",
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 12.5
+ },
+ {
+  "day": "2026-12-01",
   "query": "sfdx hardis training",
   "clicks": 0,
   "impressions": 2,
@@ -13235,6 +13235,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 15
+ },
+ {
+  "day": "2026-12-01",
+  "query": "beratung anlagenbau",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 85
  },
  {
   "day": "2026-12-01",
@@ -13294,6 +13301,13 @@
  },
  {
   "day": "2026-12-01",
+  "query": "field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 67
+ },
+ {
+  "day": "2026-12-01",
   "query": "field service erp",
   "clicks": 0,
   "impressions": 1,
@@ -13315,6 +13329,13 @@
  },
  {
   "day": "2026-12-01",
+  "query": "field service rework",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 62
+ },
+ {
+  "day": "2026-12-01",
   "query": "field services",
   "clicks": 0,
   "impressions": 1,
@@ -13329,6 +13350,13 @@
  },
  {
   "day": "2026-12-01",
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 42
+ },
+ {
+  "day": "2026-12-01",
   "query": "nearshore teamerweiterung",
   "clicks": 0,
   "impressions": 1,
@@ -13336,10 +13364,24 @@
  },
  {
   "day": "2026-12-01",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 41
+ },
+ {
+  "day": "2026-12-01",
   "query": "next salesforce release",
   "clicks": 0,
   "impressions": 1,
   "position": 1
+ },
+ {
+  "day": "2026-12-01",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 48
  },
  {
   "day": "2026-12-01",
@@ -13368,6 +13410,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 26
+ },
+ {
+  "day": "2026-12-01",
+  "query": "salesforce lizenzen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
  },
  {
   "day": "2026-12-01",
@@ -13420,6 +13469,13 @@
  },
  {
   "day": "2026-12-01",
+  "query": "salesforce release management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 54
+ },
+ {
+  "day": "2026-12-01",
   "query": "salesforce release schedule",
   "clicks": 0,
   "impressions": 1,
@@ -13427,10 +13483,24 @@
  },
  {
   "day": "2026-12-01",
+  "query": "salesforce zertifizierte experten",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 34
+ },
+ {
+  "day": "2026-12-01",
   "query": "schedule salesforce help content publish and expire dates",
   "clicks": 0,
   "impressions": 1,
   "position": 17
+ },
+ {
+  "day": "2026-12-01",
+  "query": "sfdx-hardis",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
  },
  {
   "day": "2026-12-01",
@@ -13466,5 +13536,383 @@
   "clicks": 0,
   "impressions": 1,
   "position": 4
+ },
+ {
+  "day": "2026-12-02",
+  "query": "what makes a salesforce devops platform enterprise-ready?",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 2.2
+ },
+ {
+  "day": "2026-12-02",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 7.2
+ },
+ {
+  "day": "2026-12-02",
+  "query": "manufacturing cloud",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 58.5
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce commerce product data",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 10.3
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service application software",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 67.3
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce maschinenbau",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 30.3
+ },
+ {
+  "day": "2026-12-02",
+  "query": "ai code review tools salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 39.5
+ },
+ {
+  "day": "2026-12-02",
+  "query": "click field service management software",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 50
+ },
+ {
+  "day": "2026-12-02",
+  "query": "erp field service",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 83.5
+ },
+ {
+  "day": "2026-12-02",
+  "query": "fertigung salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 29
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 47.5
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field services software",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "day": "2026-12-02",
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 92.5
+ },
+ {
+  "day": "2026-12-02",
+  "query": "nearshore teamerweiterung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 70.5
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce beratung maschinenbau",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 13
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce nearshore development",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 40
+ },
+ {
+  "day": "2026-12-02",
+  "query": "b2b händlerplattform",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
+ },
+ {
+  "day": "2026-12-02",
+  "query": "click field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 71
+ },
+ {
+  "day": "2026-12-02",
+  "query": "click field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 51
+ },
+ {
+  "day": "2026-12-02",
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 51
+ },
+ {
+  "day": "2026-12-02",
+  "query": "core edition salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 41
+ },
+ {
+  "day": "2026-12-02",
+  "query": "devops release management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 41
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service app proalpha",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service delivery",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 95
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service erp",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 96
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service management erp",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service mobile solutions",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 44
+ },
+ {
+  "day": "2026-12-02",
+  "query": "field service planning",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
+ },
+ {
+  "day": "2026-12-02",
+  "query": "fields service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-02",
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 64
+ },
+ {
+  "day": "2026-12-02",
+  "query": "proalpha anbindung salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 36
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce architektur luzern",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce certification path for architects",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 22
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce core advanced max",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 64
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce core edition",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 60
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce lizenz-verlängerung",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce manufacturing cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 33
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce manufacturing cloud implementation",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 58
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce manufacturing cloud partner",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 44
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce manufacturing cloud pricing",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 37
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce order management vs linnworks pricing and total cost",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce release",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 49
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce release management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce release management best practices",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 69
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce release management strategy",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 62
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce release readiness",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 56
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salesforce release schedule 2026",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-02",
+  "query": "salto vs gearset",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 54
+ },
+ {
+  "day": "2026-12-02",
+  "query": "solution design",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 59
+ },
+ {
+  "day": "2026-12-02",
+  "query": "switching salesforce partners",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 16
+ },
+ {
+  "day": "2026-12-02",
+  "query": "wechsel von cpq zu revenue cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-02",
+  "query": "wo kann ich eine demo für f&e software anfragen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 2
  }
 ]

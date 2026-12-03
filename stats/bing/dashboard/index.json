@@ -190,5 +190,17 @@
   "inIndex": 519,
   "crawledPages": 80,
   "crawlErrors": 0
+ },
+ {
+  "day": "2026-12-01",
+  "inIndex": 523,
+  "crawledPages": 64,
+  "crawlErrors": 0
+ },
+ {
+  "day": "2026-12-02",
+  "inIndex": 523,
+  "crawledPages": 90,
+  "crawlErrors": 0
  }
 ]

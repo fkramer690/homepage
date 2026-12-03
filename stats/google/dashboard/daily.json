@@ -224,7 +224,13 @@
  {
   "day": "2026-12-01",
   "clicks": 2,
-  "impressions": 207,
-  "position": 20.7
+  "impressions": 253,
+  "position": 21.1
+ },
+ {
+  "day": "2026-12-02",
+  "clicks": 4,
+  "impressions": 217,
+  "position": 23.9
  }
 ]
