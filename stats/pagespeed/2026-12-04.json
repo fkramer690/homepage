@@ -1,0 +1,272 @@
+{
+  "fetched": "2026-12-04T03:31:56.662Z",
+  "origin": "https://www.fk-sd.de",
+  "results": [
+    {
+      "path": "/",
+      "strategy": "mobile",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 1139,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1139,
+        "speed_index_ms": 3945
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/",
+      "strategy": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 485,
+        "cls": 0.014,
+        "tbt_ms": 0,
+        "fcp_ms": 318,
+        "speed_index_ms": 432
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/en/",
+      "strategy": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 1101,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1101,
+        "speed_index_ms": 2325
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/en/",
+      "strategy": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 359,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 359,
+        "speed_index_ms": 438
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/leistungen/",
+      "strategy": "mobile",
+      "scores": {
+        "performance": 98,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 1120,
+        "cls": 0,
+        "tbt_ms": 93,
+        "fcp_ms": 1120,
+        "speed_index_ms": 3730
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/leistungen/",
+      "strategy": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 294,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 294,
+        "speed_index_ms": 294
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/blog/",
+      "strategy": "mobile",
+      "scores": {
+        "performance": 97,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 1309,
+        "cls": 0.099,
+        "tbt_ms": 0,
+        "fcp_ms": 1309,
+        "speed_index_ms": 2499
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/blog/",
+      "strategy": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 389,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 389,
+        "speed_index_ms": 417
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/blog/salesforce-field-service-lohnt-sich/",
+      "strategy": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 1100,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1100,
+        "speed_index_ms": 2375
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/blog/salesforce-field-service-lohnt-sich/",
+      "strategy": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 320,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 320,
+        "speed_index_ms": 320
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/masterclass/",
+      "strategy": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 1103,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 1103,
+        "speed_index_ms": 1103
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/masterclass/",
+      "strategy": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 322,
+        "cls": 0.025,
+        "tbt_ms": 0,
+        "fcp_ms": 322,
+        "speed_index_ms": 322
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/freiberuflicher-salesforce-architect/",
+      "strategy": "mobile",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 942,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 942,
+        "speed_index_ms": 942
+      },
+      "field": null,
+      "origin_field": null
+    },
+    {
+      "path": "/freiberuflicher-salesforce-architect/",
+      "strategy": "desktop",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lab": {
+        "lcp_ms": 290,
+        "cls": 0,
+        "tbt_ms": 0,
+        "fcp_ms": 290,
+        "speed_index_ms": 292
+      },
+      "field": null,
+      "origin_field": null
+    }
+  ]
+}
