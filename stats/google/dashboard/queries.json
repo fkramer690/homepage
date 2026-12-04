@@ -8,38 +8,38 @@
  {
   "query": "manufacturing cloud",
   "clicks": 0,
-  "impressions": 104,
-  "position": 43
+  "impressions": 106,
+  "position": 43.1
  },
  {
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "clicks": 0,
-  "impressions": 90,
+  "impressions": 92,
   "position": 5.1
  },
  {
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
-  "impressions": 86,
-  "position": 6.9
+  "impressions": 89,
+  "position": 7
  },
  {
   "query": "salesforce commerce product data",
   "clicks": 0,
-  "impressions": 84,
-  "position": 35.9
+  "impressions": 88,
+  "position": 34.7
  },
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 78,
-  "position": 61.8
+  "impressions": 80,
+  "position": 61.9
  },
  {
   "query": "click field service management software",
   "clicks": 0,
-  "impressions": 56,
-  "position": 58.6
+  "impressions": 58,
+  "position": 58.3
  },
  {
   "query": "how to automate technician scheduling and dispatch?",
@@ -50,20 +50,20 @@
  {
   "query": "fertigung salesforce",
   "clicks": 0,
-  "impressions": 50,
-  "position": 27.5
+  "impressions": 52,
+  "position": 27.6
+ },
+ {
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 51,
+  "position": 63.5
  },
  {
   "query": "field engineer scheduling",
   "clicks": 0,
   "impressions": 49,
   "position": 94.5
- },
- {
-  "query": "field service management cloud",
-  "clicks": 0,
-  "impressions": 49,
-  "position": 63.6
  },
  {
   "query": "salesforce manufacturing cloud",
@@ -96,22 +96,34 @@
   "position": 14.3
  },
  {
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 35,
+  "position": 85
+ },
+ {
   "query": "field service scheduling and dispatch",
   "clicks": 0,
   "impressions": 34,
   "position": 84.7
  },
  {
-  "query": "ki chatbot audit trail",
-  "clicks": 0,
-  "impressions": 34,
-  "position": 84.9
- },
- {
   "query": "salesforce nearshore development",
   "clicks": 0,
+  "impressions": 34,
+  "position": 47.7
+ },
+ {
+  "query": "erp field service",
+  "clicks": 0,
   "impressions": 33,
-  "position": 48
+  "position": 71.4
+ },
+ {
+  "query": "salesforce release schedule",
+  "clicks": 0,
+  "impressions": 33,
+  "position": 24
  },
  {
   "query": "field service scheduling",
@@ -120,16 +132,16 @@
   "position": 89.1
  },
  {
+  "query": "salesforce release dates",
+  "clicks": 0,
+  "impressions": 31,
+  "position": 22.2
+ },
+ {
   "query": "b2b portal",
   "clicks": 0,
   "impressions": 30,
   "position": 73.1
- },
- {
-  "query": "erp field service",
-  "clicks": 0,
-  "impressions": 30,
-  "position": 72
  },
  {
   "query": "field service pricing",
@@ -140,20 +152,14 @@
  {
   "query": "nearshore teams",
   "clicks": 0,
-  "impressions": 28,
-  "position": 46.4
+  "impressions": 29,
+  "position": 46.2
  },
  {
   "query": "services scheduling dispatch",
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
- },
- {
-  "query": "salesforce release schedule",
-  "clicks": 0,
-  "impressions": 26,
-  "position": 23.8
  },
  {
   "query": "cad vertriebsdaten",
@@ -174,16 +180,16 @@
   "position": 29.6
  },
  {
-  "query": "salesforce release dates",
-  "clicks": 0,
-  "impressions": 24,
-  "position": 21.3
- },
- {
   "query": "salesforce manufacturing cloud partner",
   "clicks": 0,
   "impressions": 22,
   "position": 49
+ },
+ {
+  "query": "salesforce zertifizierte experten",
+  "clicks": 0,
+  "impressions": 22,
+  "position": 34.8
  },
  {
   "query": "field services software",
@@ -198,16 +204,16 @@
   "position": 89.2
  },
  {
-  "query": "salesforce zertifizierte experten",
-  "clicks": 0,
-  "impressions": 20,
-  "position": 34.8
- },
- {
   "query": "(\"nearshore development center\" or \"nearshore partner\" or \"nearshore team\" or \"build delivery center poland\") (enterprise or \"mid-size\" or corporation) (europe or uk or germany or netherlands or scandinavia) -site:linkedin.com -site:twitter.com",
   "clicks": 0,
   "impressions": 19,
   "position": 6.9
+ },
+ {
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 19,
+  "position": 57.7
  },
  {
   "query": "cpq upgraden",
@@ -228,10 +234,10 @@
   "position": 59
  },
  {
-  "query": "cloud field service management",
+  "query": "devops release management",
   "clicks": 0,
   "impressions": 18,
-  "position": 57.6
+  "position": 51.4
  },
  {
   "query": "field service dispatch",
@@ -246,16 +252,16 @@
   "position": 9.9
  },
  {
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 63.9
+ },
+ {
   "query": "salesforce manufacturing cloud implementation",
   "clicks": 0,
   "impressions": 18,
   "position": 65.9
- },
- {
-  "query": "devops release management",
-  "clicks": 0,
-  "impressions": 17,
-  "position": 52
  },
  {
   "query": "service pro vs ptc servicemax",
@@ -270,16 +276,34 @@
   "position": 11.1
  },
  {
+  "query": "field service erp",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 71.8
+ },
+ {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 61.1
+ },
+ {
+  "query": "predictive maintenance salesforce",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 13.7
+ },
+ {
   "query": "b2b dealer portal",
   "clicks": 0,
   "impressions": 15,
   "position": 81.3
  },
  {
-  "query": "field service erp",
+  "query": "click field service management",
   "clicks": 0,
   "impressions": 15,
-  "position": 70.1
+  "position": 59.7
  },
  {
   "query": "field software",
@@ -288,22 +312,10 @@
   "position": 70.3
  },
  {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 15,
-  "position": 61.9
- },
- {
   "query": "salesforce core edition",
   "clicks": 0,
   "impressions": 15,
   "position": 5.6
- },
- {
-  "query": "salesforce custom development nearshore",
-  "clicks": 0,
-  "impressions": 15,
-  "position": 64.9
  },
  {
   "query": "sap order in mulesoft",
@@ -342,22 +354,22 @@
   "position": 22.6
  },
  {
-  "query": "click field service management",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 60.5
- },
- {
   "query": "epicor kinetic salesforce warranty claim handoff",
   "clicks": 0,
   "impressions": 14,
   "position": 14.5
  },
  {
-  "query": "predictive maintenance salesforce",
+  "query": "field service mobile flow limitations",
   "clicks": 0,
   "impressions": 14,
-  "position": 13.2
+  "position": 5.1
+ },
+ {
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 63.9
  },
  {
   "query": "salesforce nearshore pdo",
@@ -372,22 +384,16 @@
   "position": 81.2
  },
  {
-  "query": "field service mobile flow limitations",
+  "query": "field service planning",
   "clicks": 0,
   "impressions": 13,
-  "position": 5.1
+  "position": 74.8
  },
  {
   "query": "field service schedule",
   "clicks": 0,
   "impressions": 13,
   "position": 87.2
- },
- {
-  "query": "manufacturing cloud implementeren",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 64.2
  },
  {
   "query": "proalpha anbindung salesforce",
@@ -412,12 +418,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 51.8
- },
- {
-  "query": "field service planning",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 75.1
  },
  {
   "query": "headless commerce solutions for b2b",
@@ -474,6 +474,12 @@
   "position": 79.7
  },
  {
+  "query": "field service system",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 72.1
+ },
+ {
   "query": "revenue cloud advanced vs revenue cloud",
   "clicks": 0,
   "impressions": 11,
@@ -496,12 +502,6 @@
   "clicks": 0,
   "impressions": 10,
   "position": 54.3
- },
- {
-  "query": "field service system",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 71.6
  },
  {
   "query": "headless commerce for b2b",
@@ -576,6 +576,18 @@
   "position": 25.9
  },
  {
+  "query": "salesforce lizenz-verlängerung",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 6.3
+ },
+ {
+  "query": "agentforce maschinenbau",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 12.1
+ },
+ {
   "query": "can agentforce agents be tested and monitored before going live?",
   "clicks": 0,
   "impressions": 8,
@@ -610,6 +622,18 @@
   "clicks": 0,
   "impressions": 8,
   "position": 27.5
+ },
+ {
+  "query": "salesforce architektur salzburg",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 17
+ },
+ {
+  "query": "salesforce lizenzen verlängern",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 8.1
  },
  {
   "query": "salesforce release management tools",
@@ -664,18 +688,6 @@
   "clicks": 0,
   "impressions": 7,
   "position": 2.6
- },
- {
-  "query": "salesforce architektur salzburg",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 16.9
- },
- {
-  "query": "salesforce lizenz-verlängerung",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 5.9
  },
  {
   "query": "salesforce release cycle",
@@ -750,6 +762,12 @@
   "position": 20.3
  },
  {
+  "query": "core edition salesforce",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 13.5
+ },
+ {
   "query": "field service crm",
   "clicks": 0,
   "impressions": 6,
@@ -804,16 +822,16 @@
   "position": 17
  },
  {
-  "query": "salesforce lizenzen verlängern",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 8
- },
- {
   "query": "salesforce pim",
   "clicks": 0,
   "impressions": 6,
   "position": 33
+ },
+ {
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 12.7
  },
  {
   "query": "salesforce revenue cloud implementierung",
@@ -828,6 +846,12 @@
   "position": 89.3
  },
  {
+  "query": "solutions factory consulting gmbh",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 40.7
+ },
+ {
   "query": "syteline salesforce warranty claim handoff",
   "clicks": 0,
   "impressions": 6,
@@ -838,12 +862,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 43.2
- },
- {
-  "query": "agentforce maschinenbau",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 12.2
  },
  {
   "query": "change management communication plan template",
@@ -862,12 +880,6 @@
   "clicks": 0,
   "impressions": 5,
   "position": 47.4
- },
- {
-  "query": "core edition salesforce",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 14.8
  },
  {
   "query": "cpq revenue cloud migration",
@@ -936,6 +948,12 @@
   "position": 35.4
  },
  {
+  "query": "salesforce release management",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 51.2
+ },
+ {
   "query": "salesforce revenue cloud advanced",
   "clicks": 0,
   "impressions": 5,
@@ -948,10 +966,10 @@
   "position": 17.4
  },
  {
-  "query": "solutions factory consulting gmbh",
+  "query": "sfdx hardis training",
   "clicks": 0,
   "impressions": 5,
-  "position": 40.8
+  "position": 6.8
  },
  {
   "query": "zertifizierte cloud-architektur",
@@ -1134,18 +1152,6 @@
   "position": 74.5
  },
  {
-  "query": "salesforce project rescue company",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 13.5
- },
- {
-  "query": "salesforce release management",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 50.3
- },
- {
   "query": "salesforce revenue cloud",
   "clicks": 0,
   "impressions": 4,
@@ -1158,10 +1164,10 @@
   "position": 58.3
  },
  {
-  "query": "sfdx hardis training",
+  "query": "switching salesforce partners",
   "clicks": 0,
   "impressions": 4,
-  "position": 6.8
+  "position": 15.5
  },
  {
   "query": "was passiert mit kundendaten, wenn ein teil des vertriebsteams ein anderes crm und ein anderer teil salesforce nutzt?",
@@ -1326,16 +1332,34 @@
   "position": 8.7
  },
  {
+  "query": "salesforce architektur köln",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 6.7
+ },
+ {
   "query": "salesforce ben neuste artikel",
   "clicks": 0,
   "impressions": 3,
   "position": 9
  },
  {
+  "query": "salesforce change management",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 42.7
+ },
+ {
   "query": "salesforce clm",
   "clicks": 0,
   "impressions": 3,
   "position": 94.3
+ },
+ {
+  "query": "salesforce core advanced max",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 25.3
  },
  {
   "query": "salesforce integration middleware",
@@ -1368,6 +1392,12 @@
   "position": 17.3
  },
  {
+  "query": "salesforce projektmanagement",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 49.7
+ },
+ {
   "query": "salesforce release date",
   "clicks": 0,
   "impressions": 3,
@@ -1386,10 +1416,10 @@
   "position": 90.3
  },
  {
-  "query": "switching salesforce partners",
+  "query": "switch salesforce partner",
   "clicks": 0,
   "impressions": 3,
-  "position": 15.7
+  "position": 18.3
  },
  {
   "query": "the b2b store",
@@ -1596,6 +1626,12 @@
   "position": 49
  },
  {
+  "query": "field service delivery",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 89
+ },
+ {
   "query": "field service lightning scheduling",
   "clicks": 0,
   "impressions": 2,
@@ -1672,6 +1708,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 5
+ },
+ {
+  "query": "infor csd salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 31.5
  },
  {
   "query": "intitle:\"agentforce for sales\" (apk or app or download or extension or application) -site:salesforce.com",
@@ -1752,12 +1794,6 @@
   "position": 12.5
  },
  {
-  "query": "salesforce architektur köln",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7.5
- },
- {
   "query": "salesforce architektur luzern",
   "clicks": 0,
   "impressions": 2,
@@ -1770,16 +1806,10 @@
   "position": 6.5
  },
  {
-  "query": "salesforce change management",
+  "query": "salesforce consultancy nearshore",
   "clicks": 0,
   "impressions": 2,
-  "position": 43
- },
- {
-  "query": "salesforce core advanced max",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 35
+  "position": 73.5
  },
  {
   "query": "salesforce cpq revenue cloud",
@@ -1818,16 +1848,22 @@
   "position": 80.5
  },
  {
+  "query": "salesforce max",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
   "query": "salesforce max edition",
   "clicks": 0,
   "impressions": 2,
   "position": 7.5
  },
  {
-  "query": "salesforce projektmanagement",
+  "query": "salesforce project rescue",
   "clicks": 0,
   "impressions": 2,
-  "position": 61.5
+  "position": 7
  },
  {
   "query": "salesforce release",
@@ -1878,10 +1914,10 @@
   "position": 75.5
  },
  {
-  "query": "switch salesforce partner",
+  "query": "solution design",
   "clicks": 0,
   "impressions": 2,
-  "position": 18
+  "position": 58.5
  },
  {
   "query": "top salesforce ci/cd tools compared",
@@ -2008,6 +2044,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 88
+ },
+ {
+  "query": "ai agents field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 59
  },
  {
   "query": "ai agents for manufacturing",
@@ -2260,12 +2302,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 54
- },
- {
-  "query": "field service delivery",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 95
  },
  {
   "query": "field service dispatcher console",
@@ -2574,22 +2610,28 @@
   "position": 40
  },
  {
+  "query": "how to choose implementation partners for application platforms",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
   "query": "how to select a salesforce implementation partner",
   "clicks": 0,
   "impressions": 1,
   "position": 38
  },
  {
+  "query": "händlerportal case",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
   "query": "händlerportal programmieren",
   "clicks": 0,
   "impressions": 1,
   "position": 56
- },
- {
-  "query": "infor csd salesforce warranty claim handoff",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 46
  },
  {
   "query": "intitle:\"agentforce\" -site:salesforce.com",
@@ -2608,6 +2650,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 45
+ },
+ {
+  "query": "juliane winter",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "query": "key user schulung",
@@ -2658,10 +2706,22 @@
   "position": 43
  },
  {
+  "query": "max edition salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 32
+ },
+ {
   "query": "meshmesh beta",
   "clicks": 0,
   "impressions": 1,
   "position": 5
+ },
+ {
+  "query": "mike wolff salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 2
  },
  {
   "query": "next salesforce release",
@@ -2742,6 +2802,12 @@
   "position": 6
  },
  {
+  "query": "release management consulting",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 99
+ },
+ {
   "query": "revenue cloud pricing",
   "clicks": 0,
   "impressions": 1,
@@ -2794,6 +2860,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 77
+ },
+ {
+  "query": "salesforce architect pyramid",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
  },
  {
   "query": "salesforce architecture",
@@ -2862,10 +2934,10 @@
   "position": 74
  },
  {
-  "query": "salesforce consultancy nearshore",
+  "query": "salesforce cloud architect",
   "clicks": 0,
   "impressions": 1,
-  "position": 75
+  "position": 17
  },
  {
   "query": "salesforce contract",
@@ -2964,10 +3036,10 @@
   "position": 10
  },
  {
-  "query": "salesforce max",
+  "query": "salesforce manufacturing consulting",
   "clicks": 0,
   "impressions": 1,
-  "position": 9
+  "position": 3
  },
  {
   "query": "salesforce middleware integration",
@@ -3010,12 +3082,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 12
- },
- {
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 10
  },
  {
   "query": "salesforce project rescue services",
@@ -3064,6 +3130,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 26
+ },
+ {
+  "query": "salesforce service cloud maschinenbau",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 27
  },
  {
   "query": "salesforce service max",
@@ -3172,12 +3244,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 9
- },
- {
-  "query": "solution design",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 59
  },
  {
   "query": "sonarqube vs gearset, which is better for salesforce code quality?",
