@@ -342,6 +342,12 @@
   "position": 31.5
  },
  {
+  "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+  "clicks": 1,
+  "impressions": 31,
+  "position": 46.8
+ },
+ {
   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
   "clicks": 0,
   "impressions": 31,
@@ -358,12 +364,6 @@
   "clicks": 0,
   "impressions": 31,
   "position": 31
- },
- {
-  "page": "https://www.fk-sd.de/en/services/devops-release-management/",
-  "clicks": 1,
-  "impressions": 30,
-  "position": 46.8
  },
  {
   "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
@@ -714,6 +714,12 @@
   "position": 14.3
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-sandbox-strategy-multiple-partners/",
+  "clicks": 0,
+  "impressions": 15,
+  "position": 21.1
+ },
+ {
   "page": "https://www.fk-sd.de/en/masterclass/ai-salesforce/salesforce-ai-development-tools/",
   "clicks": 0,
   "impressions": 15,
@@ -772,12 +778,6 @@
   "clicks": 0,
   "impressions": 14,
   "position": 7.4
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-sandbox-strategy-multiple-partners/",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 16.1
  },
  {
   "page": "https://www.fk-sd.de/masterclass/field-service/",

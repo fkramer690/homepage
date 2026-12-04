@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:47:47.017Z",
+  "generatedAt": "2026-12-04T05:54:45.583Z",
   "range": {
     "start": "2026-11-04",
     "end": "2026-12-04"
@@ -951,20 +951,20 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-05",
-        "requestPath": "/"
+        "requestPath": "/blog/salesforce-document-builder-grenzen-workarounds/"
       },
       "sum": {
-        "visits": 0
+        "visits": 10
       }
     },
     {
       "count": 10,
       "dimensions": {
         "date": "2026-11-05",
-        "requestPath": "/blog/salesforce-document-builder-grenzen-workarounds/"
+        "requestPath": "/"
       },
       "sum": {
-        "visits": 10
+        "visits": 0
       }
     },
     {
@@ -1301,6 +1301,16 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-10",
+        "requestPath": "/en/blog/ai-coding-tools-works-council-gdpr/"
+      },
+      "sum": {
+        "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-10",
         "requestPath": "/blog/change-management-modelle/"
       },
       "sum": {
@@ -1312,16 +1322,6 @@
       "dimensions": {
         "date": "2026-11-10",
         "requestPath": "/en/blog/ai-native-salesforce-delivery-process/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-10",
-        "requestPath": "/en/blog/ai-coding-tools-works-council-gdpr/"
       },
       "sum": {
         "visits": 0
@@ -1451,10 +1451,10 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-11",
-        "requestPath": "/en/blog/account-forecasting-sales-volume-planning/"
+        "requestPath": "/en/masterclass/ai-salesforce/aiforce-and-system-integrators/"
       },
       "sum": {
-        "visits": 10
+        "visits": 0
       }
     },
     {
@@ -1465,6 +1465,16 @@
       },
       "sum": {
         "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-11",
+        "requestPath": "/en/blog/account-forecasting-sales-volume-planning/"
+      },
+      "sum": {
+        "visits": 10
       }
     },
     {
@@ -1485,16 +1495,6 @@
       },
       "sum": {
         "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-11",
-        "requestPath": "/en/masterclass/ai-salesforce/aiforce-and-system-integrators/"
-      },
-      "sum": {
-        "visits": 0
       }
     },
     {
@@ -1581,7 +1581,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-14",
-        "requestPath": "/en/blog/field-service-enhanced-scheduling-optimization-switch/"
+        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
       },
       "sum": {
         "visits": 10
@@ -1591,7 +1591,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-14",
-        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
+        "requestPath": "/en/blog/field-service-enhanced-scheduling-optimization-switch/"
       },
       "sum": {
         "visits": 10
@@ -1631,7 +1631,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-16",
-        "requestPath": "/"
+        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
       },
       "sum": {
         "visits": 10
@@ -1641,7 +1641,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-16",
-        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
+        "requestPath": "/"
       },
       "sum": {
         "visits": 10
@@ -1691,6 +1691,16 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-18",
+        "requestPath": "/en/masterclass/field-service/"
+      },
+      "sum": {
+        "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-18",
         "requestPath": "/en/blog/gearset-copado-alternatives/"
       },
       "sum": {
@@ -1705,16 +1715,6 @@
       },
       "sum": {
         "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-18",
-        "requestPath": "/en/masterclass/field-service/"
-      },
-      "sum": {
-        "visits": 0
       }
     },
     {
@@ -1751,6 +1751,16 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-20",
+        "requestPath": "/en/blog/salesforce-dx-mcp-server-end-of-life/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-20",
         "requestPath": "/en/blog/what-is-agentforce/"
       },
       "sum": {
@@ -1762,16 +1772,6 @@
       "dimensions": {
         "date": "2026-11-20",
         "requestPath": "/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-20",
-        "requestPath": "/en/blog/salesforce-dx-mcp-server-end-of-life/"
       },
       "sum": {
         "visits": 10
@@ -1801,16 +1801,6 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-23",
-        "requestPath": "/en/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-23",
         "requestPath": "/en/services/program-management-nearshore/"
       },
       "sum": {
@@ -1820,8 +1810,8 @@
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-11-24",
-        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
+        "date": "2026-11-23",
+        "requestPath": "/en/"
       },
       "sum": {
         "visits": 10
@@ -1832,6 +1822,16 @@
       "dimensions": {
         "date": "2026-11-24",
         "requestPath": "/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-24",
+        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
       },
       "sum": {
         "visits": 10

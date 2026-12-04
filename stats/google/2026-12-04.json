@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:03:03.899Z",
+ "generatedAt": "2026-12-04T06:09:41.557Z",
  "site": "sc-domain:fk-sd.de",
  "daily": [
   {
@@ -239,8 +239,8 @@
   {
    "day": "2026-12-03",
    "clicks": 4,
-   "impressions": 245,
-   "position": 25.6
+   "impressions": 247,
+   "position": 25.9
   }
  ],
  "queries": [
@@ -4039,6 +4039,12 @@
    "position": 31.5
   },
   {
+   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+   "clicks": 1,
+   "impressions": 31,
+   "position": 46.8
+  },
+  {
    "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
    "clicks": 0,
    "impressions": 31,
@@ -4055,12 +4061,6 @@
    "clicks": 0,
    "impressions": 31,
    "position": 31
-  },
-  {
-   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
-   "clicks": 1,
-   "impressions": 30,
-   "position": 46.8
   },
   {
    "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
@@ -4411,6 +4411,12 @@
    "position": 14.3
   },
   {
+   "page": "https://www.fk-sd.de/en/blog/salesforce-sandbox-strategy-multiple-partners/",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 21.1
+  },
+  {
    "page": "https://www.fk-sd.de/en/masterclass/ai-salesforce/salesforce-ai-development-tools/",
    "clicks": 0,
    "impressions": 15,
@@ -4469,12 +4475,6 @@
    "clicks": 0,
    "impressions": 14,
    "position": 7.4
-  },
-  {
-   "page": "https://www.fk-sd.de/en/blog/salesforce-sandbox-strategy-multiple-partners/",
-   "clicks": 0,
-   "impressions": 14,
-   "position": 16.1
   },
   {
    "page": "https://www.fk-sd.de/masterclass/field-service/",
@@ -39421,6 +39421,13 @@
   },
   {
    "day": "2026-12-03",
+   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 45.6
+  },
+  {
+   "day": "2026-12-03",
    "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
    "clicks": 0,
    "impressions": 4,
@@ -39446,13 +39453,6 @@
    "clicks": 0,
    "impressions": 4,
    "position": 25.3
-  },
-  {
-   "day": "2026-12-03",
-   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 45.3
   },
   {
    "day": "2026-12-03",
@@ -39579,6 +39579,13 @@
    "clicks": 0,
    "impressions": 2,
    "position": 31.5
+  },
+  {
+   "day": "2026-12-03",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-sandbox-strategy-multiple-partners/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 94
   },
   {
    "day": "2026-12-03",
@@ -39810,13 +39817,6 @@
    "clicks": 0,
    "impressions": 1,
    "position": 5
-  },
-  {
-   "day": "2026-12-03",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-sandbox-strategy-multiple-partners/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 97
   },
   {
    "day": "2026-12-03",
@@ -58132,8 +58132,8 @@
   {
    "device": "MOBILE",
    "clicks": 17,
-   "impressions": 1322,
-   "position": 25.2
+   "impressions": 1324,
+   "position": 25.3
   },
   {
    "device": "TABLET",
@@ -58246,16 +58246,16 @@
    "position": 7.8
   },
   {
+   "country": "arg",
+   "clicks": 0,
+   "impressions": 45,
+   "position": 27.4
+  },
+  {
    "country": "swe",
    "clicks": 1,
    "impressions": 44,
    "position": 16.7
-  },
-  {
-   "country": "arg",
-   "clicks": 0,
-   "impressions": 44,
-   "position": 27
   },
   {
    "country": "bel",
@@ -58372,16 +58372,16 @@
    "position": 4.1
   },
   {
+   "country": "chl",
+   "clicks": 0,
+   "impressions": 14,
+   "position": 32.9
+  },
+  {
    "country": "are",
    "clicks": 0,
    "impressions": 13,
    "position": 22.9
-  },
-  {
-   "country": "chl",
-   "clicks": 0,
-   "impressions": 13,
-   "position": 28.5
   },
   {
    "country": "kor",
@@ -58846,19 +58846,23 @@
    "sitemapUrls": 568,
    "inspected": 568,
    "failed": 0,
-   "indexed": 527,
+   "indexed": 526,
    "byCoverage": [
     {
      "coverage": "Submitted and indexed",
-     "urls": 527
+     "urls": 526
     },
     {
      "coverage": "Discovered - currently not indexed",
-     "urls": 30
+     "urls": 27
     },
     {
      "coverage": "URL is unknown to Google",
-     "urls": 11
+     "urls": 14
+    },
+    {
+     "coverage": "Crawled - currently not indexed",
+     "urls": 1
     }
    ]
   }
@@ -58979,7 +58983,7 @@
   {
    "url": "https://www.fk-sd.de/blog/agentforce-sap-auftragsstatus/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -59273,7 +59277,7 @@
   {
    "url": "https://www.fk-sd.de/blog/ersatzteile-seriennummer-ki-agent/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -59441,7 +59445,7 @@
   {
    "url": "https://www.fk-sd.de/blog/garantieansprueche-haendler-salesforce/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -59742,7 +59746,7 @@
   {
    "url": "https://www.fk-sd.de/blog/prompt-injection-haendlerportal-agentforce/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -60015,7 +60019,7 @@
   {
    "url": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -60029,7 +60033,7 @@
   {
    "url": "https://www.fk-sd.de/blog/salesforce-field-service-terminplanung-automatisieren/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -60084,8 +60088,8 @@
   },
   {
    "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-verhandeln/",
-   "verdict": "PASS",
-   "coverage": "Submitted and indexed",
+   "verdict": "NEUTRAL",
+   "coverage": "Crawled - currently not indexed",
    "lastCrawl": "2026-11-25",
    "googleCanonical": null
   },
@@ -60134,7 +60138,7 @@
   {
    "url": "https://www.fk-sd.de/blog/salesforce-releases-fachbereich-kommunizieren/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -60470,14 +60474,14 @@
   {
    "url": "https://www.fk-sd.de/en/blog/agentforce-vibes-claude-code-copilot/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
   {
    "url": "https://www.fk-sd.de/en/blog/agentforce-yes-or-no-manufacturers/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -60708,7 +60712,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/change-curve/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -61156,7 +61160,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/pay-per-use-machines-revenue-cloud/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -61380,7 +61384,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/salesforce-architecture-decision-log/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -61618,7 +61622,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/salesforce-renewal-negotiation/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -61835,7 +61839,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/why-pull-request-reviews-are-a-must-in-enterprise-projects/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -62668,7 +62672,7 @@
   {
    "url": "https://www.fk-sd.de/masterclass/ki-salesforce/externe-coding-agenten/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -62689,14 +62693,14 @@
   {
    "url": "https://www.fk-sd.de/masterclass/ki-salesforce/mcp-und-schnittstellen/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
   {
    "url": "https://www.fk-sd.de/masterclass/ki-salesforce/salesforce-werkzeuge-ki-entwicklung/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },

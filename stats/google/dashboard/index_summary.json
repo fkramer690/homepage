@@ -4,19 +4,23 @@
   "sitemapUrls": 568,
   "inspected": 568,
   "failed": 0,
-  "indexed": 527,
+  "indexed": 526,
   "byCoverage": [
    {
     "coverage": "Submitted and indexed",
-    "urls": 527
+    "urls": 526
    },
    {
     "coverage": "Discovered - currently not indexed",
-    "urls": 30
+    "urls": 27
    },
    {
     "coverage": "URL is unknown to Google",
-    "urls": 11
+    "urls": 14
+   },
+   {
+    "coverage": "Crawled - currently not indexed",
+    "urls": 1
    }
   ]
  }

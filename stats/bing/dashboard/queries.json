@@ -48,16 +48,16 @@
   "position": 4
  },
  {
-  "query": "sfdx hardis",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 6
- },
- {
   "query": "salesforce dx mcp end of life",
   "clicks": 0,
   "impressions": 4,
   "position": 8
+ },
+ {
+  "query": "sfdx hardis",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6
  },
  {
   "query": "flex credits salesforce verbrauch kosten",
@@ -102,16 +102,16 @@
   "position": 3.3
  },
  {
-  "query": "fk solution design gmbh",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 1
- },
- {
   "query": "change-kurve y-achse, kompetenz, energie",
   "clicks": 0,
   "impressions": 3,
   "position": 3
+ },
+ {
+  "query": "fk solution design gmbh",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 1
  },
  {
   "query": "salesforce meshmesh",
@@ -138,36 +138,6 @@
   "position": 9
  },
  {
-  "query": "暴食后第二天轻断食有用吗",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
-  "query": "scheduling console salesforce",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
-  "query": "salesforce well architected framework architect agent",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "query": "brauch salesforce voice flex credits",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
   "query": "changekonzept nach lewin",
   "clicks": 0,
   "impressions": 2,
@@ -180,22 +150,40 @@
   "position": 8
  },
  {
+  "query": "salesforce well architected framework architect agent",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "query": "暴食后第二天轻断食有用吗",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
+  "query": "brauch salesforce voice flex credits",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "query": "scheduling console salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
   "clicks": 0,
   "impressions": 2,
   "position": 7.5
- },
- {
-  "query": "sfdx hardis badges",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
-  "query": "comparison between change management models lewin kotter adkar",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
  },
  {
   "query": "sfdxhardis training",
@@ -204,22 +192,16 @@
   "position": 5
  },
  {
-  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
   "query": "what is an fk in salesforce?",
   "clicks": 0,
   "impressions": 2,
   "position": 8
  },
  {
-  "query": "fk-sd.de",
+  "query": "comparison between change management models lewin kotter adkar",
   "clicks": 0,
   "impressions": 2,
-  "position": 2
+  "position": 10
  },
  {
   "query": "change kurve team",
@@ -228,16 +210,40 @@
   "position": 6
  },
  {
+  "query": "sfdx hardis badges",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
   "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
   "clicks": 0,
   "impressions": 2,
   "position": 4
  },
  {
-  "query": "fk solution design",
+  "query": "fk-sd.de",
   "clicks": 0,
   "impressions": 2,
   "position": 2
+ },
+ {
+  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "mcp server personenbezogene daten",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 28
+ },
+ {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "was ist salesforce b2b ecommerce lwr?",
@@ -252,34 +258,22 @@
   "position": 9
  },
  {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
-  "query": "mcp server personenbezogene daten",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 28
- },
- {
   "query": "salesforce dx mcp is end of life?",
   "clicks": 0,
   "impressions": 2,
   "position": 6
  },
  {
+  "query": "fk solution design",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
   "query": "salesforce well-architected framework",
   "clicks": 0,
   "impressions": 2,
   "position": 9
- },
- {
-  "query": "meshmesh beta salesforce",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
  },
  {
   "query": "open source sfdx hardis",
@@ -294,9 +288,15 @@
   "position": 3
  },
  {
-  "query": "veränderungskurfe bei menschen  bei veränderungen",
+  "query": "veränderungskurve streich",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
+  "position": 10
+ },
+ {
+  "query": "wei sollte eine stakeholder analyse aussehen",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
  }
 ]
