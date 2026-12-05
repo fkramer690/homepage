@@ -2,14 +2,14 @@
  {
   "device": "DESKTOP",
   "clicks": 47,
-  "impressions": 5678,
+  "impressions": 5690,
   "position": 29.2
  },
  {
   "device": "MOBILE",
   "clicks": 17,
-  "impressions": 1433,
-  "position": 26.1
+  "impressions": 1455,
+  "position": 26
  },
  {
   "device": "TABLET",

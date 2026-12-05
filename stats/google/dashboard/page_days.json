@@ -18854,8 +18854,8 @@
   "day": "2026-12-03",
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
   "clicks": 1,
-  "impressions": 17,
-  "position": 7
+  "impressions": 18,
+  "position": 6.7
  },
  {
   "day": "2026-12-03",
@@ -19652,8 +19652,8 @@
   "day": "2026-12-04",
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
   "clicks": 0,
-  "impressions": 15,
-  "position": 20.5
+  "impressions": 16,
+  "position": 19.8
  },
  {
   "day": "2026-12-04",
@@ -19671,6 +19671,13 @@
  },
  {
   "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 52.3
+ },
+ {
+  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/en/blog/salesforce-winter-27-what-changes-for-your-pipeline/",
   "clicks": 0,
   "impressions": 6,
@@ -19678,10 +19685,17 @@
  },
  {
   "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+  "page": "https://www.fk-sd.de/blog/change-kurve/",
   "clicks": 0,
-  "impressions": 6,
-  "position": 60.8
+  "impressions": 4,
+  "position": 32.8
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 7
  },
  {
   "day": "2026-12-04",
@@ -19696,6 +19710,13 @@
   "clicks": 0,
   "impressions": 4,
   "position": 53.8
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 10
  },
  {
   "day": "2026-12-04",
@@ -19734,13 +19755,6 @@
  },
  {
   "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
- },
- {
-  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
   "clicks": 0,
   "impressions": 3,
@@ -19762,17 +19776,17 @@
  },
  {
   "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8
+ },
+ {
+  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
   "clicks": 0,
   "impressions": 3,
   "position": 8.3
- },
- {
-  "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/blog/change-kurve/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 29.5
  },
  {
   "day": "2026-12-04",
@@ -19801,6 +19815,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 3
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 34
  },
  {
   "day": "2026-12-04",
@@ -19839,17 +19860,31 @@
  },
  {
   "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 55
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-pricing-procedures-explained/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 15.5
+ },
+ {
+  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/en/blog/salesforce-integration-users-cleanup/",
   "clicks": 0,
   "impressions": 2,
   "position": 61
- },
- {
-  "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
  },
  {
   "day": "2026-12-04",
@@ -19878,6 +19913,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 38
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
  },
  {
   "day": "2026-12-04",
@@ -19951,13 +19993,6 @@
  },
  {
   "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
- },
- {
-  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/blog/salesforce-release-notes-termine-pruefen/",
   "clicks": 0,
   "impressions": 1,
@@ -19983,6 +20018,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 8
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-agent-api-dealer-apps/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-eu-data-residency-models/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 49
  },
  {
   "day": "2026-12-04",
@@ -20035,13 +20084,6 @@
  },
  {
   "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 48
- },
- {
-  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
   "clicks": 0,
   "impressions": 1,
@@ -20063,6 +20105,13 @@
  },
  {
   "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/how-to-choose-a-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/en/blog/manufacturing-cloud-add-ons-extra-costs/",
   "clicks": 0,
   "impressions": 1,
@@ -20070,17 +20119,10 @@
  },
  {
   "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-configurator-constraint-rules/",
   "clicks": 0,
   "impressions": 1,
-  "position": 10
- },
- {
-  "day": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-pricing-procedures-explained/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 11
+  "position": 4
  },
  {
   "day": "2026-12-04",
@@ -20088,6 +20130,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 8
+ },
+ {
+  "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-editions-core-advanced-max/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 35
  },
  {
   "day": "2026-12-04",
@@ -20182,6 +20231,13 @@
  },
  {
   "day": "2026-12-04",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-04",
   "page": "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
   "clicks": 0,
   "impressions": 1,
@@ -20207,5 +20263,61 @@
   "clicks": 0,
   "impressions": 1,
   "position": 26
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-editions-core-advanced-max/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 31.3
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/en/blog/manufacturing-cloud-service-vs-service-cloud/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 3.5
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/en/blog/einstein-trust-layer-what-it-protects/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-licences-full-licence-needed/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 31
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-manufacturing-cloud-is-it-worth-it/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 14
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
+ },
+ {
+  "day": "2026-12-05",
+  "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
  }
 ]

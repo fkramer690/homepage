@@ -14379,6 +14379,13 @@
  },
  {
   "day": "2026-12-04",
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 11
+ },
+ {
+  "day": "2026-12-04",
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
   "impressions": 3,
@@ -14526,6 +14533,13 @@
  },
  {
   "day": "2026-12-04",
+  "query": "i am the head of customer support at a national retailer with 400 agents across three contact centers. can salesforce's customer data platform seamlessly integrate with our existing systems as we scale, and what are the potential challenges?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
+  "day": "2026-12-04",
   "query": "integrationslösungen salesforce",
   "clicks": 0,
   "impressions": 1,
@@ -14561,6 +14575,20 @@
  },
  {
   "day": "2026-12-04",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-04",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 62
+ },
+ {
+  "day": "2026-12-04",
   "query": "product data erp",
   "clicks": 0,
   "impressions": 1,
@@ -14589,6 +14617,13 @@
  },
  {
   "day": "2026-12-04",
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
+ },
+ {
+  "day": "2026-12-04",
   "query": "salesforce release management",
   "clicks": 0,
   "impressions": 1,
@@ -14614,5 +14649,40 @@
   "clicks": 0,
   "impressions": 1,
   "position": 18
+ },
+ {
+  "day": "2026-12-04",
+  "query": "tal der tränen change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
+ },
+ {
+  "day": "2026-12-05",
+  "query": "manufacturing cloud vs service cloud",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 7
+ },
+ {
+  "day": "2026-12-05",
+  "query": "field services software",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-05",
+  "query": "nearshore software teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
+ },
+ {
+  "day": "2026-12-05",
+  "query": "salesforce service cloud maschinenbau",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
  }
 ]

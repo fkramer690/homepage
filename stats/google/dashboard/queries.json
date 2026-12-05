@@ -132,6 +132,12 @@
   "position": 89.1
  },
  {
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 31,
+  "position": 46.2
+ },
+ {
   "query": "salesforce release dates",
   "clicks": 0,
   "impressions": 31,
@@ -142,12 +148,6 @@
   "clicks": 0,
   "impressions": 30,
   "position": 73.1
- },
- {
-  "query": "nearshore teams",
-  "clicks": 0,
-  "impressions": 30,
-  "position": 46.3
  },
  {
   "query": "field service pricing",
@@ -186,16 +186,16 @@
   "position": 34.7
  },
  {
+  "query": "field services software",
+  "clicks": 0,
+  "impressions": 22,
+  "position": 34.9
+ },
+ {
   "query": "salesforce manufacturing cloud partner",
   "clicks": 0,
   "impressions": 22,
   "position": 49
- },
- {
-  "query": "field services software",
-  "clicks": 0,
-  "impressions": 21,
-  "position": 36
  },
  {
   "query": "cloud field service management",
@@ -258,6 +258,12 @@
   "position": 9.9
  },
  {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 61.5
+ },
+ {
   "query": "salesforce manufacturing cloud implementation",
   "clicks": 0,
   "impressions": 18,
@@ -268,12 +274,6 @@
   "clicks": 0,
   "impressions": 17,
   "position": 11
- },
- {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 17,
-  "position": 61.5
  },
  {
   "query": "service pro vs ptc servicemax",
@@ -408,6 +408,12 @@
   "position": 87.2
  },
  {
+  "query": "manufacturing cloud vs service cloud",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 4.3
+ },
+ {
   "query": "proalpha anbindung salesforce",
   "clicks": 0,
   "impressions": 13,
@@ -516,12 +522,6 @@
   "position": 81.3
  },
  {
-  "query": "manufacturing cloud vs service cloud",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 3.5
- },
- {
   "query": "revenue cloud",
   "clicks": 0,
   "impressions": 10,
@@ -580,6 +580,12 @@
   "clicks": 0,
   "impressions": 9,
   "position": 6.3
+ },
+ {
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 12.1
  },
  {
   "query": "what is the agent context engine in salesforce data 360?",
@@ -832,12 +838,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 33
- },
- {
-  "query": "salesforce project rescue company",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 12.7
  },
  {
   "query": "salesforce revenue cloud implementierung",
@@ -1428,6 +1428,12 @@
   "position": 17.3
  },
  {
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 7
+ },
+ {
   "query": "salesforce projektmanagement",
   "clicks": 0,
   "impressions": 3,
@@ -1884,12 +1890,6 @@
   "position": 35.5
  },
  {
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
   "query": "salesforce release",
   "clicks": 0,
   "impressions": 2,
@@ -1906,6 +1906,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 84.5
+ },
+ {
+  "query": "salesforce service cloud maschinenbau",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 20
  },
  {
   "query": "salesportal",
@@ -2658,6 +2664,12 @@
   "position": 56
  },
  {
+  "query": "i am the head of customer support at a national retailer with 400 agents across three contact centers. can salesforce's customer data platform seamlessly integrate with our existing systems as we scale, and what are the potential challenges?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
   "query": "integrationslösungen salesforce",
   "clicks": 0,
   "impressions": 1,
@@ -2758,6 +2770,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 2
+ },
+ {
+  "query": "nearshore software teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
  },
  {
   "query": "next salesforce release",
@@ -3168,12 +3186,6 @@
   "position": 26
  },
  {
-  "query": "salesforce service cloud maschinenbau",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 27
- },
- {
   "query": "salesforce service max",
   "clicks": 0,
   "impressions": 1,
@@ -3316,6 +3328,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 72
+ },
+ {
+  "query": "tal der tränen change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
  },
  {
   "query": "top field-service-management-software-anbieter für unternehmen mit 51 bis 499 mitarbeitenden",
