@@ -120,16 +120,16 @@
   "position": 4.5
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 5.5
- },
- {
   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
   "clicks": 0,
   "impressions": 4,
   "position": 4.5
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 5.5
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
@@ -276,10 +276,10 @@
   "position": 5
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
+  "page": "https://www.fk-sd.de/en/blog/copado-gearset-provar-ai-agents/",
   "clicks": 0,
   "impressions": 2,
-  "position": 6
+  "position": 10
  },
  {
   "page": "https://www.fk-sd.de/en/blog/ship-and-debit-price-protection-distributors/",
@@ -288,15 +288,15 @@
   "position": 8
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/copado-gearset-provar-ai-agents/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
   "page": "https://www.fk-sd.de/blog/salesforce-passwort-integrationen-2027/",
   "clicks": 0,
   "impressions": 2,
   "position": 4
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
  }
 ]

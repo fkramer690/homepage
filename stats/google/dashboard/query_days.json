@@ -14064,6 +14064,13 @@
  },
  {
   "day": "2026-12-03",
+  "query": "fertigung salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 30
+ },
+ {
+  "day": "2026-12-03",
   "query": "field service application software",
   "clicks": 0,
   "impressions": 2,
@@ -14075,6 +14082,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 63.5
+ },
+ {
+  "day": "2026-12-03",
+  "query": "field service mobile flow limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6.5
  },
  {
   "day": "2026-12-03",
@@ -14103,6 +14117,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 8.5
+ },
+ {
+  "day": "2026-12-03",
+  "query": "salesforce manufacturing cloud pricing",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 20
  },
  {
   "day": "2026-12-03",
@@ -14162,13 +14183,6 @@
  },
  {
   "day": "2026-12-03",
-  "query": "field service mobile flow limitations",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 5
- },
- {
-  "day": "2026-12-03",
   "query": "field service planning",
   "clicks": 0,
   "impressions": 1,
@@ -14208,6 +14222,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 2
+ },
+ {
+  "day": "2026-12-03",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 47
+ },
+ {
+  "day": "2026-12-03",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 67
  },
  {
   "day": "2026-12-03",
@@ -14253,6 +14281,13 @@
  },
  {
   "day": "2026-12-03",
+  "query": "salesforce middleware integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 36
+ },
+ {
+  "day": "2026-12-03",
   "query": "salesforce nearshore development",
   "clicks": 0,
   "impressions": 1,
@@ -14267,10 +14302,31 @@
  },
  {
   "day": "2026-12-03",
+  "query": "salesforce release cycle",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-03",
+  "query": "salesforce release management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-03",
   "query": "salesforce service cloud maschinenbau",
   "clicks": 0,
   "impressions": 1,
   "position": 27
+ },
+ {
+  "day": "2026-12-03",
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
  },
  {
   "day": "2026-12-03",
@@ -14292,5 +14348,271 @@
   "clicks": 0,
   "impressions": 1,
   "position": 15
+ },
+ {
+  "day": "2026-12-03",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-04",
+  "query": "symfony salesforce integration",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 78.5
+ },
+ {
+  "day": "2026-12-04",
+  "query": "b2b headless platform",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 46.3
+ },
+ {
+  "day": "2026-12-04",
+  "query": "field service application software",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 66
+ },
+ {
+  "day": "2026-12-04",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8.3
+ },
+ {
+  "day": "2026-12-04",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 56
+ },
+ {
+  "day": "2026-12-04",
+  "query": "gearset vs copado",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 21.5
+ },
+ {
+  "day": "2026-12-04",
+  "query": "mobile field service report generation",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 38
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce beratung maschinenbau",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce commerce product data",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 11.5
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce nearshore development",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 39.5
+ },
+ {
+  "day": "2026-12-04",
+  "query": "what makes a salesforce devops platform enterprise-ready?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "day": "2026-12-04",
+  "query": "agentforce preise",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-04",
+  "query": "ai agents field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-04",
+  "query": "change kurve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-04",
+  "query": "change management salesforce projekt",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-04",
+  "query": "click field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 48
+ },
+ {
+  "day": "2026-12-04",
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 58
+ },
+ {
+  "day": "2026-12-04",
+  "query": "copado vs gearset",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-04",
+  "query": "erp field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 66
+ },
+ {
+  "day": "2026-12-04",
+  "query": "erp salesforce integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 29
+ },
+ {
+  "day": "2026-12-04",
+  "query": "field service delivery",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 85
+ },
+ {
+  "day": "2026-12-04",
+  "query": "field service management saas",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 79
+ },
+ {
+  "day": "2026-12-04",
+  "query": "field service rework",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
+ },
+ {
+  "day": "2026-12-04",
+  "query": "field service system",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 81
+ },
+ {
+  "day": "2026-12-04",
+  "query": "integrationslösungen salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 83
+ },
+ {
+  "day": "2026-12-04",
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 84
+ },
+ {
+  "day": "2026-12-04",
+  "query": "klussen voor salesforce developers",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
+  "day": "2026-12-04",
+  "query": "manufacturing cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 61
+ },
+ {
+  "day": "2026-12-04",
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 86
+ },
+ {
+  "day": "2026-12-04",
+  "query": "product data erp",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 89
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce integration middleware",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 22
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce nearshore pdo",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 79
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce release management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
+  "day": "2026-12-04",
+  "query": "salesforce zertifizierte experten",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 33
+ },
+ {
+  "day": "2026-12-04",
+  "query": "schedule salesforce help content publish and expire dates",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 14
+ },
+ {
+  "day": "2026-12-04",
+  "query": "switching salesforce partners",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
  }
 ]

@@ -48,16 +48,16 @@
   "position": 4
  },
  {
-  "query": "salesforce dx mcp end of life",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 8
- },
- {
   "query": "sfdx hardis",
   "clicks": 0,
   "impressions": 4,
   "position": 6
+ },
+ {
+  "query": "salesforce dx mcp end of life",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 8
  },
  {
   "query": "flex credits salesforce verbrauch kosten",
@@ -78,16 +78,16 @@
   "position": 6
  },
  {
-  "query": "veränderungskurve kühn-rosch",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
- },
- {
   "query": "salesforce fehlende sicht berechtigung",
   "clicks": 0,
   "impressions": 3,
   "position": 10
+ },
+ {
+  "query": "veränderungskurve kühn-rosch",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 6
  },
  {
   "query": "well architected framework salesforce",
@@ -138,28 +138,10 @@
   "position": 9
  },
  {
-  "query": "changekonzept nach lewin",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
   "query": "4-seiten-analyse nach stakeholder meetings",
   "clicks": 0,
   "impressions": 2,
   "position": 8
- },
- {
-  "query": "salesforce well architected framework architect agent",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "query": "暴食后第二天轻断食有用吗",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
  },
  {
   "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
@@ -168,10 +150,28 @@
   "position": 2
  },
  {
+  "query": "暴食后第二天轻断食有用吗",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "query": "changekonzept nach lewin",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
   "query": "brauch salesforce voice flex credits",
   "clicks": 0,
   "impressions": 2,
   "position": 10
+ },
+ {
+  "query": "salesforce well architected framework architect agent",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
  },
  {
   "query": "scheduling console salesforce",
@@ -186,22 +186,10 @@
   "position": 7.5
  },
  {
-  "query": "sfdxhardis training",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5
- },
- {
   "query": "what is an fk in salesforce?",
   "clicks": 0,
   "impressions": 2,
   "position": 8
- },
- {
-  "query": "comparison between change management models lewin kotter adkar",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
  },
  {
   "query": "change kurve team",
@@ -210,7 +198,7 @@
   "position": 6
  },
  {
-  "query": "sfdx hardis badges",
+  "query": "comparison between change management models lewin kotter adkar",
   "clicks": 0,
   "impressions": 2,
   "position": 10
@@ -222,28 +210,34 @@
   "position": 4
  },
  {
-  "query": "fk-sd.de",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
   "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
   "clicks": 0,
   "impressions": 2,
   "position": 8
  },
  {
+  "query": "sfdxhardis training",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "query": "fk-sd.de",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
+  "query": "sfdx hardis badges",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
   "query": "mcp server personenbezogene daten",
   "clicks": 0,
   "impressions": 2,
   "position": 28
- },
- {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
  },
  {
   "query": "was ist salesforce b2b ecommerce lwr?",
@@ -256,6 +250,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 9
+ },
+ {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "salesforce dx mcp is end of life?",
@@ -276,22 +276,22 @@
   "position": 9
  },
  {
-  "query": "open source sfdx hardis",
+  "query": "3 dimensionale stakeholdermatrix",
   "clicks": 0,
   "impressions": 2,
-  "position": 6
+  "position": 9
  },
  {
-  "query": "stakeholder analyse spinnennetz",
+  "query": "salesforce well-architected principles",
   "clicks": 0,
   "impressions": 2,
-  "position": 3
+  "position": 7
  },
  {
-  "query": "veränderungskurve streich",
+  "query": "stakeholder analyse kreis",
   "clicks": 0,
   "impressions": 2,
-  "position": 10
+  "position": 7
  },
  {
   "query": "wei sollte eine stakeholder analyse aussehen",

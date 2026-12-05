@@ -1,13 +1,13 @@
 [
  {
   "country": "DE",
-  "pageviews": 750,
-  "visits": 180
+  "pageviews": 690,
+  "visits": 170
  },
  {
   "country": "US",
-  "pageviews": 610,
-  "visits": 600
+  "pageviews": 620,
+  "visits": 610
  },
  {
   "country": "CN",
@@ -18,6 +18,11 @@
   "country": "IN",
   "pageviews": 100,
   "visits": 100
+ },
+ {
+  "country": "AU",
+  "pageviews": 60,
+  "visits": 10
  },
  {
   "country": "FR",
@@ -53,11 +58,6 @@
   "country": "CA",
   "pageviews": 20,
   "visits": 20
- },
- {
-  "country": "AU",
-  "pageviews": 10,
-  "visits": 10
  },
  {
   "country": "ID",
