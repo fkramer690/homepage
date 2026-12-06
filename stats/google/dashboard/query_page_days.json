@@ -18617,6 +18617,14 @@
  },
  {
   "day": "2026-12-05",
+  "query": "salesforce project rescue company",
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 9
+ },
+ {
+  "day": "2026-12-05",
   "query": "b2b headless platform",
   "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
   "clicks": 0,
@@ -18681,6 +18689,14 @@
  },
  {
   "day": "2026-12-05",
+  "query": "salesforce release schedule",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 23
+ },
+ {
+  "day": "2026-12-05",
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "page": "https://www.fk-sd.de/en/blog/why-devops-matters-salesforce-enterprise/",
   "clicks": 0,
@@ -18694,6 +18710,14 @@
   "clicks": 0,
   "impressions": 1,
   "position": 70
+ },
+ {
+  "day": "2026-12-05",
+  "query": "can agentforce agents be tested and monitored before going live?",
+  "page": "https://www.fk-sd.de/en/blog/testing-agentforce-agents-before-go-live/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 2
  },
  {
   "day": "2026-12-05",
@@ -18849,11 +18873,43 @@
  },
  {
   "day": "2026-12-05",
+  "query": "nearshore teams",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
+ },
+ {
+  "day": "2026-12-05",
+  "query": "offline field service app",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 58
+ },
+ {
+  "day": "2026-12-05",
   "query": "saas field service management",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
   "position": 67
+ },
+ {
+  "day": "2026-12-05",
+  "query": "salesforce architektur essen",
+  "page": "https://www.fk-sd.de/blog/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 26
+ },
+ {
+  "day": "2026-12-05",
+  "query": "salesforce architektur essen",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "day": "2026-12-05",
@@ -18881,6 +18937,22 @@
  },
  {
   "day": "2026-12-05",
+  "query": "salesforce optimierung köln",
+  "page": "https://www.fk-sd.de/blog/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 61
+ },
+ {
+  "day": "2026-12-05",
+  "query": "salesforce release cycle",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 44
+ },
+ {
+  "day": "2026-12-05",
   "query": "salesforce release readiness",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
   "clicks": 0,
@@ -18894,6 +18966,14 @@
   "clicks": 0,
   "impressions": 1,
   "position": 13
+ },
+ {
+  "day": "2026-12-05",
+  "query": "sap order in mulesoft",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
  },
  {
   "day": "2026-12-05",
@@ -18921,6 +19001,14 @@
  },
  {
   "day": "2026-12-05",
+  "query": "tal der tränen change",
+  "page": "https://www.fk-sd.de/blog/change-kurve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
+  "day": "2026-12-05",
   "query": "what software manages preferred supplier lists in field service?",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -18934,5 +19022,37 @@
   "clicks": 0,
   "impressions": 1,
   "position": 2
+ },
+ {
+  "day": "2026-12-06",
+  "query": "change phasen",
+  "page": "https://www.fk-sd.de/blog/change-kurve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 69
+ },
+ {
+  "day": "2026-12-06",
+  "query": "lösungsdesign",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 73
+ },
+ {
+  "day": "2026-12-06",
+  "query": "phasen im veränderungsprozess",
+  "page": "https://www.fk-sd.de/blog/change-kurve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
+ },
+ {
+  "day": "2026-12-06",
+  "query": "salesforce beratung maschinenbau",
+  "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
  }
 ]
