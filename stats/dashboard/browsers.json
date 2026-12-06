@@ -1,18 +1,13 @@
 [
  {
-  "browser": "Chrome",
-  "pageviews": 850,
-  "visits": 430
- },
- {
   "browser": "Unknown",
-  "pageviews": 820,
-  "visits": 750
+  "pageviews": 790,
+  "visits": 730
  },
  {
-  "browser": "MobileSafari",
-  "pageviews": 170,
-  "visits": 50
+  "browser": "Chrome",
+  "pageviews": 790,
+  "visits": 400
  },
  {
   "browser": "ChromeHeadless",
@@ -21,13 +16,18 @@
  },
  {
   "browser": "ChromeMobile",
-  "pageviews": 110,
-  "visits": 90
+  "pageviews": 80,
+  "visits": 70
  },
  {
   "browser": "Edge",
-  "pageviews": 90,
-  "visits": 60
+  "pageviews": 60,
+  "visits": 40
+ },
+ {
+  "browser": "MobileSafari",
+  "pageviews": 60,
+  "visits": 40
  },
  {
   "browser": "ChromeDerivative",

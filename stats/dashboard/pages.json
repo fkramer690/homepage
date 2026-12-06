@@ -1,18 +1,13 @@
 [
  {
   "page": "/en/blog/",
-  "pageviews": 250,
+  "pageviews": 240,
   "visits": 20
  },
  {
   "page": "/",
-  "pageviews": 160,
+  "pageviews": 150,
   "visits": 140
- },
- {
-  "page": "/en/blog/salesforce-forward-deployed-engineer/",
-  "pageviews": 70,
-  "visits": 70
  },
  {
   "page": "/en/masterclass/ai-salesforce/",
@@ -20,13 +15,13 @@
   "visits": 60
  },
  {
-  "page": "/en/blog/ai-native-salesforce-delivery-process/",
+  "page": "/en/blog/salesforce-forward-deployed-engineer/",
   "pageviews": 70,
-  "visits": 50
+  "visits": 70
  },
  {
   "page": "/blog/",
-  "pageviews": 70,
+  "pageviews": 60,
   "visits": 10
  },
  {
@@ -40,14 +35,9 @@
   "visits": 50
  },
  {
-  "page": "/leistungen/change-management/",
+  "page": "/en/blog/ai-native-salesforce-delivery-process/",
   "pageviews": 50,
-  "visits": 20
- },
- {
-  "page": "/en/",
-  "pageviews": 40,
-  "visits": 20
+  "visits": 30
  },
  {
   "page": "/blog/account-forecasting-absatzprognose-vertrieb/",
@@ -55,7 +45,17 @@
   "visits": 40
  },
  {
-  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "page": "/leistungen/salesforce-schnittstellen/",
+  "pageviews": 30,
+  "visits": 30
+ },
+ {
+  "page": "/masterclass/",
+  "pageviews": 30,
+  "visits": 10
+ },
+ {
+  "page": "/masterclass/b2b-commerce/",
   "pageviews": 30,
   "visits": 30
  },
@@ -65,38 +65,38 @@
   "visits": 30
  },
  {
-  "page": "/masterclass/b2b-commerce/",
-  "pageviews": 30,
-  "visits": 30
- },
- {
-  "page": "/masterclass/ki-salesforce/begriffe-und-landkarte/",
-  "pageviews": 30,
-  "visits": 0
- },
- {
-  "page": "/masterclass/",
-  "pageviews": 30,
+  "page": "/en/blog/revenue-cloud-discount-approvals/",
+  "pageviews": 20,
   "visits": 10
  },
  {
-  "page": "/leistungen/salesforce-schnittstellen/",
-  "pageviews": 30,
-  "visits": 30
+  "page": "/og/en/botsitting-salesforce-projects-tools.png",
+  "pageviews": 20,
+  "visits": 20
  },
  {
-  "page": "/masterclass/ki-salesforce/",
-  "pageviews": 30,
+  "page": "/en/masterclass/field-service/",
+  "pageviews": 20,
   "visits": 0
+ },
+ {
+  "page": "/en/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/downloads/angebot-ai-native-delivery.pdf",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/leistungen/change-management/",
+  "pageviews": 20,
+  "visits": 20
  },
  {
   "page": "/en/blog/salesforce-object-ownership-matrix/",
   "pageviews": 20,
   "visits": 0
- },
- {
-  "page": "/impressum/",
-  "pageviews": 20,
-  "visits": 20
  }
 ]
