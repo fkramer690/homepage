@@ -1,7 +1,7 @@
 ---
 title: "Salesforce-Lizenz-Check, Make-or-buy und Lizenzprognosen"
 headline: "Salesforce-Lizenzen prüfen, bevor Sie unterschreiben"
-description: "Industry Cloud, Eigenentwicklung oder anderes Tool? Make-or-buy-Entscheidungen und Salesforce-Lizenzprognosen auf Basis eines langfristigen ROI mit Wartung."
+description: "Ein Salesforce-Lizenz-Check zeigt, ob jede Nutzergruppe die passende Lizenz hat und sich jedes Produkt rechnet. Make-or-buy auf Basis eines ROI mit Wartung."
 lang: de
 slug: make-or-buy-lizenzen
 translationKey: service-make-or-buy

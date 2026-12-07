@@ -1,8 +1,9 @@
 ---
 title: "Product recalls in Salesforce: service campaigns"
-description: "How product service campaigns in Salesforce organize a recall or upgrade across hundreds of machines and dealers, and what data identifies the right ones."
+metaTitle: "Salesforce product service campaigns for machine recalls"
+description: "A product service campaign tracks a recall per affected machine, with serial ranges, batches and dealer stock since API 65.0. Traceability decides if it works."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: en
 slug: product-recalls-service-campaigns
 translationKey: manufacturing-cloud-product-service-campaigns

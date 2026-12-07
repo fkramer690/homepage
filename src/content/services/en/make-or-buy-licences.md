@@ -1,7 +1,7 @@
 ---
 title: "Salesforce license check, make-or-buy and forecasts"
 headline: "Check your Salesforce licenses before you sign"
-description: "Industry cloud, custom build or another tool? Make-or-buy decisions and Salesforce license forecasts, calculated on long-term ROI including maintenance."
+description: "A Salesforce license check shows whether each user group gets the license it needs and each product pays off. Make-or-buy decisions on an ROI with maintenance."
 lang: en
 slug: make-or-buy-licences
 translationKey: service-make-or-buy

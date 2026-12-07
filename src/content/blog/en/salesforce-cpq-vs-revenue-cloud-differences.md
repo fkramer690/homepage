@@ -1,8 +1,9 @@
 ---
 title: "Salesforce CPQ vs Revenue Cloud: the real differences"
-description: "What separates the SteelBrick-based CPQ and Billing packages from Revenue Cloud: data model, configurator, pricing, renewals, billing and why it is no upgrade."
+metaTitle: "Salesforce CPQ to Revenue Cloud: a migration, not an upgrade"
+description: "There is no upgrade from Salesforce CPQ to Revenue Cloud, only a migration: a new data model, configurator and pricing. What differs and what you redesign."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: en
 slug: salesforce-cpq-vs-revenue-cloud-differences
 translationKey: cpq-vs-revenue-cloud-differences

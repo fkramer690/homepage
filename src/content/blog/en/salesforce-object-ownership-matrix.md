@@ -1,8 +1,9 @@
 ---
 title: "Salesforce Object Ownership Matrix: Who Owns What?"
-description: "Several partners on one Salesforce org? An object ownership matrix sets who owns which object. Structure, rules and lessons from a program with 8 streams."
+metaTitle: "Object ownership matrix: one owner per Salesforce object"
+description: "An object ownership matrix names one owning stream per Salesforce object; other teams agree changes with it first. Structure and rules from 8 streams."
 pubDate: 2026-10-26
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: en
 slug: salesforce-object-ownership-matrix
 translationKey: object-ownership-matrix

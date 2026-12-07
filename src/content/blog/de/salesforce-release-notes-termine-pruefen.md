@@ -1,7 +1,9 @@
 ---
 title: "Salesforce-Release-Termine: Was die IT je Release prüft"
-description: "Salesforce Release Schedule erklärt: drei Releases pro Jahr, Sandbox Preview, Termine für Spring '27 je Instanz und was die IT-Leitung vor jedem Release prüft."
+metaTitle: "Salesforce-Release-Termine: Spring '27 und 6 Prüfungen"
+description: "Spring '27: Sandbox Preview am 8. Januar, Produktion je nach Instanz vom 16. Januar bis 20. Februar. Drei Releases im Jahr und sechs Prüfungen der IT vor jedem."
 pubDate: 2026-11-06
+updatedDate: 2026-12-07
 lang: de
 slug: salesforce-release-notes-termine-pruefen
 translationKey: salesforce-release-schedule

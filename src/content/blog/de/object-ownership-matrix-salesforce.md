@@ -1,8 +1,9 @@
 ---
 title: "Object Ownership Matrix: Wer ändert welches Objekt?"
-description: "Mehrere Partner auf einer Salesforce-Org? Eine Object Ownership Matrix legt fest, wer welches Objekt verantwortet. Aufbau, Regeln, Erfahrung aus 8 Streams."
+metaTitle: "Object Ownership Matrix: ein Owner je Salesforce-Objekt"
+description: "Eine Object Ownership Matrix legt je Salesforce-Objekt einen verantwortlichen Stream fest, andere Teams stimmen Änderungen mit ihm ab. Regeln aus 8 Streams."
 pubDate: 2026-10-26
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: de
 slug: object-ownership-matrix-salesforce
 translationKey: object-ownership-matrix
