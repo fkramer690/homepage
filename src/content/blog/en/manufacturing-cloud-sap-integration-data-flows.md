@@ -2,7 +2,7 @@
 title: "Manufacturing Cloud and SAP: which data flows where"
 description: "Which data flows between SAP and Manufacturing Cloud, in which direction and how often: actuals, orders, rebate credit memos and ERP login deadlines."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: en
 slug: manufacturing-cloud-sap-integration-data-flows
 translationKey: manufacturing-cloud-erp-integration
@@ -14,7 +14,7 @@ takeaways:
   - "Stock can flow from SAP as a metric alongside the shortfall. Rebate payouts return to SAP as credit memos; warranty needs its own interface."
   - "The Refresh Actuals Calculation action recalculates a sales agreement's actuals per period, since API version 47.0."
   - "Using one frequency for all data either wastes API calls or undermines dealers' trust in the order status."
-  - "From December 1, 2026, interfaces using SOAP login() need Use Any API Auth. Summer '27 retires login() in API 31.0 to 64.0."
+  - "Since December 1, 2026, interfaces using SOAP login() have needed Use Any API Auth. Summer '27 retires login() in API 31.0 to 64.0."
 faq:
   - q: "Which data has to flow from SAP to Manufacturing Cloud?"
     a: "Accounts with their hierarchy, products, and either orders or order totals per customer, product and period as actuals for sales agreements. Stock is useful as an extra metric alongside the shortfall."
@@ -25,11 +25,11 @@ faq:
   - q: "How often should actuals be loaded from SAP?"
     a: "Daily is enough for sales agreements that run over months. Order status that a dealer or an agent asks about should be queried live in SAP instead of being copied."
   - q: "Which deadlines affect ERP interfaces to Salesforce?"
-    a: "From December 1, 2026, every user who logs in with SOAP login() needs the Use Any API Auth permission. SOAP login() in API versions 31.0 to 64.0 is retired in Summer '27, and SOAP, REST and Bulk API versions 31.0 to 40.0 fail from Summer '28."
+    a: "Since December 1, 2026, every user who logs in with SOAP login() has needed the Use Any API Auth permission. SOAP login() in API versions 31.0 to 64.0 is retired in Summer '27, and SOAP, REST and Bulk API versions 31.0 to 40.0 fail from Summer '28."
 draft: false
 ---
 
-Between SAP and Manufacturing Cloud, master data and actuals flow into Salesforce, and money flows back. Accounts, products, and orders or order totals come from SAP, daily for actuals and live for order status. Approved rebate payouts and warranty amounts are passed to SAP, where finance settles them, for rebates as credit memos. The MuleSoft Accelerator for Manufacturing covers account, product and order sync with SAP S/4HANA and rebate credit memos, but it creates no sales agreements and has no warranty flow. Before the build, write down one leading system per object and check whether any interface still calls SOAP API login(), because stricter rules apply from December 1, 2026.
+Between SAP and Manufacturing Cloud, master data and actuals flow into Salesforce, and money flows back. Accounts, products, and orders or order totals come from SAP, daily for actuals and live for order status. Approved rebate payouts and warranty amounts are passed to SAP, where finance settles them, for rebates as credit memos. The MuleSoft Accelerator for Manufacturing covers account, product and order sync with SAP S/4HANA and rebate credit memos, but it creates no sales agreements and has no warranty flow. Before the build, set one leading system per object and check whether any interface still calls SOAP API login(), because stricter rules have applied since December 1, 2026.
 
 ## Which data flows between SAP and Manufacturing Cloud?
 
@@ -115,6 +115,6 @@ How I set up interfaces between ERP, middleware and Salesforce is described unde
 2. **Decide actuals as orders or totals** before the first sales agreement goes live.
 3. **Check the accelerator** against your SAP release and your product catalog structure, and settle the customer master rule.
 4. **Plan the money flows back**: rebate payouts and warranty credits, each with a status that is reported back to Salesforce.
-5. **List every interface user** and its login method before December 1, 2026.
+5. **List every interface user** and its login method; users who log in with SOAP login() have needed Use Any API Auth since December 1, 2026.
 
 The filled-in table is the first document in my projects, before the first workshop on sales agreements. Manufacturing Cloud bases its calculations on what SAP delivers, so the integration design comes before the feature design.

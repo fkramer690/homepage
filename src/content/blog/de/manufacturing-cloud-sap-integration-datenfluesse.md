@@ -2,7 +2,7 @@
 title: "Manufacturing Cloud und SAP: welche Daten wohin"
 description: "Welche Daten zwischen SAP und Manufacturing Cloud fließen, in welche Richtung und wie oft: Ist-Mengen, Aufträge, Gutschriften für Boni und Login-Fristen."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: de
 slug: manufacturing-cloud-sap-integration-datenfluesse
 translationKey: manufacturing-cloud-erp-integration
@@ -14,7 +14,7 @@ takeaways:
   - "Lagerbestände liefert SAP als Kennzahl neben der Fehlmenge. Bonusauszahlungen werden in SAP zu Gutschriften, Garantie braucht eine eigene Schnittstelle."
   - "Die Aktion Refresh Actuals Calculation berechnet die Ist-Mengen eines Sales Agreements pro Zeitraum neu, seit API-Version 47.0."
   - "Ein einheitlicher Takt für alle Daten kostet entweder API-Aufrufe oder das Vertrauen der Händler in den Auftragsstatus."
-  - "Ab 1. Dezember 2026 brauchen Schnittstellen mit SOAP login() die Berechtigung Use Any API Auth. Mit Summer '27 entfällt login() in API 31.0 bis 64.0."
+  - "Seit 1. Dezember 2026 brauchen Schnittstellen mit SOAP login() die Berechtigung Use Any API Auth. Mit Summer '27 entfällt login() in API 31.0 bis 64.0."
 faq:
   - q: "Welche Daten müssen von SAP in die Manufacturing Cloud fließen?"
     a: "Accounts mit ihrer Hierarchie, Produkte und entweder Aufträge oder Auftragssummen pro Kunde, Produkt und Zeitraum als Ist-Mengen für Sales Agreements. Der Lagerbestand ist als zusätzliche Kennzahl neben der Fehlmenge nützlich."
@@ -25,11 +25,11 @@ faq:
   - q: "Wie oft sollten Ist-Mengen aus SAP geladen werden?"
     a: "Für Sales Agreements, die sich über Monate erstrecken, reicht ein täglicher Lauf. Den Auftragsstatus, nach dem ein Händler oder ein Agent fragt, sollte man live in SAP abfragen statt ihn zu kopieren."
   - q: "Welche Fristen betreffen ERP-Schnittstellen zu Salesforce?"
-    a: "Ab 1. Dezember 2026 braucht jeder Nutzer, der sich per SOAP login() anmeldet, die Berechtigung Use Any API Auth. SOAP login() in den API-Versionen 31.0 bis 64.0 entfällt mit Summer '27, und SOAP-, REST- und Bulk-API in den Versionen 31.0 bis 40.0 funktionieren ab Summer '28 nicht mehr."
+    a: "Seit 1. Dezember 2026 braucht jeder Nutzer, der sich per SOAP login() anmeldet, die Berechtigung Use Any API Auth. SOAP login() in den API-Versionen 31.0 bis 64.0 entfällt mit Summer '27, und SOAP-, REST- und Bulk-API in den Versionen 31.0 bis 40.0 funktionieren ab Summer '28 nicht mehr."
 draft: false
 ---
 
-Zwischen SAP und der Manufacturing Cloud fließen Stammdaten und Ist-Mengen nach Salesforce; Zahlungen und Abrechnungsdaten fließen zurück nach SAP. Accounts, Produkte und Aufträge oder Auftragssummen stammen aus SAP, täglich für die Ist-Mengen und live für den Auftragsstatus. Freigegebene Bonusauszahlungen und Garantiebeträge werden an SAP übergeben, wo die Buchhaltung sie abrechnet, Boni als Gutschrift. Der MuleSoft Accelerator for Manufacturing deckt Accounts, Produkte und Aufträge aus SAP S/4HANA sowie Bonus-Gutschriften ab, legt aber keine Sales Agreements an und hat keinen Garantiefluss. Legen Sie vor dem Bau ein führendes System pro Objekt fest und prüfen Sie, ob eine Schnittstelle noch SOAP API login() aufruft, denn dafür gelten ab 1. Dezember 2026 strengere Regeln.
+Zwischen SAP und der Manufacturing Cloud fließen Stammdaten und Ist-Mengen nach Salesforce; Zahlungen und Abrechnungsdaten fließen zurück nach SAP. Accounts, Produkte und Aufträge oder Auftragssummen stammen aus SAP, täglich für die Ist-Mengen und live für den Auftragsstatus. Freigegebene Bonusauszahlungen und Garantiebeträge werden an SAP übergeben, wo die Buchhaltung sie abrechnet, Boni als Gutschrift. Der MuleSoft Accelerator for Manufacturing deckt Accounts, Produkte und Aufträge aus SAP S/4HANA sowie Bonus-Gutschriften ab, legt aber keine Sales Agreements an und hat keinen Garantiefluss. Legen Sie vor dem Bau ein führendes System pro Objekt fest und prüfen Sie, ob eine Schnittstelle noch SOAP API login() aufruft, denn dafür gelten seit 1. Dezember 2026 strengere Regeln.
 
 ## Welche Daten fließen zwischen SAP und der Manufacturing Cloud?
 
@@ -115,6 +115,6 @@ Wie ich Schnittstellen zwischen ERP, Middleware und Salesforce aufsetze, beschre
 2. **Entscheiden Sie, ob Sie Ist-Mengen als Aufträge oder als Summen abbilden**, bevor das erste Sales Agreement live geht.
 3. **Prüfen Sie den Accelerator** gegen Ihr SAP-Release und Ihre Katalogstruktur, und klären Sie die Regel für Kundenstammdaten.
 4. **Planen Sie die Geldflüsse zurück**: Bonusauszahlungen und Garantiebeträge, jeweils mit einem Status, der an Salesforce zurückgemeldet wird.
-5. **Listen Sie jeden Schnittstellennutzer** und seine Anmeldemethode vor dem 1. Dezember 2026 auf.
+5. **Listen Sie jeden Schnittstellennutzer** und seine Anmeldemethode auf; wer sich per SOAP login() anmeldet, braucht seit 1. Dezember 2026 Use Any API Auth.
 
 Die ausgefüllte Tabelle ist in meinen Projekten das erste Dokument, noch vor dem ersten Workshop zu Sales Agreements. Die Manufacturing Cloud verarbeitet das, was SAP liefert, deshalb steht das Schnittstellendesign vor dem Funktionsdesign.

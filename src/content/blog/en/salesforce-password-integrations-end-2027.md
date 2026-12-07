@@ -3,7 +3,7 @@ title: "Salesforce password integrations end in 2027: check now"
 metaTitle: "Salesforce username-password flow retirement: Feb 20, 2027"
 description: "Salesforce retires the OAuth username-password flow on February 20, 2027 and SOAP login() in Summer '27. How to find affected integrations and migrate them."
 pubDate: 2026-10-23
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: en
 slug: salesforce-password-integrations-end-2027
 translationKey: salesforce-password-integrations-2027
@@ -13,7 +13,7 @@ contactBrief: integration
 tags: [integration, security, oauth, release management, partner governance]
 takeaways:
   - "Starting February 20, 2027, logins through the OAuth username-password flow for connected apps will fail."
-  - "SOAP login() requires the Use Any API Auth permission starting December 1, 2026 and is retired in Summer '27. Raising the API version is not a workaround."
+  - "SOAP login() has required the Use Any API Auth permission since December 1, 2026 and is retired in Summer '27. Raising the API version is not a workaround."
   - "The replacements are client credentials or JWT bearer for server-to-server integrations and the web server flow with PKCE for user-facing apps."
   - "Token requests fail with invalid_grant, but the impact often goes unnoticed. The search starts in Login History and middleware logs."
   - "Every integration needs a named owner on the client side, its own integration user per system and credentials in the client's own vault."
@@ -36,7 +36,7 @@ Salesforce integrations that request a token with a username and password (`gran
 
 Three changes overlap, and they are easy to mix up:
 
-1. **From December 1, 2026: SOAP login() needs a permission.** According to Salesforce's developer guide to the Winter '27 release, users who authenticate with the SOAP API login() call need the user permission "Use Any API Auth". Without it, the login is refused.
+1. **Since December 1, 2026: SOAP login() needs a permission.** According to Salesforce's developer guide to the Winter '27 release, users who authenticate with the SOAP API login() call need the user permission "Use Any API Auth". Without it, Salesforce refuses the login with the error `INSUFFICIENT_ACCESS`. According to the [Salesforce Help article](https://help.salesforce.com/s/articleView?id=005132110&language=en_US&type=1), this has applied in all orgs since that date.
 2. **February 20, 2027: the OAuth username-password flow ends.** Integrations that request an access token with `grant_type=password` will fail with the error `invalid_grant` starting on this date. Depending on network settings, the password value also contains the security token. Salesforce published this as a [release update](https://help.salesforce.com/s/articleView?id=release-notes.rn_security_unpw_flow_retirement.htm&language=en_US&release=262&type=5) and has already moved the date once, from Winter '27 to February 2027.
 3. **Summer '27: SOAP login() is retired.** The SOAP login() call is available only in API version 64.0 and earlier, and these versions stop working with your org's Summer '27 upgrade. Raising the API version is therefore not a workaround; authentication has to move to OAuth. In addition, SOAP, REST and Bulk API versions 31.0 to 40.0 receive no more updates starting in Summer '27 and fail starting in Summer '28.
 
@@ -66,7 +66,7 @@ Start the inventory now, not in January. These sources complement each other:
 2. **Middleware and code.** Search integration configurations, scripts and repositories for `grant_type=password`, "password grant" or "ROPC". This is where a Git repository with all integration code pays off.
 3. **Vendors.** Ask every vendor of a managed package, connector or SaaS tool connected to Salesforce, in writing, which OAuth flow they use and when they will switch.
 4. **Sandbox test.** In a full or partial copy sandbox, turn off the setting "Allow OAuth Username-Password Flows" and run the integrations. The test is meaningful only if the external systems, app configuration, users and scheduled jobs really point to that sandbox. What fails there would fail in production in February.
-5. **SOAP logins.** Check which integration users log in via SOAP and which API versions they use, so the December and Summer '27 steps don't catch you off guard.
+5. **SOAP logins.** Check which integration users log in via SOAP and which API versions they use, so you know which logins have needed the permission since December 1 and which have to move before Summer '27.
 
 The result should be one list: integration, purpose, owner on the client side, technical user, flow, API version, vendor or partner, migration date. That list is worth keeping after the migration, as part of the [architecture documentation](/en/services/salesforce-integration/).
 
@@ -99,15 +99,15 @@ Integrations connect the client's systems, and the credentials belong in the cli
 - **Secrets and certificates in the client's vault**, rotated when a partner leaves. I explain the broader principle in [why clients should own their DevOps tools](/en/blog/why-clients-should-own-their-devops-tools/).
 - **Changes through the normal release process**, with the new connected app or External Client App configuration in the repository and deployed through the pipeline.
 
-## First step: inventory by the end of November 2026
+## First step: finish the inventory in December
 
-Salesforce enforces the OAuth change on February 20, 2027. Discovery should be completed before December, so that December and January remain for vendor updates, migration and testing. A realistic order:
+Salesforce enforces the OAuth change on February 20, 2027. Discovery should be completed by the end of December, so that January remains for vendor updates, migration and testing. A realistic order:
 
 ```schritte
-Inventory | by end of November 2026
+SOAP permission | now
+  Enforcement started on December 1, 2026. Search Login History for failed SOAP logins and assign Use Any API Auth wherever an integration has failed since then.
+Inventory | by end of December 2026
   List complete, owners named, vendors asked.
-SOAP permission | by November 30, 2026
-  Find every user that still logs in through SOAP login() and assign Use Any API Auth where needed before enforcement starts on December 1.
 Migrate | December to January
   Move integrations to client credentials or JWT bearer, starting with the most critical ones. Test in a sandbox with the password flow disabled.
 Switch off yourself | early February 2027

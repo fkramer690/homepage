@@ -11,7 +11,7 @@ short: "ERP, AI and rollout"
 summary: "Which data flows between SAP and Manufacturing Cloud, when Agentforce pays off and in which order countries go live."
 takeaways:
   - "SAP owns accounts, products, orders and usually prices. Manufacturing Cloud receives actuals daily and sends rebates and warranty amounts back as credit memos."
-  - "From 1 December 2026 every interface user with SOAP login() needs the Use Any API Auth permission. Summer '27 retires it in API 31.0 to 64.0."
+  - "Since 1 December 2026 every interface user with SOAP login() has needed the Use Any API Auth permission. Summer '27 retires it in API 31.0 to 64.0."
   - "Agentforce pays off first in read-only processes with volume and an API to the ERP, such as dealer order status questions. One action costs 20 Flex Credits."
   - "A global rollout starts with a large country of reasonable complexity and keeps all countries at least 80 percent identical."
   - "Forecast sets, Data Processing Engine definitions and expression sets belong in the regression test before every Salesforce release."
