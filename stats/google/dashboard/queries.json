@@ -32,8 +32,8 @@
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 89,
-  "position": 62.1
+  "impressions": 91,
+  "position": 62.2
  },
  {
   "query": "click field service management software",
@@ -68,8 +68,8 @@
  {
   "query": "salesforce manufacturing cloud",
   "clicks": 0,
-  "impressions": 46,
-  "position": 51.1
+  "impressions": 47,
+  "position": 51
  },
  {
   "query": "salesforce nearshore development",
@@ -102,16 +102,16 @@
   "position": 74.8
  },
  {
+  "query": "erp field service",
+  "clicks": 0,
+  "impressions": 36,
+  "position": 70.8
+ },
+ {
   "query": "wechsel von cpq zu revenue cloud",
   "clicks": 0,
   "impressions": 36,
   "position": 14.3
- },
- {
-  "query": "erp field service",
-  "clicks": 0,
-  "impressions": 35,
-  "position": 71
  },
  {
   "query": "salesforce release schedule",
@@ -126,16 +126,16 @@
   "position": 84.7
  },
  {
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 33,
+  "position": 45.9
+ },
+ {
   "query": "field service scheduling",
   "clicks": 0,
   "impressions": 32,
   "position": 89.1
- },
- {
-  "query": "nearshore teams",
-  "clicks": 0,
-  "impressions": 32,
-  "position": 46.4
  },
  {
   "query": "salesforce release dates",
@@ -156,16 +156,16 @@
   "position": 88.3
  },
  {
+  "query": "salesforce maschinenbau",
+  "clicks": 0,
+  "impressions": 28,
+  "position": 30
+ },
+ {
   "query": "services scheduling dispatch",
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
- },
- {
-  "query": "salesforce maschinenbau",
-  "clicks": 0,
-  "impressions": 26,
-  "position": 31
  },
  {
   "query": "cad vertriebsdaten",
@@ -210,22 +210,28 @@
   "position": 62.9
  },
  {
+  "query": "change management salesforce projekt",
+  "clicks": 0,
+  "impressions": 20,
+  "position": 11.5
+ },
+ {
   "query": "kommunikationsplan",
   "clicks": 0,
   "impressions": 20,
   "position": 89.2
  },
  {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 20,
+  "position": 61.3
+ },
+ {
   "query": "(\"nearshore development center\" or \"nearshore partner\" or \"nearshore team\" or \"build delivery center poland\") (enterprise or \"mid-size\" or corporation) (europe or uk or germany or netherlands or scandinavia) -site:linkedin.com -site:twitter.com",
   "clicks": 0,
   "impressions": 19,
   "position": 6.9
- },
- {
-  "query": "change management salesforce projekt",
-  "clicks": 0,
-  "impressions": 19,
-  "position": 11.1
  },
  {
   "query": "cpq upgraden",
@@ -238,12 +244,6 @@
   "clicks": 0,
   "impressions": 19,
   "position": 50.8
- },
- {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 19,
-  "position": 61.3
  },
  {
   "query": "b2b portal software pricing",
@@ -294,6 +294,18 @@
   "position": 64.7
  },
  {
+  "query": "predictive maintenance salesforce",
+  "clicks": 0,
+  "impressions": 17,
+  "position": 13.7
+ },
+ {
+  "query": "salesforce beratung maschinenbau",
+  "clicks": 0,
+  "impressions": 17,
+  "position": 9.7
+ },
+ {
   "query": "sap order in mulesoft",
   "clicks": 0,
   "impressions": 17,
@@ -306,22 +318,16 @@
   "position": 8.5
  },
  {
-  "query": "predictive maintenance salesforce",
-  "clicks": 0,
-  "impressions": 16,
-  "position": 13.7
- },
- {
-  "query": "salesforce beratung maschinenbau",
-  "clicks": 0,
-  "impressions": 16,
-  "position": 10.3
- },
- {
   "query": "salesforce nearshore pdo",
   "clicks": 0,
   "impressions": 16,
   "position": 81.1
+ },
+ {
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 11.2
  },
  {
   "query": "symfony salesforce integration",
@@ -402,6 +408,12 @@
   "position": 82.5
  },
  {
+  "query": "manufacturing cloud vs service cloud",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 4.1
+ },
+ {
   "query": "what software manages preferred supplier lists in field service?",
   "clicks": 0,
   "impressions": 14,
@@ -424,12 +436,6 @@
   "clicks": 0,
   "impressions": 13,
   "position": 72.1
- },
- {
-  "query": "manufacturing cloud vs service cloud",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 4.3
  },
  {
   "query": "proalpha anbindung salesforce",
@@ -460,12 +466,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 78.2
- },
- {
-  "query": "salesforce project rescue company",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 11.3
  },
  {
   "query": "vertragsmanagement mit salesforce",
@@ -534,6 +534,12 @@
   "position": 68.7
  },
  {
+  "query": "salesforce architektur salzburg",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 15.5
+ },
+ {
   "query": "b2b checkout",
   "clicks": 0,
   "impressions": 9,
@@ -580,12 +586,6 @@
   "clicks": 0,
   "impressions": 9,
   "position": 12.9
- },
- {
-  "query": "salesforce architektur salzburg",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 16.1
  },
  {
   "query": "salesforce b2b commerce headless",
@@ -726,6 +726,12 @@
   "position": 16.6
  },
  {
+  "query": "salesforce manufacturing cloud pricing",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 24.6
+ },
+ {
   "query": "salesforce release management",
   "clicks": 0,
   "impressions": 7,
@@ -858,6 +864,18 @@
   "position": 46.3
  },
  {
+  "query": "salesforce architektur",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 19.7
+ },
+ {
+  "query": "salesforce change management",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 29.2
+ },
+ {
   "query": "salesforce erp schnittstelle",
   "clicks": 0,
   "impressions": 6,
@@ -898,6 +916,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 22.8
+ },
+ {
+  "query": "change kurve",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 50
  },
  {
   "query": "change management communication plan template",
@@ -960,12 +984,6 @@
   "position": 51.6
  },
  {
-  "query": "salesforce architektur",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 21.4
- },
- {
   "query": "salesforce b2b commerce sap",
   "clicks": 0,
   "impressions": 5,
@@ -982,12 +1000,6 @@
   "clicks": 0,
   "impressions": 5,
   "position": 35.4
- },
- {
-  "query": "salesforce manufacturing cloud pricing",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 28.8
  },
  {
   "query": "salesforce projektmanagement",
@@ -1158,12 +1170,6 @@
   "position": 10.8
  },
  {
-  "query": "salesforce change management",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 36
- },
- {
   "query": "salesforce contract management",
   "clicks": 0,
   "impressions": 4,
@@ -1212,6 +1218,18 @@
   "position": 58.3
  },
  {
+  "query": "solution design",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 59.5
+ },
+ {
+  "query": "switch salesforce partner",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 18.3
+ },
+ {
   "query": "was passiert mit kundendaten, wenn ein teil des vertriebsteams ein anderes crm und ein anderer teil salesforce nutzt?",
   "clicks": 0,
   "impressions": 4,
@@ -1240,6 +1258,18 @@
   "clicks": 0,
   "impressions": 3,
   "position": 21.3
+ },
+ {
+  "query": "agentforce flex credits",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 40.7
+ },
+ {
+  "query": "agentforce kosten",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 19.7
  },
  {
   "query": "agentforce preise",
@@ -1272,10 +1302,10 @@
   "position": 82.7
  },
  {
-  "query": "change kurve",
+  "query": "change-management in crm-projekten",
   "clicks": 0,
   "impressions": 3,
-  "position": 52
+  "position": 50.3
  },
  {
   "query": "cloud manufacturing",
@@ -1386,6 +1416,12 @@
   "position": 6.3
  },
  {
+  "query": "juliane winterscheid",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 5.7
+ },
+ {
   "query": "nearshore team",
   "clicks": 0,
   "impressions": 3,
@@ -1470,6 +1506,12 @@
   "position": 20.7
  },
  {
+  "query": "salesforce service cloud maschinenbau",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 19.3
+ },
+ {
   "query": "salesforce vertriebsprozess",
   "clicks": 0,
   "impressions": 3,
@@ -1482,16 +1524,22 @@
   "position": 90.3
  },
  {
-  "query": "switch salesforce partner",
+  "query": "tal der tränen change",
   "clicks": 0,
   "impressions": 3,
-  "position": 18.3
+  "position": 46
  },
  {
   "query": "the b2b store",
   "clicks": 0,
   "impressions": 3,
   "position": 12.3
+ },
+ {
+  "query": "veränderungskurve",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 45.7
  },
  {
   "query": "visual remote assistance zanus",
@@ -1564,12 +1612,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 18.5
- },
- {
-  "query": "agentforce kosten",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 15.5
  },
  {
   "query": "ai agents field service",
@@ -1716,6 +1758,12 @@
   "position": 89
  },
  {
+  "query": "flex credits agentforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 17.5
+ },
+ {
   "query": "gearset competitors",
   "clicks": 0,
   "impressions": 2,
@@ -1770,16 +1818,16 @@
   "position": 31.5
  },
  {
+  "query": "integration salesforce erp",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 32
+ },
+ {
   "query": "intitle:\"agentforce for sales\" (apk or app or download or extension or application) -site:salesforce.com",
   "clicks": 0,
   "impressions": 2,
   "position": 22
- },
- {
-  "query": "juliane winterscheid",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7.5
  },
  {
   "query": "kaufteile datenbank",
@@ -1938,10 +1986,22 @@
   "position": 7.5
  },
  {
+  "query": "salesforce project rescue services",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 14
+ },
+ {
   "query": "salesforce release",
   "clicks": 0,
   "impressions": 2,
   "position": 36.5
+ },
+ {
+  "query": "salesforce release management best practices",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 71
  },
  {
   "query": "salesforce release readiness",
@@ -1960,12 +2020,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 84.5
- },
- {
-  "query": "salesforce service cloud maschinenbau",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 20
  },
  {
   "query": "salesportal",
@@ -1998,22 +2052,16 @@
   "position": 75.5
  },
  {
-  "query": "solution design",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 58.5
- },
- {
-  "query": "tal der tränen change",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 45.5
- },
- {
   "query": "top salesforce ci/cd tools compared",
   "clicks": 0,
   "impressions": 2,
   "position": 92
+ },
+ {
+  "query": "top-anbieter für field-service-management-software im b2b",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9.5
  },
  {
   "query": "vendor forecast",
@@ -2070,6 +2118,12 @@
   "position": 4
  },
  {
+  "query": "7 phasen modell",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
+ },
+ {
   "query": "account-based forecasting",
   "clicks": 0,
   "impressions": 1,
@@ -2110,12 +2164,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 59
- },
- {
-  "query": "agentforce flex credits",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 33
  },
  {
   "query": "agentforce operations",
@@ -2256,6 +2304,12 @@
   "position": 19
  },
  {
+  "query": "change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
   "query": "change kurve kotter",
   "clicks": 0,
   "impressions": 1,
@@ -2266,6 +2320,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 35
+ },
+ {
+  "query": "change management kurve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
  },
  {
   "query": "change modelle",
@@ -2502,6 +2562,12 @@
   "position": 49
  },
  {
+  "query": "field serviceable",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 80
+ },
+ {
   "query": "field services management app",
   "clicks": 0,
   "impressions": 1,
@@ -2644,12 +2710,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 2
- },
- {
-  "query": "flex credits agentforce",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 28
  },
  {
   "query": "flosum certification",
@@ -2910,6 +2970,12 @@
   "position": 5
  },
  {
+  "query": "phasen der veränderung",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
   "query": "phasen im veränderungsprozess",
   "clicks": 0,
   "impressions": 1,
@@ -2956,6 +3022,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 99
+ },
+ {
+  "query": "release management in salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 58
  },
  {
   "query": "revenue cloud pricing",
@@ -3204,6 +3276,12 @@
   "position": 10
  },
  {
+  "query": "salesforce manufacturing cloud features",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 28
+ },
+ {
   "query": "salesforce manufacturing cloud training",
   "clicks": 0,
   "impressions": 1,
@@ -3258,16 +3336,10 @@
   "position": 12
  },
  {
-  "query": "salesforce project rescue services",
+  "query": "salesforce release management services",
   "clicks": 0,
   "impressions": 1,
-  "position": 18
- },
- {
-  "query": "salesforce release management best practices",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 69
+  "position": 50
  },
  {
   "query": "salesforce release management strategy",
@@ -3292,6 +3364,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 11
+ },
+ {
+  "query": "salesforce sap integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 29
  },
  {
   "query": "salesforce schnittstellen",
@@ -3454,12 +3532,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 9
- },
- {
-  "query": "top-anbieter für field-service-management-software im b2b",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 18
  },
  {
   "query": "training adkar",
