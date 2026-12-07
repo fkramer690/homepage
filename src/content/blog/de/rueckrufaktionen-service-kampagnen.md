@@ -1,8 +1,9 @@
 ---
 title: "Rückrufaktionen in Salesforce: Servicekampagnen"
-description: "Wie Product Service Campaigns in Salesforce einen Rückruf über Hunderte Maschinen und Händler organisieren und welche Daten Sie für die Auswahl brauchen."
+metaTitle: "Rückrufaktion in Salesforce: Product Service Campaigns"
+description: "Eine Product Service Campaign verfolgt den Rückruf je Maschine, mit Seriennummern, Chargen und Händlerbestand. Entscheidend ist die Rückverfolgbarkeit."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: de
 slug: rueckrufaktionen-service-kampagnen
 translationKey: manufacturing-cloud-product-service-campaigns

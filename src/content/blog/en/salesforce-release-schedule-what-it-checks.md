@@ -1,7 +1,9 @@
 ---
 title: "Salesforce Release Schedule and What IT Checks Each Time"
-description: "Salesforce release schedule explained: three releases a year, sandbox preview, Spring '27 dates per instance and what IT leaders check before every release."
+metaTitle: "Salesforce release schedule: Spring '27 dates and 6 checks"
+description: "Spring '27: sandbox preview January 8, production January 16 to February 20 by instance. The three releases a year and the six checks IT runs before each one."
 pubDate: 2026-11-06
+updatedDate: 2026-12-07
 lang: en
 slug: salesforce-release-schedule-what-it-checks
 translationKey: salesforce-release-schedule
