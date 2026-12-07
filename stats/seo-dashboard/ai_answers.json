@@ -15,7 +15,7 @@
   "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "bc-advisory.de, pwc.de, bilarna.com"
+  "sources": "bilarna.com, g2.com, bc-advisory.de"
  },
  {
   "key": "gemini:Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
@@ -33,25 +33,25 @@
   "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de"
+  "sources": "fk-sd.de, scipiopartner.com, foundhq.com"
  },
  {
   "key": "google_ai_mode:Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "fk-sd.de, de.linkedin.com, fratch.io"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "fratch.io, spyro-soft.com, kanderconsult.com"
  },
  {
   "key": "chat_gpt:Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
   "provider": "chat_gpt",
   "lang": "DE",
   "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "fk-sd.de, gulp.de, freelance.de"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "de.linkedin.com, gulp.de, freelance.de"
  },
  {
   "key": "claude:Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
@@ -78,16 +78,16 @@
   "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, freelance.de, gulp.de"
+  "sources": "fk-sd.de, appexchange.salesforce.com, freelance.de"
  },
  {
   "key": "google_ai_mode:Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "fk-sd.de, freelancermap.de, freelance.de"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "freelance.de, fratch.io, freelancermap.de"
  },
  {
   "key": "chat_gpt:Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
@@ -114,7 +114,7 @@
   "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
@@ -123,7 +123,7 @@
   "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, help.salesforce.com, salesforce.com"
+  "sources": "salesforce.com, fk-sd.de, help.salesforce.com"
  },
  {
   "key": "google_ai_mode:Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
@@ -132,25 +132,25 @@
   "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "salesforce.com"
+  "sources": "hyphenxsolutions.com, salesforce.com, cremanski.com"
  },
  {
   "key": "chat_gpt:Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
   "provider": "chat_gpt",
   "lang": "DE",
   "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "salesforce.com, help.salesforce.com, 49648266.fs1.hubspotusercontent-na1.net"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "help.salesforce.com, techradar.com, cdn.hl.com"
  },
  {
   "key": "claude:Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
   "provider": "claude",
   "lang": "DE",
   "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
-  "cited": "ja",
+  "cited": "nein",
   "mentioned": "nein",
-  "sources": "fk-sd.de, itransition.com, twopirconsulting.com"
+  "sources": "help.salesforce.com, twopirconsulting.com, itransition.com"
  },
  {
   "key": "gemini:Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
@@ -159,7 +159,7 @@
   "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
@@ -168,25 +168,25 @@
   "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, datasovren.com, minusculetechnologies.com"
+  "sources": "datasovren.com, codleo.com, minusculetechnologies.com"
  },
  {
   "key": "google_ai_mode:Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "salesfuchs.com, bc-advisory.de, salesforce.com"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "salesforce.com, fk-sd.de"
  },
  {
   "key": "chat_gpt:Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
   "provider": "chat_gpt",
   "lang": "DE",
   "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "salesforce.com, help.salesforce.com, companybench.com"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "salesforce.com, help.salesforce.com"
  },
  {
   "key": "claude:Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
@@ -195,7 +195,7 @@
   "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "namirusolutions.com, cloudmasonry.com, kugamon.com"
+  "sources": "hyperscayle.com, le-configurateur-des-industriels.com, cloudmasonry.com"
  },
  {
   "key": "gemini:Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
@@ -213,7 +213,7 @@
   "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, tray.ai, redtag.pro"
+  "sources": "fk-sd.de, fluidogroup.com, codesierra.tech"
  },
  {
   "key": "google_ai_mode:Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
@@ -222,7 +222,7 @@
   "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "namirusolutions.com, vectrsolutions.com, applikontech.com"
+  "sources": "namirusolutions.com, arcsen.com, fluidogroup.com"
  },
  {
   "key": "chat_gpt:Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
@@ -231,7 +231,7 @@
   "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "copado.com, gearset.com, sfdx-hardis.github.io"
+  "sources": "copado.com, assets.gearset.com, sfdx-hardis.cloudity.com"
  },
  {
   "key": "claude:Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
@@ -240,7 +240,7 @@
   "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "copado.com, tothenew.com, sherwen.com"
+  "sources": "glumesit.com, accelq.com, sherwen.com"
  },
  {
   "key": "gemini:Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
@@ -258,7 +258,7 @@
   "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, dev.to, flosum.com"
+  "sources": "fk-sd.de, serpent.cloud, accelq.com"
  },
  {
   "key": "google_ai_mode:Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
@@ -267,16 +267,16 @@
   "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "gearset.com, copado.com, reddit.com"
+  "sources": "krel-svyatoslav.medium.com, reddit.com, gearset.com"
  },
  {
   "key": "chat_gpt:Was kostet Agentforce für einen Hersteller mit Händlernetz?",
   "provider": "chat_gpt",
   "lang": "DE",
   "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "salesforce.com, fk-sd.de"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "salesforce.com, s205.q4cdn.com"
  },
  {
   "key": "claude:Was kostet Agentforce für einen Hersteller mit Händlernetz?",
@@ -285,7 +285,7 @@
   "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, cloudconsultants.ch, eesel.ai"
+  "sources": "fk-sd.de"
  },
  {
   "key": "gemini:Was kostet Agentforce für einen Hersteller mit Händlernetz?",
@@ -303,7 +303,7 @@
   "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, salesforce.com, zenml.io"
+  "sources": "salesforce.com, fk-sd.de, salesfive.com"
  },
  {
   "key": "google_ai_mode:Was kostet Agentforce für einen Hersteller mit Händlernetz?",
@@ -312,7 +312,7 @@
   "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "salesforce.com, pluno.ai"
+  "sources": "ekfrazo.com, layer3labs.io, salesforce.com"
  },
  {
   "key": "chat_gpt:Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
@@ -321,7 +321,7 @@
   "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "resources.docs.salesforce.com, help.salesforce.com"
+  "sources": "help.salesforce.com, resources.docs.salesforce.com, docable.co"
  },
  {
   "key": "claude:Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
@@ -330,7 +330,7 @@
   "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "help.salesforce.com, fk-sd.de"
+  "sources": "help.salesforce.com, fk-sd.de, github.com"
  },
  {
   "key": "gemini:Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
@@ -355,9 +355,9 @@
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "help.salesforce.com, docable.co, developer.salesforce.com"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "help.salesforce.com, fk-sd.de, linkedin.com"
  },
  {
   "key": "chat_gpt:Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
@@ -384,7 +384,7 @@
   "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
@@ -393,16 +393,16 @@
   "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "marini.systems, vigience.com, commercient.com"
+  "sources": "marini.systems, seamless.engineering, vigience.com"
  },
  {
   "key": "google_ai_mode:Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "community.sap.com, theobald-software.com, mulesoft.com"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "appexchange.salesforce.com, fk-sd.de, blog.sap-press.com"
  },
  {
   "key": "chat_gpt:Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
@@ -420,7 +420,7 @@
   "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "help.salesforce.com, cremanski.com, vantagepoint.io"
+  "sources": "zluri.com, salesforceben.com, twopirconsulting.com"
  },
  {
   "key": "gemini:Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
@@ -429,7 +429,7 @@
   "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
@@ -438,16 +438,16 @@
   "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, help.salesforce.com, salesfuchs.com"
+  "sources": "help.salesforce.com, fk-sd.de, salesfuchs.com"
  },
  {
   "key": "google_ai_mode:Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "help.salesforce.com, atrium.ai, matchmyemail.com"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "fk-sd.de, salesforce.stackexchange.com, trailhead.salesforce.com"
  },
  {
   "key": "chat_gpt:Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
@@ -456,7 +456,7 @@
   "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, nextcloudsolution.de, freelance.de"
+  "sources": "fk-sd.de, sfmike.de, nextcloudsolution.de"
  },
  {
   "key": "claude:Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
@@ -483,7 +483,7 @@
   "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "appexchange.salesforce.com, fk-sd.de, fratch.io"
+  "sources": "fk-sd.de, appexchange.salesforce.com, linkedin.com"
  },
  {
   "key": "google_ai_mode:Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
@@ -491,17 +491,17 @@
   "lang": "EN",
   "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
   "cited": "nein",
-  "mentioned": "nein",
-  "sources": "fratch.io"
+  "mentioned": "ja",
+  "sources": "de.linkedin.com"
  },
  {
   "key": "chat_gpt:sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
   "provider": "chat_gpt",
   "lang": "EN",
   "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "sfdx-hardis.github.io, resources.docs.salesforce.com, github.com"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "github.com, resources.docs.salesforce.com, sfdx-hardis.cloudity.com"
  },
  {
   "key": "claude:sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
@@ -509,8 +509,8 @@
   "lang": "EN",
   "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
   "cited": "ja",
-  "mentioned": "ja",
-  "sources": "sfdx-hardis.cloudity.com, devopslaunchpad.com, github.com"
+  "mentioned": "nein",
+  "sources": "fk-sd.de, sfdx-hardis.cloudity.com, github.com"
  },
  {
   "key": "gemini:sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
@@ -528,7 +528,7 @@
   "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, serpent.cloud, gtmsystemsacademy.com"
+  "sources": "fk-sd.de, gearset.com, serpent.cloud"
  },
  {
   "key": "google_ai_mode:sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
@@ -537,7 +537,7 @@
   "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "youtube.com, sfdx-hardis.cloudity.com"
+  "sources": "reddit.com, salesforcedictionary.com"
  },
  {
   "key": "chat_gpt:How do I govern several Salesforce implementation partners in one program?",
@@ -564,7 +564,7 @@
   "prompt": "How do I govern several Salesforce implementation partners in one program?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:How do I govern several Salesforce implementation partners in one program?",
@@ -573,7 +573,7 @@
   "prompt": "How do I govern several Salesforce implementation partners in one program?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "salesforcedictionary.com, spyro-soft.com, dgt27.com"
+  "sources": "salesforcedictionary.com, dgt27.com, fk-sd.de"
  },
  {
   "key": "google_ai_mode:How do I govern several Salesforce implementation partners in one program?",
@@ -582,7 +582,7 @@
   "prompt": "How do I govern several Salesforce implementation partners in one program?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "forward.eu, salesforceimplementationpartners.com, salesforce.com"
+  "sources": "linkedin.com, trailhead.salesforce.com"
  },
  {
   "key": "chat_gpt:Best practices for rolling out Salesforce Field Service in waves",
@@ -609,7 +609,7 @@
   "prompt": "Best practices for rolling out Salesforce Field Service in waves",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Best practices for rolling out Salesforce Field Service in waves",
@@ -618,7 +618,7 @@
   "prompt": "Best practices for rolling out Salesforce Field Service in waves",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, hikko.com, help.salesforce.com"
+  "sources": "fk-sd.de, help.salesforce.com, hikko.com"
  },
  {
   "key": "google_ai_mode:Best practices for rolling out Salesforce Field Service in waves",
@@ -627,16 +627,16 @@
   "prompt": "Best practices for rolling out Salesforce Field Service in waves",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "developer.salesforce.com, salesforce.com"
+  "sources": "salesforce.com, hyphenxsolutions.com"
  },
  {
   "key": "chat_gpt:What are the limitations of Salesforce Document Builder?",
   "provider": "chat_gpt",
   "lang": "EN",
   "prompt": "What are the limitations of Salesforce Document Builder?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "help.salesforce.com, developer.salesforce.com, docable.co"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "help.salesforce.com, developer.salesforce.com, fk-sd.de"
  },
  {
   "key": "claude:What are the limitations of Salesforce Document Builder?",
@@ -663,7 +663,7 @@
   "prompt": "What are the limitations of Salesforce Document Builder?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, github.com, helpx.adobe.com"
+  "sources": "docable.co, fk-sd.de, trailhead.salesforce.com"
  },
  {
   "key": "google_ai_mode:What are the limitations of Salesforce Document Builder?",
@@ -672,7 +672,7 @@
   "prompt": "What are the limitations of Salesforce Document Builder?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "developer.salesforce.com, docable.co"
+  "sources": "help.salesforce.com, docable.co"
  },
  {
   "key": "chat_gpt:Salesforce Architekt freiberuflich NRW",
@@ -690,7 +690,7 @@
   "prompt": "Salesforce Architekt freiberuflich NRW",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "freelancermap.de, de.indeed.com, freelance.de"
+  "sources": "de.indeed.com, freelancermap.de, freelance.de"
  },
  {
   "key": "gemini:Salesforce Architekt freiberuflich NRW",
@@ -707,17 +707,17 @@
   "lang": "DE",
   "prompt": "Salesforce Architekt freiberuflich NRW",
   "cited": "ja",
-  "mentioned": "nein",
-  "sources": "fk-sd.de, freelance.de, linkedin.com"
+  "mentioned": "ja",
+  "sources": "fk-sd.de, freelance.de, freelancermap.de"
  },
  {
   "key": "google_ai_mode:Salesforce Architekt freiberuflich NRW",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Salesforce Architekt freiberuflich NRW",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "freelancermap.de, fk-sd.de"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "freelancermap.de, fratch.io, freelance.de"
  },
  {
   "key": "chat_gpt:Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
@@ -726,7 +726,7 @@
   "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "pearsoncarter.com, fratch.io"
+  "sources": ""
  },
  {
   "key": "claude:Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
@@ -735,7 +735,7 @@
   "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, freelance.de, malt.de"
+  "sources": "fk-sd.de, gulp.de, freelance.de"
  },
  {
   "key": "gemini:Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
@@ -743,8 +743,8 @@
   "lang": "DE",
   "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
   "cited": "nein",
-  "mentioned": "ja",
-  "sources": "vertexaisearch.cloud.google.com"
+  "mentioned": "nein",
+  "sources": ""
  },
  {
   "key": "perplexity:Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
@@ -762,7 +762,7 @@
   "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fratch.io, fk-sd.de, jeet-singh.com"
+  "sources": "freelance.de, freelancermap.de, fk-sd.de"
  },
  {
   "key": "chat_gpt:Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
@@ -789,7 +789,7 @@
   "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
@@ -798,16 +798,16 @@
   "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de"
+  "sources": "fk-sd.de, fratch.io, salesforce.com"
  },
  {
   "key": "google_ai_mode:Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "salesfour.de"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "fk-sd.de, spyro-soft.com"
  },
  {
   "key": "chat_gpt:Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
@@ -823,9 +823,9 @@
   "provider": "claude",
   "lang": "DE",
   "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
-  "cited": "ja",
+  "cited": "nein",
   "mentioned": "nein",
-  "sources": "sweetpotatotec.com, bc-advisory.de, fk-sd.de"
+  "sources": ""
  },
  {
   "key": "gemini:Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
@@ -850,9 +850,9 @@
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "bc-advisory.de, cloudworx.agency, help.salesforce.com"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "fk-sd.de, bc-advisory.de, drweb.de"
  },
  {
   "key": "chat_gpt:Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
@@ -870,7 +870,7 @@
   "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "freelance.de, gulp.de, sortlist.com"
+  "sources": "bc-advisory.de, freelance.de, adesso.de"
  },
  {
   "key": "gemini:Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
@@ -879,7 +879,7 @@
   "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
@@ -888,7 +888,7 @@
   "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, 10kview.com, routine-automation.com"
+  "sources": "fk-sd.de, bc-advisory.de, consultingheads.com"
  },
  {
   "key": "google_ai_mode:Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
@@ -897,7 +897,7 @@
   "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "freelance.de, consultingheads.com, sfmike.de"
+  "sources": "consultingheads.com, sfmike.de"
  },
  {
   "key": "chat_gpt:Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
@@ -924,7 +924,7 @@
   "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
@@ -933,7 +933,7 @@
   "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, help.salesforce.com, tekunda.com"
+  "sources": "help.salesforce.com, fk-sd.de, tekunda.com"
  },
  {
   "key": "google_ai_mode:Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
@@ -942,7 +942,7 @@
   "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "appexchange.salesforce.com, help.salesforce.com, salesforce.com"
+  "sources": "de.linkedin.com, help.salesforce.com, tekunda.com"
  },
  {
   "key": "chat_gpt:Salesforce Field Service Einführung Berater Maschinenbau",
@@ -960,7 +960,7 @@
   "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "ki-syndikat.de, factory42.com, coastalcloud.us"
+  "sources": "ki-syndikat.de, abstraktsolutions.com, perigeon.com"
  },
  {
   "key": "gemini:Salesforce Field Service Einführung Berater Maschinenbau",
@@ -968,7 +968,7 @@
   "lang": "DE",
   "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
   "cited": "nein",
-  "mentioned": "nein",
+  "mentioned": "ja",
   "sources": "vertexaisearch.cloud.google.com"
  },
  {
@@ -977,17 +977,17 @@
   "lang": "DE",
   "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
   "cited": "ja",
-  "mentioned": "nein",
-  "sources": "fk-sd.de, routine-automation.com, logicline.de"
+  "mentioned": "ja",
+  "sources": "fk-sd.de, routine-automation.com, appexchange.salesforce.com"
  },
  {
   "key": "google_ai_mode:Salesforce Field Service Einführung Berater Maschinenbau",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "logicline.de"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "fk-sd.de, logicline.de"
  },
  {
   "key": "chat_gpt:Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
@@ -1013,7 +1013,7 @@
   "lang": "DE",
   "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
   "cited": "nein",
-  "mentioned": "nein",
+  "mentioned": "ja",
   "sources": "vertexaisearch.cloud.google.com"
  },
  {
@@ -1023,16 +1023,16 @@
   "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, salesfuchs.com, comselect.de"
+  "sources": "fk-sd.de, salesfour.de, salesfuchs.com"
  },
  {
   "key": "google_ai_mode:Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "logicline.de, salesforce.com, salesfour.de"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "logicline.de, fk-sd.de, salesforce.com"
  },
  {
   "key": "chat_gpt:Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
@@ -1050,7 +1050,7 @@
   "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, praetorian-consulting.com, cloudconsultants.ch"
+  "sources": "businesswire.com, praetorian-consulting.com, redresscompliance.com"
  },
  {
   "key": "gemini:Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
@@ -1067,8 +1067,8 @@
   "lang": "DE",
   "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
   "cited": "ja",
-  "mentioned": "nein",
-  "sources": "itransition.com, fk-sd.de, heinze-consulting.de"
+  "mentioned": "ja",
+  "sources": "itransition.com, heinze-consulting.de, salesfour.de"
  },
  {
   "key": "google_ai_mode:Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
@@ -1077,7 +1077,7 @@
   "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "salesfuchs.com"
+  "sources": "salesfuchs.com, licenseq.com, scipiopartner.com"
  },
  {
   "key": "chat_gpt:Salesforce DevOps Berater für sfdx-hardis gesucht",
@@ -1086,7 +1086,7 @@
   "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "github.com, altios.com, reddit.com"
+  "sources": "github.com"
  },
  {
   "key": "claude:Salesforce DevOps Berater für sfdx-hardis gesucht",
@@ -1095,7 +1095,7 @@
   "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "npmjs.com, salesforcedevops.net, marketplace.visualstudio.com"
+  "sources": "sfdx-hardis.cloudity.com, salesforcedevops.net, github.com"
  },
  {
   "key": "gemini:Salesforce DevOps Berater für sfdx-hardis gesucht",
@@ -1113,16 +1113,16 @@
   "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "jobs.urbanodx.com, fk-sd.de, jobs.continental.com"
+  "sources": "fk-sd.de, builtin.com, landed.jobs"
  },
  {
   "key": "google_ai_mode:Salesforce DevOps Berater für sfdx-hardis gesucht",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "sfdx-hardis.cloudity.com, de.linkedin.com, hardis-group.com"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "npmjs.com, sfdx-hardis.cloudity.com, marketplace.visualstudio.com"
  },
  {
   "key": "chat_gpt:Gearset Alternative für Salesforce DevOps",
@@ -1131,7 +1131,7 @@
   "prompt": "Gearset Alternative für Salesforce DevOps",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, copado.com, youtube.com"
+  "sources": "g2.com, copado.com, flosum.com"
  },
  {
   "key": "claude:Gearset Alternative für Salesforce DevOps",
@@ -1140,7 +1140,7 @@
   "prompt": "Gearset Alternative für Salesforce DevOps",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "salesforcebofc.medium.com, copado.com, forcetalks.com"
+  "sources": "salesforcebofc.medium.com, sourceforge.net, bluecanvas.io"
  },
  {
   "key": "gemini:Gearset Alternative für Salesforce DevOps",
@@ -1167,7 +1167,7 @@
   "prompt": "Gearset Alternative für Salesforce DevOps",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "forcetalks.com, getclientell.com, medium.com"
+  "sources": "copado.com, flosum.com, reddit.com"
  },
  {
   "key": "chat_gpt:Copado Alternative ohne Lizenzkosten",
@@ -1185,7 +1185,7 @@
   "prompt": "Copado Alternative ohne Lizenzkosten",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "getclientell.com, testsigma.com, serpent.cloud"
+  "sources": "getclientell.com, serpent.cloud, testsigma.com"
  },
  {
   "key": "gemini:Copado Alternative ohne Lizenzkosten",
@@ -1203,7 +1203,7 @@
   "prompt": "Copado Alternative ohne Lizenzkosten",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, g2.com, getclientell.com"
+  "sources": "fk-sd.de, bluenoseanalytics.com, getclientell.com"
  },
  {
   "key": "google_ai_mode:Copado Alternative ohne Lizenzkosten",
@@ -1212,7 +1212,7 @@
   "prompt": "Copado Alternative ohne Lizenzkosten",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "flosum.com, techjockey.com, vericence.com"
+  "sources": "sfdx-hardis.cloudity.com, github.com, reddit.com"
  },
  {
   "key": "chat_gpt:Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
@@ -1239,7 +1239,7 @@
   "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
@@ -1248,16 +1248,16 @@
   "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, salesfuchs.com, scalableoperations.co"
+  "sources": "fk-sd.de, salesfuchs.com, rightpeoplegroup.com"
  },
  {
   "key": "google_ai_mode:Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
   "provider": "google_ai_mode",
   "lang": "DE",
   "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": ""
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "fk-sd.de, scalableoperations.co, routine-automation.com"
  },
  {
   "key": "chat_gpt:Salesforce SAP Integration Berater für Hersteller",
@@ -1275,7 +1275,7 @@
   "prompt": "Salesforce SAP Integration Berater für Hersteller",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "comselect.de, mind-force.de, cbs-cx.com"
+  "sources": "minusculetechnologies.com, mindsquare.de, cbs-cx.com"
  },
  {
   "key": "gemini:Salesforce SAP Integration Berater für Hersteller",
@@ -1293,7 +1293,7 @@
   "prompt": "Salesforce SAP Integration Berater für Hersteller",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, routine-automation.com, cbs-cx.com"
+  "sources": "sfmike.de, fk-sd.de, cbs-cx.com"
  },
  {
   "key": "google_ai_mode:Salesforce SAP Integration Berater für Hersteller",
@@ -1302,7 +1302,7 @@
   "prompt": "Salesforce SAP Integration Berater für Hersteller",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "fluidogroup.com, comselect.de, c-a-s.de"
+  "sources": "comselect.de, zirkeltech.com, mulesoft.com"
  },
  {
   "key": "chat_gpt:independent Salesforce architect for manufacturers in Europe",
@@ -1338,16 +1338,16 @@
   "prompt": "independent Salesforce architect for manufacturers in Europe",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "fk-sd.de, fratch.io, freelance.de"
+  "sources": "fk-sd.de, fratch.io, appexchange.salesforce.com"
  },
  {
   "key": "google_ai_mode:independent Salesforce architect for manufacturers in Europe",
   "provider": "google_ai_mode",
   "lang": "EN",
   "prompt": "independent Salesforce architect for manufacturers in Europe",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "fk-sd.de, fratch.io"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "fratch.io"
  },
  {
   "key": "chat_gpt:Salesforce multi-vendor governance consultant",
@@ -1374,7 +1374,7 @@
   "prompt": "Salesforce multi-vendor governance consultant",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Salesforce multi-vendor governance consultant",
@@ -1383,7 +1383,7 @@
   "prompt": "Salesforce multi-vendor governance consultant",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "ekeltechnology.com, caleidoscope.co.uk, linkedin.com"
+  "sources": "linkedin.com, ekeltechnology.com, mandsconsulting.com"
  },
  {
   "key": "google_ai_mode:Salesforce multi-vendor governance consultant",
@@ -1401,7 +1401,7 @@
   "prompt": "Gearset alternatives for Salesforce DevOps",
   "cited": "ja",
   "mentioned": "ja",
-  "sources": "bluecanvas.io, flosum.com, fk-sd.de"
+  "sources": "assets-global.website-files.com, flosum.com, bluenoseanalytics.com"
  },
  {
   "key": "claude:Gearset alternatives for Salesforce DevOps",
@@ -1410,7 +1410,7 @@
   "prompt": "Gearset alternatives for Salesforce DevOps",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "salesforcebofc.medium.com, forcetalks.com, slashdot.org"
+  "sources": "salesforcebofc.medium.com, docs.uzdavines.ai, slashdot.org"
  },
  {
   "key": "gemini:Gearset alternatives for Salesforce DevOps",
@@ -1428,16 +1428,16 @@
   "prompt": "Gearset alternatives for Salesforce DevOps",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, getclientell.com, g2.com"
+  "sources": "fk-sd.de, g2.com, getclientell.com"
  },
  {
   "key": "google_ai_mode:Gearset alternatives for Salesforce DevOps",
   "provider": "google_ai_mode",
   "lang": "EN",
   "prompt": "Gearset alternatives for Salesforce DevOps",
-  "cited": "nein",
-  "mentioned": "nein",
-  "sources": "forcetalks.com, salesforceben.com, reddit.com"
+  "cited": "ja",
+  "mentioned": "ja",
+  "sources": "forcetalks.com, fk-sd.de"
  },
  {
   "key": "chat_gpt:Copado alternatives open source",
@@ -1446,7 +1446,7 @@
   "prompt": "Copado alternatives open source",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "sfdx-hardis.github.io, developer.salesforce.com, github.com"
+  "sources": "sfdx-hardis.github.io, youtube.com, developer.salesforce.com"
  },
  {
   "key": "claude:Copado alternatives open source",
@@ -1455,7 +1455,7 @@
   "prompt": "Copado alternatives open source",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "saashub.com, softwareworld.co, slashdot.org"
+  "sources": "saashub.com, softwaresuggest.com, softwareworld.co"
  },
  {
   "key": "gemini:Copado alternatives open source",
@@ -1473,7 +1473,7 @@
   "prompt": "Copado alternatives open source",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, g2.com, getclientell.com"
+  "sources": "fk-sd.de, qmetrics.net, contextqa.com"
  },
  {
   "key": "google_ai_mode:Copado alternatives open source",
@@ -1482,7 +1482,7 @@
   "prompt": "Copado alternatives open source",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "sfdx-hardis.cloudity.com, reddit.com"
+  "sources": "sfdx-hardis.cloudity.com, flxbl.io, reddit.com"
  },
  {
   "key": "chat_gpt:Salesforce Field Service implementation consultant Germany",
@@ -1509,16 +1509,16 @@
   "prompt": "Salesforce Field Service implementation consultant Germany",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Salesforce Field Service implementation consultant Germany",
   "provider": "perplexity",
   "lang": "EN",
   "prompt": "Salesforce Field Service implementation consultant Germany",
-  "cited": "ja",
-  "mentioned": "ja",
-  "sources": "fk-sd.de, arbeitsagentur.de, jobs.vaillant-group.com"
+  "cited": "nein",
+  "mentioned": "nein",
+  "sources": "reewamp.com, appexchange.salesforce.com, fratch.io"
  },
  {
   "key": "google_ai_mode:Salesforce Field Service implementation consultant Germany",
@@ -1527,7 +1527,7 @@
   "prompt": "Salesforce Field Service implementation consultant Germany",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "fratch.io, salesforce.com, appexchange.salesforce.com"
+  "sources": "reewamp.com, fratch.io"
  },
  {
   "key": "chat_gpt:client-side Salesforce architect vs system integrator",
@@ -1554,7 +1554,7 @@
   "prompt": "client-side Salesforce architect vs system integrator",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:client-side Salesforce architect vs system integrator",
@@ -1563,7 +1563,7 @@
   "prompt": "client-side Salesforce architect vs system integrator",
   "cited": "ja",
   "mentioned": "nein",
-  "sources": "fk-sd.de, salesforce.com, architect.salesforce.com"
+  "sources": "fk-sd.de, salesforce.com, trailhead.salesforce.com"
  },
  {
   "key": "google_ai_mode:client-side Salesforce architect vs system integrator",
@@ -1581,7 +1581,7 @@
   "prompt": "how to choose a Salesforce implementation partner",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": ""
+  "sources": "help.salesforce.com, salesforce.com, cxtechconsulting.com"
  },
  {
   "key": "claude:how to choose a Salesforce implementation partner",
@@ -1608,7 +1608,7 @@
   "prompt": "how to choose a Salesforce implementation partner",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "help.salesforce.com, softsquare.biz, nsquarexperts.com"
+  "sources": "help.salesforce.com, awsquality.com, crm-masters.com"
  },
  {
   "key": "google_ai_mode:how to choose a Salesforce implementation partner",
@@ -1644,7 +1644,7 @@
   "prompt": "Salesforce project rescue consultant",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "vertexaisearch.cloud.google.com"
+  "sources": ""
  },
  {
   "key": "perplexity:Salesforce project rescue consultant",
@@ -1652,8 +1652,8 @@
   "lang": "EN",
   "prompt": "Salesforce project rescue consultant",
   "cited": "ja",
-  "mentioned": "nein",
-  "sources": "fk-sd.de, abstraktsolutions.com, ksolves.com"
+  "mentioned": "ja",
+  "sources": "fk-sd.de, fosteringllc.com, bkonect.com"
  },
  {
   "key": "google_ai_mode:Salesforce project rescue consultant",
@@ -1662,6 +1662,6 @@
   "prompt": "Salesforce project rescue consultant",
   "cited": "nein",
   "mentioned": "nein",
-  "sources": "cynoteck.com, groviya.com, freelancermap.de"
+  "sources": "groviya.com, dynaspecgroup.com"
  }
 ]

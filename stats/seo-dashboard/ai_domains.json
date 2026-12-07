@@ -1,30 +1,30 @@
 [
  {
   "domain": "fk-sd.de",
-  "citations": 55
+  "citations": 57
  },
  {
   "domain": "vertexaisearch.cloud.google.com",
-  "citations": 37
+  "citations": 22
+ },
+ {
+  "domain": "salesforce.com",
+  "citations": 21
  },
  {
   "domain": "help.salesforce.com",
   "citations": 21
  },
  {
-  "domain": "salesforce.com",
-  "citations": 19
- },
- {
-  "domain": "fratch.io",
-  "citations": 12
- },
- {
   "domain": "freelance.de",
   "citations": 12
  },
  {
-  "domain": "mind-force.de",
+  "domain": "fratch.io",
+  "citations": 11
+ },
+ {
+  "domain": "linkedin.com",
   "citations": 9
  },
  {
@@ -36,7 +36,7 @@
   "citations": 8
  },
  {
-  "domain": "reddit.com",
+  "domain": "trailhead.salesforce.com",
   "citations": 8
  },
  {
@@ -44,7 +44,7 @@
   "citations": 8
  },
  {
-  "domain": "getclientell.com",
+  "domain": "sfdx-hardis.cloudity.com",
   "citations": 8
  },
  {
@@ -52,23 +52,11 @@
   "citations": 7
  },
  {
-  "domain": "salesfuchs.com",
+  "domain": "logicline.de",
   "citations": 7
  },
  {
-  "domain": "developer.salesforce.com",
-  "citations": 7
- },
- {
-  "domain": "linkedin.com",
-  "citations": 7
- },
- {
-  "domain": "sfdx-hardis.cloudity.com",
-  "citations": 7
- },
- {
-  "domain": "forcetalks.com",
+  "domain": "github.com",
   "citations": 7
  },
  {
@@ -76,7 +64,19 @@
   "citations": 6
  },
  {
-  "domain": "resources.docs.salesforce.com",
+  "domain": "serpent.cloud",
   "citations": 6
+ },
+ {
+  "domain": "flosum.com",
+  "citations": 6
+ },
+ {
+  "domain": "reddit.com",
+  "citations": 6
+ },
+ {
+  "domain": "gulp.de",
+  "citations": 5
  }
 ]
