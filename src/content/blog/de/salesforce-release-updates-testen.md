@@ -3,6 +3,7 @@ title: "Salesforce Release Updates vor der Durchsetzung testen"
 metaTitle: "Salesforce Release Updates testen: Fristen bis 2027"
 description: "Salesforce setzt Release Updates zu einem geplanten Termin durch. Welche bis Sommer 2027 Hersteller treffen (Stand 11/2026) und wie Sie sie richtig testen."
 pubDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: de
 slug: salesforce-release-updates-testen
 translationKey: salesforce-release-updates
@@ -27,7 +28,7 @@ faq:
 draft: false
 ---
 
-Salesforce Release Updates sind Änderungen der Plattform, die Salesforce im Setup unter Release Updates mit einem Termin aufführt, ab dem Salesforce sie in jeder betroffenen Org durchsetzt. Bis dahin legen Sie fest, wann Sie das neue Verhalten testen: zuerst in einer Sandbox, dann in einem geplanten Produktionsfenster, in dem die Prozessverantwortlichen erreichbar sind. Stand November 2026 betreffen die riskantesten Updates für Hersteller vor allem die Schnittstellen: Der SOAP-Login erfordert ab 1. Dezember 2026 eine neue Berechtigung und ab 31. Januar 2027 strengere Prüfungen, der OAuth 2.0 Username-Password Flow für Connected Apps endet am 20. Februar 2027, und mit Summer '27 wird SOAP login() in älteren API-Versionen abgeschaltet.
+Salesforce Release Updates sind Änderungen der Plattform, die Salesforce im Setup unter Release Updates mit einem Termin aufführt, ab dem Salesforce sie in jeder betroffenen Org durchsetzt. Bis dahin legen Sie fest, wann Sie das neue Verhalten testen: zuerst in einer Sandbox, dann in einem geplanten Produktionsfenster, in dem die Prozessverantwortlichen erreichbar sind. Stand Dezember 2026 betreffen die riskantesten Updates für Hersteller vor allem die Schnittstellen: Der SOAP-Login erfordert seit 1. Dezember 2026 eine neue Berechtigung und ab 31. Januar 2027 strengere Prüfungen, der OAuth 2.0 Username-Password Flow für Connected Apps endet am 20. Februar 2027, und mit Summer '27 wird SOAP login() in älteren API-Versionen abgeschaltet.
 
 ## Was ist ein Salesforce Release Update?
 
@@ -148,4 +149,4 @@ titel: So finden Sie die Aufrufer hinter einem Schnittstellen-Update
 
 ## Erster Schritt: eine Liste mit einem Verantwortlichen für jedes offene Release Update
 
-Öffnen Sie in Produktion das Setup, gehen Sie zu Release Updates und schreiben Sie jedes offene Update mit Termin, Art, Testlauf-Option und den berührten Prozessen in eine Liste. Weisen Sie jedem Update einen namentlichen Verantwortlichen zu, bei Schnittstellen-Updates zusätzlich eine verantwortliche Person auf der Gegenseite. Für den Stand November 2026 beginnen Sie mit dem SOAP-Login: Use Any API Auth bis 1. Dezember und die selten ausgeführten Jobs vor dem 31. Januar 2027.
+Öffnen Sie in Produktion das Setup, gehen Sie zu Release Updates und schreiben Sie jedes offene Update mit Termin, Art, Testlauf-Option und den berührten Prozessen in eine Liste. Weisen Sie jedem Update einen namentlichen Verantwortlichen zu, bei Schnittstellen-Updates zusätzlich eine verantwortliche Person auf der Gegenseite. Beginnen Sie mit dem SOAP-Login: Prüfen Sie, welche Integrationen seit dem 1. Dezember 2026 ohne Use Any API Auth scheitern, und finden Sie die selten ausgeführten Jobs vor dem 31. Januar 2027.

@@ -11,7 +11,7 @@ short: "ERP, KI und Rollout"
 summary: "Welche Daten zwischen SAP und Manufacturing Cloud fließen, wann Agentforce sich lohnt und in welcher Reihenfolge Länder live gehen."
 takeaways:
   - "SAP führt Accounts, Produkte, Aufträge und meist Preise. Die Manufacturing Cloud erhält täglich Ist-Mengen und schickt Boni und Garantie als Gutschrift zurück."
-  - "Ab 1. Dezember 2026 braucht jeder Schnittstellennutzer mit SOAP login() die Berechtigung Use Any API Auth. Summer '27 schaltet es in API 31.0 bis 64.0 ab."
+  - "Seit 1. Dezember 2026 braucht jeder Schnittstellennutzer mit SOAP login() die Berechtigung Use Any API Auth. Summer '27 schaltet es in API 31.0 bis 64.0 ab."
   - "Agentforce lohnt sich zuerst bei lesenden Prozessen mit Volumen und API zum ERP, etwa Händleranfragen zum Auftragsstatus. Eine Aktion kostet 20 Flex Credits."
   - "Ein weltweiter Rollout beginnt mit einem großen Land mit angemessener Komplexität und hält alle Länder zu mindestens 80 Prozent identisch."
   - "Forecast Sets, Definitionen der Data Processing Engine und Expression Sets gehören vor jedem Salesforce-Release in den Regressionstest."

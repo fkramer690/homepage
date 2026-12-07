@@ -3,6 +3,7 @@ title: "How to Test Salesforce Release Updates Before Enforcement"
 metaTitle: "Salesforce Release Updates: Test Before Enforcement"
 description: "Salesforce enforces release updates on a scheduled date. Which ones hit manufacturer orgs by summer 2027, as of November 2026, and how to test them properly."
 pubDate: 2026-11-09
+updatedDate: 2026-12-07
 lang: en
 slug: salesforce-release-updates-testing
 translationKey: salesforce-release-updates
@@ -27,7 +28,7 @@ faq:
 draft: false
 ---
 
-Salesforce release updates are platform changes that Salesforce lists in Setup under Release Updates with the date from which Salesforce enforces them in every affected org. Until then, you decide when to enable the change in your org: first as a test run in a sandbox, then in production in a window you choose, with the process owners available. As of November 2026, the riskiest updates for manufacturers affect integrations: SOAP login needs a new permission from 1 December 2026 and stricter checks from 31 January 2027, the OAuth 2.0 username-password flow for connected apps ends on 20 February 2027, and Summer '27 retires SOAP login() in older API versions.
+Salesforce release updates are platform changes that Salesforce lists in Setup under Release Updates with the date from which Salesforce enforces them in every affected org. Until then, you decide when to enable it: first as a test run in a sandbox, then in production in a window you choose, with the process owners available. As of December 2026, the riskiest updates for manufacturers affect integrations: SOAP login has needed a new permission since 1 December 2026 and stricter checks from 31 January 2027, the OAuth 2.0 username-password flow for connected apps ends on 20 February 2027, and Summer '27 retires SOAP login() in older API versions.
 
 ## What is a Salesforce release update?
 
@@ -148,4 +149,4 @@ title: How to find the callers behind an integration update
 
 ## First step: one list with an owner for every open release update
 
-Open Setup in production, go to Release Updates and write every open update into one list with its date, kind, test run option and the processes it touches. Give each one an owner by name, and for interface updates add the owner of the other side. If you are using the November 2026 list, start with SOAP login: assign Use Any API Auth by 1 December, and identify the jobs that rarely log in before 31 January 2027.
+Open Setup in production, go to Release Updates and write every open update into one list with its date, kind, test run option and the processes it touches. Give each one an owner by name, and for interface updates add the owner of the other side. Start with SOAP login: check which integrations have failed without Use Any API Auth since 1 December 2026, and identify the jobs that rarely log in before 31 January 2027.
