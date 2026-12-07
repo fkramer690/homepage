@@ -898,8 +898,8 @@ const drawings: Record<string, Drawing> = {
   'salesforce-profile-filtering': (l) => `
     ${t(18, 18, l("PROFILE FILTERING · WINTER '27", "PROFILFILTERUNG · WINTER '27"), { fill: D, size: 7 })}
     ${box(18, 28, 140, 22, C)}${t(26, 42, l('own profile', 'eigenes Profil'), { fill: C, size: 7 })}${check(166, 39)}${t(182, 42, l('name visible', 'Name sichtbar'), { size: 7 })}
-    ${box(18, 56, 140, 22)}${t(26, 70, l("flow on owner's profile", 'Flow nach Besitzerprofil'), { size: 7 })}${cross(170, 67)}${t(182, 70, l('empty value', 'leerer Wert'), { size: 7 })}
-    ${box(18, 84, 140, 22)}${t(26, 98, l('rule on creator', 'Regel auf Ersteller'), { size: 7 })}${cross(170, 95)}${t(182, 98, l('does not fire', 'greift nicht'), { size: 7 })}
+    ${box(18, 56, 140, 22)}${t(26, 70, l("owner's profile", 'Profil des Besitzers'), { size: 7 })}${cross(170, 67)}${t(182, 70, l('hidden from users', 'für Benutzer verborgen'), { size: 7 })}
+    ${box(18, 84, 140, 22)}${t(26, 98, l('test as admin', 'Test als Admin'), { size: 7 })}${cross(170, 95)}${t(182, 98, l('bypasses the filter', 'umgeht den Filter'), { size: 7 })}
     ${tag(18, 124, 180, l('Service resource: Technician', 'Serviceressource: Techniker'))}${t(206, 137, l('not the profile', 'nicht das Profil'), { size: 7 })}`,
 
   'salesforce-integration-users-cleanup': (l) => `

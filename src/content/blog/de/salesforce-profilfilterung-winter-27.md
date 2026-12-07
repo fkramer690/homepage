@@ -1,7 +1,7 @@
 ---
-title: "Salesforce-Profilfilterung bricht Logik nach Profilnamen"
-metaTitle: "Salesforce Profilfilterung: was seit Winter '27 bricht"
-description: "Seit Winter '27 blendet die Salesforce-Profilfilterung fremde Profilnamen aus. Welche Flows, Regeln und Zuordnungen still scheitern und was sie ersetzt."
+title: "Salesforce-Profilfilterung trifft Logik mit fremden Profilen"
+metaTitle: "Salesforce Profilfilterung seit Winter '27: was testen"
+description: "Seit Winter '27 verbirgt die Salesforce-Profilfilterung fremde Profilnamen. Welche Zuordnungen und Regeln Sie testen und was Profilprüfungen ersetzt."
 pubDate: 2026-12-07
 lang: de
 slug: salesforce-profilfilterung-winter-27
@@ -10,108 +10,103 @@ topic: security
 categories: [architecture, field-service]
 tags: [Profilfilterung, Berechtigungen, Winter '27, Release Updates, Flows, Field Service]
 takeaways:
-  - "Logik, die das eigene Profil des Benutzers prüft, funktioniert weiter. Gefährdet ist Logik, die das Profil von Besitzer, Ersteller oder Genehmiger liest."
-  - "Admins haben eine Berechtigung, die den Filter aufhebt. Ihr Test ist grün, während Disponent oder Händler einen leeren Wert erhalten."
-  - "Acht Berechtigungen zeigen alle Profilnamen. Wer View All Profiles breit vergibt, verdeckt nur den Konstruktionsfehler, den die Profilfilterung sichtbar macht."
-  - "Ob jemand Techniker ist, gehört in die Serviceressource oder in eine Berechtigung, nicht in den Namen eines Profils."
+  - "Prüfungen auf das eigene Profil des Benutzers funktionieren weiter. Testen müssen Sie Logik, die das Profil von Besitzer, Ersteller oder Genehmiger liest."
+  - "Admins haben eine Berechtigung, die den Filter aufhebt. Ihr Test kann grün sein, während Disponent oder Händler ein anderes Ergebnis erhalten."
+  - "Zuordnungen, Genehmigungen und Validierungen auf fremde Profile kommen zuerst, weil ein falsches Ergebnis dort Geschäftsdaten verändert."
+  - "Der Ersatz richtet sich nach der Frage: Custom Permission für Rechte, Serviceressource für Rollen im Field Service, gepflegtes Feld für Organisationseinheiten."
 faq:
   - q: "Was ist die Profilfilterung in Salesforce?"
-    a: "Die Profilfilterung (Profile Filtering) ist eine Sicherheitseinstellung, mit der Benutzer nur noch ihren eigenen Profilnamen sehen. Wer View All Profiles oder eine von sieben weiteren Administrationsberechtigungen hat, sieht weiterhin alle Profilnamen. Salesforce hat sie mit Summer '26 bereitgestellt und mit Winter '27 durchgesetzt."
+    a: "Die Profilfilterung (Profile Filtering) ist eine Sicherheitseinstellung, mit der Benutzer nur noch ihren eigenen Profilnamen sehen. Wer View All Profiles oder eine von sieben weiteren Administrationsberechtigungen hat, sieht weiterhin alle Profilnamen. Salesforce hat das Release Update mit Summer '26 bereitgestellt und mit Winter '27 durchgesetzt."
   - q: "Welche Berechtigungen heben die Profilfilterung auf?"
     a: "View All Profiles, Customize Application, Manage Users, Manage Profiles and Permission Sets, Create and Set Up Experiences, Manage Customer Users, Manage External Users und Delegated External User Administrator. Wer eine davon hat, sieht alle Profilnamen."
   - q: "Betrifft die Profilfilterung $Profile.Name in Validierungsregeln?"
     a: "Nicht, wenn die Regel das Profil des angemeldeten Benutzers prüft, denn das eigene Profil bleibt für jeden sichtbar. Testen müssen Sie Regeln, die das Profil des Besitzers oder eines anderen Benutzers vergleichen."
   - q: "Kann ich die Profilfilterung abschalten?"
-    a: "Die Salesforce-Hilfe beschreibt die Einstellung Profile Filtering in den User Management Settings als standardmäßig aktiv und abschaltbar; danach sehen wieder alle Benutzer alle Profilnamen. Ich rate davon ab, weil das die alte Offenlegung zurückbringt und die Logik nach Profilnamen bestehen lässt."
+    a: "Ja. Die Salesforce-Hilfe beschreibt die Einstellung Profile Filtering in den User Management Settings als standardmäßig aktiv und abschaltbar; danach sehen wieder alle Benutzer alle Profilnamen. Ich würde das nur als kurze, genehmigte Notmaßnahme nutzen, solange der betroffene Prozess repariert wird, mit festem Datum für das Wiedereinschalten."
 draft: false
 ---
 
-Seit Winter '27 im September und Oktober 2026 in die Produktions-Orgs kam, setzt Salesforce die Profilfilterung durch: Benutzer sehen nur noch ihren eigenen Profilnamen, außer sie haben View All Profiles oder eine von sieben weiteren Administrationsberechtigungen. Flows, die Fälle nach dem Profil des Besitzers zuordnen, Validierungsregeln, die das Profil des Erstellers vergleichen, und Apex, das Benutzer nach Profilnamen auswählt, erhalten für normale Benutzer jetzt leere Werte, meist ohne Fehlermeldung. Der Test des Admins bleibt grün, weil Admins eine dieser Berechtigungen haben. Suchen Sie in den Metadaten nach Profilnamen anderer Benutzer und ersetzen Sie sie durch Berechtigungen oder Benutzerdaten.
+Mit Winter '27 hat Salesforce das Release Update durchgesetzt, das die Profilfilterung standardmäßig einschaltet: Benutzer sehen nur noch ihren eigenen Profilnamen, außer sie haben View All Profiles oder eine von sieben weiteren Administrationsberechtigungen. Prüfungen auf das eigene Profil funktionieren weiter. Betroffen ist Logik, die den Profilnamen eines anderen Benutzers liest, etwa ein Flow, der Fälle nach dem Profil des Besitzers zuordnet, oder eine Validierungsregel, die das Profil des Erstellers vergleicht. Salesforce dokumentiert nicht, wie sich jede Art von Automatisierung verhält. Testen Sie die geschäftskritischen Fälle deshalb jetzt mit einem Disponenten oder Händler, nicht mit einem Admin.
 
 ## Was hat sich mit Winter '27 bei den Profilnamen geändert?
 
-Die Profilfilterung (Profile Filtering) legt fest, wer in einer Org Profilnamen sieht. Laut [Release Note zur Profilfilterung](https://help.salesforce.com/s/articleView?id=release-notes.rn_permissions_profile_filtering_enforced.htm&language=en_US&type=5) stand sie ab Summer '26 bereit und wird mit Winter '27 durchgesetzt, in Lightning Experience und in Salesforce Classic. Die Produktions-Upgrades auf Winter '27 liefen je Instanz an mehreren Wochenenden ab Anfang September, wie der [Release-Countdown im Admin-Blog von Salesforce](https://admin.salesforce.com/blog/2026/admin-winter-27-release-countdown) zeigt. Seit Mitte Oktober 2026 gilt die Änderung in jeder Produktions-Org.
+Die Profilfilterung (Profile Filtering) legt fest, wer in einer Org Profilnamen sieht. Laut [Release Note zur Profilfilterung](https://help.salesforce.com/s/articleView?id=release-notes.rn_permissions_profile_filtering_enforced.htm&language=en_US&type=5) stand das Release Update ab Summer '26 bereit und wurde mit Winter '27 durchgesetzt, in Lightning Experience und in Salesforce Classic. Laut [Release-Countdown im Admin-Blog von Salesforce](https://admin.salesforce.com/blog/2026/admin-winter-27-release-countdown) liefen die Produktions-Upgrades je nach Instanz am 4. September, 2. Oktober und 9. Oktober 2026. Den Termin Ihrer Instanz zeigt Salesforce Trust im Reiter Wartungsvorgänge.
 
-Die [Salesforce-Hilfe zur Profilfilterung](https://help.salesforce.com/s/articleView?id=users_profiles_filtering.htm&language=en_US&type=5) nennt die Berechtigungen, mit denen Benutzer weiterhin alle Profilnamen sehen:
+Die [Salesforce-Hilfe zur Profilfilterung](https://help.salesforce.com/s/articleView?id=users_profiles_filtering.htm&language=en_US&type=5) beschreibt die Einstellung in den User Management Settings als standardmäßig aktiv und abschaltbar. Sie nennt auch die Berechtigungen, mit denen Benutzer weiterhin alle Profilnamen sehen:
 
 ```tabelle
 titel: Berechtigungen, die alle Profilnamen zeigen
-spalten: Berechtigung | Bereich | Wer sie meist hat
-View All Profiles | Profile | Standardmäßig niemand; gedacht für benannte Rollen, die sie brauchen *
-Customize Application | Setup | Admins, oft auch die Entwickler des Partners
-Manage Users | Benutzer | Admins und Benutzerverwaltung
-Manage Profiles and Permission Sets | Profile | Admins
-Create and Set Up Experiences | Portale | Verantwortliche für Portale
-Manage Customer Users | Portale | Delegierte Admins für Kundenportale
-Manage External Users | Portale | Delegierte Admins für Partnerportale
-Delegated External User Administrator | Portale | Händler, die ihr eigenes Team im Portal verwalten
+spalten: Berechtigung | Bereich | Typischer Grund für die Vergabe
+View All Profiles | Profile | Benannte Rollen, die Profilnamen brauchen, etwa wer Login Flows pflegt *
+Customize Application | Setup | Anwendung konfigurieren
+Manage Users | Benutzer | Benutzer verwalten
+Manage Profiles and Permission Sets | Profile | Profile und Permission Sets pflegen
+Create and Set Up Experiences | Portale | Portale einrichten
+Manage Customer Users | Portale | Benutzer im Kundenportal delegiert verwalten
+Manage External Users | Portale | Benutzer im Partnerportal delegiert verwalten
+Delegated External User Administrator | Portale | Händler oder Partner verwalten ihre eigenen Portalbenutzer
 fazit: Quelle: Salesforce-Hilfe, Limit Profile Details to Required Users. Eine dieser Berechtigungen genügt, um alle Profilnamen zu sehen.
 ```
 
-Dieselbe Hilfeseite nennt einige Stellen, an denen Profilnamen sichtbar bleiben, etwa den Setup Audit Trail für Benutzer mit View Setup and Configuration und die Assistenten, die Registerkarten und Datensatztypen den Profilen zuordnen. Eine Einschränkung übersieht man leicht: Bei aktiver Profilfilterung kann nur noch Login Flows anlegen oder ändern, wer View All Profiles hat.
+Dieselbe Hilfeseite nennt Stellen, an denen Profilnamen sichtbar bleiben, etwa den Setup Audit Trail für Benutzer mit View Setup and Configuration und die Assistenten, die Registerkarten und Datensatztypen den Profilen zuordnen. Eine Einschränkung übersieht man leicht: Bei aktiver Profilfilterung können nur Benutzer mit View All Profiles Login Flows anlegen oder ändern.
 
 ## Welche Logik liest den Profilnamen eines anderen Benutzers?
 
-Das eigene Profil zu prüfen ist unkritisch. Eine Validierungsregel, nach der nur der Vertriebsinnendienst Preise ändern darf und die dafür das Profil des angemeldeten Benutzers prüft, sieht den Namen weiterhin. Das Risiko liegt in Logik, die einen anderen Benutzer betrachtet: den Besitzer eines Falls, den Ersteller eines Arbeitsauftrags, den Genehmiger eines Rabatts oder eine Liste von Benutzern. In den Service- und Vertriebs-Orgs von Herstellern lohnt sich der Blick auf fünf Stellen:
+Das eigene Profil zu prüfen ist nicht das Problem. Eine Validierungsregel, die Preisänderungen nur dem Vertriebsinnendienst erlaubt und dafür das Profil des angemeldeten Benutzers prüft, sieht den Namen weiterhin. Das Risiko liegt in Logik, die einen anderen Benutzer betrachtet: den Besitzer eines Falls, den Ersteller eines Arbeitsauftrags, den Genehmiger eines Rabatts oder eine Liste von Benutzern. Welches Ergebnis solche Logik bei aktiver Profilfilterung erhält, beschreibt Salesforce nicht für die einzelnen Kontexte. Die Entwickler des Open-Source-Werkzeugs Jetstream berichteten in einem [Pull Request auf GitHub](https://github.com/jetstreamapp/jetstream/pull/2173), dass Abfragen auf Permission Sets, die zu einem Profil gehören, für jedes Profil außer dem eigenen kein Profil lieferten. Das ist ein beobachteter Fall, keine Regel für jeden Flow, jede Formel und jede Abfrage.
+
+Behandeln Sie deshalb jede Stelle als Testfall und ordnen Sie sie danach, was ein falsches Ergebnis verändern würde:
 
 ```tabelle
-titel: Wo die Profilfilterung das Ergebnis ändert
-spalten: Logik | Typisches Beispiel | Ergebnis für normale Benutzer
-Flow-Entscheidung nach Profil des Besitzers | Fall geht in die Techniker-Queue, wenn das Profil des Besitzers „Servicetechniker“ heißt | Leerer Wert, die Entscheidung nimmt den Standardpfad *
-Validierungsregel auf anderen Benutzer | Händler dürfen nur Arbeitsaufträge schließen, die der interne Service angelegt hat | Der Vergleich ist falsch, der Datensatz wird gespeichert *
-Formelfeld | Zeigt den Profilnamen des Besitzers am Fall | Leer für alle außer Besitzer und Admins
-Apex-Abfrage nach Profilnamen | Wählt alle Disponenten aus, um sie zu benachrichtigen | Weniger oder keine Zeilen, je nach Ausführungsmodus
-Verwaltetes Paket | Ordnet in eigener Logik nach Profilnamen zu | Beim Anbieter nachfragen, der Code ist nicht einsehbar
-fazit: Das Verhalten je Kontext stammt aus Tests von Tool-Herstellern; Salesforce beschreibt nur, was Benutzer sehen. Testen Sie jeden Fall mit dem Benutzer, unter dem er läuft.
+titel: Wo Sie testen, nach geschäftlicher Wirkung
+spalten: Logik | Was schiefgehen kann | Priorität
+Zuordnung nach dem Profil des Besitzers | Fall oder Arbeitsauftrag nimmt einen anderen Pfad, oder der Flow bricht ab | Kritisch *
+Genehmigung oder Validierung nach fremdem Profil | Regel verhält sich anders, Datensatz wird unerwartet gespeichert oder abgelehnt | Kritisch *
+Schnittstelle oder verwaltetes Paket ordnet Benutzer nach Profil zu | Benutzer werden falsch angelegt oder zugeordnet | Hoch
+Anzeige des Profilnamens eines anderen Benutzers | Feld, Liste oder Komponente zeigt einen anderen Wert | Mittel
+Prüfung auf das eigene Profil | Von der Profilfilterung nicht betroffen | Niedrig
+fazit: Das Ergebnis hängt davon ab, wie die Logik mit einem fehlenden Wert umgeht: leeres Feld, Standardpfad, leeres Abfrageergebnis oder Laufzeitfehler sind möglich. Welches eintritt, zeigt nur ein Test mit dem tatsächlich ausführenden Benutzer.
 ```
 
-Die Entwickler des Open-Source-Werkzeugs Jetstream haben den Effekt in einem [Pull Request auf GitHub](https://github.com/jetstreamapp/jetstream/pull/2173) beschrieben: Ohne View All Profiles lieferten ihre Abfragen Datensätze, bei denen das Profil für jedes Profil außer dem eigenen leer war. Kein Fehler, nur fehlende Daten. In einem Flow heißt das: Die Entscheidung fällt auf den Standardausgang, und ein Fall, der in die Field-Service-Queue gehört, geht an den allgemeinen Service.
+Sehen Sie sich Schnittstellen gesondert an. Ein Integrationsuser mit einem Profil für minimale Zugriffsrechte hat womöglich keine der acht Berechtigungen; prüfen Sie, welche Rechte er über Permission Sets und Gruppen erhält. Ordnet Ihre Middleware oder Ihr ERP-Konnektor Salesforce-Benutzer nach Profilnamen zu, etwa um zu entscheiden, wer im ERP als Techniker angelegt wird, fragen Sie den Anbieter oder Ihr Integrationsteam, wie sich die Zuordnung seit Winter '27 verhält.
 
-## Warum der Test des Admins den Fehler nicht findet
+## Warum der Test des Admins den Fehler übersehen kann
 
-Der Admin, der das Release Update testet, hat Customize Application oder Manage Users. Für ihn gilt der Filter also nicht. Der Fall kommt in der richtigen Queue an, die Validierungsregel greift, der Test ist grün. Disponent, Service-Agent oder Händler im Partnerportal haben keine der acht Berechtigungen, und genau bei ihnen werden die Datensätze falsch verarbeitet.
+Wer Customize Application, Manage Users oder eine andere der acht Berechtigungen hat, ist vom Filter nicht betroffen. Die meisten Admins haben mindestens eine davon. Testet ein Admin, kommt der Fall in der richtigen Queue an, die Validierungsregel greift, der Test ist grün. Disponent, Service-Agent oder Händler im Partnerportal haben in der Regel keine der acht Berechtigungen, und genau ihre Datensätze werden womöglich anders verarbeitet.
 
 ```hinweis achtung
-Testen Sie mit den Benutzern, unter denen die Logik im Alltag läuft: Disponent, Techniker in der mobilen Field-Service-App, Service-Agent und Händler im Portal. Prüfen Sie das Ergebnis am Datensatz, nicht nur, ob er gespeichert wird. Ein stiller falscher Pfad ist der typische Fehler.
+Testen Sie mit den Benutzern, die die Logik im Arbeitsalltag auslösen: einem Disponenten, einem Techniker in der mobilen Field-Service-App, einem Service-Agenten und einem Händler im Portal. Prüfen Sie das Ergebnis am Datensatz, also Queue, Besitzer und Status, nicht nur, ob er gespeichert wird.
 ```
 
-Integrationsuser brauchen denselben Blick. Ein Integrationsuser mit einem Profil mit minimalen Rechten hat keine der acht Berechtigungen. Ordnet Ihre Middleware oder Ihr ERP-Konnektor Salesforce-Benutzer nach Profilnamen zu, etwa um zu entscheiden, wer im ERP als Techniker angelegt wird, fragen Sie den Anbieter oder Ihr Integrationsteam, wie sich die Zuordnung seit Winter '27 verhält.
+Weil Winter '27 schon live ist, zählt die Reihenfolge. Prüfen Sie zuerst die kritischen Prozesse. Verhält sich einer davon falsch, dämmen Sie den Fehler sofort ein, etwa mit einer manuellen Kontrolle durch die Disposition. Braucht ein Integrationsuser View All Profiles, vergeben Sie die Berechtigung erst, wenn ein Test die Profilfilterung als Ursache bestätigt hat. Sie geht nur an diesen einen Benutzer, erhält ein Enddatum, und vorher wird geklärt, welche Daten die Schnittstelle damit zusätzlich exportiert. Bleibt nur das Abschalten der Profilfilterung, lassen Sie es von der IT-Sicherheit als befristete Ausnahme mit festem Datum für das Wiedereinschalten genehmigen. Danach planen Sie den Umbau.
 
-Bei Apex kommt eine weitere Größe hinzu. Ab API-Version 67.0 läuft Apex standardmäßig im User Mode, wie ich in [API 67.0: Warum Apex im User Mode weniger sieht](/blog/api-67-apex-user-mode-weniger-datensaetze/) beschreibe. Salesforce dokumentiert nicht, wie die Profilfilterung mit System Mode und User Mode zusammenspielt. Ob eine Klasse betroffen ist, zeigt also nur ein Test mit dem tatsächlich ausführenden Benutzer.
+## Den Ersatz danach wählen, was die Logik meint
 
-## Profilnamen durch Berechtigungen und Daten ersetzen
-
-Ein Profilname war nie ein guter Schalter für Geschäftslogik. Profile werden umbenannt, je Land kopiert oder zusammengelegt, sobald Rechte in Permission Sets wandern, wie ich es im Artikel zum [Salesforce-Berechtigungskonzept mit Permission Sets](/blog/salesforce-berechtigungskonzept-permission-sets/) empfehle. Die Profilfilterung macht diese Schwäche nur sichtbar. Was den Profilnamen ersetzt, hängt von der Frage ab, die die Logik stellt:
+Ein Profilname ist ein anfälliger Schalter für Geschäftslogik, besonders bei Zuordnungen, organisatorischen Rollen und Prüfungen auf andere Benutzer. Profile werden umbenannt, je Land kopiert oder zusammengelegt, sobald Rechte in Permission Sets verlagert werden, wie ich es im Artikel zum [Salesforce-Berechtigungskonzept mit Permission Sets](/blog/salesforce-berechtigungskonzept-permission-sets/) empfehle. Die Profilfilterung macht diese Schwäche nur sichtbar. Der Ersatz hängt davon ab, wofür der Profilname stand:
 
 ```tabelle
-titel: Was die Logik statt des Profilnamens fragt
-spalten: Frage in der Logik | Ersatz | Gilt für
-Darf der angemeldete Benutzer das? | Custom Permission in einem Permission Set, geprüft in Flows und Regeln * | Nur den angemeldeten Benutzer
-Ist der Besitzer Techniker oder Disponent? | Aktive Serviceressource mit Ressourcentyp Techniker oder Disponent * | Jeden Benutzer
-Welches Team bearbeitet den Datensatz? | Mitgliedschaft in Queue oder öffentlicher Gruppe, oder ein Feld am Datensatz | Jeden Benutzer
-Gehört der Benutzer zu einer Region oder Sparte? | Gepflegtes Feld am Benutzer, befüllt aus Personalsystem oder ERP | Jeden Benutzer
-fazit: Eine Custom Permission gibt nur für den Benutzer Auskunft, der die Logik ausführt. Für Besitzer oder Ersteller brauchen Sie Daten, die jeder Benutzer lesen darf.
+titel: Was den Profilnamen ersetzt
+spalten: Die Logik fragt nach | Ersatz | Hinweis
+Einem Recht des angemeldeten Benutzers | Custom Permission in einem Permission Set * | Gibt nur für den Benutzer Auskunft, der die Logik ausführt
+Einer Rolle im Field Service | Aktive Serviceressource mit Ressourcentyp Techniker oder Disponent * | Nur für Benutzer, die als Serviceressource angelegt sind
+Der Zugehörigkeit zu einer Einheit | Gepflegtes Feld am Benutzer, befüllt aus Personalsystem oder ERP | Braucht jemanden, der es aktuell hält
+Dem Ziel eines Datensatzes | Queue, Skills, Gebiet oder eine ausdrückliche Zuordnungsregel | Gruppenmitgliedschaft allein regelt Zugriff, keine Zuständigkeit
+fazit: Hinter einer Profilprüfung stecken oft mehrere Fragen. Trennen Sie sie, bevor Sie die Logik neu bauen.
 ```
 
-Die zweite Zeile ist für Field Service die wichtigste. Ob jemand Techniker ist, steht schon in Salesforce: Das [Objekt Service Resource](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_serviceresource.htm) verbindet einen Benutzer mit einem Ressourcentyp wie Technician oder Dispatcher und hat ein Kennzeichen für aktiv. Terminplanung und Disposition arbeiten ohnehin mit diesen Datensätzen. Ein Flow, der fragt „Hat der Besitzer eine aktive Serviceressource vom Typ Techniker?“, funktioniert auch nach der nächsten Bereinigung der Profile.
-
-View All Profiles hat seinen Platz: bei den Personen, die Login Flows pflegen, und bei Benutzerverwaltern ohne volle Admin-Rechte. Wer die Berechtigung jedem Disponenten gibt, damit die alten Flows wieder laufen, öffnet, was Salesforce gerade geschlossen hat, und bindet die Logik weiter an Profilnamen.
+Im Field Service ist die Serviceressource meist der passende Ersatz. Das [Objekt Service Resource](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_serviceresource.htm) verbindet einen Benutzer mit einem Ressourcentyp wie Technician oder Dispatcher und enthält das Feld Aktiv; die Terminplanung arbeitet ohnehin mit diesen Datensätzen. Ein Flow, der prüft, ob der Besitzer eine aktive Serviceressource vom Typ Techniker hat, hängt nicht mehr an Profilnamen. Er deckt aber keine Queues als Besitzer ab, keine Benutzer ohne Serviceressource und nicht die Frage, ob jemand einen Prozess ausführen darf; dafür braucht es Custom Permissions, gepflegte Felder oder Zuordnungsregeln.
 
 ```vertiefung Für Entwickler
-titel: Verweise auf fremde Profile finden und testen
-- Flows, Validierungsregeln, Formelfelder, Apex-Klassen und Trigger, Genehmigungsprozesse und Lightning-Komponenten abrufen und nach Profile.Name, ProfileId und Profile.Id in Beziehungspfaden suchen, etwa Owner.Profile.Name, CreatedBy.Profile.Name oder LastModifiedBy.Profile.Name.
-- Verweise auf $Profile.Name oder UserInfo.getProfileId() betreffen das eigene Profil des ausführenden Benutzers und bleiben lesbar. Für die nächste Bereinigung der Profile gehören sie trotzdem auf die Liste.
-- Prüfungen auf den angemeldeten Benutzer durch eine Custom Permission ersetzen: $Permission.Ihre_Berechtigung in Flows, Formeln und Validierungsregeln, FeatureManagement.checkPermission in Apex.
-- Für Logik nach dem Besitzer ServiceResource über RelatedRecordId mit IsActive = true und ResourceType = 'T' oder 'D' abfragen oder die Gruppenmitgliedschaft prüfen, nicht das Profil des Besitzers.
-- In einer Sandbox mit System.runAs und einem Benutzer auf einem Fachprofil ohne die acht Berechtigungen testen. Apex vor leeren Abfrageergebnissen schützen, bevor die erste Zeile gelesen wird.
+titel: Suchtreffer einordnen
+- Zuerst testen: Profilnamen, die über eine Beziehung zu einem anderen Benutzer gelesen werden (Owner.Profile.Name, CreatedBy.Profile.Name, LastModifiedBy.Profile.Name), Profilnamen in WHERE-Bedingungen auf User und Abfragen, die andere Profile als das des ausführenden Benutzers erwarten, auch über Permission Sets, die zu einem Profil gehören.
+- Technische Schuld, nicht akut: fest eingetragene Profil-IDs in Code, Custom Metadata, Custom Settings oder Flow-Konstanten sowie Profilnamen als Text in Formeln. Die Profilfilterung betrifft Namen; fest eingetragene IDs machen Deployments zwischen getrennten Orgs anfällig.
+- Nicht betroffen: $Profile.Name, $User.ProfileId und UserInfo.getProfileId() für den ausführenden Benutzer.
+- An anderer Stelle in der Org: Berichtsfilter und die Konfiguration verwalteter Pakete. Außerhalb der Org: Benutzerzuordnungen in Middleware und ERP-Konnektoren. Im Code verwalteter Pakete: beim Anbieter nachfragen.
+- Ersatz: $Permission in Flows, Formeln und Validierungsregeln, FeatureManagement.checkPermission in Apex; für Prüfungen auf den Besitzer ServiceResource über RelatedRecordId mit IsActive und ResourceType.
+- Mit System.runAs und einem Benutzer auf einem Fachprofil ohne die acht Berechtigungen testen, getrennt für Beziehungsfelder im SELECT und Profilnamen im WHERE.
 ```
 
-## Rechenbeispiel: eine Service-Org mit zwölf Fundstellen
+Rechenbeispiel mit angenommenen Zahlen: Ein Maschinenbauer nutzt Service Cloud und Field Service mit einem Händlerportal. Die Suche in den Metadaten findet zwölf Stellen. Vier prüfen das eigene Profil des Benutzers und erhalten die niedrigste Priorität. Fünf Flows ordnen Fälle und Arbeitsaufträge nach dem Profil des Besitzers zu, zwei Validierungsregeln vergleichen das Profil des Erstellers; diese sieben sind kritisch und werden zuerst mit einem Disponenten und einem Händler getestet. Die zwölfte Stelle ist ein verwaltetes Paket, das Händlerbenutzer zuordnet; dazu geht eine schriftliche Frage an den Anbieter. Danach klärt das Team, was jede Prüfung eigentlich fragt. Die fünf Flows fragen nach der Rolle als Techniker und prüfen künftig die Serviceressource. Die zwei Validierungsregeln fragen nach dem Kanal, über den der Arbeitsauftrag angelegt wurde, und prüfen künftig ein Feld, das beim Anlegen einmal gesetzt wird: Händlerportal oder intern.
 
-Rechenbeispiel mit angenommenen Zahlen: Ein Maschinenbauer nutzt Service Cloud und Field Service für 300 interne Benutzer und ein Händlerportal. Die Suche nach Verweisen auf fremde Profile in den Metadaten ergibt zwölf Treffer. Vier betreffen das eigene Profil des Benutzers und bleiben unverändert. Fünf Flows ordnen Fälle und Arbeitsaufträge nach dem Profil des Besitzers zu; sie prüfen künftig die Serviceressource und ihren Typ, die die Disposition ohnehin pflegt. Zwei Validierungsregeln vergleichen das Profil des Erstellers; sie verwenden künftig ein eigenes Feld am Arbeitsauftrag, das den Kanal festhält, Händlerportal oder intern. Der letzte Treffer ist ein verwaltetes Paket, das Händlerbenutzer nach Profilnamen zuordnet. Der Anbieter bestätigt das Problem und liefert eine Korrektur; bis dahin legt die Portalverantwortliche neue Händlerbenutzer von Hand an.
+## Erster Schritt: Zuordnung nach Besitzerprofil als Disponent testen
 
-Der Test nach den Änderungen läuft mit vier Benutzern: Disponent, Techniker, Service-Agent und Händler. Jeder legt den Datensatz an, den er im Alltag anlegt, und das Team prüft Queue und Besitzer am Ergebnis.
-
-## Erster Schritt: Flows und Validierungsregeln nach Profile.Name durchsuchen
-
-Rufen Sie die Metadaten Ihrer Produktions-Org ab oder lassen Sie sie sich vom Partner geben, und durchsuchen Sie Flows, Validierungsregeln, Formelfelder und Apex nach Profilnamen, die über eine Beziehung wie Owner, CreatedBy oder einen Genehmiger gelesen werden. Notieren Sie zu jedem Treffer, welcher Geschäftsprozess ihn nutzt und unter welchem Benutzer er läuft. Melden Sie sich dann in einer Full Sandbox als Disponent oder Händler an und gehen Sie den Prozess einmal durch. Jeder Treffer, der ein anderes Ergebnis liefert als beim Admin, kommt auf die Liste für das nächste Release, zusammen mit den Punkten aus Winter '27 im Artikel [Salesforce Release Updates vor der Durchsetzung testen](/blog/salesforce-release-updates-testen/). Wenn Sie zu dieser Liste eine zweite Meinung möchten, beschreibt die Seite zur [Salesforce-Architektur](/leistungen/salesforce-architektur/), wie ich arbeite.
+Listen Sie die Prozesse auf, bei denen Zuordnung, Genehmigung oder Validierung vom Profil eines anderen Benutzers abhängen, etwa vom Besitzer oder Ersteller. Melden Sie sich für jeden davon in einer Full Sandbox als Disponent, Service-Agent oder Händler an, führen Sie den Prozess einmal aus und vergleichen Sie Queue, Besitzer und Status mit dem Ergebnis beim Admin. Prüfen Sie bei den kritischen Prozessen auch die Datensätze in Produktion, die seit Ihrem Upgrade auf Winter '27 entstanden sind, etwa Fälle in der Standard-Queue oder Genehmigungen ohne den erwarteten Genehmiger. Jede Abweichung wird zuerst eingedämmt und dann behoben, zusammen mit den übrigen Punkten aus Winter '27 im Artikel [Salesforce Release Updates vor der Durchsetzung testen](/blog/salesforce-release-updates-testen/). Wenn Sie zu dieser Liste eine zweite Meinung möchten, beschreibt die Seite zur [Salesforce-Architektur](/leistungen/salesforce-architektur/), wie ich arbeite.
