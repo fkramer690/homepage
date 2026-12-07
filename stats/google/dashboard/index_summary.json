@@ -1,6 +1,6 @@
 [
  {
-  "day": "2026-12-06",
+  "day": "2026-12-07",
   "sitemapUrls": 568,
   "inspected": 568,
   "failed": 0,
@@ -12,11 +12,11 @@
    },
    {
     "coverage": "Discovered - currently not indexed",
-    "urls": 24
+    "urls": 19
    },
    {
     "coverage": "URL is unknown to Google",
-    "urls": 9
+    "urls": 14
    }
   ]
  }

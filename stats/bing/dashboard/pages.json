@@ -2,32 +2,44 @@
  {
   "page": "https://www.fk-sd.de/blog/change-kurve/",
   "clicks": 0,
-  "impressions": 100,
+  "impressions": 107,
   "position": 7.2
  },
  {
   "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
   "clicks": 1,
-  "impressions": 46,
-  "position": 5.9
+  "impressions": 70,
+  "position": 6.6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
   "clicks": 0,
-  "impressions": 39,
-  "position": 6.9
+  "impressions": 49,
+  "position": 7.1
  },
  {
   "page": "https://www.fk-sd.de/blog/change-management-modelle/",
   "clicks": 1,
-  "impressions": 32,
+  "impressions": 42,
   "position": 4.9
  },
  {
   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
   "clicks": 0,
-  "impressions": 18,
-  "position": 6.2
+  "impressions": 19,
+  "position": 6.4
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 9.1
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 6.9
  },
  {
   "page": "https://www.fk-sd.de/blog/hypercare-phase-salesforce-go-live/",
@@ -36,16 +48,22 @@
   "position": 8.6
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
+  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
   "clicks": 0,
   "impressions": 9,
-  "position": 7.2
+  "position": 7.4
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
   "clicks": 0,
-  "impressions": 9,
-  "position": 8
+  "impressions": 8,
+  "position": 7.1
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 8.1
  },
  {
   "page": "https://www.fk-sd.de/en/blog/einstein-trust-layer-what-it-protects/",
@@ -66,12 +84,6 @@
   "position": 4.9
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 6.7
- },
- {
   "page": "https://www.fk-sd.de/en/",
   "clicks": 0,
   "impressions": 7,
@@ -80,8 +92,14 @@
  {
   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
   "clicks": 0,
-  "impressions": 5,
-  "position": 6.6
+  "impressions": 6,
+  "position": 6.2
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 4.5
  },
  {
   "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
@@ -90,16 +108,10 @@
   "position": 8.4
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
   "clicks": 0,
   "impressions": 5,
-  "position": 8.2
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 7.8
+  "position": 3.2
  },
  {
   "page": "https://www.fk-sd.de/blog/nachbestellen-b2b-shop-vorlagen/",
@@ -120,16 +132,16 @@
   "position": 4.5
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 4.5
- },
- {
   "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
   "clicks": 0,
   "impressions": 4,
   "position": 5.5
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 4.5
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
@@ -168,22 +180,16 @@
   "position": 5.3
  },
  {
-  "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
   "clicks": 0,
   "impressions": 3,
-  "position": 4
+  "position": 6
  },
  {
   "page": "https://www.fk-sd.de/blog/kundenpreise-b2b-commerce-preisbuecher-erp/",
   "clicks": 0,
   "impressions": 3,
   "position": 3
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
@@ -216,6 +222,18 @@
   "position": 6
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 6
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/meshmesh-salesforce-org-pruefen/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8.7
+ },
+ {
   "page": "https://www.fk-sd.de/blog/b2b-commerce-preise-gmv-modell/",
   "clicks": 1,
   "impressions": 2,
@@ -228,18 +246,6 @@
   "position": 4
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
   "clicks": 0,
   "impressions": 2,
@@ -250,6 +256,18 @@
   "clicks": 0,
   "impressions": 2,
   "position": 5.5
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
  },
  {
   "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
@@ -274,24 +292,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 5
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/copado-gearset-provar-ai-agents/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/ship-and-debit-price-protection-distributors/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
  },
  {
   "page": "https://www.fk-sd.de/blog/salesforce-passwort-integrationen-2027/",

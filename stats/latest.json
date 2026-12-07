@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-06T14:22:29.300Z",
+  "generatedAt": "2026-12-07T04:48:00.341Z",
   "range": {
-    "start": "2026-11-06",
-    "end": "2026-12-06"
+    "start": "2026-11-07",
+    "end": "2026-12-07"
   },
   "browsers": [
     {
-      "count": 790,
+      "count": 780,
       "dimensions": {
         "userAgentBrowser": "Unknown"
       },
       "sum": {
-        "visits": 730
+        "visits": 720
       }
     },
     {
-      "count": 790,
+      "count": 760,
       "dimensions": {
         "userAgentBrowser": "Chrome"
       },
@@ -89,21 +89,21 @@
       }
     },
     {
-      "count": 500,
-      "dimensions": {
-        "countryName": "DE"
-      },
-      "sum": {
-        "visits": 140
-      }
-    },
-    {
       "count": 490,
       "dimensions": {
         "countryName": "CN"
       },
       "sum": {
         "visits": 490
+      }
+    },
+    {
+      "count": 480,
+      "dimensions": {
+        "countryName": "DE"
+      },
+      "sum": {
+        "visits": 130
       }
     },
     {
@@ -145,15 +145,6 @@
     {
       "count": 30,
       "dimensions": {
-        "countryName": "SG"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 30,
-      "dimensions": {
         "countryName": "FR"
       },
       "sum": {
@@ -182,6 +173,15 @@
       "count": 10,
       "dimensions": {
         "countryName": "ID"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "countryName": "SG"
       },
       "sum": {
         "visits": 10
@@ -252,15 +252,6 @@
     }
   ],
   "daily": [
-    {
-      "count": 40,
-      "dimensions": {
-        "date": "2026-11-06"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
     {
       "count": 20,
       "dimensions": {
@@ -507,7 +498,7 @@
   ],
   "devices": [
     {
-      "count": 1650,
+      "count": 1620,
       "dimensions": {
         "deviceType": "desktop"
       },
@@ -516,12 +507,12 @@
       }
     },
     {
-      "count": 340,
+      "count": 330,
       "dimensions": {
         "deviceType": "mobile"
       },
       "sum": {
-        "visits": 250
+        "visits": 240
       }
     },
     {
@@ -545,12 +536,12 @@
       }
     },
     {
-      "count": 150,
+      "count": 130,
       "dimensions": {
         "requestPath": "/"
       },
       "sum": {
-        "visits": 140
+        "visits": 130
       }
     },
     {
@@ -628,15 +619,6 @@
     {
       "count": 30,
       "dimensions": {
-        "requestPath": "/masterclass/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 30,
-      "dimensions": {
         "requestPath": "/masterclass/b2b-commerce/"
       },
       "sum": {
@@ -664,19 +646,19 @@
     {
       "count": 20,
       "dimensions": {
-        "requestPath": "/og/en/botsitting-salesforce-projects-tools.png"
+        "requestPath": "/masterclass/"
       },
       "sum": {
-        "visits": 20
+        "visits": 10
       }
     },
     {
       "count": 20,
       "dimensions": {
-        "requestPath": "/en/masterclass/field-service/"
+        "requestPath": "/og/en/botsitting-salesforce-projects-tools.png"
       },
       "sum": {
-        "visits": 0
+        "visits": 20
       }
     },
     {
@@ -709,6 +691,15 @@
     {
       "count": 20,
       "dimensions": {
+        "requestPath": "/en/blog/ai-coding-tools-works-council-gdpr/"
+      },
+      "sum": {
+        "visits": 0
+      }
+    },
+    {
+      "count": 20,
+      "dimensions": {
         "requestPath": "/en/blog/salesforce-object-ownership-matrix/"
       },
       "sum": {
@@ -718,16 +709,16 @@
   ],
   "referers": [
     {
-      "count": 1330,
+      "count": 1320,
       "dimensions": {
         "refererHost": ""
       },
       "sum": {
-        "visits": 1330
+        "visits": 1320
       }
     },
     {
-      "count": 510,
+      "count": 480,
       "dimensions": {
         "refererHost": "www.fk-sd.de"
       },
@@ -801,36 +792,6 @@
   ],
   "pagesDaily": [
     {
-      "count": 20,
-      "dimensions": {
-        "date": "2026-11-06",
-        "requestPath": "/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-06",
-        "requestPath": "/masterclass/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-06",
-        "requestPath": "/masterclass/ki-salesforce/begriffe-und-landkarte/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
       "count": 10,
       "dimensions": {
         "date": "2026-11-07",
@@ -884,37 +845,17 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-09",
-        "requestPath": "/en/blog/field-service-case-to-work-order/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-09",
-        "requestPath": "/leistungen/salesforce-schnittstellen/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-09",
-        "requestPath": "/leistungen/projektsteuerung-nearshore/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-09",
         "requestPath": "/en/blog/salesforce-dx-mcp-server-end-of-life/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-09",
+        "requestPath": "/en/blog/field-service-case-to-work-order/"
       },
       "sum": {
         "visits": 10
@@ -944,20 +885,30 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-09",
-        "requestPath": "/en/blog/aiforce-salesforce-in-claude-and-slack/"
+        "requestPath": "/leistungen/projektsteuerung-nearshore/"
       },
       "sum": {
         "visits": 10
       }
     },
     {
-      "count": 20,
+      "count": 10,
       "dimensions": {
-        "date": "2026-11-10",
+        "date": "2026-11-09",
         "requestPath": "/leistungen/salesforce-schnittstellen/"
       },
       "sum": {
-        "visits": 20
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-09",
+        "requestPath": "/en/blog/aiforce-salesforce-in-claude-and-slack/"
+      },
+      "sum": {
+        "visits": 10
       }
     },
     {
@@ -971,60 +922,20 @@
       }
     },
     {
-      "count": 10,
+      "count": 20,
       "dimensions": {
         "date": "2026-11-10",
-        "requestPath": "/leistungen/devops-und-release-management/"
+        "requestPath": "/leistungen/salesforce-schnittstellen/"
       },
       "sum": {
-        "visits": 10
+        "visits": 20
       }
     },
     {
       "count": 10,
       "dimensions": {
         "date": "2026-11-10",
-        "requestPath": "/en/blog/ai-coding-tools-works-council-gdpr/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-10",
-        "requestPath": "/en/blog/field-service-scheduling-console-dispatchers/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-10",
-        "requestPath": "/masterclass/change-management/change-management-adkar-diagnose/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-10",
-        "requestPath": "/en/blog/ai-native-salesforce-delivery-process/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-10",
-        "requestPath": "/blog/change-management-modelle/"
+        "requestPath": "/en/masterclass/ai-salesforce/"
       },
       "sum": {
         "visits": 10
@@ -1044,20 +955,60 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-10",
-        "requestPath": "/en/masterclass/ai-salesforce/"
+        "requestPath": "/blog/change-management-modelle/"
       },
       "sum": {
         "visits": 10
       }
     },
     {
-      "count": 40,
+      "count": 10,
       "dimensions": {
-        "date": "2026-11-11",
-        "requestPath": "/en/masterclass/ai-salesforce/"
+        "date": "2026-11-10",
+        "requestPath": "/masterclass/change-management/change-management-adkar-diagnose/"
       },
       "sum": {
-        "visits": 40
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-10",
+        "requestPath": "/en/blog/field-service-scheduling-console-dispatchers/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-10",
+        "requestPath": "/en/blog/ai-native-salesforce-delivery-process/"
+      },
+      "sum": {
+        "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-10",
+        "requestPath": "/en/blog/ai-coding-tools-works-council-gdpr/"
+      },
+      "sum": {
+        "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-10",
+        "requestPath": "/leistungen/devops-und-release-management/"
+      },
+      "sum": {
+        "visits": 10
       }
     },
     {
@@ -1068,6 +1019,26 @@
       },
       "sum": {
         "visits": 40
+      }
+    },
+    {
+      "count": 40,
+      "dimensions": {
+        "date": "2026-11-11",
+        "requestPath": "/en/masterclass/ai-salesforce/"
+      },
+      "sum": {
+        "visits": 40
+      }
+    },
+    {
+      "count": 30,
+      "dimensions": {
+        "date": "2026-11-11",
+        "requestPath": "/masterclass/b2b-commerce/"
+      },
+      "sum": {
+        "visits": 30
       }
     },
     {
@@ -1091,20 +1062,10 @@
       }
     },
     {
-      "count": 30,
-      "dimensions": {
-        "date": "2026-11-11",
-        "requestPath": "/masterclass/b2b-commerce/"
-      },
-      "sum": {
-        "visits": 30
-      }
-    },
-    {
       "count": 20,
       "dimensions": {
         "date": "2026-11-11",
-        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
+        "requestPath": "/en/blog/"
       },
       "sum": {
         "visits": 20
@@ -1124,7 +1085,7 @@
       "count": 20,
       "dimensions": {
         "date": "2026-11-11",
-        "requestPath": "/en/blog/"
+        "requestPath": "/leistungen/salesforce-architektur/"
       },
       "sum": {
         "visits": 20
@@ -1134,7 +1095,7 @@
       "count": 20,
       "dimensions": {
         "date": "2026-11-11",
-        "requestPath": "/leistungen/salesforce-architektur/"
+        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
       },
       "sum": {
         "visits": 20
@@ -1144,10 +1105,10 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-11",
-        "requestPath": "/en/blog/agentforce-agent-api-dealer-apps/"
+        "requestPath": "/en/blog/ai-native-salesforce-delivery-process/"
       },
       "sum": {
-        "visits": 10
+        "visits": 0
       }
     },
     {
@@ -1155,16 +1116,6 @@
       "dimensions": {
         "date": "2026-11-11",
         "requestPath": "/blog/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-11",
-        "requestPath": "/en/blog/account-forecasting-sales-volume-planning/"
       },
       "sum": {
         "visits": 10
@@ -1194,16 +1145,6 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-11",
-        "requestPath": "/en/blog/ai-native-salesforce-delivery-process/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-11",
         "requestPath": "/en/"
       },
       "sum": {
@@ -1218,6 +1159,26 @@
       },
       "sum": {
         "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-11",
+        "requestPath": "/en/blog/account-forecasting-sales-volume-planning/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-11",
+        "requestPath": "/en/blog/agentforce-agent-api-dealer-apps/"
+      },
+      "sum": {
+        "visits": 10
       }
     },
     {
@@ -1244,20 +1205,10 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-12",
-        "requestPath": "/"
+        "requestPath": "/en/masterclass/field-service/"
       },
       "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-12",
-        "requestPath": "/masterclass/ki-salesforce/teamarbeit-und-delivery/"
-      },
-      "sum": {
-        "visits": 10
+        "visits": 0
       }
     },
     {
@@ -1274,10 +1225,20 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-12",
-        "requestPath": "/en/masterclass/field-service/"
+        "requestPath": "/masterclass/ki-salesforce/teamarbeit-und-delivery/"
       },
       "sum": {
-        "visits": 0
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-12",
+        "requestPath": "/"
+      },
+      "sum": {
+        "visits": 10
       }
     },
     {
@@ -1344,7 +1305,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-16",
-        "requestPath": "/"
+        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
       },
       "sum": {
         "visits": 10
@@ -1354,7 +1315,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-16",
-        "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
+        "requestPath": "/"
       },
       "sum": {
         "visits": 10
@@ -1404,6 +1365,16 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-18",
+        "requestPath": "/en/masterclass/field-service/"
+      },
+      "sum": {
+        "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-18",
         "requestPath": "/en/blog/salesforce-document-builder-limits-workarounds/"
       },
       "sum": {
@@ -1421,13 +1392,13 @@
       }
     },
     {
-      "count": 10,
+      "count": 20,
       "dimensions": {
-        "date": "2026-11-18",
-        "requestPath": "/en/masterclass/field-service/"
+        "date": "2026-11-19",
+        "requestPath": "/en/blog/what-is-agentforce/"
       },
       "sum": {
-        "visits": 0
+        "visits": 20
       }
     },
     {
@@ -1441,20 +1412,20 @@
       }
     },
     {
-      "count": 20,
+      "count": 10,
       "dimensions": {
         "date": "2026-11-19",
-        "requestPath": "/en/blog/what-is-agentforce/"
+        "requestPath": "/en/blog/manufacturing-cloud-global-rollout/"
       },
       "sum": {
-        "visits": 20
+        "visits": 10
       }
     },
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-11-19",
-        "requestPath": "/en/blog/manufacturing-cloud-global-rollout/"
+        "date": "2026-11-20",
+        "requestPath": "/en/blog/what-is-agentforce/"
       },
       "sum": {
         "visits": 10
@@ -1475,16 +1446,6 @@
       "dimensions": {
         "date": "2026-11-20",
         "requestPath": "/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-20",
-        "requestPath": "/en/blog/what-is-agentforce/"
       },
       "sum": {
         "visits": 10
@@ -1534,16 +1495,6 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-24",
-        "requestPath": "/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-24",
         "requestPath": "/en/blog/salesforce-forward-deployed-engineer/"
       },
       "sum": {
@@ -1553,8 +1504,8 @@
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-11-25",
-        "requestPath": "/en/blog/ai-native-delivery-smaller-salesforce-teams/"
+        "date": "2026-11-24",
+        "requestPath": "/"
       },
       "sum": {
         "visits": 10
@@ -1574,7 +1525,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-25",
-        "requestPath": "/en/blog/salesforce-ui-testing-ai-agent/"
+        "requestPath": "/en/blog/ai-native-delivery-smaller-salesforce-teams/"
       },
       "sum": {
         "visits": 10
@@ -1583,8 +1534,8 @@
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-11-26",
-        "requestPath": "/blog/b2b-store-laender-marken-haendler/"
+        "date": "2026-11-25",
+        "requestPath": "/en/blog/salesforce-ui-testing-ai-agent/"
       },
       "sum": {
         "visits": 10
@@ -1624,16 +1575,6 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-26",
-        "requestPath": "/masterclass/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-26",
         "requestPath": "/en/blog/"
       },
       "sum": {
@@ -1643,11 +1584,21 @@
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-11-27",
-        "requestPath": "/en/blog/ai-coding-costs-salesforce-project/"
+        "date": "2026-11-26",
+        "requestPath": "/blog/b2b-store-laender-marken-haendler/"
       },
       "sum": {
         "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-26",
+        "requestPath": "/masterclass/"
+      },
+      "sum": {
+        "visits": 0
       }
     },
     {
@@ -1674,6 +1625,16 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-27",
+        "requestPath": "/en/blog/ai-coding-costs-salesforce-project/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-27",
         "requestPath": "/en/blog/salesforce-adoption-sales-team/"
       },
       "sum": {
@@ -1685,56 +1646,6 @@
       "dimensions": {
         "date": "2026-11-29",
         "requestPath": "/en/blog/multilingual-agentforce-agents-export-dealers/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-30",
-        "requestPath": "/en/masterclass/b2b-commerce/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-30",
-        "requestPath": "/en/blog/salesforce-field-service-master-data/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-30",
-        "requestPath": "/en/blog/manufacturing-cloud-global-rollout/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-30",
-        "requestPath": "/certifications/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-30",
-        "requestPath": "/en/services/salesforce-architecture/"
       },
       "sum": {
         "visits": 10
@@ -1773,8 +1684,58 @@
     {
       "count": 10,
       "dimensions": {
+        "date": "2026-11-30",
+        "requestPath": "/en/blog/salesforce-field-service-master-data/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-30",
+        "requestPath": "/en/blog/manufacturing-cloud-global-rollout/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-30",
+        "requestPath": "/en/services/salesforce-architecture/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-30",
+        "requestPath": "/en/masterclass/b2b-commerce/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-11-30",
+        "requestPath": "/certifications/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/salesforce-release-communication-business/"
+        "requestPath": "/en/blog/commerce-extensions-custom-code/"
       },
       "sum": {
         "visits": 10
@@ -1794,7 +1755,17 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/commerce-extensions-custom-code/"
+        "requestPath": "/en/blog/revenue-cloud-vs-manufacturing-cloud-b2b-commerce/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/en/blog/salesforce-release-communication-business/"
       },
       "sum": {
         "visits": 10
@@ -1834,7 +1805,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/blog/salesforce-hosted-mcp-server-datenzugriff/"
+        "requestPath": "/en/blog/salesforce-editions-core-advanced-max/"
       },
       "sum": {
         "visits": 10
@@ -1854,7 +1825,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/salesforce-editions-core-advanced-max/"
+        "requestPath": "/en/blog/field-service-scheduling-console-dispatchers/"
       },
       "sum": {
         "visits": 10
@@ -1874,7 +1845,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/b2b-commerce-search-part-numbers/"
+        "requestPath": "/blog/ki-agenten-aussendienst-field-service/"
       },
       "sum": {
         "visits": 10
@@ -1884,17 +1855,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/b2b-stores-countries-brands-dealers/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/en/blog/b2b-store-aura-to-lwr-migration/"
+        "requestPath": "/en/blog/salesforce-sandbox-strategy-multiple-partners/"
       },
       "sum": {
         "visits": 10
@@ -1914,27 +1875,27 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/blog/field-service-scheduling-console-disponenten/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/blog/rebate-management-haendlerboni/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
         "requestPath": "/blog/vibe-coding-salesforce-prototyp-produktion/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/blog/warum-kunden-devops-tools-selbst-besitzen-sollten/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/en/masterclass/b2b-commerce/prices-cart-checkout/"
       },
       "sum": {
         "visits": 10
@@ -1964,107 +1925,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/revenue-cloud-vs-manufacturing-cloud-b2b-commerce/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/blog/ki-agenten-aussendienst-field-service/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/blog/forward-deployed-engineer-salesforce/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/en/blog/field-service-scheduling-console-dispatchers/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/blog/revenue-cloud-billing-oder-sap-rechnung/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/en/blog/salesforce-sandbox-strategy-multiple-partners/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/blog/warum-kunden-devops-tools-selbst-besitzen-sollten/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/en/blog/switching-salesforce-implementation-partner/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/en/masterclass/b2b-commerce/prices-cart-checkout/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
         "requestPath": "/en/blog/b2b-commerce-product-data-pim-erp/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-01",
-        "requestPath": "/en/masterclass/change-management/change-management-rollout-countries/"
       },
       "sum": {
         "visits": 10
@@ -2084,7 +1945,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/masterclass/change-management/key-users-and-training/"
+        "requestPath": "/blog/copado-gearset-provar-ki-agenten/"
       },
       "sum": {
         "visits": 10
@@ -2104,7 +1965,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/salesforce-cpq-end-of-sale-status/"
+        "requestPath": "/blog/revenue-cloud-billing-oder-sap-rechnung/"
       },
       "sum": {
         "visits": 10
@@ -2114,7 +1975,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/en/blog/ai-partner-sales-assistant-dealer-quotes/"
+        "requestPath": "/en/blog/salesforce-cpq-end-of-sale-status/"
       },
       "sum": {
         "visits": 10
@@ -2134,6 +1995,26 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
+        "requestPath": "/en/blog/switching-salesforce-implementation-partner/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/en/masterclass/change-management/key-users-and-training/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
         "requestPath": "/blog/agentforce-vibes-claude-code-copilot-vergleich/"
       },
       "sum": {
@@ -2144,7 +2025,27 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/blog/kommunikationsplan-change-management/"
+        "requestPath": "/en/masterclass/change-management/change-management-rollout-countries/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/blog/forward-deployed-engineer-salesforce/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/blog/salesforce-hosted-mcp-server-datenzugriff/"
       },
       "sum": {
         "visits": 10
@@ -2164,6 +2065,26 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
+        "requestPath": "/blog/rebate-management-haendlerboni/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/blog/field-service-scheduling-console-disponenten/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
         "requestPath": "/blog/salesforce-editionen-core-advanced-max/"
       },
       "sum": {
@@ -2174,7 +2095,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-01",
-        "requestPath": "/blog/copado-gearset-provar-ki-agenten/"
+        "requestPath": "/en/blog/b2b-store-aura-to-lwr-migration/"
       },
       "sum": {
         "visits": 10
@@ -2183,8 +2104,38 @@
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-12-02",
-        "requestPath": "/en/blog/what-is-agentforce/"
+        "date": "2026-12-01",
+        "requestPath": "/en/blog/b2b-stores-countries-brands-dealers/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/blog/kommunikationsplan-change-management/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/en/blog/ai-partner-sales-assistant-dealer-quotes/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-01",
+        "requestPath": "/en/blog/b2b-commerce-search-part-numbers/"
       },
       "sum": {
         "visits": 10
@@ -2204,6 +2155,26 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-02",
+        "requestPath": "/en/blog/what-is-agentforce/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-02",
+        "requestPath": "/en/blog/salesforce-agent-context-engine-explained/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-02",
         "requestPath": "/en/blog/"
       },
       "sum": {
@@ -2213,8 +2184,8 @@
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-12-02",
-        "requestPath": "/en/blog/salesforce-agent-context-engine-explained/"
+        "date": "2026-12-03",
+        "requestPath": "/blog/data-360-kosten-fuer-ki-agenten/"
       },
       "sum": {
         "visits": 10
@@ -2231,30 +2202,10 @@
       }
     },
     {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-03",
-        "requestPath": "/blog/data-360-kosten-fuer-ki-agenten/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
       "count": 40,
       "dimensions": {
         "date": "2026-12-04",
         "requestPath": "/en/blog/"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-04",
-        "requestPath": "/en/blog/salesforce-architect-vs-system-integrator/"
       },
       "sum": {
         "visits": 0
@@ -2283,6 +2234,16 @@
     {
       "count": 10,
       "dimensions": {
+        "date": "2026-12-04",
+        "requestPath": "/en/blog/salesforce-architect-vs-system-integrator/"
+      },
+      "sum": {
+        "visits": 0
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
         "date": "2026-12-05",
         "requestPath": "/en/masterclass/manufacturing-cloud/agreements-and-forecasting/"
       },
@@ -2292,26 +2253,6 @@
     }
   ],
   "referersDaily": [
-    {
-      "count": 30,
-      "dimensions": {
-        "date": "2026-11-06",
-        "refererHost": "www.fk-sd.de"
-      },
-      "sum": {
-        "visits": 0
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-11-06",
-        "refererHost": ""
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
     {
       "count": 10,
       "dimensions": {
@@ -2486,7 +2427,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-16",
-        "refererHost": "www.linkedin.com"
+        "refererHost": "com.linkedin.android"
       },
       "sum": {
         "visits": 10
@@ -2496,7 +2437,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-11-16",
-        "refererHost": "com.linkedin.android"
+        "refererHost": "www.linkedin.com"
       },
       "sum": {
         "visits": 10

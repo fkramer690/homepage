@@ -6,8 +6,8 @@
  },
  {
   "page": "/",
-  "pageviews": 150,
-  "visits": 140
+  "pageviews": 130,
+  "visits": 130
  },
  {
   "page": "/en/masterclass/ai-salesforce/",
@@ -50,11 +50,6 @@
   "visits": 30
  },
  {
-  "page": "/masterclass/",
-  "pageviews": 30,
-  "visits": 10
- },
- {
   "page": "/masterclass/b2b-commerce/",
   "pageviews": 30,
   "visits": 30
@@ -70,14 +65,14 @@
   "visits": 10
  },
  {
+  "page": "/masterclass/",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
   "page": "/og/en/botsitting-salesforce-projects-tools.png",
   "pageviews": 20,
   "visits": 20
- },
- {
-  "page": "/en/masterclass/field-service/",
-  "pageviews": 20,
-  "visits": 0
  },
  {
   "page": "/en/",
@@ -93,6 +88,11 @@
   "page": "/leistungen/change-management/",
   "pageviews": 20,
   "visits": 20
+ },
+ {
+  "page": "/en/blog/ai-coding-tools-works-council-gdpr/",
+  "pageviews": 20,
+  "visits": 0
  },
  {
   "page": "/en/blog/salesforce-object-ownership-matrix/",

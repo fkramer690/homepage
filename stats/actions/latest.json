@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-06T05:03:37.105Z",
+ "generatedAt": "2026-12-07T05:02:44.696Z",
  "window": {
   "google": {
-   "from": "2026-11-08",
-   "to": "2026-12-05"
+   "from": "2026-11-09",
+   "to": "2026-12-06"
   },
-  "bingWeek": "2026-11-27"
+  "bingWeek": "2026-12-04"
  },
  "rules": {
   "snippet": "Platz ≤ 10 · ≥ 10 Impr. · 0 Klicks",
@@ -15,10 +15,23 @@
  },
  "snippet": [
   {
+   "source": "bing",
+   "page": "https://www.fk-sd.de/blog/change-kurve/",
+   "path": "/blog/change-kurve/",
+   "impressions": 107,
+   "clicks": 0,
+   "position": 7.2,
+   "title": "Change-Kurve: Phasen der Veränderung und was hilft",
+   "file": "src/content/blog/de/change-kurve.md",
+   "topQueries": [],
+   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
+   "new": false
+  },
+  {
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/why-devops-matters-salesforce-enterprise/",
    "path": "/en/blog/why-devops-matters-salesforce-enterprise/",
-   "impressions": 101,
+   "impressions": 104,
    "clicks": 0,
    "position": 5,
    "title": "Enterprise Salesforce DevOps: the 6 building blocks",
@@ -26,7 +39,7 @@
    "topQueries": [
     {
      "query": "what makes a salesforce devops platform enterprise-ready?",
-     "impressions": 95,
+     "impressions": 98,
      "position": 5
     },
     {
@@ -39,23 +52,10 @@
    "new": false
   },
   {
-   "source": "bing",
-   "page": "https://www.fk-sd.de/blog/change-kurve/",
-   "path": "/blog/change-kurve/",
-   "impressions": 100,
-   "clicks": 0,
-   "position": 7.2,
-   "title": "Change-Kurve: Phasen der Veränderung und was hilft",
-   "file": "src/content/blog/de/change-kurve.md",
-   "topQueries": [],
-   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
-   "new": false
-  },
-  {
    "source": "google",
    "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
    "path": "/en/masterclass/devops-release-management/rollout-roadmap/",
-   "impressions": 98,
+   "impressions": 103,
    "clicks": 0,
    "position": 7,
    "title": "Salesforce DevOps rollout: roadmap and metrics",
@@ -63,8 +63,8 @@
    "topQueries": [
     {
      "query": "what does a typical salesforce devops rollout look like?",
-     "impressions": 96,
-     "position": 7
+     "impressions": 101,
+     "position": 7.1
     }
    ],
    "hint": "Antwort auf „what does a typical salesforce devops rollout look like?“ in Description und ersten Satz",
@@ -74,7 +74,7 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
    "path": "/en/blog/sfdx-hardis-open-source-salesforce-devops/",
-   "impressions": 52,
+   "impressions": 54,
    "clicks": 0,
    "position": 7.8,
    "title": "sfdx-hardis: free open-source Salesforce DevOps toolkit",
@@ -87,6 +87,19 @@
     }
    ],
    "hint": "Antwort auf „sfdx hardis“ in Description und ersten Satz",
+   "new": false
+  },
+  {
+   "source": "bing",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
+   "path": "/en/blog/salesforce-well-architected-framework-2026/",
+   "impressions": 49,
+   "clicks": 0,
+   "position": 7.1,
+   "title": "Salesforce Well-Architected 2026: 5 pillars and checklist",
+   "file": "src/content/blog/en/salesforce-well-architected-framework-2026.md",
+   "topQueries": [],
+   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
    "new": false
   },
   {
@@ -114,25 +127,12 @@
    "new": false
   },
   {
-   "source": "bing",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
-   "path": "/en/blog/salesforce-well-architected-framework-2026/",
-   "impressions": 39,
-   "clicks": 0,
-   "position": 6.9,
-   "title": "Salesforce Well-Architected 2026: 5 pillars and checklist",
-   "file": "src/content/blog/en/salesforce-well-architected-framework-2026.md",
-   "topQueries": [],
-   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
-   "new": false
-  },
-  {
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
    "path": "/en/blog/salesforce-release-schedule-what-it-checks/",
-   "impressions": 36,
+   "impressions": 38,
    "clicks": 0,
-   "position": 8.5,
+   "position": 8.4,
    "title": "Salesforce Release Schedule and What IT Checks Each Time",
    "file": "src/content/blog/en/salesforce-release-schedule-what-it-checks.md",
    "topQueries": [],
@@ -143,7 +143,7 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
    "path": "/en/blog/servicemax-vs-salesforce-field-service/",
-   "impressions": 33,
+   "impressions": 34,
    "clicks": 0,
    "position": 8.4,
    "title": "ServiceMax vs Salesforce Field Service: part of Salesforce?",
@@ -191,24 +191,11 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/ai-native-salesforce-delivery-process/",
    "path": "/en/blog/ai-native-salesforce-delivery-process/",
-   "impressions": 26,
+   "impressions": 27,
    "clicks": 0,
-   "position": 5.7,
+   "position": 5.5,
    "title": "AI-native Salesforce delivery: 14 steps, 5 human gates",
    "file": "src/content/blog/en/ai-native-salesforce-delivery-process.md",
-   "topQueries": [],
-   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
-   "new": false
-  },
-  {
-   "source": "google",
-   "page": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
-   "path": "/freiberuflicher-salesforce-architect/",
-   "impressions": 26,
-   "clicks": 0,
-   "position": 9.8,
-   "title": null,
-   "file": null,
    "topQueries": [],
    "hint": "Title und Description schärfen, Antwort in den ersten Satz",
    "new": false
@@ -230,7 +217,7 @@
    "source": "google",
    "page": "https://www.fk-sd.de/blog/servicemax-oder-salesforce-field-service/",
    "path": "/blog/servicemax-oder-salesforce-field-service/",
-   "impressions": 23,
+   "impressions": 22,
    "clicks": 0,
    "position": 7.1,
    "title": "ServiceMax: Teil von Salesforce? Vergleich mit Field Service",
@@ -238,8 +225,8 @@
    "topQueries": [
     {
      "query": "service pro vs ptc servicemax",
-     "impressions": 16,
-     "position": 8.4
+     "impressions": 15,
+     "position": 8.3
     }
    ],
    "hint": "Antwort auf „service pro vs ptc servicemax“ in Description und ersten Satz",
@@ -249,9 +236,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
    "path": "/en/blog/penny-perfect-pricing-erp-prices/",
-   "impressions": 19,
+   "impressions": 20,
    "clicks": 0,
-   "position": 6.2,
+   "position": 6.3,
    "title": "Penny Perfect Pricing: should SAP stay price master?",
    "file": "src/content/blog/en/penny-perfect-pricing-erp-prices.md",
    "topQueries": [],
@@ -262,9 +249,9 @@
    "source": "bing",
    "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
    "path": "/en/blog/field-service-scheduling-console-dispatchers/",
-   "impressions": 18,
+   "impressions": 19,
    "clicks": 0,
-   "position": 6.2,
+   "position": 6.4,
    "title": "Field Service Scheduling Console: move dispatchers in steps",
    "file": "src/content/blog/en/field-service-scheduling-console-dispatchers.md",
    "topQueries": [],
@@ -336,6 +323,19 @@
    "new": false
   },
   {
+   "source": "bing",
+   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
+   "path": "/en/blog/meshmesh-salesforce-before-you-connect/",
+   "impressions": 14,
+   "clicks": 0,
+   "position": 9.1,
+   "title": "MeshMesh Salesforce beta: 5 things to settle before testing",
+   "file": "src/content/blog/en/meshmesh-salesforce-before-you-connect.md",
+   "topQueries": [],
+   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
+   "new": true
+  },
+  {
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
    "path": "/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
@@ -344,6 +344,19 @@
    "position": 5.8,
    "title": "Request for Quote in B2B Commerce: cart to quote",
    "file": "src/content/blog/en/request-for-quote-b2b-commerce-cart-to-quote.md",
+   "topQueries": [],
+   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
+   "new": false
+  },
+  {
+   "source": "google",
+   "page": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
+   "path": "/en/services/make-or-buy-licences/",
+   "impressions": 13,
+   "clicks": 0,
+   "position": 6,
+   "title": "Salesforce license check, make-or-buy and forecasts",
+   "file": "src/content/services/en/make-or-buy-licences.md",
    "topQueries": [],
    "hint": "Title und Description schärfen, Antwort in den ersten Satz",
    "new": false
@@ -382,16 +395,16 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
-   "path": "/en/services/make-or-buy-licences/",
+   "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
+   "path": "/en/blog/buyer-groups-entitlements-product-visibility/",
    "impressions": 12,
    "clicks": 0,
-   "position": 5.8,
-   "title": "Salesforce license check, make-or-buy and forecasts",
-   "file": "src/content/services/en/make-or-buy-licences.md",
+   "position": 5.5,
+   "title": "Buyer groups and entitlements: who sees which product",
+   "file": "src/content/blog/en/buyer-groups-entitlements-product-visibility.md",
    "topQueries": [],
    "hint": "Title und Description schärfen, Antwort in den ersten Satz",
-   "new": true
+   "new": false
   },
   {
    "source": "google",
@@ -451,19 +464,6 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
-   "path": "/en/blog/buyer-groups-entitlements-product-visibility/",
-   "impressions": 11,
-   "clicks": 0,
-   "position": 5.6,
-   "title": "Buyer groups and entitlements: who sees which product",
-   "file": "src/content/blog/en/buyer-groups-entitlements-product-visibility.md",
-   "topQueries": [],
-   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
-   "new": false
-  },
-  {
-   "source": "google",
    "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
    "path": "/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
    "impressions": 11,
@@ -502,23 +502,17 @@
    "new": false
   },
   {
-   "source": "google",
-   "page": "https://www.fk-sd.de/blog/salesforce-contracts-vertragsmanagement/",
-   "path": "/blog/salesforce-contracts-vertragsmanagement/",
+   "source": "bing",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
+   "path": "/en/blog/salesforce-hypercare-after-go-live/",
    "impressions": 10,
    "clicks": 0,
-   "position": 8.2,
-   "title": "Vertragsmanagement in Salesforce: Contracts ab 50 €",
-   "file": "src/content/blog/de/salesforce-contracts-vertragsmanagement.md",
-   "topQueries": [
-    {
-     "query": "vertragsmanagement mit salesforce",
-     "impressions": 8,
-     "position": 9.3
-    }
-   ],
-   "hint": "Antwort auf „vertragsmanagement mit salesforce“ in Description und ersten Satz",
-   "new": false
+   "position": 6.9,
+   "title": "Salesforce hypercare plan: team, duration and exit criteria",
+   "file": "src/content/blog/en/salesforce-hypercare-after-go-live.md",
+   "topQueries": [],
+   "hint": "Title und Description schärfen, Antwort in den ersten Satz",
+   "new": true
   },
   {
    "source": "google",
@@ -539,9 +533,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
    "path": "/blog/salesforce-editionen-core-advanced-max/",
-   "impressions": 63,
+   "impressions": 65,
    "clicks": 0,
-   "position": 11.5,
+   "position": 12.6,
    "title": "Salesforce Core, Advanced, Max: 195, 395 oder 550 €?",
    "file": "src/content/blog/de/salesforce-editionen-core-advanced-max.md",
    "topQueries": [
@@ -568,9 +562,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
    "path": "/en/blog/agentforce-llm-choice-bring-your-own/",
-   "impressions": 54,
+   "impressions": 56,
    "clicks": 1,
-   "position": 10.5,
+   "position": 11.7,
    "title": "Agentforce LLM choice: default, Claude or your own model",
    "file": "src/content/blog/en/agentforce-llm-choice-bring-your-own.md",
    "topQueries": [
@@ -581,15 +575,15 @@
     }
    ],
    "hint": "Abschnitt und interne Links zu „what llms does agentforce use and can enterprises bring their own model?“",
-   "new": true
+   "new": false
   },
   {
    "source": "google",
    "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
    "path": "/leistungen/salesforce-architektur/",
-   "impressions": 51,
+   "impressions": 54,
    "clicks": 0,
-   "position": 12.5,
+   "position": 13.6,
    "title": "Salesforce-Architektur und Solution Design",
    "file": "src/content/services/de/salesforce-architektur.md",
    "topQueries": [
@@ -604,9 +598,9 @@
      "position": 10.8
     },
     {
-     "query": "salesforce architektur",
-     "impressions": 3,
-     "position": 13
+     "query": "salesforce architektur klagenfurt",
+     "impressions": 4,
+     "position": 14.5
     }
    ],
    "hint": "Abschnitt und interne Links zu „salesforce architektur salzburg“",
@@ -618,7 +612,7 @@
    "path": "/en/blog/revenue-cloud-billing-costs/",
    "impressions": 51,
    "clicks": 0,
-   "position": 17.3,
+   "position": 17.2,
    "title": "Revenue Cloud Billing pricing: one billing event per $50",
    "file": "src/content/blog/en/revenue-cloud-billing-costs.md",
    "topQueries": [
@@ -640,7 +634,7 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
    "path": "/en/blog/warranty-claims-dealers-salesforce/",
-   "impressions": 42,
+   "impressions": 43,
    "clicks": 0,
    "position": 10.4,
    "title": "Warranty Claims from Dealers in Salesforce",
@@ -648,8 +642,8 @@
    "topQueries": [
     {
      "query": "epicor kinetic salesforce warranty claim handoff",
-     "impressions": 12,
-     "position": 10.4
+     "impressions": 13,
+     "position": 10.6
     },
     {
      "query": "sx.e salesforce warranty claim handoff",
@@ -676,35 +670,6 @@
    "file": "src/content/blog/en/revenue-cloud-pricing-procedures-explained.md",
    "topQueries": [],
    "hint": "Interne Links von verwandten Seiten",
-   "new": true
-  },
-  {
-   "source": "google",
-   "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
-   "path": "/salesforce-maschinenbau/",
-   "impressions": 40,
-   "clicks": 0,
-   "position": 19.6,
-   "title": null,
-   "file": null,
-   "topQueries": [
-    {
-     "query": "salesforce maschinenbau",
-     "impressions": 16,
-     "position": 18.2
-    },
-    {
-     "query": "salesforce beratung maschinenbau",
-     "impressions": 14,
-     "position": 10.4
-    },
-    {
-     "query": "beratung anlagenbau",
-     "impressions": 3,
-     "position": 82.7
-    }
-   ],
-   "hint": "Abschnitt und interne Links zu „salesforce maschinenbau“",
    "new": false
   },
   {
@@ -738,35 +703,6 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/blog/",
-   "path": "/blog/",
-   "impressions": 39,
-   "clicks": 1,
-   "position": 19.9,
-   "title": null,
-   "file": null,
-   "topQueries": [
-    {
-     "query": "projekte in salesforce verwalten",
-     "impressions": 6,
-     "position": 29.3
-    },
-    {
-     "query": "sfdx-hardis",
-     "impressions": 3,
-     "position": 32.7
-    },
-    {
-     "query": "salesforce konfiguration",
-     "impressions": 3,
-     "position": 29.3
-    }
-   ],
-   "hint": "Abschnitt und interne Links zu „projekte in salesforce verwalten“",
-   "new": false
-  },
-  {
-   "source": "google",
    "page": "https://www.fk-sd.de/masterclass/ki-salesforce/",
    "path": "/masterclass/ki-salesforce/",
    "impressions": 34,
@@ -790,7 +726,7 @@
    "path": "/en/",
    "impressions": 33,
    "clicks": 1,
-   "position": 12.8,
+   "position": 12.1,
    "title": null,
    "file": null,
    "topQueries": [
@@ -801,8 +737,8 @@
     },
     {
      "query": "sfdx-hardis",
-     "impressions": 2,
-     "position": 26
+     "impressions": 1,
+     "position": 28
     },
     {
      "query": "sfdx hardis",
@@ -815,11 +751,40 @@
   },
   {
    "source": "google",
+   "page": "https://www.fk-sd.de/en/blog/",
+   "path": "/en/blog/",
+   "impressions": 29,
+   "clicks": 0,
+   "position": 15.1,
+   "title": null,
+   "file": null,
+   "topQueries": [
+    {
+     "query": "sfdx-hardis",
+     "impressions": 1,
+     "position": 20
+    },
+    {
+     "query": "sfdx hardis",
+     "impressions": 1,
+     "position": 27
+    },
+    {
+     "query": "klussen voor salesforce developers",
+     "impressions": 1,
+     "position": 46
+    }
+   ],
+   "hint": "Abschnitt und interne Links zu „sfdx-hardis“",
+   "new": false
+  },
+  {
+   "source": "google",
    "page": "https://www.fk-sd.de/en/blog/agentforce-agent-api-dealer-apps/",
    "path": "/en/blog/agentforce-agent-api-dealer-apps/",
-   "impressions": 31,
+   "impressions": 29,
    "clicks": 0,
-   "position": 18.3,
+   "position": 17.5,
    "title": "Agentforce Agent API: agents in your own dealer apps",
    "file": "src/content/blog/en/agentforce-agent-api-dealer-apps.md",
    "topQueries": [
@@ -844,31 +809,50 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/en/blog/",
-   "path": "/en/blog/",
-   "impressions": 29,
+   "page": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
+   "path": "/freiberuflicher-salesforce-architect/",
+   "impressions": 28,
    "clicks": 0,
-   "position": 15.3,
+   "position": 10.4,
    "title": null,
    "file": null,
    "topQueries": [
     {
-     "query": "sfdx-hardis",
-     "impressions": 2,
-     "position": 18.5
-    },
-    {
-     "query": "sfdx hardis",
+     "query": "salesforce business architekt",
      "impressions": 1,
      "position": 27
-    },
-    {
-     "query": "klussen voor salesforce developers",
-     "impressions": 1,
-     "position": 46
     }
    ],
-   "hint": "Abschnitt und interne Links zu „sfdx-hardis“",
+   "hint": "Abschnitt und interne Links zu „salesforce business architekt“",
+   "new": false
+  },
+  {
+   "source": "google",
+   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
+   "path": "/blog/change-management-prozess-salesforce/",
+   "impressions": 28,
+   "clicks": 0,
+   "position": 17,
+   "title": "Change-Management-Prozess im Salesforce-Projekt",
+   "file": "src/content/blog/de/change-management-prozess-salesforce.md",
+   "topQueries": [
+    {
+     "query": "change management salesforce projekt",
+     "impressions": 12,
+     "position": 7
+    },
+    {
+     "query": "salesforce projektmanagement",
+     "impressions": 5,
+     "position": 38.2
+    },
+    {
+     "query": "salesforce change management",
+     "impressions": 3,
+     "position": 42.7
+    }
+   ],
+   "hint": "Abschnitt und interne Links zu „change management salesforce projekt“",
    "new": false
   },
   {
@@ -892,35 +876,6 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
-   "path": "/blog/change-management-prozess-salesforce/",
-   "impressions": 26,
-   "clicks": 0,
-   "position": 16.7,
-   "title": "Change-Management-Prozess im Salesforce-Projekt",
-   "file": "src/content/blog/de/change-management-prozess-salesforce.md",
-   "topQueries": [
-    {
-     "query": "change management salesforce projekt",
-     "impressions": 12,
-     "position": 7
-    },
-    {
-     "query": "salesforce change management",
-     "impressions": 3,
-     "position": 42.7
-    },
-    {
-     "query": "salesforce projektmanagement",
-     "impressions": 3,
-     "position": 49.7
-    }
-   ],
-   "hint": "Abschnitt und interne Links zu „change management salesforce projekt“",
-   "new": false
-  },
-  {
-   "source": "google",
    "page": "https://www.fk-sd.de/en/blog/field-service-licences-by-role/",
    "path": "/en/blog/field-service-licences-by-role/",
    "impressions": 25,
@@ -934,26 +889,31 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/en/speaking/",
-   "path": "/en/speaking/",
-   "impressions": 25,
+   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+   "path": "/blog/flex-credits-agentforce-kosten-pro-aktion/",
+   "impressions": 24,
    "clicks": 0,
-   "position": 15.4,
-   "title": null,
-   "file": null,
+   "position": 13.2,
+   "title": "Agentforce-Preise 2026: 0,10 € pro Aktion, Rechenbeispiel",
+   "file": "src/content/blog/de/flex-credits-agentforce-kosten-pro-aktion.md",
    "topQueries": [
     {
-     "query": "sfdx-hardis",
-     "impressions": 4,
-     "position": 13.3
+     "query": "agentforce preise",
+     "impressions": 3,
+     "position": 24
     },
     {
-     "query": "sfdx hardis",
-     "impressions": 1,
-     "position": 17
+     "query": "agentforce kosten",
+     "impressions": 2,
+     "position": 15.5
+    },
+    {
+     "query": "agentforce angebote",
+     "impressions": 2,
+     "position": 41
     }
    ],
-   "hint": "Abschnitt und interne Links zu „sfdx-hardis“",
+   "hint": "Abschnitt und interne Links zu „agentforce preise“",
    "new": false
   },
   {
@@ -987,38 +947,33 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
-   "path": "/blog/flex-credits-agentforce-kosten-pro-aktion/",
-   "impressions": 23,
+   "page": "https://www.fk-sd.de/en/speaking/",
+   "path": "/en/speaking/",
+   "impressions": 24,
    "clicks": 0,
-   "position": 12.3,
-   "title": "Agentforce-Preise 2026: 0,10 € pro Aktion, Rechenbeispiel",
-   "file": "src/content/blog/de/flex-credits-agentforce-kosten-pro-aktion.md",
+   "position": 15.2,
+   "title": null,
+   "file": null,
    "topQueries": [
     {
-     "query": "agentforce preise",
+     "query": "sfdx-hardis",
      "impressions": 3,
-     "position": 24
+     "position": 11
     },
     {
-     "query": "agentforce kosten",
-     "impressions": 2,
-     "position": 15.5
-    },
-    {
-     "query": "agentforce angebote",
+     "query": "sfdx hardis",
      "impressions": 1,
-     "position": 48
+     "position": 17
     }
    ],
-   "hint": "Abschnitt und interne Links zu „agentforce preise“",
+   "hint": "Abschnitt und interne Links zu „sfdx-hardis“",
    "new": false
   },
   {
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
    "path": "/en/blog/agentforce-sap-order-status-mulesoft/",
-   "impressions": 21,
+   "impressions": 22,
    "clicks": 0,
    "position": 10.9,
    "title": "Agentforce and SAP: order status through MuleSoft",
@@ -1026,11 +981,30 @@
    "topQueries": [
     {
      "query": "sap order in mulesoft",
-     "impressions": 15,
-     "position": 12.5
+     "impressions": 16,
+     "position": 12.4
     }
    ],
    "hint": "Abschnitt und interne Links zu „sap order in mulesoft“",
+   "new": false
+  },
+  {
+   "source": "google",
+   "page": "http://fk-sd.de/",
+   "path": "/",
+   "impressions": 19,
+   "clicks": 0,
+   "position": 11.9,
+   "title": null,
+   "file": null,
+   "topQueries": [
+    {
+     "query": "solution design",
+     "impressions": 2,
+     "position": 58.5
+    }
+   ],
+   "hint": "Abschnitt und interne Links zu „solution design“",
    "new": false
   },
   {
@@ -1064,30 +1038,11 @@
   },
   {
    "source": "google",
-   "page": "http://fk-sd.de/",
-   "path": "/",
-   "impressions": 18,
-   "clicks": 0,
-   "position": 12.5,
-   "title": null,
-   "file": null,
-   "topQueries": [
-    {
-     "query": "solution design",
-     "impressions": 2,
-     "position": 58.5
-    }
-   ],
-   "hint": "Abschnitt und interne Links zu „solution design“",
-   "new": false
-  },
-  {
-   "source": "google",
    "page": "https://www.fk-sd.de/leistungen/",
    "path": "/leistungen/",
-   "impressions": 18,
+   "impressions": 19,
    "clicks": 0,
-   "position": 15.8,
+   "position": 16,
    "title": null,
    "file": null,
    "topQueries": [
@@ -1112,6 +1067,35 @@
   },
   {
    "source": "google",
+   "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+   "path": "/en/services/salesforce-project-rescue/",
+   "impressions": 18,
+   "clicks": 0,
+   "position": 11,
+   "title": "Salesforce project rescue when partner collaboration fails",
+   "file": "src/content/services/en/salesforce-project-rescue.md",
+   "topQueries": [
+    {
+     "query": "salesforce project rescue company",
+     "impressions": 12,
+     "position": 11.3
+    },
+    {
+     "query": "salesforce project rescue",
+     "impressions": 3,
+     "position": 7
+    },
+    {
+     "query": "salesforce project recovery consultant",
+     "impressions": 1,
+     "position": 12
+    }
+   ],
+   "hint": "Abschnitt und interne Links zu „salesforce project rescue company“",
+   "new": false
+  },
+  {
+   "source": "google",
    "page": "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
    "path": "/blog/cpq-behalten-oder-revenue-cloud/",
    "impressions": 16,
@@ -1127,35 +1111,6 @@
     }
    ],
    "hint": "Abschnitt und interne Links zu „wechsel von cpq zu revenue cloud“",
-   "new": false
-  },
-  {
-   "source": "google",
-   "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-   "path": "/en/services/salesforce-project-rescue/",
-   "impressions": 15,
-   "clicks": 0,
-   "position": 11.4,
-   "title": "Salesforce project rescue when partner collaboration fails",
-   "file": "src/content/services/en/salesforce-project-rescue.md",
-   "topQueries": [
-    {
-     "query": "salesforce project rescue company",
-     "impressions": 9,
-     "position": 12.1
-    },
-    {
-     "query": "salesforce project rescue",
-     "impressions": 3,
-     "position": 7
-    },
-    {
-     "query": "salesforce project recovery consultant",
-     "impressions": 1,
-     "position": 12
-    }
-   ],
-   "hint": "Abschnitt und interne Links zu „salesforce project rescue company“",
    "new": false
   },
   {
@@ -1241,19 +1196,6 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-hosted-mcp-servers-data-access/",
-   "path": "/en/blog/salesforce-hosted-mcp-servers-data-access/",
-   "impressions": 12,
-   "clicks": 0,
-   "position": 13.9,
-   "title": "Salesforce hosted MCP: AI reads what the user can read",
-   "file": "src/content/blog/en/salesforce-hosted-mcp-servers-data-access.md",
-   "topQueries": [],
-   "hint": "Interne Links von verwandten Seiten",
-   "new": false
-  },
-  {
-   "source": "google",
    "page": "https://www.fk-sd.de/en/blog/agentforce-agents-release-pipeline/",
    "path": "/en/blog/agentforce-agents-release-pipeline/",
    "impressions": 12,
@@ -1261,6 +1203,19 @@
    "position": 14.3,
    "title": "Agentforce agents in the release pipeline: who releases?",
    "file": "src/content/blog/en/agentforce-agents-release-pipeline.md",
+   "topQueries": [],
+   "hint": "Interne Links von verwandten Seiten",
+   "new": false
+  },
+  {
+   "source": "google",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-hosted-mcp-servers-data-access/",
+   "path": "/en/blog/salesforce-hosted-mcp-servers-data-access/",
+   "impressions": 12,
+   "clicks": 0,
+   "position": 14.4,
+   "title": "Salesforce hosted MCP: AI reads what the user can read",
+   "file": "src/content/blog/en/salesforce-hosted-mcp-servers-data-access.md",
    "topQueries": [],
    "hint": "Interne Links von verwandten Seiten",
    "new": false
@@ -1309,8 +1264,8 @@
   {
    "source": "google",
    "query": "what does a typical salesforce devops rollout look like?",
-   "impressions": 96,
-   "position": 7,
+   "impressions": 101,
+   "position": 7.1,
    "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
    "path": "/en/masterclass/devops-release-management/rollout-roadmap/",
    "file": "src/content/masterclass/en/rollout-roadmap.md",
@@ -1320,7 +1275,7 @@
   {
    "source": "google",
    "query": "what makes a salesforce devops platform enterprise-ready?",
-   "impressions": 95,
+   "impressions": 98,
    "position": 5,
    "page": "https://www.fk-sd.de/en/blog/why-devops-matters-salesforce-enterprise/",
    "path": "/en/blog/why-devops-matters-salesforce-enterprise/",
@@ -1331,8 +1286,8 @@
   {
    "source": "google",
    "query": "can agentforce agents be tested and monitored before going live?",
-   "impressions": 8,
-   "position": 3.6,
+   "impressions": 9,
+   "position": 3.4,
    "page": "https://www.fk-sd.de/en/blog/testing-agentforce-agents-before-go-live/",
    "path": "/en/blog/testing-agentforce-agents-before-go-live/",
    "file": "src/content/blog/en/testing-agentforce-agents-before-go-live.md",
@@ -1425,7 +1380,7 @@
    "path": "/en/services/salesforce-integration/",
    "file": "src/content/services/en/salesforce-integration.md",
    "covered": false,
-   "new": true
+   "new": false
   },
   {
    "source": "google",
@@ -1846,18 +1801,39 @@
    "title": "Salesforce DevOps rollout: roadmap and metrics",
    "file": "src/content/masterclass/en/rollout-roadmap.md",
    "count": 1,
-   "impressions": 96,
+   "impressions": 101,
    "clicks": 0,
    "queries": [
     {
      "query": "what does a typical salesforce devops rollout look like?",
-     "impressions": 96,
+     "impressions": 101,
      "clicks": 0,
-     "position": 7,
+     "position": 7.1,
      "inQuestions": true
     }
    ],
    "hint": "Direkte Antwort auf „what does a typical salesforce devops rollout look like?“ ergänzen, falls die Seite sie noch nicht gibt",
+   "new": false
+  },
+  {
+   "source": "google",
+   "page": "https://www.fk-sd.de/en/blog/testing-agentforce-agents-before-go-live/",
+   "path": "/en/blog/testing-agentforce-agents-before-go-live/",
+   "title": "Testing Agentforce agents: when is one ready to go live?",
+   "file": "src/content/blog/en/testing-agentforce-agents-before-go-live.md",
+   "count": 1,
+   "impressions": 9,
+   "clicks": 0,
+   "queries": [
+    {
+     "query": "can agentforce agents be tested and monitored before going live?",
+     "impressions": 9,
+     "clicks": 0,
+     "position": 3.4,
+     "inQuestions": true
+    }
+   ],
+   "hint": "Direkte Antwort auf „can agentforce agents be tested and monitored before going live?“ ergänzen, falls die Seite sie noch nicht gibt",
    "new": false
   },
   {
@@ -1879,27 +1855,6 @@
     }
    ],
    "hint": "Direkte Antwort auf „what is the agent context engine in salesforce data 360?“ ergänzen, falls die Seite sie noch nicht gibt",
-   "new": false
-  },
-  {
-   "source": "google",
-   "page": "https://www.fk-sd.de/en/blog/testing-agentforce-agents-before-go-live/",
-   "path": "/en/blog/testing-agentforce-agents-before-go-live/",
-   "title": "Testing Agentforce agents: when is one ready to go live?",
-   "file": "src/content/blog/en/testing-agentforce-agents-before-go-live.md",
-   "count": 1,
-   "impressions": 8,
-   "clicks": 0,
-   "queries": [
-    {
-     "query": "can agentforce agents be tested and monitored before going live?",
-     "impressions": 8,
-     "clicks": 0,
-     "position": 3.6,
-     "inQuestions": true
-    }
-   ],
-   "hint": "Direkte Antwort auf „can agentforce agents be tested and monitored before going live?“ ergänzen, falls die Seite sie noch nicht gibt",
    "new": false
   },
   {
@@ -2152,17 +2107,17 @@
     }
    ],
    "hint": "Direkte Antwort auf „i am the head of customer support at a national retailer with 400 agents across three contact centers. can salesforce's customer data platform seamlessly integrate with our existing systems as we scale, and what are the potential challenges?“ ergänzen, falls die Seite sie noch nicht gibt",
-   "new": true
+   "new": false
   }
  ],
  "spam": {
   "queries": 11,
-  "impressions": 15,
+  "impressions": 14,
   "list": [
    {
     "source": "google",
     "query": "\"agentforce\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
-    "impressions": 4
+    "impressions": 3
    },
    {
     "source": "google",
@@ -2218,10 +2173,10 @@
  },
  "counts": {
   "snippet": 32,
-  "nearPage1": 34,
+  "nearPage1": 33,
   "questions": 26,
   "longQueries": 20,
-  "new": 5,
+  "new": 2,
   "spam": 11
  }
 }
