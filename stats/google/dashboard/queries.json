@@ -32,8 +32,8 @@
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 92,
-  "position": 62.2
+  "impressions": 94,
+  "position": 62.4
  },
  {
   "query": "click field service management software",
@@ -44,8 +44,8 @@
  {
   "query": "field service management cloud",
   "clicks": 0,
-  "impressions": 58,
-  "position": 62.2
+  "impressions": 59,
+  "position": 62.4
  },
  {
   "query": "how to automate technician scheduling and dispatch?",
@@ -74,8 +74,8 @@
  {
   "query": "salesforce nearshore development",
   "clicks": 0,
-  "impressions": 43,
-  "position": 46.3
+  "impressions": 44,
+  "position": 46.2
  },
  {
   "query": "nearshore teamerweiterung",
@@ -86,14 +86,14 @@
  {
   "query": "ki chatbot audit trail",
   "clicks": 0,
-  "impressions": 40,
-  "position": 85.8
+  "impressions": 41,
+  "position": 86
  },
  {
   "query": "sfdx-hardis",
   "clicks": 1,
-  "impressions": 38,
-  "position": 10.5
+  "impressions": 39,
+  "position": 10.6
  },
  {
   "query": "field service shift planning",
@@ -128,8 +128,8 @@
  {
   "query": "nearshore teams",
   "clicks": 0,
-  "impressions": 33,
-  "position": 45.9
+  "impressions": 34,
+  "position": 45.8
  },
  {
   "query": "field service scheduling",
@@ -158,8 +158,8 @@
  {
   "query": "salesforce maschinenbau",
   "clicks": 0,
-  "impressions": 28,
-  "position": 30
+  "impressions": 29,
+  "position": 29.7
  },
  {
   "query": "services scheduling dispatch",
@@ -212,20 +212,20 @@
  {
   "query": "change management salesforce projekt",
   "clicks": 0,
-  "impressions": 20,
-  "position": 11.5
+  "impressions": 21,
+  "position": 11.3
+ },
+ {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 21,
+  "position": 61
  },
  {
   "query": "kommunikationsplan",
   "clicks": 0,
   "impressions": 20,
   "position": 89.2
- },
- {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 20,
-  "position": 61.3
  },
  {
   "query": "(\"nearshore development center\" or \"nearshore partner\" or \"nearshore team\" or \"build delivery center poland\") (enterprise or \"mid-size\" or corporation) (europe or uk or germany or netherlands or scandinavia) -site:linkedin.com -site:twitter.com",
@@ -294,6 +294,12 @@
   "position": 65.9
  },
  {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 12.4
+ },
+ {
   "query": "predictive maintenance salesforce",
   "clicks": 0,
   "impressions": 17,
@@ -316,12 +322,6 @@
   "clicks": 0,
   "impressions": 17,
   "position": 80.9
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 17,
-  "position": 12.5
  },
  {
   "query": "service pro vs ptc servicemax",
@@ -786,6 +786,12 @@
   "position": 37.3
  },
  {
+  "query": "zertifizierte cloud-architektur",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 80.4
+ },
+ {
   "query": "juliane winterscheid",
   "clicks": 1,
   "impressions": 6,
@@ -978,6 +984,12 @@
   "position": 21
  },
  {
+  "query": "ki ersatzteilsuche im service",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 15.4
+ },
+ {
   "query": "kommunikationsplan vorlage",
   "clicks": 0,
   "impressions": 5,
@@ -994,6 +1006,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 51.6
+ },
+ {
+  "query": "salesforce architektur dresden",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 10.6
  },
  {
   "query": "salesforce b2b commerce sap",
@@ -1030,12 +1048,6 @@
   "clicks": 0,
   "impressions": 5,
   "position": 50.4
- },
- {
-  "query": "zertifizierte cloud-architektur",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 81.2
  },
  {
   "query": "\"agentforce for service\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -1084,6 +1096,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 62.3
+ },
+ {
+  "query": "b2b plattform handel",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 72.5
  },
  {
   "query": "clm salesforce",
@@ -1144,12 +1162,6 @@
   "clicks": 0,
   "impressions": 4,
   "position": 62.3
- },
- {
-  "query": "ki ersatzteilsuche im service",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 15.8
  },
  {
   "query": "manufacturing cloud services",
@@ -1248,6 +1260,12 @@
   "position": 18.3
  },
  {
+  "query": "tal der tränen change",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 46.3
+ },
+ {
   "query": "was passiert mit kundendaten, wenn ein teil des vertriebsteams ein anderes crm und ein anderer teil salesforce nutzt?",
   "clicks": 0,
   "impressions": 4,
@@ -1300,12 +1318,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 41
- },
- {
-  "query": "b2b plattform handel",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 71.7
  },
  {
   "query": "beratung anlagenbau",
@@ -1434,6 +1446,12 @@
   "position": 6.3
  },
  {
+  "query": "manufacturing cloud vs sales cloud",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 51
+ },
+ {
   "query": "nearshore team",
   "clicks": 0,
   "impressions": 3,
@@ -1524,6 +1542,12 @@
   "position": 20.7
  },
  {
+  "query": "salesforce release management best practices",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 70.7
+ },
+ {
   "query": "salesforce service cloud maschinenbau",
   "clicks": 0,
   "impressions": 3,
@@ -1540,12 +1564,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 90.3
- },
- {
-  "query": "tal der tränen change",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 46
  },
  {
   "query": "the b2b store",
@@ -1890,12 +1908,6 @@
   "position": 72
  },
  {
-  "query": "manufacturing cloud vs sales cloud",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 51
- },
- {
   "query": "mobile field service report generation",
   "clicks": 0,
   "impressions": 2,
@@ -1942,12 +1954,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 13
- },
- {
-  "query": "salesforce architektur dresden",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 12.5
  },
  {
   "query": "salesforce architektur essen",
@@ -2034,12 +2040,6 @@
   "position": 36.5
  },
  {
-  "query": "salesforce release management best practices",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 71
- },
- {
   "query": "salesforce release readiness",
   "clicks": 0,
   "impressions": 2,
@@ -2086,6 +2086,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 90.5
+ },
+ {
+  "query": "software field service management",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 74
  },
  {
   "query": "software für field service management",
@@ -2274,6 +2280,12 @@
   "position": 15
  },
  {
+  "query": "automatisiertes testen von salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
   "query": "b2b commerce portal",
   "clicks": 0,
   "impressions": 1,
@@ -2314,6 +2326,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 64
+ },
+ {
+  "query": "best practices for salesforce release management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 70
  },
  {
   "query": "best salesforce consulting software",
@@ -3000,6 +3018,12 @@
   "position": 2
  },
  {
+  "query": "partners experienced in complex salesforce customization and configuration for organizations evaluating solutions to improve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
   "query": "permissionset",
   "clicks": 0,
   "impressions": 1,
@@ -3372,6 +3396,12 @@
   "position": 12
  },
  {
+  "query": "salesforce release management process",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
+ },
+ {
   "query": "salesforce release management services",
   "clicks": 0,
   "impressions": 1,
@@ -3480,6 +3510,12 @@
   "position": 60
  },
  {
+  "query": "sap ecc salesforce integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
   "query": "sfdx deploy to sandbox",
   "clicks": 0,
   "impressions": 1,
@@ -3508,12 +3544,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 14
- },
- {
-  "query": "software field service management",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 100
  },
  {
   "query": "software für field service",
@@ -3598,6 +3628,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 11
+ },
+ {
+  "query": "was ist revenue cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
  },
  {
   "query": "welche field service management software lässt sich in inforcom integrieren?",
@@ -3724,5 +3760,11 @@
   "clicks": 0,
   "impressions": 1,
   "position": 18
+ },
+ {
+  "query": "yes please elaborate",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
  }
 ]

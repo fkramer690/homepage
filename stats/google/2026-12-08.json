@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:03:18.314Z",
+ "generatedAt": "2026-12-08T16:53:43.808Z",
  "site": "sc-domain:fk-sd.de",
  "daily": [
   {
@@ -262,9 +262,15 @@
   },
   {
    "day": "2026-12-07",
-   "clicks": 1,
-   "impressions": 210,
-   "position": 19.9
+   "clicks": 2,
+   "impressions": 254,
+   "position": 20.1
+  },
+  {
+   "day": "2026-12-08",
+   "clicks": 0,
+   "impressions": 32,
+   "position": 26.1
   }
  ],
  "queries": [
@@ -301,8 +307,8 @@
   {
    "query": "field service application software",
    "clicks": 0,
-   "impressions": 92,
-   "position": 62.2
+   "impressions": 94,
+   "position": 62.4
   },
   {
    "query": "click field service management software",
@@ -313,8 +319,8 @@
   {
    "query": "field service management cloud",
    "clicks": 0,
-   "impressions": 58,
-   "position": 62.2
+   "impressions": 59,
+   "position": 62.4
   },
   {
    "query": "how to automate technician scheduling and dispatch?",
@@ -343,8 +349,8 @@
   {
    "query": "salesforce nearshore development",
    "clicks": 0,
-   "impressions": 43,
-   "position": 46.3
+   "impressions": 44,
+   "position": 46.2
   },
   {
    "query": "nearshore teamerweiterung",
@@ -355,14 +361,14 @@
   {
    "query": "ki chatbot audit trail",
    "clicks": 0,
-   "impressions": 40,
-   "position": 85.8
+   "impressions": 41,
+   "position": 86
   },
   {
    "query": "sfdx-hardis",
    "clicks": 1,
-   "impressions": 38,
-   "position": 10.5
+   "impressions": 39,
+   "position": 10.6
   },
   {
    "query": "field service shift planning",
@@ -397,8 +403,8 @@
   {
    "query": "nearshore teams",
    "clicks": 0,
-   "impressions": 33,
-   "position": 45.9
+   "impressions": 34,
+   "position": 45.8
   },
   {
    "query": "field service scheduling",
@@ -427,8 +433,8 @@
   {
    "query": "salesforce maschinenbau",
    "clicks": 0,
-   "impressions": 28,
-   "position": 30
+   "impressions": 29,
+   "position": 29.7
   },
   {
    "query": "services scheduling dispatch",
@@ -481,20 +487,20 @@
   {
    "query": "change management salesforce projekt",
    "clicks": 0,
-   "impressions": 20,
-   "position": 11.5
+   "impressions": 21,
+   "position": 11.3
+  },
+  {
+   "query": "offline field service app",
+   "clicks": 0,
+   "impressions": 21,
+   "position": 61
   },
   {
    "query": "kommunikationsplan",
    "clicks": 0,
    "impressions": 20,
    "position": 89.2
-  },
-  {
-   "query": "offline field service app",
-   "clicks": 0,
-   "impressions": 20,
-   "position": 61.3
   },
   {
    "query": "(\"nearshore development center\" or \"nearshore partner\" or \"nearshore team\" or \"build delivery center poland\") (enterprise or \"mid-size\" or corporation) (europe or uk or germany or netherlands or scandinavia) -site:linkedin.com -site:twitter.com",
@@ -563,6 +569,12 @@
    "position": 65.9
   },
   {
+   "query": "sap order in mulesoft",
+   "clicks": 0,
+   "impressions": 18,
+   "position": 12.4
+  },
+  {
    "query": "predictive maintenance salesforce",
    "clicks": 0,
    "impressions": 17,
@@ -585,12 +597,6 @@
    "clicks": 0,
    "impressions": 17,
    "position": 80.9
-  },
-  {
-   "query": "sap order in mulesoft",
-   "clicks": 0,
-   "impressions": 17,
-   "position": 12.5
   },
   {
    "query": "service pro vs ptc servicemax",
@@ -1055,6 +1061,12 @@
    "position": 37.3
   },
   {
+   "query": "zertifizierte cloud-architektur",
+   "clicks": 0,
+   "impressions": 7,
+   "position": 80.4
+  },
+  {
    "query": "juliane winterscheid",
    "clicks": 1,
    "impressions": 6,
@@ -1247,6 +1259,12 @@
    "position": 21
   },
   {
+   "query": "ki ersatzteilsuche im service",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 15.4
+  },
+  {
    "query": "kommunikationsplan vorlage",
    "clicks": 0,
    "impressions": 5,
@@ -1263,6 +1281,12 @@
    "clicks": 0,
    "impressions": 5,
    "position": 51.6
+  },
+  {
+   "query": "salesforce architektur dresden",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 10.6
   },
   {
    "query": "salesforce b2b commerce sap",
@@ -1299,12 +1323,6 @@
    "clicks": 0,
    "impressions": 5,
    "position": 50.4
-  },
-  {
-   "query": "zertifizierte cloud-architektur",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 81.2
   },
   {
    "query": "\"agentforce for service\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -1353,6 +1371,12 @@
    "clicks": 0,
    "impressions": 4,
    "position": 62.3
+  },
+  {
+   "query": "b2b plattform handel",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 72.5
   },
   {
    "query": "clm salesforce",
@@ -1413,12 +1437,6 @@
    "clicks": 0,
    "impressions": 4,
    "position": 62.3
-  },
-  {
-   "query": "ki ersatzteilsuche im service",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 15.8
   },
   {
    "query": "manufacturing cloud services",
@@ -1517,6 +1535,12 @@
    "position": 18.3
   },
   {
+   "query": "tal der tränen change",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 46.3
+  },
+  {
    "query": "was passiert mit kundendaten, wenn ein teil des vertriebsteams ein anderes crm und ein anderer teil salesforce nutzt?",
    "clicks": 0,
    "impressions": 4,
@@ -1569,12 +1593,6 @@
    "clicks": 0,
    "impressions": 3,
    "position": 41
-  },
-  {
-   "query": "b2b plattform handel",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 71.7
   },
   {
    "query": "beratung anlagenbau",
@@ -1703,6 +1721,12 @@
    "position": 6.3
   },
   {
+   "query": "manufacturing cloud vs sales cloud",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 51
+  },
+  {
    "query": "nearshore team",
    "clicks": 0,
    "impressions": 3,
@@ -1793,6 +1817,12 @@
    "position": 20.7
   },
   {
+   "query": "salesforce release management best practices",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 70.7
+  },
+  {
    "query": "salesforce service cloud maschinenbau",
    "clicks": 0,
    "impressions": 3,
@@ -1809,12 +1839,6 @@
    "clicks": 0,
    "impressions": 3,
    "position": 90.3
-  },
-  {
-   "query": "tal der tränen change",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 46
   },
   {
    "query": "the b2b store",
@@ -2159,12 +2183,6 @@
    "position": 72
   },
   {
-   "query": "manufacturing cloud vs sales cloud",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 51
-  },
-  {
    "query": "mobile field service report generation",
    "clicks": 0,
    "impressions": 2,
@@ -2211,12 +2229,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 13
-  },
-  {
-   "query": "salesforce architektur dresden",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 12.5
   },
   {
    "query": "salesforce architektur essen",
@@ -2303,12 +2315,6 @@
    "position": 36.5
   },
   {
-   "query": "salesforce release management best practices",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 71
-  },
-  {
    "query": "salesforce release readiness",
    "clicks": 0,
    "impressions": 2,
@@ -2355,6 +2361,12 @@
    "clicks": 0,
    "impressions": 2,
    "position": 90.5
+  },
+  {
+   "query": "software field service management",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 74
   },
   {
    "query": "software für field service management",
@@ -2543,6 +2555,12 @@
    "position": 15
   },
   {
+   "query": "automatisiertes testen von salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 55
+  },
+  {
    "query": "b2b commerce portal",
    "clicks": 0,
    "impressions": 1,
@@ -2583,6 +2601,12 @@
    "clicks": 0,
    "impressions": 1,
    "position": 64
+  },
+  {
+   "query": "best practices for salesforce release management",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
   },
   {
    "query": "best salesforce consulting software",
@@ -3269,6 +3293,12 @@
    "position": 2
   },
   {
+   "query": "partners experienced in complex salesforce customization and configuration for organizations evaluating solutions to improve",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
    "query": "permissionset",
    "clicks": 0,
    "impressions": 1,
@@ -3641,6 +3671,12 @@
    "position": 12
   },
   {
+   "query": "salesforce release management process",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 52
+  },
+  {
    "query": "salesforce release management services",
    "clicks": 0,
    "impressions": 1,
@@ -3749,6 +3785,12 @@
    "position": 60
   },
   {
+   "query": "sap ecc salesforce integration",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 46
+  },
+  {
    "query": "sfdx deploy to sandbox",
    "clicks": 0,
    "impressions": 1,
@@ -3777,12 +3819,6 @@
    "clicks": 0,
    "impressions": 1,
    "position": 14
-  },
-  {
-   "query": "software field service management",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 100
   },
   {
    "query": "software für field service",
@@ -3867,6 +3903,12 @@
    "clicks": 0,
    "impressions": 1,
    "position": 11
+  },
+  {
+   "query": "was ist revenue cloud",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "query": "welche field service management software lässt sich in inforcom integrieren?",
@@ -3993,20 +4035,26 @@
    "clicks": 0,
    "impressions": 1,
    "position": 18
+  },
+  {
+   "query": "yes please elaborate",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 12
   }
  ],
  "pages": [
   {
    "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
    "clicks": 0,
-   "impressions": 530,
-   "position": 57.9
+   "impressions": 537,
+   "position": 57.7
   },
   {
    "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
    "clicks": 2,
-   "impressions": 455,
-   "position": 21.8
+   "impressions": 463,
+   "position": 21.9
   },
   {
    "page": "https://www.fk-sd.de/en/blog/visual-remote-assistant-remote-help-instead-of-visit/",
@@ -4029,13 +4077,13 @@
   {
    "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
    "clicks": 2,
-   "impressions": 151,
-   "position": 9.7
+   "impressions": 155,
+   "position": 9.6
   },
   {
    "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
    "clicks": 0,
-   "impressions": 146,
+   "impressions": 147,
    "position": 46.9
   },
   {
@@ -4047,13 +4095,13 @@
   {
    "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
    "clicks": 2,
-   "impressions": 132,
+   "impressions": 133,
    "position": 6.8
   },
   {
    "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
    "clicks": 0,
-   "impressions": 120,
+   "impressions": 121,
    "position": 50.8
   },
   {
@@ -4119,8 +4167,8 @@
   {
    "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
    "clicks": 0,
-   "impressions": 70,
-   "position": 12.3
+   "impressions": 71,
+   "position": 12.1
   },
   {
    "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
@@ -4143,8 +4191,14 @@
   {
    "page": "https://www.fk-sd.de/en/blog/salesforce-editions-core-advanced-max/",
    "clicks": 0,
-   "impressions": 61,
-   "position": 30.9
+   "impressions": 62,
+   "position": 30.4
+  },
+  {
+   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
+   "clicks": 0,
+   "impressions": 59,
+   "position": 8.7
   },
   {
    "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
@@ -4153,10 +4207,10 @@
    "position": 8.6
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-   "clicks": 0,
+   "page": "https://www.fk-sd.de/en/",
+   "clicks": 1,
    "impressions": 58,
-   "position": 8.6
+   "position": 11.1
   },
   {
    "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
@@ -4165,27 +4219,21 @@
    "position": 15.3
   },
   {
-   "page": "https://www.fk-sd.de/en/",
-   "clicks": 1,
-   "impressions": 57,
-   "position": 11.2
+   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+   "clicks": 0,
+   "impressions": 58,
+   "position": 13.2
   },
   {
    "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
    "clicks": 0,
-   "impressions": 56,
-   "position": 52.7
-  },
-  {
-   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
-   "clicks": 0,
-   "impressions": 56,
-   "position": 13.5
+   "impressions": 57,
+   "position": 52.5
   },
   {
    "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
    "clicks": 0,
-   "impressions": 50,
+   "impressions": 51,
    "position": 18.9
   },
   {
@@ -4201,16 +4249,28 @@
    "position": 12.6
   },
   {
+   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+   "clicks": 0,
+   "impressions": 49,
+   "position": 47.3
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/prompt-builder-or-agentforce-agent/",
    "clicks": 0,
    "impressions": 48,
    "position": 8.4
   },
   {
-   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
    "clicks": 0,
    "impressions": 48,
-   "position": 47.3
+   "position": 8.5
+  },
+  {
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-pricing-procedures-explained/",
+   "clicks": 2,
+   "impressions": 47,
+   "position": 10
   },
   {
    "page": "https://www.fk-sd.de/en/blog/salesforce-service-documents-document-builder/",
@@ -4219,28 +4279,16 @@
    "position": 9
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-pricing-procedures-explained/",
-   "clicks": 2,
-   "impressions": 46,
-   "position": 9.9
-  },
-  {
-   "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
+   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
    "clicks": 0,
-   "impressions": 46,
-   "position": 8.4
+   "impressions": 45,
+   "position": 7.3
   },
   {
    "page": "https://www.fk-sd.de/masterclass/ki-salesforce/",
    "clicks": 0,
    "impressions": 45,
    "position": 14.5
-  },
-  {
-   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
-   "clicks": 0,
-   "impressions": 44,
-   "position": 7.3
   },
   {
    "page": "https://www.fk-sd.de/en/masterclass/revenue-cloud/billing-and-usage-based-pricing/",
@@ -4259,6 +4307,12 @@
    "clicks": 0,
    "impressions": 43,
    "position": 34.4
+  },
+  {
+   "page": "https://www.fk-sd.de/certifications/",
+   "clicks": 0,
+   "impressions": 42,
+   "position": 34.1
   },
   {
    "page": "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
@@ -4297,10 +4351,10 @@
    "position": 60.8
   },
   {
-   "page": "https://www.fk-sd.de/certifications/",
-   "clicks": 0,
-   "impressions": 40,
-   "position": 31.9
+   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+   "clicks": 1,
+   "impressions": 39,
+   "position": 44
   },
   {
    "page": "https://www.fk-sd.de/en/blog/salesforce-contracts-clm-revenue-cloud/",
@@ -4315,10 +4369,10 @@
    "position": 40.2
   },
   {
-   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
-   "clicks": 1,
-   "impressions": 37,
-   "position": 44.8
+   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+   "clicks": 0,
+   "impressions": 38,
+   "position": 57.9
   },
   {
    "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
@@ -4327,10 +4381,10 @@
    "position": 30.2
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+   "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
    "clicks": 0,
-   "impressions": 37,
-   "position": 58
+   "impressions": 36,
+   "position": 90.9
   },
   {
    "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
@@ -4339,16 +4393,16 @@
    "position": 58.3
   },
   {
-   "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
-   "clicks": 0,
-   "impressions": 35,
-   "position": 90.7
-  },
-  {
    "page": "https://www.fk-sd.de/leistungen/",
    "clicks": 0,
+   "impressions": 36,
+   "position": 12.7
+  },
+  {
+   "page": "http://fk-sd.de/",
+   "clicks": 1,
    "impressions": 35,
-   "position": 12.6
+   "position": 12.2
   },
   {
    "page": "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
@@ -4357,10 +4411,10 @@
    "position": 32.1
   },
   {
-   "page": "http://fk-sd.de/",
+   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
    "clicks": 0,
    "impressions": 34,
-   "position": 12.5
+   "position": 18.9
   },
   {
    "page": "https://www.fk-sd.de/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
@@ -4399,22 +4453,22 @@
    "position": 55.7
   },
   {
-   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
+   "page": "https://www.fk-sd.de/blog/change-kurve/",
    "clicks": 0,
    "impressions": 32,
-   "position": 19.8
+   "position": 47.5
   },
   {
    "page": "https://www.fk-sd.de/masterclass/revenue-cloud/revenue-cloud-ueberblick/",
    "clicks": 0,
-   "impressions": 31,
-   "position": 24.2
+   "impressions": 32,
+   "position": 23.5
   },
   {
-   "page": "https://www.fk-sd.de/blog/change-kurve/",
+   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
    "clicks": 0,
-   "impressions": 30,
-   "position": 48.7
+   "impressions": 31,
+   "position": 15.7
   },
   {
    "page": "https://www.fk-sd.de/blog/von-salesforce-billing-zu-revenue-cloud-billing/",
@@ -4427,12 +4481,6 @@
    "clicks": 0,
    "impressions": 30,
    "position": 30
-  },
-  {
-   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
-   "clicks": 0,
-   "impressions": 29,
-   "position": 16.2
   },
   {
    "page": "https://www.fk-sd.de/blog/nearshore-teams-salesforce-acht-entwickler/",
@@ -4465,6 +4513,18 @@
    "position": 62.6
   },
   {
+   "page": "https://www.fk-sd.de/blog/servicemax-oder-salesforce-field-service/",
+   "clicks": 0,
+   "impressions": 28,
+   "position": 15.9
+  },
+  {
+   "page": "https://www.fk-sd.de/en/blog/ai-native-salesforce-delivery-process/",
+   "clicks": 0,
+   "impressions": 28,
+   "position": 5.6
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/salesforce-licences-full-licence-needed/",
    "clicks": 0,
    "impressions": 28,
@@ -4483,16 +4543,10 @@
    "position": 27.5
   },
   {
-   "page": "https://www.fk-sd.de/blog/servicemax-oder-salesforce-field-service/",
+   "page": "https://www.fk-sd.de/en/blog/from-salesforce-billing-to-revenue-cloud-billing/",
    "clicks": 0,
-   "impressions": 27,
-   "position": 16.5
-  },
-  {
-   "page": "https://www.fk-sd.de/en/blog/ai-native-salesforce-delivery-process/",
-   "clicks": 0,
-   "impressions": 27,
-   "position": 5.5
+   "impressions": 26,
+   "position": 23
   },
   {
    "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
@@ -4519,10 +4573,10 @@
    "position": 9.5
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/from-salesforce-billing-to-revenue-cloud-billing/",
+   "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
    "clicks": 0,
    "impressions": 25,
-   "position": 21.8
+   "position": 10.9
   },
   {
    "page": "https://www.fk-sd.de/en/masterclass/revenue-cloud/quote-contract-order/",
@@ -4531,10 +4585,10 @@
    "position": 17.1
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
-   "clicks": 0,
+   "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
+   "clicks": 1,
    "impressions": 24,
-   "position": 10.9
+   "position": 30.2
   },
   {
    "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
@@ -4559,12 +4613,6 @@
    "clicks": 0,
    "impressions": 24,
    "position": 10.7
-  },
-  {
-   "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
-   "clicks": 1,
-   "impressions": 23,
-   "position": 31.5
   },
   {
    "page": "https://www.fk-sd.de/en/blog/manufacturing-cloud-service-vs-service-cloud/",
@@ -4627,6 +4675,12 @@
    "position": 16.4
   },
   {
+   "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
+   "clicks": 0,
+   "impressions": 19,
+   "position": 9.5
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/agentforce-agents-release-pipeline/",
    "clicks": 0,
    "impressions": 19,
@@ -4643,12 +4697,6 @@
    "clicks": 0,
    "impressions": 18,
    "position": 9.4
-  },
-  {
-   "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-   "clicks": 0,
-   "impressions": 18,
-   "position": 9.7
   },
   {
    "page": "https://www.fk-sd.de/en/blog/b2b-commerce-customer-prices-price-books-erp/",
@@ -4675,6 +4723,12 @@
    "position": 12
   },
   {
+   "page": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
+   "clicks": 0,
+   "impressions": 18,
+   "position": 5.9
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
    "clicks": 1,
    "impressions": 17,
@@ -4691,6 +4745,12 @@
    "clicks": 0,
    "impressions": 17,
    "position": 28.3
+  },
+  {
+   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-reorder-order-templates/",
+   "clicks": 0,
+   "impressions": 17,
+   "position": 13.2
   },
   {
    "page": "https://www.fk-sd.de/en/blog/field-service-enhanced-scheduling-optimization-switch/",
@@ -4711,10 +4771,10 @@
    "position": 58.6
   },
   {
-   "page": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
+   "page": "https://www.fk-sd.de/speaking/",
    "clicks": 0,
    "impressions": 17,
-   "position": 6.1
+   "position": 23.4
   },
   {
    "page": "https://www.fk-sd.de/blog/change-management-modelle/",
@@ -4735,12 +4795,6 @@
    "position": 39.4
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-reorder-order-templates/",
-   "clicks": 0,
-   "impressions": 16,
-   "position": 13.6
-  },
-  {
    "page": "https://www.fk-sd.de/en/blog/salesforce-sandbox-strategy-multiple-partners/",
    "clicks": 0,
    "impressions": 16,
@@ -4757,12 +4811,6 @@
    "clicks": 0,
    "impressions": 16,
    "position": 9.6
-  },
-  {
-   "page": "https://www.fk-sd.de/speaking/",
-   "clicks": 0,
-   "impressions": 16,
-   "position": 23.9
   },
   {
    "page": "https://www.fk-sd.de/blog/salesforce-contracts-vertragsmanagement/",
@@ -4813,6 +4861,12 @@
    "position": 11.1
   },
   {
+   "page": "https://www.fk-sd.de/blog/mcp-salesforce-erklaert-it-leitung/",
+   "clicks": 0,
+   "impressions": 14,
+   "position": 5.5
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/account-forecasting-sales-volume-planning/",
    "clicks": 0,
    "impressions": 14,
@@ -4861,10 +4915,10 @@
    "position": 12.6
   },
   {
-   "page": "https://www.fk-sd.de/blog/mcp-salesforce-erklaert-it-leitung/",
+   "page": "https://www.fk-sd.de/blog/ersatzteile-seriennummer-ki-agent/",
    "clicks": 0,
    "impressions": 13,
-   "position": 5.5
+   "position": 12.5
   },
   {
    "page": "https://www.fk-sd.de/blog/was-ist-agentforce/",
@@ -4895,6 +4949,12 @@
    "clicks": 0,
    "impressions": 13,
    "position": 35.5
+  },
+  {
+   "page": "https://www.fk-sd.de/blog/b2b-commerce-oder-haendlerportal/",
+   "clicks": 0,
+   "impressions": 12,
+   "position": 38.5
   },
   {
    "page": "https://www.fk-sd.de/en/blog/revenue-cloud-configuration-deployment/",
@@ -4945,18 +5005,6 @@
    "position": 6.9
   },
   {
-   "page": "https://www.fk-sd.de/blog/b2b-commerce-oder-haendlerportal/",
-   "clicks": 0,
-   "impressions": 11,
-   "position": 35.2
-  },
-  {
-   "page": "https://www.fk-sd.de/blog/ersatzteile-seriennummer-ki-agent/",
-   "clicks": 0,
-   "impressions": 11,
-   "position": 12.5
-  },
-  {
    "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
    "clicks": 0,
    "impressions": 11,
@@ -4967,6 +5015,12 @@
    "clicks": 0,
    "impressions": 11,
    "position": 18.1
+  },
+  {
+   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 6.6
   },
   {
    "page": "https://www.fk-sd.de/en/blog/revenue-cloud-quoting-agent-agentforce/",
@@ -5011,12 +5065,6 @@
    "position": 8.6
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 6.5
-  },
-  {
    "page": "https://www.fk-sd.de/en/blog/salesforce-field-service-service-partners/",
    "clicks": 0,
    "impressions": 10,
@@ -5027,6 +5075,12 @@
    "clicks": 0,
    "impressions": 10,
    "position": 30.9
+  },
+  {
+   "page": "https://www.fk-sd.de/masterclass/field-service/field-service-mobile-app-dokumente/",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 21.1
   },
   {
    "page": "https://www.fk-sd.de/partner/recruiter/",
@@ -5107,16 +5161,16 @@
    "position": 13.1
   },
   {
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/quality-tests-reviews/",
+   "clicks": 0,
+   "impressions": 9,
+   "position": 13.4
+  },
+  {
    "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/scope-and-business-case/",
    "clicks": 0,
    "impressions": 9,
    "position": 26
-  },
-  {
-   "page": "https://www.fk-sd.de/masterclass/field-service/field-service-mobile-app-dokumente/",
-   "clicks": 0,
-   "impressions": 9,
-   "position": 22.3
   },
   {
    "page": "https://www.fk-sd.de/blog/b2b-shop-suche-teilenummer/",
@@ -5167,10 +5221,10 @@
    "position": 4.9
   },
   {
-   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/quality-tests-reviews/",
+   "page": "https://www.fk-sd.de/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
    "clicks": 0,
    "impressions": 8,
-   "position": 14.4
+   "position": 12.3
   },
   {
    "page": "https://www.fk-sd.de/blog/b2b-store-laender-marken-haendler/",
@@ -5263,12 +5317,6 @@
    "position": 13.3
   },
   {
-   "page": "https://www.fk-sd.de/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
-   "clicks": 0,
-   "impressions": 7,
-   "position": 13
-  },
-  {
    "page": "https://www.fk-sd.de/en/questions/",
    "clicks": 0,
    "impressions": 7,
@@ -5341,6 +5389,12 @@
    "position": 6.8
   },
   {
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-order-orchestration-sap/",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 14.2
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/ship-and-debit-price-protection-distributors/",
    "clicks": 0,
    "impressions": 6,
@@ -5411,12 +5465,6 @@
    "clicks": 0,
    "impressions": 5,
    "position": 46
-  },
-  {
-   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-order-orchestration-sap/",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 7.6
   },
   {
    "page": "https://www.fk-sd.de/en/blog/salesforce-duplicates-master-data-cleanup/",
@@ -5587,6 +5635,12 @@
    "position": 2.3
   },
   {
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/building-the-pipeline/",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 9.5
+  },
+  {
    "page": "https://www.fk-sd.de/en/masterclass/field-service/field-service-business-case-licences/",
    "clicks": 0,
    "impressions": 4,
@@ -5657,6 +5711,12 @@
    "clicks": 0,
    "impressions": 3,
    "position": 7.3
+  },
+  {
+   "page": "https://www.fk-sd.de/blog/e-rechnung-pflicht-2027-revenue-cloud/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 33.3
   },
   {
    "page": "https://www.fk-sd.de/blog/mehrsprachige-agentforce-agenten-export/",
@@ -5731,6 +5791,12 @@
    "position": 9.3
   },
   {
+   "page": "https://www.fk-sd.de/en/blog/cpq-to-revenue-cloud-migration-phases/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 41.7
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-updates-testing/",
    "clicks": 0,
    "impressions": 3,
@@ -5771,12 +5837,6 @@
    "clicks": 0,
    "impressions": 3,
    "position": 23
-  },
-  {
-   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/building-the-pipeline/",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 9.7
   },
   {
    "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/operations-monitoring-backup/",
@@ -5857,12 +5917,6 @@
    "position": 36
   },
   {
-   "page": "https://www.fk-sd.de/blog/e-rechnung-pflicht-2027-revenue-cloud/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 47.5
-  },
-  {
    "page": "https://www.fk-sd.de/blog/ersatzteilshop-teile-pro-maschine/",
    "clicks": 0,
    "impressions": 2,
@@ -5905,6 +5959,12 @@
    "position": 1
   },
   {
+   "page": "https://www.fk-sd.de/blog/rebate-management-haendlerboni/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9
+  },
+  {
    "page": "https://www.fk-sd.de/blog/revenue-cloud-angebotsagent-agentforce/",
    "clicks": 0,
    "impressions": 2,
@@ -5927,6 +5987,12 @@
    "clicks": 0,
    "impressions": 2,
    "position": 7.5
+  },
+  {
+   "page": "https://www.fk-sd.de/blog/salesforce-field-service-wartungsvertraege/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5
   },
   {
    "page": "https://www.fk-sd.de/blog/salesforce-key-user-netzwerk/",
@@ -5969,12 +6035,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 42.5
-  },
-  {
-   "page": "https://www.fk-sd.de/en/blog/cpq-to-revenue-cloud-migration-phases/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 41
   },
   {
    "page": "https://www.fk-sd.de/en/blog/customer-prices-sap-conditions-or-salesforce-pricing/",
@@ -6319,12 +6379,6 @@
    "position": 1
   },
   {
-   "page": "https://www.fk-sd.de/blog/salesforce-field-service-wartungsvertraege/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
    "page": "https://www.fk-sd.de/blog/salesforce-release-notes-termine-pruefen/",
    "clicks": 0,
    "impressions": 1,
@@ -6341,6 +6395,12 @@
    "clicks": 0,
    "impressions": 1,
    "position": 10
+  },
+  {
+   "page": "https://www.fk-sd.de/blog/salesforce-ui-tests-ki-agent/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 55
   },
   {
    "page": "https://www.fk-sd.de/blog/salesforce-winter-27-aenderungen-pipeline/",
@@ -6451,6 +6511,12 @@
    "position": 1
   },
   {
+   "page": "https://www.fk-sd.de/en/blog/salesforce-training-plan-rollout/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
    "page": "https://www.fk-sd.de/en/blog/siemens-agentforce-lessons-for-manufacturers/",
    "clicks": 0,
    "impressions": 1,
@@ -6503,6 +6569,12 @@
    "clicks": 0,
    "impressions": 1,
    "position": 41
+  },
+  {
+   "page": "https://www.fk-sd.de/en/services/partner-governance/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 25
   },
   {
    "page": "https://www.fk-sd.de/masterclass/devops-release-management/release-prozess-eigentum-rollen/",
@@ -22077,8 +22149,15 @@
    "day": "2026-12-07",
    "query": "ki ersatzteilsuche im service",
    "clicks": 0,
+   "impressions": 5,
+   "position": 15.4
+  },
+  {
+   "day": "2026-12-07",
+   "query": "field service application software",
+   "clicks": 0,
    "impressions": 4,
-   "position": 15.8
+   "position": 67.3
   },
   {
    "day": "2026-12-07",
@@ -22096,13 +22175,6 @@
   },
   {
    "day": "2026-12-07",
-   "query": "field service application software",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 66
-  },
-  {
-   "day": "2026-12-07",
    "query": "manufacturing cloud",
    "clicks": 0,
    "impressions": 3,
@@ -22114,6 +22186,13 @@
    "clicks": 0,
    "impressions": 3,
    "position": 9.7
+  },
+  {
+   "day": "2026-12-07",
+   "query": "salesforce architektur dresden",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 9.3
   },
   {
    "day": "2026-12-07",
@@ -22208,6 +22287,13 @@
   },
   {
    "day": "2026-12-07",
+   "query": "zertifizierte cloud-architektur",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 78.5
+  },
+  {
+   "day": "2026-12-07",
    "query": "7 phasen modell",
    "clicks": 0,
    "impressions": 1,
@@ -22226,6 +22312,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 18
+  },
+  {
+   "day": "2026-12-07",
+   "query": "best practices for salesforce release management",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
   },
   {
    "day": "2026-12-07",
@@ -22327,10 +22420,38 @@
   },
   {
    "day": "2026-12-07",
+   "query": "manufacturing cloud vs sales cloud",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 51
+  },
+  {
+   "day": "2026-12-07",
    "query": "nearshore teamerweiterung",
    "clicks": 0,
    "impressions": 1,
    "position": 57
+  },
+  {
+   "day": "2026-12-07",
+   "query": "nearshore teams",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 43
+  },
+  {
+   "day": "2026-12-07",
+   "query": "offline field service app",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 57
+  },
+  {
+   "day": "2026-12-07",
+   "query": "partners experienced in complex salesforce customization and configuration for organizations evaluating solutions to improve",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "day": "2026-12-07",
@@ -22383,6 +22504,13 @@
   },
   {
    "day": "2026-12-07",
+   "query": "salesforce release management process",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 52
+  },
+  {
+   "day": "2026-12-07",
    "query": "salesforce sap erp integration",
    "clicks": 0,
    "impressions": 1,
@@ -22411,10 +22539,38 @@
   },
   {
    "day": "2026-12-07",
+   "query": "sap ecc salesforce integration",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 46
+  },
+  {
+   "day": "2026-12-07",
+   "query": "sap order in mulesoft",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "day": "2026-12-07",
    "query": "sfdx hardis training",
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "day": "2026-12-07",
+   "query": "sfdx-hardis",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 14
+  },
+  {
+   "day": "2026-12-07",
+   "query": "software field service management",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 48
   },
   {
    "day": "2026-12-07",
@@ -22436,6 +22592,90 @@
    "clicks": 0,
    "impressions": 1,
    "position": 10
+  },
+  {
+   "day": "2026-12-07",
+   "query": "yes please elaborate",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "day": "2026-12-08",
+   "query": "automatisiertes testen von salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 55
+  },
+  {
+   "day": "2026-12-08",
+   "query": "b2b plattform handel",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 75
+  },
+  {
+   "day": "2026-12-08",
+   "query": "change management salesforce projekt",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "day": "2026-12-08",
+   "query": "field service application software",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 69
+  },
+  {
+   "day": "2026-12-08",
+   "query": "field service management cloud",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 77
+  },
+  {
+   "day": "2026-12-08",
+   "query": "ki chatbot audit trail",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 98
+  },
+  {
+   "day": "2026-12-08",
+   "query": "salesforce maschinenbau",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 20
+  },
+  {
+   "day": "2026-12-08",
+   "query": "salesforce nearshore development",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 42
+  },
+  {
+   "day": "2026-12-08",
+   "query": "salesforce release management best practices",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
+  },
+  {
+   "day": "2026-12-08",
+   "query": "tal der tränen change",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 47
+  },
+  {
+   "day": "2026-12-08",
+   "query": "was ist revenue cloud",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   }
  ],
  "page_days": [
@@ -43763,31 +44003,38 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
    "clicks": 0,
-   "impressions": 12,
-   "position": 54.9
+   "impressions": 17,
+   "position": 13.4
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
    "clicks": 0,
-   "impressions": 12,
-   "position": 11.5
+   "impressions": 15,
+   "position": 52.2
   },
   {
    "day": "2026-12-07",
    "page": "https://www.fk-sd.de/blog/ersatzteile-seriennummer-ki-agent/",
    "clicks": 0,
-   "impressions": 9,
-   "position": 13.4
+   "impressions": 10,
+   "position": 13.5
   },
   {
    "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
    "clicks": 0,
+   "impressions": 8,
+   "position": 9.5
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+   "clicks": 0,
    "impressions": 7,
-   "position": 9.4
+   "position": 4.1
   },
   {
    "day": "2026-12-07",
@@ -43812,6 +44059,13 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 36.5
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/",
    "clicks": 0,
    "impressions": 5,
@@ -43833,13 +44087,6 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 34.6
-  },
-  {
-   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
    "clicks": 0,
    "impressions": 4,
@@ -43847,10 +44094,17 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
    "clicks": 0,
    "impressions": 4,
-   "position": 1.8
+   "position": 6
+  },
+  {
+   "day": "2026-12-07",
+   "page": "http://fk-sd.de/",
+   "clicks": 1,
+   "impressions": 3,
+   "position": 27.3
   },
   {
    "day": "2026-12-07",
@@ -43865,6 +44119,13 @@
    "clicks": 0,
    "impressions": 3,
    "position": 16.7
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/from-salesforce-billing-to-revenue-cloud-billing/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 23.7
   },
   {
    "day": "2026-12-07",
@@ -43903,13 +44164,6 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 4.3
-  },
-  {
-   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/blog/why-devops-matters-salesforce-enterprise/",
    "clicks": 0,
    "impressions": 3,
@@ -43931,6 +44185,20 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 22
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.7
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
    "clicks": 0,
    "impressions": 3,
@@ -43938,10 +44206,10 @@
   },
   {
    "day": "2026-12-07",
-   "page": "http://fk-sd.de/",
+   "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
    "clicks": 0,
-   "impressions": 2,
-   "position": 40
+   "impressions": 3,
+   "position": 57
   },
   {
    "day": "2026-12-07",
@@ -43952,10 +44220,24 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/certifications/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 78.5
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/blog/agentforce-agents-release-pipeline/",
    "clicks": 0,
    "impressions": 2,
    "position": 14
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-reorder-order-templates/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
   },
   {
    "day": "2026-12-07",
@@ -43980,13 +44262,6 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/from-salesforce-billing-to-revenue-cloud-billing/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 9.5
-  },
-  {
-   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
    "clicks": 0,
    "impressions": 2,
@@ -43998,6 +44273,27 @@
    "clicks": 0,
    "impressions": 2,
    "position": 48.5
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5.5
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4.5
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-pricing-procedures-explained/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10
   },
   {
    "day": "2026-12-07",
@@ -44029,13 +44325,6 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5
-  },
-  {
-   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/leistungen/change-management/",
    "clicks": 0,
    "impressions": 2,
@@ -44050,17 +44339,17 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/masterclass/change-management/sponsor-und-kommunikation/",
    "clicks": 0,
    "impressions": 2,
    "position": 2.5
-  },
-  {
-   "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 60
   },
   {
    "day": "2026-12-07",
@@ -44120,6 +44409,13 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/blog/rebate-management-haendlerboni/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/blog/revenue-cloud-konfigurator-constraint-regeln/",
    "clicks": 0,
    "impressions": 1,
@@ -44138,6 +44434,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 42
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/blog/salesforce-field-service-wartungsvertraege/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "day": "2026-12-07",
@@ -44169,6 +44472,13 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/blog/agentforce-agent-api-dealer-apps/",
    "clicks": 0,
    "impressions": 1,
@@ -44183,7 +44493,21 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/ai-native-salesforce-delivery-process/",
    "clicks": 0,
    "impressions": 1,
    "position": 10
@@ -44197,17 +44521,24 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-reorder-order-templates/",
+   "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
    "clicks": 0,
    "impressions": 1,
    "position": 9
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
+   "page": "https://www.fk-sd.de/en/blog/cpq-to-revenue-cloud-migration-phases/",
    "clicks": 0,
    "impressions": 1,
-   "position": 9
+   "position": 43
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 57
   },
   {
    "day": "2026-12-07",
@@ -44239,31 +44570,10 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/blog/predictive-maintenance-salesforce-data-needed/",
    "clicks": 0,
    "impressions": 1,
    "position": 14
-  },
-  {
-   "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-pricing-procedures-explained/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
   },
   {
    "day": "2026-12-07",
@@ -44278,6 +44588,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-editions-core-advanced-max/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
   },
   {
    "day": "2026-12-07",
@@ -44299,6 +44616,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 9
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-training-plan-rollout/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
   },
   {
    "day": "2026-12-07",
@@ -44379,10 +44703,24 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/quality-tests-reviews/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/scope-and-business-case/",
    "clicks": 0,
    "impressions": 1,
    "position": 11
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
   },
   {
    "day": "2026-12-07",
@@ -44393,10 +44731,10 @@
   },
   {
    "day": "2026-12-07",
-   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+   "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
+   "position": 1
   },
   {
    "day": "2026-12-07",
@@ -44407,10 +44745,31 @@
   },
   {
    "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/leistungen/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 16
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 43
+  },
+  {
+   "day": "2026-12-07",
    "page": "https://www.fk-sd.de/masterclass/",
    "clicks": 0,
    "impressions": 1,
    "position": 89
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/masterclass/field-service/field-service-mobile-app-dokumente/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
   },
   {
    "day": "2026-12-07",
@@ -44432,6 +44791,181 @@
    "clicks": 0,
    "impressions": 1,
    "position": 18
+  },
+  {
+   "day": "2026-12-07",
+   "page": "https://www.fk-sd.de/speaking/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 14
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 38
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 56
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/change-kurve/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 29
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4.5
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 98
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/b2b-commerce-oder-haendlerportal/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 75
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/e-rechnung-pflicht-2027-revenue-cloud/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/ersatzteile-seriennummer-ki-agent/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/mcp-salesforce-erklaert-it-leitung/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/rebate-management-haendlerboni/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/salesforce-ui-tests-ki-agent/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 55
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/blog/servicemax-oder-salesforce-field-service/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-order-orchestration-sap/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 47
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/building-the-pipeline/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/services/partner-governance/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 25
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 42
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/masterclass/revenue-cloud/revenue-cloud-ueberblick/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "day": "2026-12-08",
+   "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 20
   }
  ],
  "query_page_days": [
@@ -64056,8 +64590,16 @@
    "query": "ki ersatzteilsuche im service",
    "page": "https://www.fk-sd.de/blog/ersatzteile-seriennummer-ki-agent/",
    "clicks": 0,
+   "impressions": 5,
+   "position": 15.4
+  },
+  {
+   "day": "2026-12-07",
+   "query": "field service application software",
+   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+   "clicks": 0,
    "impressions": 4,
-   "position": 15.8
+   "position": 67.3
   },
   {
    "day": "2026-12-07",
@@ -64074,14 +64616,6 @@
    "clicks": 0,
    "impressions": 3,
    "position": 50.3
-  },
-  {
-   "day": "2026-12-07",
-   "query": "field service application software",
-   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 66
   },
   {
    "day": "2026-12-07",
@@ -64165,6 +64699,14 @@
   },
   {
    "day": "2026-12-07",
+   "query": "salesforce architektur dresden",
+   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "day": "2026-12-07",
    "query": "salesforce commerce product data",
    "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
    "clicks": 0,
@@ -64197,6 +64739,14 @@
   },
   {
    "day": "2026-12-07",
+   "query": "zertifizierte cloud-architektur",
+   "page": "https://www.fk-sd.de/certifications/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 78.5
+  },
+  {
+   "day": "2026-12-07",
    "query": "7 phasen modell",
    "page": "https://www.fk-sd.de/blog/change-kurve/",
    "clicks": 0,
@@ -64218,6 +64768,14 @@
    "clicks": 0,
    "impressions": 1,
    "position": 18
+  },
+  {
+   "day": "2026-12-07",
+   "query": "best practices for salesforce release management",
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
   },
   {
    "day": "2026-12-07",
@@ -64357,6 +64915,14 @@
   },
   {
    "day": "2026-12-07",
+   "query": "manufacturing cloud vs sales cloud",
+   "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 51
+  },
+  {
+   "day": "2026-12-07",
    "query": "manufacturing cloud vs service cloud",
    "page": "https://www.fk-sd.de/en/blog/manufacturing-cloud-service-vs-service-cloud/",
    "clicks": 0,
@@ -64370,6 +64936,30 @@
    "clicks": 0,
    "impressions": 1,
    "position": 57
+  },
+  {
+   "day": "2026-12-07",
+   "query": "nearshore teams",
+   "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 43
+  },
+  {
+   "day": "2026-12-07",
+   "query": "offline field service app",
+   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 57
+  },
+  {
+   "day": "2026-12-07",
+   "query": "partners experienced in complex salesforce customization and configuration for organizations evaluating solutions to improve",
+   "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "day": "2026-12-07",
@@ -64394,6 +64984,14 @@
    "clicks": 0,
    "impressions": 1,
    "position": 14
+  },
+  {
+   "day": "2026-12-07",
+   "query": "salesforce architektur dresden",
+   "page": "https://www.fk-sd.de/leistungen/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 16
   },
   {
    "day": "2026-12-07",
@@ -64429,6 +65027,14 @@
   },
   {
    "day": "2026-12-07",
+   "query": "salesforce release management process",
+   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 52
+  },
+  {
+   "day": "2026-12-07",
    "query": "salesforce sap erp integration",
    "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
    "clicks": 0,
@@ -64461,11 +65067,43 @@
   },
   {
    "day": "2026-12-07",
+   "query": "sap ecc salesforce integration",
+   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 46
+  },
+  {
+   "day": "2026-12-07",
+   "query": "sap order in mulesoft",
+   "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "day": "2026-12-07",
    "query": "sfdx hardis training",
    "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "day": "2026-12-07",
+   "query": "sfdx-hardis",
+   "page": "https://www.fk-sd.de/speaking/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 14
+  },
+  {
+   "day": "2026-12-07",
+   "query": "software field service management",
+   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 48
   },
   {
    "day": "2026-12-07",
@@ -64490,20 +65128,116 @@
    "clicks": 0,
    "impressions": 1,
    "position": 10
+  },
+  {
+   "day": "2026-12-07",
+   "query": "yes please elaborate",
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-pricing-procedures-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 12
+  },
+  {
+   "day": "2026-12-08",
+   "query": "automatisiertes testen von salesforce",
+   "page": "https://www.fk-sd.de/blog/salesforce-ui-tests-ki-agent/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 55
+  },
+  {
+   "day": "2026-12-08",
+   "query": "b2b plattform handel",
+   "page": "https://www.fk-sd.de/blog/b2b-commerce-oder-haendlerportal/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 75
+  },
+  {
+   "day": "2026-12-08",
+   "query": "change management salesforce projekt",
+   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "day": "2026-12-08",
+   "query": "field service application software",
+   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 69
+  },
+  {
+   "day": "2026-12-08",
+   "query": "field service management cloud",
+   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 77
+  },
+  {
+   "day": "2026-12-08",
+   "query": "ki chatbot audit trail",
+   "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 98
+  },
+  {
+   "day": "2026-12-08",
+   "query": "salesforce maschinenbau",
+   "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 20
+  },
+  {
+   "day": "2026-12-08",
+   "query": "salesforce nearshore development",
+   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 42
+  },
+  {
+   "day": "2026-12-08",
+   "query": "salesforce release management best practices",
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 70
+  },
+  {
+   "day": "2026-12-08",
+   "query": "tal der tränen change",
+   "page": "https://www.fk-sd.de/blog/change-kurve/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 47
+  },
+  {
+   "day": "2026-12-08",
+   "query": "was ist revenue cloud",
+   "page": "https://www.fk-sd.de/masterclass/revenue-cloud/revenue-cloud-ueberblick/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   }
  ],
  "devices": [
   {
    "device": "DESKTOP",
-   "clicks": 47,
-   "impressions": 6067,
-   "position": 29
+   "clicks": 48,
+   "impressions": 6128,
+   "position": 28.9
   },
   {
    "device": "MOBILE",
    "clicks": 19,
-   "impressions": 1644,
-   "position": 26.1
+   "impressions": 1659,
+   "position": 26.2
   },
   {
    "device": "TABLET",
@@ -64515,33 +65249,33 @@
  "countries": [
   {
    "country": "deu",
-   "clicks": 29,
-   "impressions": 2714,
-   "position": 37.2
+   "clicks": 30,
+   "impressions": 2747,
+   "position": 37.1
   },
   {
    "country": "usa",
    "clicks": 5,
-   "impressions": 1856,
+   "impressions": 1869,
    "position": 23.5
   },
   {
    "country": "ind",
    "clicks": 11,
-   "impressions": 414,
+   "impressions": 421,
    "position": 13.5
   },
   {
    "country": "gbr",
    "clicks": 3,
-   "impressions": 320,
-   "position": 31.4
+   "impressions": 321,
+   "position": 31.5
   },
   {
    "country": "nld",
    "clicks": 0,
-   "impressions": 223,
-   "position": 48.4
+   "impressions": 225,
+   "position": 48
   },
   {
    "country": "bra",
@@ -64552,14 +65286,14 @@
   {
    "country": "fra",
    "clicks": 2,
-   "impressions": 146,
-   "position": 9.7
+   "impressions": 147,
+   "position": 9.8
   },
   {
    "country": "aus",
    "clicks": 3,
-   "impressions": 127,
-   "position": 29.4
+   "impressions": 132,
+   "position": 28.9
   },
   {
    "country": "can",
@@ -64574,28 +65308,28 @@
    "position": 29.1
   },
   {
+   "country": "che",
+   "clicks": 0,
+   "impressions": 75,
+   "position": 16.6
+  },
+  {
    "country": "esp",
    "clicks": 1,
    "impressions": 74,
    "position": 9.1
   },
   {
-   "country": "che",
-   "clicks": 0,
-   "impressions": 74,
-   "position": 16.7
-  },
-  {
    "country": "rus",
    "clicks": 0,
-   "impressions": 71,
-   "position": 20.6
+   "impressions": 72,
+   "position": 21
   },
   {
    "country": "vnm",
    "clicks": 0,
-   "impressions": 65,
-   "position": 37.7
+   "impressions": 66,
+   "position": 37.2
   },
   {
    "country": "dnk",
@@ -64634,16 +65368,16 @@
    "position": 16.2
   },
   {
+   "country": "jpn",
+   "clicks": 0,
+   "impressions": 44,
+   "position": 13.8
+  },
+  {
    "country": "pol",
    "clicks": 0,
    "impressions": 44,
    "position": 12
-  },
-  {
-   "country": "jpn",
-   "clicks": 0,
-   "impressions": 43,
-   "position": 14
   },
   {
    "country": "pak",
@@ -64666,8 +65400,8 @@
   {
    "country": "mex",
    "clicks": 0,
-   "impressions": 37,
-   "position": 26.1
+   "impressions": 38,
+   "position": 25.5
   },
   {
    "country": "zaf",
@@ -64682,28 +65416,28 @@
    "position": 14.7
   },
   {
+   "country": "bgd",
+   "clicks": 0,
+   "impressions": 34,
+   "position": 39.1
+  },
+  {
    "country": "ukr",
    "clicks": 0,
    "impressions": 34,
    "position": 13
   },
   {
-   "country": "bgd",
-   "clicks": 0,
-   "impressions": 33,
-   "position": 38.8
-  },
-  {
    "country": "col",
    "clicks": 0,
-   "impressions": 30,
-   "position": 30.2
+   "impressions": 31,
+   "position": 30.8
   },
   {
    "country": "idn",
    "clicks": 0,
-   "impressions": 29,
-   "position": 28.7
+   "impressions": 31,
+   "position": 27.1
   },
   {
    "country": "mar",
@@ -64768,8 +65502,14 @@
   {
    "country": "mys",
    "clicks": 0,
+   "impressions": 14,
+   "position": 29.4
+  },
+  {
+   "country": "hkg",
+   "clicks": 0,
    "impressions": 13,
-   "position": 31.4
+   "position": 9.2
   },
   {
    "country": "per",
@@ -64788,12 +65528,6 @@
    "clicks": 0,
    "impressions": 12,
    "position": 11.8
-  },
-  {
-   "country": "hkg",
-   "clicks": 0,
-   "impressions": 12,
-   "position": 9.3
   },
   {
    "country": "hun",
@@ -64826,6 +65560,12 @@
    "position": 12.7
   },
   {
+   "country": "twn",
+   "clicks": 1,
+   "impressions": 9,
+   "position": 11
+  },
+  {
    "country": "tur",
    "clicks": 0,
    "impressions": 9,
@@ -64838,10 +65578,10 @@
    "position": 34
   },
   {
-   "country": "twn",
+   "country": "lka",
    "clicks": 1,
    "impressions": 8,
-   "position": 11.3
+   "position": 5.1
   },
   {
    "country": "bgr",
@@ -64866,12 +65606,6 @@
    "clicks": 0,
    "impressions": 8,
    "position": 49.3
-  },
-  {
-   "country": "lka",
-   "clicks": 1,
-   "impressions": 7,
-   "position": 4.6
   },
   {
    "country": "cze",
@@ -65000,6 +65734,12 @@
    "position": 18.7
   },
   {
+   "country": "mwi",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 32
+  },
+  {
    "country": "npl",
    "clicks": 0,
    "impressions": 3,
@@ -65064,12 +65804,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 7
-  },
-  {
-   "country": "mwi",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 1.5
   },
   {
    "country": "pri",
@@ -65272,11 +66006,11 @@
     },
     {
      "coverage": "Discovered - currently not indexed",
-     "urls": 24
+     "urls": 25
     },
     {
      "coverage": "URL is unknown to Google",
-     "urls": 8
+     "urls": 7
     }
    ]
   }
@@ -65286,7 +66020,7 @@
    "url": "https://www.fk-sd.de/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
-   "lastCrawl": "2026-12-07",
+   "lastCrawl": "2026-12-08",
    "googleCanonical": null
   },
   {
@@ -65397,7 +66131,7 @@
   {
    "url": "https://www.fk-sd.de/blog/agentforce-sap-auftragsstatus/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -65425,7 +66159,7 @@
   {
    "url": "https://www.fk-sd.de/blog/altes-erp-ohne-api-ki-agenten/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -65852,7 +66586,7 @@
   {
    "url": "https://www.fk-sd.de/blog/garantie-pruefagent-winter-27/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -66447,7 +67181,7 @@
   {
    "url": "https://www.fk-sd.de/blog/salesforce-field-service-terminplanung-automatisieren/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -66888,7 +67622,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/agentforce-vibes-claude-code-copilot/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -67392,7 +68126,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/fit-gap-analysis-salesforce/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -68323,7 +69057,7 @@
   {
    "url": "https://www.fk-sd.de/en/masterclass/ai-salesforce/external-coding-agents/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -68428,7 +69162,7 @@
   {
    "url": "https://www.fk-sd.de/en/masterclass/change-management/measure-adoption-and-reinforce/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -68891,13 +69625,13 @@
    "url": "https://www.fk-sd.de/masterclass/change-management/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
-   "lastCrawl": "2026-11-04",
+   "lastCrawl": "2026-12-08",
    "googleCanonical": null
   },
   {
    "url": "https://www.fk-sd.de/masterclass/change-management/change-management-adkar-diagnose/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -68918,7 +69652,7 @@
   {
    "url": "https://www.fk-sd.de/masterclass/change-management/nutzung-messen-und-verankern/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -69114,7 +69848,7 @@
   {
    "url": "https://www.fk-sd.de/masterclass/ki-salesforce/salesforce-werkzeuge-ki-entwicklung/",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "lastCrawl": null,
    "googleCanonical": null
   },

@@ -15522,8 +15522,15 @@
   "day": "2026-12-07",
   "query": "ki ersatzteilsuche im service",
   "clicks": 0,
+  "impressions": 5,
+  "position": 15.4
+ },
+ {
+  "day": "2026-12-07",
+  "query": "field service application software",
+  "clicks": 0,
   "impressions": 4,
-  "position": 15.8
+  "position": 67.3
  },
  {
   "day": "2026-12-07",
@@ -15541,13 +15548,6 @@
  },
  {
   "day": "2026-12-07",
-  "query": "field service application software",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 66
- },
- {
-  "day": "2026-12-07",
   "query": "manufacturing cloud",
   "clicks": 0,
   "impressions": 3,
@@ -15559,6 +15559,13 @@
   "clicks": 0,
   "impressions": 3,
   "position": 9.7
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce architektur dresden",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 9.3
  },
  {
   "day": "2026-12-07",
@@ -15653,6 +15660,13 @@
  },
  {
   "day": "2026-12-07",
+  "query": "zertifizierte cloud-architektur",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 78.5
+ },
+ {
+  "day": "2026-12-07",
   "query": "7 phasen modell",
   "clicks": 0,
   "impressions": 1,
@@ -15671,6 +15685,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 18
+ },
+ {
+  "day": "2026-12-07",
+  "query": "best practices for salesforce release management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 70
  },
  {
   "day": "2026-12-07",
@@ -15772,10 +15793,38 @@
  },
  {
   "day": "2026-12-07",
+  "query": "manufacturing cloud vs sales cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 51
+ },
+ {
+  "day": "2026-12-07",
   "query": "nearshore teamerweiterung",
   "clicks": 0,
   "impressions": 1,
   "position": 57
+ },
+ {
+  "day": "2026-12-07",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-07",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-07",
+  "query": "partners experienced in complex salesforce customization and configuration for organizations evaluating solutions to improve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
  },
  {
   "day": "2026-12-07",
@@ -15828,6 +15877,13 @@
  },
  {
   "day": "2026-12-07",
+  "query": "salesforce release management process",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
+ },
+ {
+  "day": "2026-12-07",
   "query": "salesforce sap erp integration",
   "clicks": 0,
   "impressions": 1,
@@ -15856,10 +15912,38 @@
  },
  {
   "day": "2026-12-07",
+  "query": "sap ecc salesforce integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
+  "day": "2026-12-07",
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-07",
   "query": "sfdx hardis training",
   "clicks": 0,
   "impressions": 1,
   "position": 5
+ },
+ {
+  "day": "2026-12-07",
+  "query": "sfdx-hardis",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 14
+ },
+ {
+  "day": "2026-12-07",
+  "query": "software field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 48
  },
  {
   "day": "2026-12-07",
@@ -15881,5 +15965,89 @@
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "day": "2026-12-07",
+  "query": "yes please elaborate",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-08",
+  "query": "automatisiertes testen von salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-08",
+  "query": "b2b plattform handel",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 75
+ },
+ {
+  "day": "2026-12-08",
+  "query": "change management salesforce projekt",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
+ },
+ {
+  "day": "2026-12-08",
+  "query": "field service application software",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 69
+ },
+ {
+  "day": "2026-12-08",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 77
+ },
+ {
+  "day": "2026-12-08",
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 98
+ },
+ {
+  "day": "2026-12-08",
+  "query": "salesforce maschinenbau",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-08",
+  "query": "salesforce nearshore development",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 42
+ },
+ {
+  "day": "2026-12-08",
+  "query": "salesforce release management best practices",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 70
+ },
+ {
+  "day": "2026-12-08",
+  "query": "tal der tränen change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 47
+ },
+ {
+  "day": "2026-12-08",
+  "query": "was ist revenue cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
  }
 ]
