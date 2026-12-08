@@ -60,16 +60,16 @@
   "position": 4
  },
  {
-  "query": "sfdx hardis",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 6
- },
- {
   "query": "salesforce dx mcp end of life",
   "clicks": 0,
   "impressions": 4,
   "position": 8
+ },
+ {
+  "query": "sfdx hardis",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6
  },
  {
   "query": "flex credits salesforce verbrauch kosten",
@@ -114,16 +114,16 @@
   "position": 3.3
  },
  {
-  "query": "change-kurve y-achse, kompetenz, energie",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 3
- },
- {
   "query": "fk solution design gmbh",
   "clicks": 0,
   "impressions": 3,
   "position": 1
+ },
+ {
+  "query": "change-kurve y-achse, kompetenz, energie",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 3
  },
  {
   "query": "salesforce well-architected framework",
@@ -156,6 +156,18 @@
   "position": 9
  },
  {
+  "query": "scheduling console salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "changekonzept nach lewin",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
   "query": "salesforce well architected framework architect agent",
   "clicks": 0,
   "impressions": 2,
@@ -174,16 +186,10 @@
   "position": 8
  },
  {
-  "query": "changekonzept nach lewin",
+  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
- },
- {
-  "query": "scheduling console salesforce",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
+  "position": 2
  },
  {
   "query": "brauch salesforce voice flex credits",
@@ -192,34 +198,10 @@
   "position": 10
  },
  {
-  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
   "clicks": 0,
   "impressions": 2,
   "position": 7.5
- },
- {
-  "query": "sfdx hardis badges",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
-  "query": "sfdxhardis training",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5
- },
- {
-  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
  },
  {
   "query": "change kurve team",
@@ -228,7 +210,19 @@
   "position": 6
  },
  {
-  "query": "what is an fk in salesforce?",
+  "query": "sfdxhardis training",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "query": "sfdx hardis badges",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
   "clicks": 0,
   "impressions": 2,
   "position": 8
@@ -240,7 +234,13 @@
   "position": 2
  },
  {
-  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "query": "what is an fk in salesforce?",
   "clicks": 0,
   "impressions": 2,
   "position": 8
@@ -250,6 +250,18 @@
   "clicks": 0,
   "impressions": 2,
   "position": 10
+ },
+ {
+  "query": "fk solution design",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "mcp server personenbezogene daten",
@@ -270,33 +282,21 @@
   "position": 9
  },
  {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
   "query": "salesforce dx mcp is end of life?",
   "clicks": 0,
   "impressions": 2,
   "position": 6
  },
  {
-  "query": "fk solution design",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
-  "query": "veränderungskurve streich",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
   "query": "ship from stock and debit",
   "clicks": 0,
   "impressions": 2,
   "position": 8
+ },
+ {
+  "query": "open source sfdx hardis",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
  }
 ]

@@ -1,63 +1,69 @@
 [
  {
   "country": "deu",
-  "clicks": 28,
-  "impressions": 2656,
-  "position": 37.5
+  "clicks": 29,
+  "impressions": 2714,
+  "position": 37.2
  },
  {
   "country": "usa",
   "clicks": 5,
-  "impressions": 1820,
-  "position": 23.6
+  "impressions": 1856,
+  "position": 23.5
  },
  {
   "country": "ind",
   "clicks": 11,
-  "impressions": 408,
-  "position": 13.7
+  "impressions": 414,
+  "position": 13.5
  },
  {
   "country": "gbr",
   "clicks": 3,
-  "impressions": 308,
-  "position": 31.8
+  "impressions": 320,
+  "position": 31.4
  },
  {
   "country": "nld",
   "clicks": 0,
-  "impressions": 219,
-  "position": 48.7
+  "impressions": 223,
+  "position": 48.4
  },
  {
   "country": "bra",
   "clicks": 0,
-  "impressions": 189,
-  "position": 27.9
+  "impressions": 194,
+  "position": 27.4
  },
  {
   "country": "fra",
   "clicks": 2,
-  "impressions": 144,
-  "position": 9.8
+  "impressions": 146,
+  "position": 9.7
  },
  {
   "country": "aus",
   "clicks": 3,
-  "impressions": 124,
-  "position": 29.9
+  "impressions": 127,
+  "position": 29.4
  },
  {
   "country": "can",
   "clicks": 2,
-  "impressions": 116,
-  "position": 17.5
+  "impressions": 120,
+  "position": 17.1
  },
  {
   "country": "aut",
   "clicks": 1,
-  "impressions": 112,
-  "position": 29.4
+  "impressions": 115,
+  "position": 29.1
+ },
+ {
+  "country": "esp",
+  "clicks": 1,
+  "impressions": 74,
+  "position": 9.1
  },
  {
   "country": "che",
@@ -66,22 +72,16 @@
   "position": 16.7
  },
  {
-  "country": "esp",
-  "clicks": 1,
-  "impressions": 73,
-  "position": 9.2
- },
- {
   "country": "rus",
   "clicks": 0,
-  "impressions": 70,
-  "position": 20.8
+  "impressions": 71,
+  "position": 20.6
  },
  {
   "country": "vnm",
   "clicks": 0,
-  "impressions": 64,
-  "position": 38.2
+  "impressions": 65,
+  "position": 37.7
  },
  {
   "country": "dnk",
@@ -104,8 +104,14 @@
  {
   "country": "irl",
   "clicks": 0,
-  "impressions": 50,
-  "position": 7.9
+  "impressions": 51,
+  "position": 7.8
+ },
+ {
+  "country": "bel",
+  "clicks": 0,
+  "impressions": 48,
+  "position": 14.3
  },
  {
   "country": "swe",
@@ -114,10 +120,10 @@
   "position": 16.2
  },
  {
-  "country": "bel",
+  "country": "pol",
   "clicks": 0,
-  "impressions": 46,
-  "position": 14.6
+  "impressions": 44,
+  "position": 12
  },
  {
   "country": "jpn",
@@ -126,22 +132,16 @@
   "position": 14
  },
  {
-  "country": "pol",
+  "country": "pak",
   "clicks": 0,
-  "impressions": 42,
-  "position": 12.3
+  "impressions": 43,
+  "position": 30.2
  },
  {
   "country": "phl",
   "clicks": 1,
   "impressions": 40,
   "position": 21.7
- },
- {
-  "country": "pak",
-  "clicks": 0,
-  "impressions": 39,
-  "position": 32.4
  },
  {
   "country": "ita",
@@ -152,44 +152,44 @@
  {
   "country": "mex",
   "clicks": 0,
-  "impressions": 36,
-  "position": 26.5
+  "impressions": 37,
+  "position": 26.1
  },
  {
   "country": "zaf",
   "clicks": 0,
-  "impressions": 35,
-  "position": 37.2
+  "impressions": 36,
+  "position": 36.6
  },
  {
   "country": "sau",
   "clicks": 0,
-  "impressions": 33,
-  "position": 15
+  "impressions": 35,
+  "position": 14.7
  },
  {
   "country": "ukr",
   "clicks": 0,
-  "impressions": 33,
-  "position": 13.2
+  "impressions": 34,
+  "position": 13
  },
  {
   "country": "bgd",
   "clicks": 0,
-  "impressions": 32,
-  "position": 37.4
+  "impressions": 33,
+  "position": 38.8
+ },
+ {
+  "country": "col",
+  "clicks": 0,
+  "impressions": 30,
+  "position": 30.2
  },
  {
   "country": "idn",
   "clicks": 0,
   "impressions": 29,
   "position": 28.7
- },
- {
-  "country": "col",
-  "clicks": 0,
-  "impressions": 28,
-  "position": 31.8
  },
  {
   "country": "mar",
@@ -200,8 +200,8 @@
  {
   "country": "prt",
   "clicks": 0,
-  "impressions": 25,
-  "position": 10.1
+  "impressions": 26,
+  "position": 9.7
  },
  {
   "country": "nor",
@@ -212,14 +212,14 @@
  {
   "country": "sgp",
   "clicks": 0,
-  "impressions": 20,
-  "position": 18.9
+  "impressions": 21,
+  "position": 18
  },
  {
   "country": "are",
   "clicks": 0,
-  "impressions": 19,
-  "position": 24.8
+  "impressions": 20,
+  "position": 24
  },
  {
   "country": "nzl",
@@ -234,16 +234,16 @@
   "position": 33.9
  },
  {
+  "country": "grc",
+  "clicks": 1,
+  "impressions": 16,
+  "position": 4.4
+ },
+ {
   "country": "kor",
   "clicks": 1,
   "impressions": 16,
   "position": 7.6
- },
- {
-  "country": "grc",
-  "clicks": 1,
-  "impressions": 15,
-  "position": 4.1
  },
  {
   "country": "blr",
@@ -258,10 +258,22 @@
   "position": 31.4
  },
  {
+  "country": "per",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 34.2
+ },
+ {
   "country": "tha",
   "clicks": 0,
   "impressions": 13,
   "position": 15.5
+ },
+ {
+  "country": "fin",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 11.8
  },
  {
   "country": "hkg",
@@ -270,22 +282,16 @@
   "position": 9.3
  },
  {
-  "country": "per",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 33.3
- },
- {
-  "country": "fin",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 12
- },
- {
   "country": "hun",
   "clicks": 0,
   "impressions": 11,
   "position": 6.6
+ },
+ {
+  "country": "kaz",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 22
  },
  {
   "country": "mus",
@@ -294,10 +300,10 @@
   "position": 6.6
  },
  {
-  "country": "kaz",
+  "country": "ecu",
   "clicks": 0,
   "impressions": 10,
-  "position": 23.3
+  "position": 28.9
  },
  {
   "country": "srb",
@@ -306,16 +312,16 @@
   "position": 12.7
  },
  {
-  "country": "ecu",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 29.8
- },
- {
   "country": "tur",
   "clicks": 0,
   "impressions": 9,
   "position": 14.7
+ },
+ {
+  "country": "ven",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 34
  },
  {
   "country": "twn",
@@ -346,12 +352,6 @@
   "clicks": 0,
   "impressions": 8,
   "position": 49.3
- },
- {
-  "country": "ven",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 33.3
  },
  {
   "country": "lka",
@@ -390,6 +390,12 @@
   "position": 4.7
  },
  {
+  "country": "pry",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 41.7
+ },
+ {
   "country": "rou",
   "clicks": 0,
   "impressions": 6,
@@ -408,12 +414,6 @@
   "position": 35
  },
  {
-  "country": "pry",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 47.8
- },
- {
   "country": "svk",
   "clicks": 0,
   "impressions": 5,
@@ -424,6 +424,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 41.3
+ },
+ {
+  "country": "dza",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 51.8
  },
  {
   "country": "irq",
@@ -450,16 +456,16 @@
   "position": 31
  },
  {
+  "country": "bhr",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 35
+ },
+ {
   "country": "brn",
   "clicks": 0,
   "impressions": 3,
   "position": 19.3
- },
- {
-  "country": "dza",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 59.7
  },
  {
   "country": "lva",
@@ -480,6 +486,12 @@
   "position": 18.7
  },
  {
+  "country": "npl",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 41.3
+ },
+ {
   "country": "zzz",
   "clicks": 0,
   "impressions": 3,
@@ -490,12 +502,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 29
- },
- {
-  "country": "bhr",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 33.5
  },
  {
   "country": "civ",
@@ -600,6 +606,12 @@
   "position": 2
  },
  {
+  "country": "eth",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 25
+ },
+ {
   "country": "fji",
   "clicks": 0,
   "impressions": 1,
@@ -666,12 +678,6 @@
   "position": 44
  },
  {
-  "country": "npl",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 10
- },
- {
   "country": "qat",
   "clicks": 0,
   "impressions": 1,
@@ -690,10 +696,22 @@
   "position": 46
  },
  {
+  "country": "tcd",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 74
+ },
+ {
   "country": "tgo",
   "clicks": 0,
   "impressions": 1,
   "position": 60
+ },
+ {
+  "country": "tto",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "country": "tza",

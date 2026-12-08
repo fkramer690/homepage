@@ -15520,6 +15520,20 @@
  },
  {
   "day": "2026-12-07",
+  "query": "ki ersatzteilsuche im service",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 15.8
+ },
+ {
+  "day": "2026-12-07",
+  "query": "juliane winterscheid",
+  "clicks": 1,
+  "impressions": 3,
+  "position": 2.3
+ },
+ {
+  "day": "2026-12-07",
   "query": "change-management in crm-projekten",
   "clicks": 0,
   "impressions": 3,
@@ -15529,8 +15543,71 @@
   "day": "2026-12-07",
   "query": "field service application software",
   "clicks": 0,
+  "impressions": 3,
+  "position": 66
+ },
+ {
+  "day": "2026-12-07",
+  "query": "manufacturing cloud",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 63.3
+ },
+ {
+  "day": "2026-12-07",
+  "query": "manufacturing cloud vs service cloud",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 9.7
+ },
+ {
+  "day": "2026-12-07",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8.3
+ },
+ {
+  "day": "2026-12-07",
+  "query": "what makes a salesforce devops platform enterprise-ready?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 6.7
+ },
+ {
+  "day": "2026-12-07",
+  "query": "b2b headless platform",
+  "clicks": 0,
   "impressions": 2,
-  "position": 65.5
+  "position": 48.5
+ },
+ {
+  "day": "2026-12-07",
+  "query": "curve change",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 80.5
+ },
+ {
+  "day": "2026-12-07",
+  "query": "ersatzteilsuche mit ki",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 21
+ },
+ {
+  "day": "2026-12-07",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 53
+ },
+ {
+  "day": "2026-12-07",
+  "query": "field services software",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 15.5
  },
  {
   "day": "2026-12-07",
@@ -15541,10 +15618,66 @@
  },
  {
   "day": "2026-12-07",
+  "query": "sales cloud core edition",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce commerce product data",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce core edition",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "day": "2026-12-07",
+  "query": "solution design",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 40
+ },
+ {
+  "day": "2026-12-07",
+  "query": "what software manages preferred supplier lists in field service?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 61.5
+ },
+ {
+  "day": "2026-12-07",
   "query": "7 phasen modell",
   "clicks": 0,
   "impressions": 1,
   "position": 15
+ },
+ {
+  "day": "2026-12-07",
+  "query": "agentforce preise",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 29
+ },
+ {
+  "day": "2026-12-07",
+  "query": "b2b händlerplattform",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
+ },
+ {
+  "day": "2026-12-07",
+  "query": "change kurve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 50
  },
  {
   "day": "2026-12-07",
@@ -15555,10 +15688,59 @@
  },
  {
   "day": "2026-12-07",
+  "query": "change phasen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 69
+ },
+ {
+  "day": "2026-12-07",
+  "query": "click field service management software",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 49
+ },
+ {
+  "day": "2026-12-07",
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 58
+ },
+ {
+  "day": "2026-12-07",
   "query": "erp field service",
   "clicks": 0,
   "impressions": 1,
   "position": 63
+ },
+ {
+  "day": "2026-12-07",
+  "query": "field service mobile flow limitations",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "day": "2026-12-07",
+  "query": "field service mobile software",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 42
+ },
+ {
+  "day": "2026-12-07",
+  "query": "field service partner network",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 22
+ },
+ {
+  "day": "2026-12-07",
+  "query": "field service planning",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 72
  },
  {
   "day": "2026-12-07",
@@ -15569,10 +15751,31 @@
  },
  {
   "day": "2026-12-07",
-  "query": "manufacturing cloud vs service cloud",
+  "query": "infor csd salesforce warranty claim handoff",
   "clicks": 0,
   "impressions": 1,
-  "position": 1
+  "position": 29
+ },
+ {
+  "day": "2026-12-07",
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 94
+ },
+ {
+  "day": "2026-12-07",
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 58
+ },
+ {
+  "day": "2026-12-07",
+  "query": "nearshore teamerweiterung",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
  },
  {
   "day": "2026-12-07",
@@ -15583,10 +15786,52 @@
  },
  {
   "day": "2026-12-07",
+  "query": "pim salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 30
+ },
+ {
+  "day": "2026-12-07",
   "query": "predictive maintenance salesforce",
   "clicks": 0,
   "impressions": 1,
   "position": 14
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 56
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce manufacturing cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 42
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce nearshore development",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 41
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce nearshore pdo",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 79
+ },
+ {
+  "day": "2026-12-07",
+  "query": "salesforce sap erp integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 33
  },
  {
   "day": "2026-12-07",
@@ -15604,9 +15849,37 @@
  },
  {
   "day": "2026-12-07",
-  "query": "solution design",
+  "query": "salesforce to sap",
   "clicks": 0,
   "impressions": 1,
-  "position": 66
+  "position": 47
+ },
+ {
+  "day": "2026-12-07",
+  "query": "sfdx hardis training",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
+  "day": "2026-12-07",
+  "query": "switching salesforce partners",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-07",
+  "query": "sx.e salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-07",
+  "query": "vertragsmanagement mit salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  }
 ]

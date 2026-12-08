@@ -15,6 +15,11 @@
   "visits": 60
  },
  {
+  "page": "/en/blog/what-is-agentforce/",
+  "pageviews": 70,
+  "visits": 70
+ },
+ {
   "page": "/en/blog/salesforce-forward-deployed-engineer/",
   "pageviews": 70,
   "visits": 70
@@ -25,9 +30,9 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/what-is-agentforce/",
-  "pageviews": 60,
-  "visits": 60
+  "page": "/en/blog/ai-native-salesforce-delivery-process/",
+  "pageviews": 50,
+  "visits": 30
  },
  {
   "page": "/en/blog/manufacturing-cloud-global-rollout/",
@@ -35,22 +40,17 @@
   "visits": 50
  },
  {
-  "page": "/en/blog/ai-native-salesforce-delivery-process/",
-  "pageviews": 50,
-  "visits": 30
- },
- {
   "page": "/blog/account-forecasting-absatzprognose-vertrieb/",
   "pageviews": 40,
   "visits": 40
  },
  {
-  "page": "/leistungen/salesforce-schnittstellen/",
+  "page": "/masterclass/b2b-commerce/",
   "pageviews": 30,
   "visits": 30
  },
  {
-  "page": "/masterclass/b2b-commerce/",
+  "page": "/leistungen/salesforce-schnittstellen/",
   "pageviews": 30,
   "visits": 30
  },
@@ -60,22 +60,12 @@
   "visits": 30
  },
  {
-  "page": "/en/blog/revenue-cloud-discount-approvals/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
-  "page": "/masterclass/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
-  "page": "/og/en/botsitting-salesforce-projects-tools.png",
+  "page": "/en/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/en/",
+  "page": "/og/en/botsitting-salesforce-projects-tools.png",
   "pageviews": 20,
   "visits": 20
  },
@@ -85,9 +75,14 @@
   "visits": 20
  },
  {
-  "page": "/leistungen/change-management/",
+  "page": "/en/blog/salesforce-object-ownership-matrix/",
   "pageviews": 20,
-  "visits": 20
+  "visits": 0
+ },
+ {
+  "page": "/en/masterclass/field-service/",
+  "pageviews": 20,
+  "visits": 0
  },
  {
   "page": "/en/blog/ai-coding-tools-works-council-gdpr/",
@@ -95,8 +90,13 @@
   "visits": 0
  },
  {
-  "page": "/en/blog/salesforce-object-ownership-matrix/",
+  "page": "/en/blog/salesforce-architect-vs-system-integrator/",
   "pageviews": 20,
-  "visits": 0
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "pageviews": 20,
+  "visits": 20
  }
 ]
