@@ -65,19 +65,14 @@
   "visits": 20
  },
  {
-  "page": "/og/en/botsitting-salesforce-projects-tools.png",
-  "pageviews": 20,
-  "visits": 20
- },
- {
   "page": "/downloads/angebot-ai-native-delivery.pdf",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/en/blog/salesforce-object-ownership-matrix/",
+  "page": "/og/en/botsitting-salesforce-projects-tools.png",
   "pageviews": 20,
-  "visits": 0
+  "visits": 20
  },
  {
   "page": "/en/masterclass/field-service/",
@@ -85,7 +80,7 @@
   "visits": 0
  },
  {
-  "page": "/en/blog/ai-coding-tools-works-council-gdpr/",
+  "page": "/en/blog/salesforce-object-ownership-matrix/",
   "pageviews": 20,
   "visits": 0
  },
@@ -93,6 +88,11 @@
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
   "pageviews": 20,
   "visits": 10
+ },
+ {
+  "page": "/leistungen/salesforce-architektur/",
+  "pageviews": 20,
+  "visits": 20
  },
  {
   "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
