@@ -70,14 +70,14 @@
   "visits": 20
  },
  {
-  "page": "/og/en/botsitting-salesforce-projects-tools.png",
-  "pageviews": 20,
-  "visits": 20
- },
- {
   "page": "/en/masterclass/field-service/",
   "pageviews": 20,
   "visits": 0
+ },
+ {
+  "page": "/og/en/botsitting-salesforce-projects-tools.png",
+  "pageviews": 20,
+  "visits": 20
  },
  {
   "page": "/en/blog/salesforce-object-ownership-matrix/",
@@ -90,13 +90,13 @@
   "visits": 10
  },
  {
-  "page": "/leistungen/salesforce-architektur/",
+  "page": "/en/blog/field-service-scheduling-console-dispatchers/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "page": "/en/blog/revenue-cloud-discount-approvals/",
   "pageviews": 20,
-  "visits": 20
+  "visits": 10
  }
 ]
