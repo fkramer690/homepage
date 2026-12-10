@@ -16178,6 +16178,13 @@
  },
  {
   "day": "2026-12-08",
+  "query": "kübler-ross kurve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
+ },
+ {
+  "day": "2026-12-08",
   "query": "manufacturing cloud implementeren",
   "clicks": 0,
   "impressions": 1,
@@ -16346,6 +16353,13 @@
  },
  {
   "day": "2026-12-09",
+  "query": "salesforce release schedule",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 24.8
+ },
+ {
+  "day": "2026-12-09",
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
   "impressions": 4,
@@ -16353,10 +16367,24 @@
  },
  {
   "day": "2026-12-09",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 50.3
+ },
+ {
+  "day": "2026-12-09",
   "query": "salesforce commerce product data",
   "clicks": 0,
   "impressions": 3,
   "position": 11.3
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce release dates",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 18
  },
  {
   "day": "2026-12-09",
@@ -16374,6 +16402,13 @@
  },
  {
   "day": "2026-12-09",
+  "query": "change management kurve",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 43
+ },
+ {
+  "day": "2026-12-09",
   "query": "change management salesforce projekt",
   "clicks": 0,
   "impressions": 2,
@@ -16385,13 +16420,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 31
- },
- {
-  "day": "2026-12-09",
-  "query": "field service management cloud",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 62
  },
  {
   "day": "2026-12-09",
@@ -16423,6 +16451,13 @@
  },
  {
   "day": "2026-12-09",
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 95
+ },
+ {
+  "day": "2026-12-09",
   "query": "manufacturing cloud",
   "clicks": 0,
   "impressions": 2,
@@ -16437,10 +16472,24 @@
  },
  {
   "day": "2026-12-09",
+  "query": "predictive maintenance salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 16
+ },
+ {
+  "day": "2026-12-09",
   "query": "salesforce nearshore development",
   "clicks": 0,
   "impressions": 2,
   "position": 44
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce sap erp integration",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 37
  },
  {
   "day": "2026-12-09",
@@ -16472,6 +16521,20 @@
  },
  {
   "day": "2026-12-09",
+  "query": "b2b plattform handel",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 77
+ },
+ {
+  "day": "2026-12-09",
+  "query": "can agentforce agents be tested and monitored before going live?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "day": "2026-12-09",
   "query": "change kurve 7 phasen",
   "clicks": 0,
   "impressions": 1,
@@ -16483,13 +16546,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 55
- },
- {
-  "day": "2026-12-09",
-  "query": "change management kurve",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 38
  },
  {
   "day": "2026-12-09",
@@ -16528,17 +16584,17 @@
  },
  {
   "day": "2026-12-09",
+  "query": "feldservice-management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 28
+ },
+ {
+  "day": "2026-12-09",
   "query": "field service erp",
   "clicks": 0,
   "impressions": 1,
   "position": 98
- },
- {
-  "day": "2026-12-09",
-  "query": "ki chatbot audit trail",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 95
  },
  {
   "day": "2026-12-09",
@@ -16556,6 +16612,13 @@
  },
  {
   "day": "2026-12-09",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-09",
   "query": "phasen der veränderung",
   "clicks": 0,
   "impressions": 1,
@@ -16567,6 +16630,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 91
+ },
+ {
+  "day": "2026-12-09",
+  "query": "release management salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce architect pyramid",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 21
  },
  {
   "day": "2026-12-09",
@@ -16633,17 +16710,17 @@
  },
  {
   "day": "2026-12-09",
-  "query": "salesforce sap erp integration",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 15
- },
- {
-  "day": "2026-12-09",
   "query": "salesforce sap integration",
   "clicks": 0,
   "impressions": 1,
   "position": 54
+ },
+ {
+  "day": "2026-12-09",
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "day": "2026-12-09",
@@ -16689,6 +16766,13 @@
  },
  {
   "day": "2026-12-09",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "day": "2026-12-09",
   "query": "what is the best way to build an approval app across salesforce and sap",
   "clicks": 0,
   "impressions": 1,
@@ -16700,5 +16784,173 @@
   "clicks": 0,
   "impressions": 1,
   "position": 5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 6.2
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service application software",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 66
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce release dates",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 22.3
+ },
+ {
+  "day": "2026-12-10",
+  "query": "what makes a salesforce devops platform enterprise-ready?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 5.3
+ },
+ {
+  "day": "2026-12-10",
+  "query": "ai code review tools salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 40.5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce beratung maschinenbau",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce certification pyramid",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 16
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce maschinenbau",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 19.5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "agentforce readiness",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-10",
+  "query": "click field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 47
+ },
+ {
+  "day": "2026-12-10",
+  "query": "click field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
+  "day": "2026-12-10",
+  "query": "click field service management software",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 49
+ },
+ {
+  "day": "2026-12-10",
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service erp",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 95
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 59
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service mobile solutions",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 62
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service software auswahl",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service system",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 86
+ },
+ {
+  "day": "2026-12-10",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-10",
+  "query": "rebate management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce core edition",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 67
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce nearshore development",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
+  "day": "2026-12-10",
+  "query": "software release calendar",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 65
  }
 ]

@@ -45,14 +45,19 @@
   "visits": 40
  },
  {
+  "page": "/masterclass/b2b-commerce/",
+  "pageviews": 30,
+  "visits": 30
+ },
+ {
   "page": "/en/services/change-management-salesforce/",
   "pageviews": 30,
   "visits": 30
  },
  {
-  "page": "/masterclass/b2b-commerce/",
-  "pageviews": 30,
-  "visits": 30
+  "page": "/en/blog/revenue-cloud-discount-approvals/",
+  "pageviews": 20,
+  "visits": 10
  },
  {
   "page": "/en/masterclass/field-service/",
@@ -60,14 +65,19 @@
   "visits": 0
  },
  {
-  "page": "/en/blog/salesforce-object-ownership-matrix/",
+  "page": "/en/blog/field-service-on-call-shifts/",
   "pageviews": 20,
-  "visits": 0
+  "visits": 20
  },
  {
   "page": "/downloads/angebot-ai-native-delivery.pdf",
   "pageviews": 20,
   "visits": 20
+ },
+ {
+  "page": "/en/blog/salesforce-object-ownership-matrix/",
+  "pageviews": 20,
+  "visits": 0
  },
  {
   "page": "/en/",
@@ -85,18 +95,8 @@
   "visits": 20
  },
  {
-  "page": "/en/blog/revenue-cloud-discount-approvals/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
   "pageviews": 20,
   "visits": 10
- },
- {
-  "page": "/leistungen/salesforce-schnittstellen/",
-  "pageviews": 20,
-  "visits": 20
  }
 ]
