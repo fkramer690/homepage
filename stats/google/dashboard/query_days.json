@@ -16325,6 +16325,27 @@
  },
  {
   "day": "2026-12-09",
+  "query": "field service application software",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 48.8
+ },
+ {
+  "day": "2026-12-09",
+  "query": "b2b headless platform",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 56
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce core edition",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 7
+ },
+ {
+  "day": "2026-12-09",
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
   "impressions": 4,
@@ -16332,10 +16353,24 @@
  },
  {
   "day": "2026-12-09",
-  "query": "field service application software",
+  "query": "salesforce commerce product data",
   "clicks": 0,
   "impressions": 3,
-  "position": 62
+  "position": 11.3
+ },
+ {
+  "day": "2026-12-09",
+  "query": "agentforce preise",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 49.5
+ },
+ {
+  "day": "2026-12-09",
+  "query": "change kurve",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 47.5
  },
  {
   "day": "2026-12-09",
@@ -16353,10 +16388,73 @@
  },
  {
   "day": "2026-12-09",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 62
+ },
+ {
+  "day": "2026-12-09",
+  "query": "field service management software integration",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 73
+ },
+ {
+  "day": "2026-12-09",
+  "query": "field service mobile flow limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4.5
+ },
+ {
+  "day": "2026-12-09",
+  "query": "field service planning",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 69.5
+ },
+ {
+  "day": "2026-12-09",
+  "query": "gearset documentation alternative",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 21
+ },
+ {
+  "day": "2026-12-09",
+  "query": "manufacturing cloud",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 38.5
+ },
+ {
+  "day": "2026-12-09",
+  "query": "nearshore teamerweiterung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 78.5
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce nearshore development",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 44
+ },
+ {
+  "day": "2026-12-09",
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "clicks": 0,
   "impressions": 2,
   "position": 7
+ },
+ {
+  "day": "2026-12-09",
+  "query": "7 phasen der veränderung",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 73
  },
  {
   "day": "2026-12-09",
@@ -16374,6 +16472,13 @@
  },
  {
   "day": "2026-12-09",
+  "query": "change kurve 7 phasen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 66
+ },
+ {
+  "day": "2026-12-09",
   "query": "change kurve kübler ross",
   "clicks": 0,
   "impressions": 1,
@@ -16381,31 +16486,52 @@
  },
  {
   "day": "2026-12-09",
-  "query": "field service management cloud",
+  "query": "change management kurve",
   "clicks": 0,
   "impressions": 1,
-  "position": 69
+  "position": 38
  },
  {
   "day": "2026-12-09",
-  "query": "field service management software integration",
+  "query": "click field service management",
   "clicks": 0,
   "impressions": 1,
-  "position": 67
+  "position": 48
  },
  {
   "day": "2026-12-09",
-  "query": "field service mobile flow limitations",
+  "query": "cloud field service management",
   "clicks": 0,
   "impressions": 1,
-  "position": 4
+  "position": 63
  },
  {
   "day": "2026-12-09",
-  "query": "field service planning",
+  "query": "devops release management",
   "clicks": 0,
   "impressions": 1,
-  "position": 69
+  "position": 30
+ },
+ {
+  "day": "2026-12-09",
+  "query": "epicor kinetic salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 14
+ },
+ {
+  "day": "2026-12-09",
+  "query": "erp field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 51
+ },
+ {
+  "day": "2026-12-09",
+  "query": "field service erp",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 98
  },
  {
   "day": "2026-12-09",
@@ -16416,10 +16542,17 @@
  },
  {
   "day": "2026-12-09",
-  "query": "manufacturing cloud",
+  "query": "kübler ross kurve",
   "clicks": 0,
   "impressions": 1,
-  "position": 45
+  "position": 69
+ },
+ {
+  "day": "2026-12-09",
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 71
  },
  {
   "day": "2026-12-09",
@@ -16430,17 +16563,59 @@
  },
  {
   "day": "2026-12-09",
-  "query": "salesforce core edition",
+  "query": "product data erp",
   "clicks": 0,
   "impressions": 1,
-  "position": 8
+  "position": 91
  },
  {
   "day": "2026-12-09",
-  "query": "salesforce nearshore development",
+  "query": "salesforce architecture planning",
   "clicks": 0,
   "impressions": 1,
-  "position": 48
+  "position": 33
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce architektur luzern",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce architektur st. gallen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce consultancy nearshore",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 37
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce enterprise architektur",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce ki tools",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
  },
  {
   "day": "2026-12-09",
@@ -16448,6 +16623,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 61
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "day": "2026-12-09",
+  "query": "salesforce sap erp integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "day": "2026-12-09",
@@ -16476,6 +16665,34 @@
   "clicks": 0,
   "impressions": 1,
   "position": 53
+ },
+ {
+  "day": "2026-12-09",
+  "query": "switching salesforce partners",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-09",
+  "query": "syteline salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
+ },
+ {
+  "day": "2026-12-09",
+  "query": "veränderungskurve kübler ross",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 49
+ },
+ {
+  "day": "2026-12-09",
+  "query": "what is the best way to build an approval app across salesforce and sap",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 87
  },
  {
   "day": "2026-12-09",
