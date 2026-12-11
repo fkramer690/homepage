@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:51:27.696Z",
+  "generatedAt": "2026-12-11T21:55:29.424Z",
   "range": {
     "start": "2026-11-11",
     "end": "2026-12-11"
@@ -565,19 +565,19 @@
     {
       "count": 60,
       "dimensions": {
-        "requestPath": "/blog/"
+        "requestPath": "/en/masterclass/ai-salesforce/"
       },
       "sum": {
-        "visits": 10
+        "visits": 50
       }
     },
     {
       "count": 60,
       "dimensions": {
-        "requestPath": "/en/masterclass/ai-salesforce/"
+        "requestPath": "/blog/"
       },
       "sum": {
-        "visits": 50
+        "visits": 10
       }
     },
     {
@@ -610,7 +610,7 @@
     {
       "count": 30,
       "dimensions": {
-        "requestPath": "/masterclass/b2b-commerce/"
+        "requestPath": "/en/services/change-management-salesforce/"
       },
       "sum": {
         "visits": 30
@@ -619,7 +619,7 @@
     {
       "count": 30,
       "dimensions": {
-        "requestPath": "/en/services/change-management-salesforce/"
+        "requestPath": "/masterclass/b2b-commerce/"
       },
       "sum": {
         "visits": 30
@@ -682,6 +682,15 @@
     {
       "count": 20,
       "dimensions": {
+        "requestPath": "/leistungen/salesforce-architektur/"
+      },
+      "sum": {
+        "visits": 20
+      }
+    },
+    {
+      "count": 20,
+      "dimensions": {
         "requestPath": "/en/blog/field-service-on-call-shifts/"
       },
       "sum": {
@@ -695,15 +704,6 @@
       },
       "sum": {
         "visits": 10
-      }
-    },
-    {
-      "count": 20,
-      "dimensions": {
-        "requestPath": "/leistungen/salesforce-architektur/"
-      },
-      "sum": {
-        "visits": 20
       }
     }
   ],

@@ -20,14 +20,14 @@
   "visits": 70
  },
  {
-  "page": "/blog/",
-  "pageviews": 60,
-  "visits": 10
- },
- {
   "page": "/en/masterclass/ai-salesforce/",
   "pageviews": 60,
   "visits": 50
+ },
+ {
+  "page": "/blog/",
+  "pageviews": 60,
+  "visits": 10
  },
  {
   "page": "/en/blog/manufacturing-cloud-global-rollout/",
@@ -45,12 +45,12 @@
   "visits": 40
  },
  {
-  "page": "/masterclass/b2b-commerce/",
+  "page": "/en/services/change-management-salesforce/",
   "pageviews": 30,
   "visits": 30
  },
  {
-  "page": "/en/services/change-management-salesforce/",
+  "page": "/masterclass/b2b-commerce/",
   "pageviews": 30,
   "visits": 30
  },
@@ -85,6 +85,11 @@
   "visits": 10
  },
  {
+  "page": "/leistungen/salesforce-architektur/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
   "page": "/en/blog/field-service-on-call-shifts/",
   "pageviews": 20,
   "visits": 20
@@ -93,10 +98,5 @@
   "page": "/en/blog/revenue-cloud-discount-approvals/",
   "pageviews": 20,
   "visits": 10
- },
- {
-  "page": "/leistungen/salesforce-architektur/",
-  "pageviews": 20,
-  "visits": 20
  }
 ]
