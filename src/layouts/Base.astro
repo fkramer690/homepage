@@ -49,6 +49,10 @@ const abs = (path: string) => new URL(path, Astro.site).href;
     {noindex && <meta name="robots" content="noindex" />}
     <!-- Site ownership for Bing Webmaster Tools. -->
     <meta name="msvalidate.01" content="78E682E9BF2EFA99741A3B21ADB0ADCE" />
+    <!-- Site ownership for the ChatGPT business profile. The token is read from a screenshot where
+         digit zero and letter O look alike, so both spellings are listed; drop the wrong one after verification. -->
+    <meta name="business-profile-verification" content="GutEs1ELtJAbU9nqp9uCt6PbGMzV76D-0TW5nav3EzY" />
+    <meta name="business-profile-verification" content="GutEs1ELtJAbU9nqp9uCt6PbGMzV76D-OTW5nav3EzY" />
     <meta name="theme-color" content="#232325" />
     <link rel="icon" href={`${base}favicon.ico`} sizes="16x16 32x32 48x48" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
