@@ -15,11 +15,6 @@
   "visits": 70
  },
  {
-  "page": "/en/masterclass/ai-salesforce/",
-  "pageviews": 70,
-  "visits": 60
- },
- {
   "page": "/en/blog/salesforce-forward-deployed-engineer/",
   "pageviews": 70,
   "visits": 70
@@ -30,14 +25,19 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/ai-native-salesforce-delivery-process/",
-  "pageviews": 50,
-  "visits": 30
+  "page": "/en/masterclass/ai-salesforce/",
+  "pageviews": 60,
+  "visits": 50
  },
  {
   "page": "/en/blog/manufacturing-cloud-global-rollout/",
   "pageviews": 50,
   "visits": 50
+ },
+ {
+  "page": "/en/blog/ai-native-salesforce-delivery-process/",
+  "pageviews": 40,
+  "visits": 30
  },
  {
   "page": "/blog/account-forecasting-absatzprognose-vertrieb/",
@@ -55,29 +55,14 @@
   "visits": 30
  },
  {
-  "page": "/en/blog/revenue-cloud-discount-approvals/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
   "page": "/en/masterclass/field-service/",
   "pageviews": 20,
   "visits": 0
  },
  {
-  "page": "/en/blog/field-service-on-call-shifts/",
-  "pageviews": 20,
-  "visits": 20
- },
- {
   "page": "/downloads/angebot-ai-native-delivery.pdf",
   "pageviews": 20,
   "visits": 20
- },
- {
-  "page": "/en/blog/salesforce-object-ownership-matrix/",
-  "pageviews": 20,
-  "visits": 0
  },
  {
   "page": "/en/",
@@ -98,5 +83,20 @@
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
   "pageviews": 20,
   "visits": 10
+ },
+ {
+  "page": "/en/blog/field-service-on-call-shifts/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/en/blog/revenue-cloud-discount-approvals/",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
+  "page": "/leistungen/salesforce-architektur/",
+  "pageviews": 20,
+  "visits": 20
  }
 ]

@@ -21148,8 +21148,32 @@
   "query": "field service application software",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
+  "impressions": 4,
+  "position": 62.3
+ },
+ {
+  "day": "2026-12-10",
+  "query": "b2b headless platform",
+  "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
+  "clicks": 0,
   "impressions": 3,
-  "position": 66
+  "position": 55.7
+ },
+ {
+  "day": "2026-12-10",
+  "query": "click field service management software",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 43.3
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce commerce product data",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 10.3
  },
  {
   "day": "2026-12-10",
@@ -21177,6 +21201,46 @@
  },
  {
   "day": "2026-12-10",
+  "query": "devops release management",
+  "page": "https://www.fk-sd.de/leistungen/devops-und-release-management/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 37.5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "feldservice-management",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 24.5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service management cloud",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 58
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce architektur basel",
+  "page": "https://www.fk-sd.de/en/blog/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 68.5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce architektur basel",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 34.5
+ },
+ {
+  "day": "2026-12-10",
   "query": "salesforce beratung maschinenbau",
   "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
   "clicks": 0,
@@ -21193,11 +21257,35 @@
  },
  {
   "day": "2026-12-10",
+  "query": "salesforce core edition",
+  "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
+ },
+ {
+  "day": "2026-12-10",
   "query": "salesforce maschinenbau",
   "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
   "clicks": 0,
   "impressions": 2,
   "position": 19.5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce nearshore development",
+  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 41.5
+ },
+ {
+  "day": "2026-12-10",
+  "query": "agentforce preise",
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 50
  },
  {
   "day": "2026-12-10",
@@ -21225,19 +21313,27 @@
  },
  {
   "day": "2026-12-10",
-  "query": "click field service management software",
-  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 49
- },
- {
-  "day": "2026-12-10",
   "query": "cloud field service management",
   "page": "https://www.fk-sd.de/blog/field-service-management-software-auswahl/",
   "clicks": 0,
   "impressions": 1,
   "position": 52
+ },
+ {
+  "day": "2026-12-10",
+  "query": "epicor kinetic salesforce warranty claim handoff",
+  "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 14
+ },
+ {
+  "day": "2026-12-10",
+  "query": "erp field service",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 94
  },
  {
   "day": "2026-12-10",
@@ -21249,11 +21345,19 @@
  },
  {
   "day": "2026-12-10",
-  "query": "field service management cloud",
+  "query": "field service management software integration",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
-  "position": 59
+  "position": 73
+ },
+ {
+  "day": "2026-12-10",
+  "query": "field service mobile flow limitations",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
  },
  {
   "day": "2026-12-10",
@@ -21281,11 +21385,67 @@
  },
  {
   "day": "2026-12-10",
+  "query": "gearset documentation alternative",
+  "page": "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-10",
+  "query": "ki chatbot audit trail",
+  "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 94
+ },
+ {
+  "day": "2026-12-10",
+  "query": "manage multiple price books with erp pricing",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-customer-prices-price-books-erp/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
+ },
+ {
+  "day": "2026-12-10",
+  "query": "manufacturing cloud",
+  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-10",
+  "query": "manufacturing cloud implementeren",
+  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
+ },
+ {
+  "day": "2026-12-10",
+  "query": "nearshore teamerweiterung",
+  "page": "https://www.fk-sd.de/blog/nearshore-teams-salesforce-acht-entwickler/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-10",
   "query": "offline field service app",
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
   "clicks": 0,
   "impressions": 1,
   "position": 55
+ },
+ {
+  "day": "2026-12-10",
+  "query": "product data erp",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 95
  },
  {
   "day": "2026-12-10",
@@ -21297,11 +21457,11 @@
  },
  {
   "day": "2026-12-10",
-  "query": "salesforce core edition",
-  "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
+  "query": "salesforce architecture planning",
+  "page": "https://www.fk-sd.de/en/blog/",
   "clicks": 0,
   "impressions": 1,
-  "position": 8
+  "position": 29
  },
  {
   "day": "2026-12-10",
@@ -21313,11 +21473,19 @@
  },
  {
   "day": "2026-12-10",
-  "query": "salesforce nearshore development",
-  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+  "query": "salesforce sap integration",
+  "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
   "clicks": 0,
   "impressions": 1,
-  "position": 46
+  "position": 35
+ },
+ {
+  "day": "2026-12-10",
+  "query": "salesforce schnittstelle",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 38
  },
  {
   "day": "2026-12-10",
@@ -21326,5 +21494,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 65
+ },
+ {
+  "day": "2026-12-10",
+  "query": "switching salesforce partners",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
  }
 ]
