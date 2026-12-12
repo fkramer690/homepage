@@ -1,33 +1,28 @@
 [
  {
   "browser": "Unknown",
-  "pageviews": 720,
-  "visits": 710
+  "pageviews": 680,
+  "visits": 680
  },
  {
   "browser": "Chrome",
-  "pageviews": 670,
-  "visits": 320
- },
- {
-  "browser": "ChromeHeadless",
-  "pageviews": 160,
-  "visits": 160
- },
- {
-  "browser": "ChromeMobile",
-  "pageviews": 80,
-  "visits": 70
- },
- {
-  "browser": "MobileSafari",
-  "pageviews": 70,
-  "visits": 50
+  "pageviews": 610,
+  "visits": 260
  },
  {
   "browser": "Edge",
   "pageviews": 60,
   "visits": 40
+ },
+ {
+  "browser": "ChromeMobile",
+  "pageviews": 60,
+  "visits": 50
+ },
+ {
+  "browser": "MobileSafari",
+  "pageviews": 20,
+  "visits": 20
  },
  {
   "browser": "ChromeDerivative",

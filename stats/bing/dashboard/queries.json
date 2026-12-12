@@ -30,6 +30,12 @@
   "position": 9.8
  },
  {
+  "query": "new scheduling console",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 5
+ },
+ {
   "query": "salesforce well architected framework",
   "clicks": 0,
   "impressions": 5,
@@ -54,10 +60,10 @@
   "position": 7
  },
  {
-  "query": "new scheduling console",
+  "query": "salesforce well-architected framework (architect.salesforce.com)",
   "clicks": 0,
-  "impressions": 4,
-  "position": 4
+  "impressions": 5,
+  "position": 7.2
  },
  {
   "query": "salesforce dx mcp end of life",
@@ -102,28 +108,28 @@
   "position": 10
  },
  {
-  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 3.3
- },
- {
   "query": "well architected framework salesforce",
   "clicks": 0,
   "impressions": 3,
   "position": 6.3
  },
  {
-  "query": "change-kurve y-achse, kompetenz, energie",
+  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
   "clicks": 0,
   "impressions": 3,
-  "position": 3
+  "position": 3.3
  },
  {
   "query": "fk solution design gmbh",
   "clicks": 0,
   "impressions": 3,
   "position": 1
+ },
+ {
+  "query": "change-kurve y-achse, kompetenz, energie",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 3
  },
  {
   "query": "salesforce well-architected framework",
@@ -138,12 +144,6 @@
   "position": 6
  },
  {
-  "query": "salesforce well-architected framework (architect.salesforce.com)",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 8
- },
- {
   "query": "germany works council ai tools",
   "clicks": 1,
   "impressions": 2,
@@ -156,28 +156,16 @@
   "position": 9
  },
  {
-  "query": "changekonzept nach lewin",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "4-seiten-analyse nach stakeholder meetings",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
   "query": "scheduling console salesforce",
   "clicks": 0,
   "impressions": 2,
   "position": 8
  },
  {
-  "query": "salesforce well architected framework architect agent",
+  "query": "暴食后第二天轻断食有用吗",
   "clicks": 0,
   "impressions": 2,
-  "position": 7
+  "position": 4
  },
  {
   "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
@@ -192,10 +180,28 @@
   "position": 10
  },
  {
-  "query": "暴食后第二天轻断食有用吗",
+  "query": "salesforce well architected framework architect agent",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 7
+ },
+ {
+  "query": "changekonzept nach lewin",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "4-seiten-analyse nach stakeholder meetings",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "salesforce agent context engine",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
  },
  {
   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
@@ -204,16 +210,10 @@
   "position": 7.5
  },
  {
-  "query": "what is an fk in salesforce?",
+  "query": "fk-sd.de",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
- },
- {
-  "query": "change kurve team",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
+  "position": 2
  },
  {
   "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
@@ -222,22 +222,10 @@
   "position": 8
  },
  {
-  "query": "fk-sd.de",
+  "query": "what is an fk in salesforce?",
   "clicks": 0,
   "impressions": 2,
-  "position": 2
- },
- {
-  "query": "sfdx hardis badges",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
-  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
+  "position": 8
  },
  {
   "query": "sfdxhardis training",
@@ -246,22 +234,40 @@
   "position": 5
  },
  {
+  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
   "query": "comparison between change management models lewin kotter adkar",
   "clicks": 0,
   "impressions": 2,
   "position": 10
  },
  {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "query": "sfdx hardis badges",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 10
+ },
+ {
+  "query": "change kurve team",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
  },
  {
   "query": "fk solution design",
   "clicks": 0,
   "impressions": 2,
   "position": 2
+ },
+ {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "mcp server personenbezogene daten",
@@ -288,13 +294,7 @@
   "position": 6
  },
  {
-  "query": "open source sfdx hardis",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
- },
- {
-  "query": "ship from stock and debit",
+  "query": "meshmesh beta salesforce",
   "clicks": 0,
   "impressions": 2,
   "position": 8

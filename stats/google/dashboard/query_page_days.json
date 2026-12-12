@@ -21569,6 +21569,30 @@
  },
  {
   "day": "2026-12-11",
+  "query": "field service dispatcher",
+  "page": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 8.4
+ },
+ {
+  "day": "2026-12-11",
+  "query": "click field service management software",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 17.5
+ },
+ {
+  "day": "2026-12-11",
+  "query": "manufacturing cloud",
+  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 36.8
+ },
+ {
+  "day": "2026-12-11",
   "query": "what does a typical salesforce devops rollout look like?",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
   "clicks": 0,
@@ -21577,19 +21601,35 @@
  },
  {
   "day": "2026-12-11",
-  "query": "manufacturing cloud",
-  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
+  "query": "devops release management",
+  "page": "https://www.fk-sd.de/leistungen/devops-und-release-management/",
   "clicks": 0,
   "impressions": 3,
-  "position": 38
+  "position": 33
  },
  {
   "day": "2026-12-11",
-  "query": "click field service management software",
+  "query": "field service management cloud",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 30.7
+ },
+ {
+  "day": "2026-12-11",
+  "query": "salesforce manufacturing cloud pricing",
+  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 16.3
+ },
+ {
+  "day": "2026-12-11",
+  "query": "enterprise field service management",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 2,
-  "position": 27
+  "position": 17
  },
  {
   "day": "2026-12-11",
@@ -21601,6 +21641,14 @@
  },
  {
   "day": "2026-12-11",
+  "query": "field serviceable",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 47
+ },
+ {
+  "day": "2026-12-11",
   "query": "field services",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -21609,11 +21657,19 @@
  },
  {
   "day": "2026-12-11",
-  "query": "salesforce manufacturing cloud pricing",
-  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
+  "query": "field software",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 2,
-  "position": 19
+  "position": 12.5
+ },
+ {
+  "day": "2026-12-11",
+  "query": "nearshore salesforce partner",
+  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 32
  },
  {
   "day": "2026-12-11",
@@ -21622,6 +21678,14 @@
   "clicks": 0,
   "impressions": 2,
   "position": 34.5
+ },
+ {
+  "day": "2026-12-11",
+  "query": "agentforce preise",
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 54
  },
  {
   "day": "2026-12-11",
@@ -21646,6 +21710,22 @@
   "clicks": 0,
   "impressions": 1,
   "position": 32
+ },
+ {
+  "day": "2026-12-11",
+  "query": "erp field service",
+  "page": "https://www.fk-sd.de/blog/field-service-management-software-auswahl/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 61
+ },
+ {
+  "day": "2026-12-11",
+  "query": "field service erp",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 94
  },
  {
   "day": "2026-12-11",
@@ -21705,19 +21785,35 @@
  },
  {
   "day": "2026-12-11",
-  "query": "field serviceable",
+  "query": "field services management software",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
-  "position": 53
+  "position": 32
  },
  {
   "day": "2026-12-11",
-  "query": "field software",
+  "query": "field services software",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
-  "position": 24
+  "position": 11
+ },
+ {
+  "day": "2026-12-11",
+  "query": "juliane winterscheid",
+  "page": "https://www.fk-sd.de/partner/juliane-winterscheid/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
+  "day": "2026-12-11",
+  "query": "ki chatbot audit trail",
+  "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 89
  },
  {
   "day": "2026-12-11",
@@ -21745,6 +21841,22 @@
  },
  {
   "day": "2026-12-11",
+  "query": "salesforce architektur essen",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-11",
+  "query": "salesforce architektur luzern",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-11",
   "query": "salesforce data architecture and management designer certification",
   "page": "https://www.fk-sd.de/en/certifications/",
   "clicks": 0,
@@ -21769,11 +21881,35 @@
  },
  {
   "day": "2026-12-11",
+  "query": "schedule salesforce help content publish and expire dates",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-11",
   "query": "software field service",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
   "position": 52
+ },
+ {
+  "day": "2026-12-11",
+  "query": "syteline salesforce warranty claim handoff",
+  "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-11",
+  "query": "what is field service management software",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
  },
  {
   "day": "2026-12-11",
