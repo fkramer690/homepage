@@ -96,16 +96,16 @@
   "position": 6
  },
  {
-  "query": "veränderungskurve kühn-rosch",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
- },
- {
   "query": "salesforce fehlende sicht berechtigung",
   "clicks": 0,
   "impressions": 3,
   "position": 10
+ },
+ {
+  "query": "veränderungskurve kühn-rosch",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 6
  },
  {
   "query": "well architected framework salesforce",
@@ -156,16 +156,10 @@
   "position": 9
  },
  {
-  "query": "scheduling console salesforce",
+  "query": "changekonzept nach lewin",
   "clicks": 0,
   "impressions": 2,
   "position": 8
- },
- {
-  "query": "暴食后第二天轻断食有用吗",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
  },
  {
   "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
@@ -180,16 +174,10 @@
   "position": 10
  },
  {
-  "query": "salesforce well architected framework architect agent",
+  "query": "暴食后第二天轻断食有用吗",
   "clicks": 0,
   "impressions": 2,
-  "position": 7
- },
- {
-  "query": "changekonzept nach lewin",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
+  "position": 4
  },
  {
   "query": "4-seiten-analyse nach stakeholder meetings",
@@ -198,7 +186,13 @@
   "position": 8
  },
  {
-  "query": "salesforce agent context engine",
+  "query": "scheduling console salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "salesforce well architected framework architect agent",
   "clicks": 0,
   "impressions": 2,
   "position": 7
@@ -210,22 +204,10 @@
   "position": 7.5
  },
  {
-  "query": "fk-sd.de",
+  "query": "salesforce agent context engine",
   "clicks": 0,
   "impressions": 2,
-  "position": 2
- },
- {
-  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "what is an fk in salesforce?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
+  "position": 7
  },
  {
   "query": "sfdxhardis training",
@@ -234,10 +216,10 @@
   "position": 5
  },
  {
-  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 8
  },
  {
   "query": "comparison between change management models lewin kotter adkar",
@@ -246,10 +228,16 @@
   "position": 10
  },
  {
-  "query": "sfdx hardis badges",
+  "query": "fk-sd.de",
   "clicks": 0,
   "impressions": 2,
-  "position": 10
+  "position": 2
+ },
+ {
+  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "change kurve team",
@@ -258,10 +246,16 @@
   "position": 6
  },
  {
-  "query": "fk solution design",
+  "query": "sfdx hardis badges",
   "clicks": 0,
   "impressions": 2,
-  "position": 2
+  "position": 10
+ },
+ {
+  "query": "what is an fk in salesforce?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
  },
  {
   "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
@@ -292,6 +286,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 6
+ },
+ {
+  "query": "fk solution design",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
  },
  {
   "query": "meshmesh beta salesforce",

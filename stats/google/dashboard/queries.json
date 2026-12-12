@@ -8,14 +8,20 @@
  {
   "query": "manufacturing cloud",
   "clicks": 0,
-  "impressions": 128,
+  "impressions": 129,
   "position": 43.1
  },
  {
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
-  "impressions": 122,
+  "impressions": 129,
   "position": 7.1
+ },
+ {
+  "query": "what makes a salesforce devops platform enterprise-ready?",
+  "clicks": 0,
+  "impressions": 115,
+  "position": 5.2
  },
  {
   "query": "field service application software",
@@ -24,27 +30,21 @@
   "position": 60.7
  },
  {
-  "query": "what makes a salesforce devops platform enterprise-ready?",
-  "clicks": 0,
-  "impressions": 110,
-  "position": 5.1
- },
- {
   "query": "salesforce commerce product data",
   "clicks": 0,
-  "impressions": 105,
-  "position": 30.8
+  "impressions": 107,
+  "position": 30.4
  },
  {
   "query": "click field service management software",
   "clicks": 0,
-  "impressions": 75,
-  "position": 52.6
+  "impressions": 78,
+  "position": 50.9
  },
  {
   "query": "field service management cloud",
   "clicks": 0,
-  "impressions": 69,
+  "impressions": 70,
   "position": 59.7
  },
  {
@@ -80,8 +80,8 @@
  {
   "query": "ki chatbot audit trail",
   "clicks": 0,
-  "impressions": 47,
-  "position": 86.9
+  "impressions": 48,
+  "position": 87.1
  },
  {
   "query": "nearshore teamerweiterung",
@@ -96,16 +96,16 @@
   "position": 10.7
  },
  {
+  "query": "erp field service",
+  "clicks": 0,
+  "impressions": 40,
+  "position": 70.4
+ },
+ {
   "query": "salesforce release schedule",
   "clicks": 0,
   "impressions": 40,
   "position": 23.9
- },
- {
-  "query": "erp field service",
-  "clicks": 0,
-  "impressions": 39,
-  "position": 70.6
  },
  {
   "query": "field service shift planning",
@@ -114,16 +114,16 @@
   "position": 74.8
  },
  {
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 37,
+  "position": 45.5
+ },
+ {
   "query": "salesforce release dates",
   "clicks": 0,
   "impressions": 37,
   "position": 21.9
- },
- {
-  "query": "nearshore teams",
-  "clicks": 0,
-  "impressions": 36,
-  "position": 45.6
  },
  {
   "query": "wechsel von cpq zu revenue cloud",
@@ -168,6 +168,12 @@
   "position": 88.3
  },
  {
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 28,
+  "position": 57.6
+ },
+ {
   "query": "field services software",
   "clicks": 0,
   "impressions": 28,
@@ -186,12 +192,6 @@
   "position": 45.6
  },
  {
-  "query": "cloud field service management",
-  "clicks": 0,
-  "impressions": 26,
-  "position": 58.3
- },
- {
   "query": "salesforce custom development nearshore",
   "clicks": 0,
   "impressions": 26,
@@ -204,16 +204,16 @@
   "position": 11.9
  },
  {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 25,
+  "position": 61.2
+ },
+ {
   "query": "cad vertriebsdaten",
   "clicks": 0,
   "impressions": 24,
   "position": 68.2
- },
- {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 24,
-  "position": 61.6
  },
  {
   "query": "salesforce core edition",
@@ -246,22 +246,28 @@
   "position": 77.5
  },
  {
+  "query": "field service planning",
+  "clicks": 0,
+  "impressions": 21,
+  "position": 73.1
+ },
+ {
   "query": "manufacturing cloud implementeren",
   "clicks": 0,
   "impressions": 21,
   "position": 65
  },
  {
+  "query": "salesforce beratung maschinenbau",
+  "clicks": 0,
+  "impressions": 21,
+  "position": 9.3
+ },
+ {
   "query": "b2b headless platform",
   "clicks": 0,
   "impressions": 20,
   "position": 50.2
- },
- {
-  "query": "field service planning",
-  "clicks": 0,
-  "impressions": 20,
-  "position": 73.2
  },
  {
   "query": "kommunikationsplan",
@@ -274,6 +280,12 @@
   "clicks": 0,
   "impressions": 20,
   "position": 13.7
+ },
+ {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 20,
+  "position": 12.8
  },
  {
   "query": "(\"nearshore development center\" or \"nearshore partner\" or \"nearshore team\" or \"build delivery center poland\") (enterprise or \"mid-size\" or corporation) (europe or uk or germany or netherlands or scandinavia) -site:linkedin.com -site:twitter.com",
@@ -298,18 +310,6 @@
   "clicks": 0,
   "impressions": 19,
   "position": 5.1
- },
- {
-  "query": "salesforce beratung maschinenbau",
-  "clicks": 0,
-  "impressions": 19,
-  "position": 9.7
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 19,
-  "position": 12.6
  },
  {
   "query": "b2b portal software pricing",
@@ -432,6 +432,12 @@
   "position": 73.1
  },
  {
+  "query": "can agentforce agents be tested and monitored before going live?",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 3.8
+ },
+ {
   "query": "field service management erp",
   "clicks": 0,
   "impressions": 13,
@@ -460,6 +466,12 @@
   "clicks": 0,
   "impressions": 13,
   "position": 9.3
+ },
+ {
+  "query": "b2b händlerplattform",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 22.8
  },
  {
   "query": "field service app",
@@ -528,16 +540,16 @@
   "position": 62.2
  },
  {
-  "query": "can agentforce agents be tested and monitored before going live?",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 3.5
- },
- {
   "query": "dealer ecommerce portal",
   "clicks": 0,
   "impressions": 10,
   "position": 54.3
+ },
+ {
+  "query": "field services",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 51.6
  },
  {
   "query": "headless commerce for b2b",
@@ -612,12 +624,6 @@
   "position": 73
  },
  {
-  "query": "field services",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 53.1
- },
- {
   "query": "gearset alternative",
   "clicks": 0,
   "impressions": 9,
@@ -642,6 +648,12 @@
   "position": 41.1
  },
  {
+  "query": "salesforce release management",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 51.4
+ },
+ {
   "query": "sx.e salesforce warranty claim handoff",
   "clicks": 0,
   "impressions": 9,
@@ -664,12 +676,6 @@
   "clicks": 0,
   "impressions": 8,
   "position": 51.1
- },
- {
-  "query": "b2b händlerplattform",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 21.3
  },
  {
   "query": "click field service edge",
@@ -712,12 +718,6 @@
   "clicks": 0,
   "impressions": 8,
   "position": 8.1
- },
- {
-  "query": "salesforce release management",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 51.1
  },
  {
   "query": "salesforce release management tools",
@@ -778,6 +778,12 @@
   "clicks": 0,
   "impressions": 7,
   "position": 20.1
+ },
+ {
+  "query": "field service data",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 26.7
  },
  {
   "query": "field service mobile solutions",
@@ -858,6 +864,12 @@
   "position": 6.5
  },
  {
+  "query": "are all salesforce devops tools basically the same?",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 9.2
+ },
+ {
   "query": "b2b handel portal",
   "clicks": 0,
   "impressions": 6,
@@ -886,12 +898,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 30.7
- },
- {
-  "query": "field service data",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 26.3
  },
  {
   "query": "grax vs gearset",
@@ -930,6 +936,12 @@
   "position": 19.7
  },
  {
+  "query": "salesforce architektur dresden",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 10.5
+ },
+ {
   "query": "salesforce change management",
   "clicks": 0,
   "impressions": 6,
@@ -964,12 +976,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 40.7
- },
- {
-  "query": "are all salesforce devops tools basically the same?",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 9
  },
  {
   "query": "b2b plattform handel",
@@ -1050,10 +1056,10 @@
   "position": 56.8
  },
  {
-  "query": "salesforce architektur dresden",
+  "query": "salesforce architektur essen",
   "clicks": 0,
   "impressions": 5,
-  "position": 10.6
+  "position": 20.6
  },
  {
   "query": "salesforce b2b commerce sap",
@@ -1090,6 +1096,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 46.4
+ },
+ {
+  "query": "which salesforce devops platforms support complex multi-team deployments for german manufacturers?",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 4.4
  },
  {
   "query": "\"agentforce for service\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -1254,10 +1266,10 @@
   "position": 56.3
  },
  {
-  "query": "salesforce architektur essen",
+  "query": "salesforce architektur köln",
   "clicks": 0,
   "impressions": 4,
-  "position": 18
+  "position": 12
  },
  {
   "query": "salesforce architektur linz",
@@ -1270,6 +1282,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 12.8
+ },
+ {
+  "query": "salesforce consultancy nearshore",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 70.3
  },
  {
   "query": "salesforce contract management",
@@ -1506,6 +1524,12 @@
   "position": 88
  },
  {
+  "query": "field service mobile forms",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 50.3
+ },
+ {
   "query": "field service rework",
   "clicks": 0,
   "impressions": 3,
@@ -1522,6 +1546,12 @@
   "clicks": 0,
   "impressions": 3,
   "position": 58
+ },
+ {
+  "query": "fieldservice software",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 87.7
  },
  {
   "query": "headless commerce solution with advanced b2b account hierarchies.",
@@ -1596,12 +1626,6 @@
   "position": 8.7
  },
  {
-  "query": "salesforce architektur köln",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6.7
- },
- {
   "query": "salesforce architektur leipzig",
   "clicks": 0,
   "impressions": 3,
@@ -1624,12 +1648,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 94.3
- },
- {
-  "query": "salesforce consultancy nearshore",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 61.3
  },
  {
   "query": "salesforce core advanced max",
@@ -1932,12 +1950,6 @@
   "position": 45.5
  },
  {
-  "query": "field service mobile forms",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 73
- },
- {
   "query": "field service partner network",
   "clicks": 0,
   "impressions": 2,
@@ -1948,6 +1960,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 89
+ },
+ {
+  "query": "finale anbieterauswahl für field-service-management-software für international tätige konzerne",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9.5
  },
  {
   "query": "flex credits agentforce",
@@ -2278,12 +2296,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 9.5
- },
- {
-  "query": "which salesforce devops platforms support complex multi-team deployments for german manufacturers?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4.5
  },
  {
   "query": "\"agentforce sales coach\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -2884,12 +2896,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 67
- },
- {
-  "query": "finale anbieterauswahl für field-service-management-software für international tätige konzerne",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 2
  },
  {
   "query": "fit gap assessment",
