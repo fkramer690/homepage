@@ -22009,6 +22009,14 @@
  },
  {
   "day": "2026-12-12",
+  "query": "agentforce preise",
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 46
+ },
+ {
+  "day": "2026-12-12",
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "page": "https://www.fk-sd.de/en/blog/why-devops-matters-salesforce-enterprise/",
   "clicks": 0,
@@ -22033,6 +22041,22 @@
  },
  {
   "day": "2026-12-12",
+  "query": "field service delivery",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 31.7
+ },
+ {
+  "day": "2026-12-12",
+  "query": "field service management cloud",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 44.7
+ },
+ {
+  "day": "2026-12-12",
   "query": "fieldservice software",
   "page": "https://www.fk-sd.de/blog/field-service-management-software-auswahl/",
   "clicks": 0,
@@ -22049,6 +22073,22 @@
  },
  {
   "day": "2026-12-12",
+  "query": "field service application software",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 76
+ },
+ {
+  "day": "2026-12-12",
+  "query": "grax vs gearset",
+  "page": "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 38
+ },
+ {
+  "day": "2026-12-12",
   "query": "salesforce beratung maschinenbau",
   "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
   "clicks": 0,
@@ -22062,6 +22102,22 @@
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "day": "2026-12-12",
+  "query": "b2b headless platform",
+  "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
+ },
+ {
+  "day": "2026-12-12",
+  "query": "click field service edge",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 34
  },
  {
   "day": "2026-12-12",
@@ -22097,6 +22153,14 @@
  },
  {
   "day": "2026-12-12",
+  "query": "erp field service",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 95
+ },
+ {
+  "day": "2026-12-12",
   "query": "field service data",
   "page": "https://www.fk-sd.de/en/blog/salesforce-field-service-master-data/",
   "clicks": 0,
@@ -22105,11 +22169,11 @@
  },
  {
   "day": "2026-12-12",
-  "query": "field service management cloud",
+  "query": "field service management erp",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
-  "position": 65
+  "position": 62
  },
  {
   "day": "2026-12-12",
@@ -22137,11 +22201,75 @@
  },
  {
   "day": "2026-12-12",
+  "query": "field services software",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 34
+ },
+ {
+  "day": "2026-12-12",
+  "query": "ki chatbot audit trail",
+  "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 87
+ },
+ {
+  "day": "2026-12-12",
+  "query": "logique conditionnelle field service",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "day": "2026-12-12",
+  "query": "manufacturing cloud",
+  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 34
+ },
+ {
+  "day": "2026-12-12",
   "query": "manufacturing cloud",
   "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
   "clicks": 0,
   "impressions": 1,
   "position": 44
+ },
+ {
+  "day": "2026-12-12",
+  "query": "manufacturing cloud implementeren",
+  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 70
+ },
+ {
+  "day": "2026-12-12",
+  "query": "nearshore teamerweiterung",
+  "page": "https://www.fk-sd.de/blog/nearshore-teams-salesforce-acht-entwickler/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-12",
+  "query": "nearshore teamerweiterung",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 96
+ },
+ {
+  "day": "2026-12-12",
+  "query": "rebate management",
+  "page": "https://www.fk-sd.de/blog/rebate-management-haendlerboni/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
  },
  {
   "day": "2026-12-12",
@@ -22174,5 +22302,29 @@
   "clicks": 0,
   "impressions": 1,
   "position": 28
+ },
+ {
+  "day": "2026-12-12",
+  "query": "salesforce ki tools",
+  "page": "https://www.fk-sd.de/masterclass/ki-salesforce/salesforce-werkzeuge-ki-entwicklung/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 41
+ },
+ {
+  "day": "2026-12-12",
+  "query": "salesforce nearshore development",
+  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 40
+ },
+ {
+  "day": "2026-12-12",
+  "query": "salesforce sap erp integration",
+  "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 44
  }
 ]

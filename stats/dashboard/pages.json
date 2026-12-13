@@ -20,11 +20,6 @@
   "visits": 0
  },
  {
-  "page": "/en/blog/salesforce-forward-deployed-engineer/",
-  "pageviews": 50,
-  "visits": 50
- },
- {
   "page": "/en/blog/manufacturing-cloud-global-rollout/",
   "pageviews": 40,
   "visits": 40
@@ -35,24 +30,24 @@
   "visits": 30
  },
  {
-  "page": "/og/en/botsitting-salesforce-projects-tools.png",
-  "pageviews": 20,
-  "visits": 20
+  "page": "/en/blog/salesforce-forward-deployed-engineer/",
+  "pageviews": 30,
+  "visits": 30
  },
  {
-  "page": "/en/masterclass/ai-salesforce/",
+  "page": "/masterclass/",
   "pageviews": 20,
   "visits": 10
- },
- {
-  "page": "/en/masterclass/field-service/",
-  "pageviews": 20,
-  "visits": 0
  },
  {
   "page": "/downloads/angebot-ai-native-delivery.pdf",
   "pageviews": 20,
   "visits": 20
+ },
+ {
+  "page": "/en/blog/revenue-cloud-discount-approvals/",
+  "pageviews": 20,
+  "visits": 10
  },
  {
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
@@ -65,29 +60,29 @@
   "visits": 20
  },
  {
-  "page": "/en/blog/revenue-cloud-discount-approvals/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
-  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
+  "page": "/blog/revenue-cloud-billing-oder-sap-rechnung/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "page": "/en/blog/ai-coding-costs-salesforce-project/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/ai-partner-sales-assistant-dealer-quotes/",
+  "page": "/en/masterclass/revenue-cloud/",
   "pageviews": 10,
-  "visits": 10
+  "visits": 0
+ },
+ {
+  "page": "/en/blog/ai-rules-file-salesforce-repository/",
+  "pageviews": 10,
+  "visits": 0
  },
  {
   "page": "/en/",
@@ -95,7 +90,12 @@
   "visits": 10
  },
  {
-  "page": "/blog/copado-gearset-provar-ki-agenten/",
+  "page": "/en/blog/switching-salesforce-implementation-partner/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/multilingual-agentforce-agents-export-dealers/",
   "pageviews": 10,
   "visits": 10
  }

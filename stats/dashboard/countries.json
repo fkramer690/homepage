@@ -1,13 +1,13 @@
 [
  {
   "country": "CN",
-  "pageviews": 500,
-  "visits": 500
+  "pageviews": 510,
+  "visits": 510
  },
  {
   "country": "DE",
-  "pageviews": 400,
-  "visits": 130
+  "pageviews": 350,
+  "visits": 90
  },
  {
   "country": "US",
@@ -15,14 +15,14 @@
   "visits": 250
  },
  {
-  "country": "IN",
-  "pageviews": 70,
-  "visits": 70
- },
- {
   "country": "AU",
   "pageviews": 60,
   "visits": 10
+ },
+ {
+  "country": "IN",
+  "pageviews": 60,
+  "visits": 60
  },
  {
   "country": "GB",
@@ -33,6 +33,11 @@
   "country": "ES",
   "pageviews": 30,
   "visits": 0
+ },
+ {
+  "country": "FI",
+  "pageviews": 20,
+  "visits": 20
  },
  {
   "country": "ID",
@@ -73,11 +78,6 @@
   "country": "IE",
   "pageviews": 10,
   "visits": 10
- },
- {
-  "country": "CZ",
-  "pageviews": 10,
-  "visits": 0
  },
  {
   "country": "BR",

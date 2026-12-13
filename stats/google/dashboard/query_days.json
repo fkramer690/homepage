@@ -17515,6 +17515,13 @@
  },
  {
   "day": "2026-12-12",
+  "query": "agentforce preise",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 46
+ },
+ {
+  "day": "2026-12-12",
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "clicks": 0,
   "impressions": 5,
@@ -17536,6 +17543,20 @@
  },
  {
   "day": "2026-12-12",
+  "query": "field service delivery",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 31.7
+ },
+ {
+  "day": "2026-12-12",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 44.7
+ },
+ {
+  "day": "2026-12-12",
   "query": "fieldservice software",
   "clicks": 0,
   "impressions": 3,
@@ -17547,6 +17568,41 @@
   "clicks": 0,
   "impressions": 3,
   "position": 4.3
+ },
+ {
+  "day": "2026-12-12",
+  "query": "erp field service",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 78.5
+ },
+ {
+  "day": "2026-12-12",
+  "query": "field service application software",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 76
+ },
+ {
+  "day": "2026-12-12",
+  "query": "grax vs gearset",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 38
+ },
+ {
+  "day": "2026-12-12",
+  "query": "manufacturing cloud",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 39
+ },
+ {
+  "day": "2026-12-12",
+  "query": "nearshore teamerweiterung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 69.5
  },
  {
   "day": "2026-12-12",
@@ -17564,17 +17620,24 @@
  },
  {
   "day": "2026-12-12",
+  "query": "b2b headless platform",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
+ },
+ {
+  "day": "2026-12-12",
+  "query": "click field service edge",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 34
+ },
+ {
+  "day": "2026-12-12",
   "query": "cloud field service management",
   "clicks": 0,
   "impressions": 1,
   "position": 44
- },
- {
-  "day": "2026-12-12",
-  "query": "erp field service",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 62
  },
  {
   "day": "2026-12-12",
@@ -17585,10 +17648,10 @@
  },
  {
   "day": "2026-12-12",
-  "query": "field service management cloud",
+  "query": "field service management erp",
   "clicks": 0,
   "impressions": 1,
-  "position": 65
+  "position": 62
  },
  {
   "day": "2026-12-12",
@@ -17613,10 +17676,38 @@
  },
  {
   "day": "2026-12-12",
-  "query": "manufacturing cloud",
+  "query": "field services software",
   "clicks": 0,
   "impressions": 1,
-  "position": 44
+  "position": 34
+ },
+ {
+  "day": "2026-12-12",
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 87
+ },
+ {
+  "day": "2026-12-12",
+  "query": "logique conditionnelle field service",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "day": "2026-12-12",
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 70
+ },
+ {
+  "day": "2026-12-12",
+  "query": "rebate management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
  },
  {
   "day": "2026-12-12",
@@ -17631,5 +17722,26 @@
   "clicks": 0,
   "impressions": 1,
   "position": 28
+ },
+ {
+  "day": "2026-12-12",
+  "query": "salesforce ki tools",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 41
+ },
+ {
+  "day": "2026-12-12",
+  "query": "salesforce nearshore development",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 40
+ },
+ {
+  "day": "2026-12-12",
+  "query": "salesforce sap erp integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 44
  }
 ]
