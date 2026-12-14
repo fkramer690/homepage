@@ -1,8 +1,9 @@
 ---
 title: "sfdx-hardis oder DevOps Center: der Vergleich 2026"
-description: "sfdx-hardis und das DevOps Center, heute Lifecycle Center, im Vergleich: Git-Plattformen, Bedienung, Kosten, Monitoring und wann welches Tool passt."
+metaTitle: "sfdx-hardis oder DevOps Center bei mehreren Partnern?"
+description: "Lifecycle Center (früher DevOps Center) passt zu klickbasierten Teams mit einem Partner, sfdx-hardis zu Programmen mit mehreren. Git und Kosten im Vergleich."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: de
 slug: sfdx-hardis-oder-devops-center-vergleich
 translationKey: sfdx-hardis-vs-devops-center

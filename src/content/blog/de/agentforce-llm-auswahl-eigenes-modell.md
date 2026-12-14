@@ -1,8 +1,9 @@
 ---
 title: "Agentforce LLM-Auswahl: Default, Claude oder eigenes Modell"
-description: "Welches LLM sollte Ihre Agentforce-Agenten antreiben? Salesforce Default, ein festes Claude-, GPT- oder Gemini-Modell pro Subagent oder BYOLLM über Azure."
+metaTitle: "Agentforce LLM-Auswahl: ein festes Modell pro Subagent"
+description: "Legen Sie pro Subagent ein festes, von Salesforce verwaltetes Modell fest, ein teureres nur bei Qualitätslücken. Wann Default oder BYOLLM über Azure passt."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: de
 slug: agentforce-llm-auswahl-eigenes-modell
 translationKey: agentforce-llm-choice-byollm

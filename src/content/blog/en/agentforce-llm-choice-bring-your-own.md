@@ -1,8 +1,9 @@
 ---
 title: "Agentforce LLM choice: default, Claude or your own model"
-description: "Which LLM should run your Agentforce agent? Salesforce Default, a pinned Claude, GPT or Gemini model per subagent, or BYOLLM with your own Azure contract."
+metaTitle: "Agentforce LLM choice: pin one model per subagent"
+description: "Pin a Salesforce-managed model per subagent and pay for a bigger one only where tests show a gap. When Salesforce Default or BYOLLM via Azure is the better fit."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: en
 slug: agentforce-llm-choice-bring-your-own
 translationKey: agentforce-llm-choice-byollm

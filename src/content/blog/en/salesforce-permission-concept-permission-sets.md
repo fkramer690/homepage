@@ -1,8 +1,9 @@
 ---
 title: "Salesforce permission concept with permission sets"
-description: "Profiles or permission sets? How a Salesforce permission concept is built and how it stays clean when several partners build on the same org."
+metaTitle: "Salesforce permissions: lean profiles, permission sets"
+description: "Build Salesforce permissions with lean base profiles, permission sets per function and groups per job function. How it stays clean with several partners."
 pubDate: 2026-10-29
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: en
 slug: salesforce-permission-concept-permission-sets
 translationKey: permission-concept-permission-sets
