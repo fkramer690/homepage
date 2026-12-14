@@ -12,11 +12,15 @@
    },
    {
     "coverage": "Discovered - currently not indexed",
-    "urls": 20
+    "urls": 23
    },
    {
     "coverage": "URL is unknown to Google",
-    "urls": 9
+    "urls": 5
+   },
+   {
+    "coverage": "Crawled - currently not indexed",
+    "urls": 1
    }
   ]
  }
