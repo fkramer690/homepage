@@ -32,19 +32,19 @@
  {
   "query": "salesforce commerce product data",
   "clicks": 0,
-  "impressions": 109,
-  "position": 30.2
+  "impressions": 110,
+  "position": 30
  },
  {
   "query": "click field service management software",
   "clicks": 0,
-  "impressions": 79,
-  "position": 51.1
+  "impressions": 80,
+  "position": 51
  },
  {
   "query": "field service management cloud",
   "clicks": 0,
-  "impressions": 72,
+  "impressions": 74,
   "position": 59
  },
  {
@@ -68,7 +68,7 @@
  {
   "query": "ki chatbot audit trail",
   "clicks": 0,
-  "impressions": 50,
+  "impressions": 51,
   "position": 87.1
  },
  {
@@ -78,22 +78,22 @@
   "position": 94.5
  },
  {
+  "query": "nearshore teamerweiterung",
+  "clicks": 0,
+  "impressions": 49,
+  "position": 62.4
+ },
+ {
   "query": "salesforce manufacturing cloud",
   "clicks": 0,
   "impressions": 49,
   "position": 50.6
  },
  {
-  "query": "nearshore teamerweiterung",
-  "clicks": 0,
-  "impressions": 48,
-  "position": 62.4
- },
- {
   "query": "erp field service",
   "clicks": 0,
-  "impressions": 42,
-  "position": 71.4
+  "impressions": 45,
+  "position": 70.6
  },
  {
   "query": "sfdx-hardis",
@@ -162,6 +162,12 @@
   "position": 73.1
  },
  {
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 29,
+  "position": 58
+ },
+ {
   "query": "field service pricing",
   "clicks": 0,
   "impressions": 29,
@@ -174,10 +180,10 @@
   "position": 29.9
  },
  {
-  "query": "cloud field service management",
+  "query": "devops release management",
   "clicks": 0,
   "impressions": 28,
-  "position": 57.6
+  "position": 44.8
  },
  {
   "query": "services scheduling dispatch",
@@ -192,16 +198,10 @@
   "position": 11.8
  },
  {
-  "query": "devops release management",
-  "clicks": 0,
-  "impressions": 27,
-  "position": 45.6
- },
- {
   "query": "salesforce custom development nearshore",
   "clicks": 0,
-  "impressions": 26,
-  "position": 63.4
+  "impressions": 27,
+  "position": 63.7
  },
  {
   "query": "offline field service app",
@@ -234,6 +234,12 @@
   "position": 73.3
  },
  {
+  "query": "manufacturing cloud implementeren",
+  "clicks": 0,
+  "impressions": 23,
+  "position": 65.4
+ },
+ {
   "query": "salesforce zertifizierte experten",
   "clicks": 0,
   "impressions": 23,
@@ -244,12 +250,6 @@
   "clicks": 0,
   "impressions": 22,
   "position": 49.6
- },
- {
-  "query": "manufacturing cloud implementeren",
-  "clicks": 0,
-  "impressions": 22,
-  "position": 65.3
  },
  {
   "query": "salesforce manufacturing cloud partner",
@@ -576,6 +576,12 @@
   "position": 81.3
  },
  {
+  "query": "projekte in salesforce verwalten",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 27.7
+ },
+ {
   "query": "revenue cloud",
   "clicks": 0,
   "impressions": 10,
@@ -592,6 +598,12 @@
   "clicks": 0,
   "impressions": 10,
   "position": 22.1
+ },
+ {
+  "query": "salesforce pim",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 32.3
  },
  {
   "query": "switching salesforce partners",
@@ -642,10 +654,22 @@
   "position": 12.9
  },
  {
+  "query": "salesforce architecture planning",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 41.1
+ },
+ {
   "query": "salesforce b2b commerce headless",
   "clicks": 0,
   "impressions": 9,
   "position": 25.9
+ },
+ {
+  "query": "salesforce erp schnittstelle",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 26.4
  },
  {
   "query": "salesforce lizenz-verlängerung",
@@ -670,6 +694,18 @@
   "clicks": 0,
   "impressions": 9,
   "position": 12.8
+ },
+ {
+  "query": "syteline salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 26.2
+ },
+ {
+  "query": "juliane winterscheid",
+  "clicks": 2,
+  "impressions": 8,
+  "position": 4
  },
  {
   "query": "agentforce maschinenbau",
@@ -714,22 +750,16 @@
   "position": 19.8
  },
  {
-  "query": "projekte in salesforce verwalten",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 27.5
- },
- {
-  "query": "salesforce architecture planning",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 42.5
- },
- {
   "query": "salesforce architektur dresden",
   "clicks": 0,
   "impressions": 8,
   "position": 17.9
+ },
+ {
+  "query": "salesforce architektur klagenfurt",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 16.5
  },
  {
   "query": "salesforce lizenzen verlängern",
@@ -756,22 +786,10 @@
   "position": 6.4
  },
  {
-  "query": "syteline salesforce warranty claim handoff",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 27.1
- },
- {
   "query": "tourenplanung field service",
   "clicks": 0,
   "impressions": 8,
   "position": 58.3
- },
- {
-  "query": "juliane winterscheid",
-  "clicks": 1,
-  "impressions": 7,
-  "position": 4.1
  },
  {
   "query": "(eingesammelt or \"sichert sich\" or abgeschlossen or eingeworben) (seed or \"pre-seed\" or \"serie a\" or \"seed-finanzierung\") startup millionen",
@@ -816,16 +834,16 @@
   "position": 2.6
  },
  {
-  "query": "salesforce architektur klagenfurt",
+  "query": "salesforce change management",
   "clicks": 0,
   "impressions": 7,
-  "position": 16.6
+  "position": 27.4
  },
  {
-  "query": "salesforce pim",
+  "query": "salesforce project rescue",
   "clicks": 0,
   "impressions": 7,
-  "position": 31.1
+  "position": 7.3
  },
  {
   "query": "salesforce projektmanagement",
@@ -964,24 +982,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 19.7
- },
- {
-  "query": "salesforce change management",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 29.2
- },
- {
-  "query": "salesforce erp schnittstelle",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 26.3
- },
- {
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 7.3
  },
  {
   "query": "salesforce revenue cloud implementierung",
@@ -1296,6 +1296,12 @@
   "position": 56.3
  },
  {
+  "query": "saas field service management",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 69.8
+ },
+ {
   "query": "salesforce architektur köln",
   "clicks": 0,
   "impressions": 4,
@@ -1542,6 +1548,12 @@
   "position": 50.3
  },
  {
+  "query": "field service partner network",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 19
+ },
+ {
   "query": "field service scheduling system",
   "clicks": 0,
   "impressions": 3,
@@ -1558,6 +1570,12 @@
   "clicks": 0,
   "impressions": 3,
   "position": 87.7
+ },
+ {
+  "query": "geschäftsprozesse in salesforce",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 34.7
  },
  {
   "query": "headless commerce solution with advanced b2b account hierarchies.",
@@ -1968,12 +1986,6 @@
   "position": 45.5
  },
  {
-  "query": "field service partner network",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 18.5
- },
- {
   "query": "fields service erp",
   "clicks": 0,
   "impressions": 2,
@@ -2002,12 +2014,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 51
- },
- {
-  "query": "geschäftsprozesse in salesforce",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 42
  },
  {
   "query": "headless b2b solution",
@@ -2092,12 +2098,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 22.5
- },
- {
-  "query": "saas field service management",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 73
  },
  {
   "query": "salesforce agentforce api",
@@ -2248,6 +2248,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 84.5
+ },
+ {
+  "query": "salesforce schnittstelle",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 36.5
  },
  {
   "query": "salesforce to sap",
@@ -2764,6 +2770,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 98
+ },
+ {
+  "query": "field service management applications",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "query": "field service management navision",
@@ -3294,6 +3306,12 @@
   "position": 19
  },
  {
+  "query": "projektmanagement salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
+ },
+ {
   "query": "quote to cash process sap",
   "clicks": 0,
   "impressions": 1,
@@ -3396,6 +3414,12 @@
   "position": 34
  },
  {
+  "query": "salesforce architektur karlsruhe",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
   "query": "salesforce architektur münster",
   "clicks": 0,
   "impressions": 1,
@@ -3454,6 +3478,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 51
+ },
+ {
+  "query": "salesforce devops",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 21
  },
  {
   "query": "salesforce devops for finance",
@@ -3610,12 +3640,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 11
- },
- {
-  "query": "salesforce schnittstelle",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 38
  },
  {
   "query": "salesforce schnittstellen",
