@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T06:03:25.545Z",
+  "generatedAt": "2026-12-14T06:18:10.324Z",
   "domain": "fk-sd.de",
-  "requests": 227,
+  "requests": 224,
   "summary": {
-    "keywordsFound": 30,
+    "keywordsFound": 31,
     "keywords": 99,
-    "questionsFound": 27,
+    "questionsFound": 28,
     "questions": 37,
     "indexedPages": 16,
     "submittedIndexed": 22,
@@ -25,13 +25,13 @@
       },
       {
         "keyword": "salesforce architekt freelancer",
-        "position": 10,
+        "position": 4,
         "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
         "ownResults": 1
       },
       {
         "keyword": "salesforce solution architect",
-        "position": 26,
+        "position": 39,
         "url": "https://www.fk-sd.de/",
         "ownResults": 1
       },
@@ -89,13 +89,12 @@
       },
       {
         "keyword": "field service lizenzen salesforce",
-        "position": 7,
-        "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-        "ownResults": 1
+        "position": null,
+        "url": null
       },
       {
         "keyword": "salesforce manufacturing cloud",
-        "position": 29,
+        "position": 30,
         "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
         "ownResults": 1
       },
@@ -112,7 +111,7 @@
       },
       {
         "keyword": "salesforce cpq revenue cloud",
-        "position": 33,
+        "position": 7,
         "url": "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
         "ownResults": 1
       },
@@ -133,13 +132,13 @@
       },
       {
         "keyword": "agentforce hersteller",
-        "position": 4,
+        "position": 3,
         "url": "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
         "ownResults": 1
       },
       {
         "keyword": "agentforce kosten",
-        "position": 25,
+        "position": 33,
         "url": "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
         "ownResults": 1
       },
@@ -155,7 +154,7 @@
       },
       {
         "keyword": "salesforce document builder",
-        "position": 18,
+        "position": 12,
         "url": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
         "ownResults": 1
       },
@@ -171,7 +170,7 @@
       },
       {
         "keyword": "salesforce implementation partner",
-        "position": 38,
+        "position": 19,
         "url": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
         "ownResults": 1
       },
@@ -193,19 +192,19 @@
       },
       {
         "keyword": "salesforce field service license",
-        "position": 19,
+        "position": 14,
         "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
         "ownResults": 1
       },
       {
         "keyword": "salesforce manufacturing cloud vs sales cloud",
-        "position": 3,
+        "position": 2,
         "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
         "ownResults": 1
       },
       {
         "keyword": "salesforce manufacturing cloud pricing",
-        "position": 14,
+        "position": 7,
         "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
         "ownResults": 1
       },
@@ -326,7 +325,7 @@
       },
       {
         "keyword": "salesforce partner wechseln",
-        "position": 11,
+        "position": 10,
         "url": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
         "ownResults": 1
       },
@@ -342,7 +341,7 @@
       },
       {
         "keyword": "salesforce architekt freiberuflich",
-        "position": 2,
+        "position": 1,
         "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
         "ownResults": 1
       },
@@ -353,7 +352,7 @@
       },
       {
         "keyword": "salesforce lizenzberatung",
-        "position": 15,
+        "position": 16,
         "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
         "ownResults": 1
       },
@@ -370,7 +369,7 @@
       },
       {
         "keyword": "salesforce freelancer oder agentur",
-        "position": 16,
+        "position": 7,
         "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
         "ownResults": 1
       }
@@ -416,8 +415,9 @@
       },
       {
         "keyword": "salesforce manufacturing cloud features",
-        "position": null,
-        "url": null
+        "position": 36,
+        "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
+        "ownResults": 1
       },
       {
         "keyword": "salesforce revenue cloud pricing",
@@ -427,7 +427,7 @@
       },
       {
         "keyword": "salesforce cpq vs revenue cloud",
-        "position": 34,
+        "position": 7,
         "url": "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
         "ownResults": 1
       },
@@ -514,8 +514,9 @@
       },
       {
         "keyword": "salesforce project rescue",
-        "position": null,
-        "url": null
+        "position": 2,
+        "url": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+        "ownResults": 1
       },
       {
         "keyword": "salesforce multi vendor governance",
@@ -531,7 +532,7 @@
       },
       {
         "keyword": "independent salesforce architect",
-        "position": 2,
+        "position": 1,
         "url": "https://www.fk-sd.de/en/",
         "ownResults": 3
       },
@@ -554,7 +555,7 @@
       "lang": "de",
       "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
       "position": 1,
-      "url": "https://www.fk-sd.de/",
+      "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
       "ownResults": 2
     },
     {
@@ -601,7 +602,7 @@
     {
       "lang": "de",
       "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
-      "position": 3,
+      "position": 4,
       "url": "https://www.fk-sd.de/blog/kundenpreise-sap-konditionen-oder-salesforce-pricing/",
       "ownResults": 1
     },
@@ -650,7 +651,7 @@
     {
       "lang": "de",
       "prompt": "Salesforce Architekt freiberuflich NRW",
-      "position": 5,
+      "position": 3,
       "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
       "ownResults": 1
     },
@@ -671,15 +672,15 @@
     {
       "lang": "de",
       "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
-      "position": 9,
-      "url": "https://www.fk-sd.de/leistungen/partnersteuerung/",
-      "ownResults": 2
+      "position": 8,
+      "url": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+      "ownResults": 3
     },
     {
       "lang": "de",
       "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
       "position": 2,
-      "url": "https://www.fk-sd.de/",
+      "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
       "ownResults": 2
     },
     {
@@ -705,16 +706,16 @@
     {
       "lang": "de",
       "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
-      "position": 13,
+      "position": 18,
       "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
       "ownResults": 1
     },
     {
       "lang": "de",
       "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
-      "position": 1,
+      "position": 3,
       "url": "https://www.fk-sd.de/",
-      "ownResults": 2
+      "ownResults": 1
     },
     {
       "lang": "de",
@@ -775,40 +776,41 @@
     {
       "lang": "en",
       "prompt": "client-side Salesforce architect vs system integrator",
-      "position": 2,
+      "position": 1,
       "url": "https://www.fk-sd.de/en/freelance-salesforce-architect/",
       "ownResults": 3
     },
     {
       "lang": "en",
       "prompt": "how to choose a Salesforce implementation partner",
-      "position": 5,
+      "position": 6,
       "url": "https://www.fk-sd.de/en/blog/how-to-choose-a-salesforce-implementation-partner/",
       "ownResults": 1
     },
     {
       "lang": "en",
       "prompt": "Salesforce project rescue consultant",
-      "position": null,
-      "url": null
+      "position": 2,
+      "url": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+      "ownResults": 1
     }
   ],
   "indexed": [
     "https://www.fk-sd.de/",
+    "https://www.fk-sd.de/blog/",
     "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
-    "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
-    "https://www.fk-sd.de/blog/kundenpreise-sap-konditionen-oder-salesforce-pricing/",
+    "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
     "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
     "https://www.fk-sd.de/blog/salesforce-contracts-vertragsmanagement/",
+    "https://www.fk-sd.de/blog/salesforce-dubletten-stammdaten-bereinigen/",
     "https://www.fk-sd.de/blog/salesforce-field-service-einfuehrung/",
     "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-    "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
     "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
     "https://www.fk-sd.de/en/blog/revenue-cloud-discount-approvals/",
     "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
     "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
     "https://www.fk-sd.de/en/blog/visual-remote-assistant-remote-help-instead-of-visit/",
-    "https://www.fk-sd.de/fragen/",
+    "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
     "https://www.fk-sd.de/leistungen/partnersteuerung/"
   ],
   "submitted": [
