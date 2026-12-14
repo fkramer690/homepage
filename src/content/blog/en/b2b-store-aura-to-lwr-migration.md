@@ -1,8 +1,9 @@
 ---
 title: "Aura to LWR: migrating a B2B Commerce store"
-description: "When a manufacturer should move an Aura B2B store to LWR, what changes in components, checkout and styling, and how to plan the migration in steps."
+metaTitle: "Aura to LWR B2B store: a rebuild, no retirement date yet"
+description: "Aura stores have no retirement date and no conversion tool yet: LWR means a new storefront on the same commerce records. When it pays off and how to plan it."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: en
 slug: b2b-store-aura-to-lwr-migration
 translationKey: commerce-aura-to-lwr-migration

@@ -1,8 +1,9 @@
 ---
 title: "Salesforce-Berechtigungskonzept mit Permission Sets"
-description: "Profile oder Permission Sets? Wie ein Salesforce-Berechtigungskonzept aufgebaut ist und sauber bleibt, wenn mehrere Partner an derselben Org bauen."
+metaTitle: "Salesforce-Berechtigungen: Permission Sets statt Profile"
+description: "Bauen Sie Berechtigungen aus schlanken Basisprofilen, Permission Sets pro Funktion und Gruppen pro Jobfunktion. So bleibt es mit mehreren Partnern sauber."
 pubDate: 2026-10-29
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: de
 slug: salesforce-berechtigungskonzept-permission-sets
 translationKey: permission-concept-permission-sets
