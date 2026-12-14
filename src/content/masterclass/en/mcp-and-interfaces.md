@@ -14,7 +14,7 @@ takeaways:
   - "Hosted MCP Servers have been GA for Enterprise Edition and above since 29 April 2026, are off by default and run with the signed-in user's permissions."
   - "Hosted MCP has no service accounts and no machine-to-machine flows. Unattended night-time agents need the Agent API or a classic integration."
   - "The Salesforce docs do not say whether the Einstein Trust Layer applies when Claude reads data through Hosted MCP. The AI vendor contract is what counts."
-  - "Agentic MCP and API calls will consume Flex Credits as Headless Platform Interactions. The rate card still lists the rate as TBA."
+  - "Since 2 December 2026 the rate card prices agent actions at 2 Flex Credits (standard) or 20 (advanced). Users acting as themselves get an allowance per seat."
 articles: [salesforce-dx-mcp-server-end-of-life, mcp-explained-salesforce-it-leads, hosted-mcp-servers-data-access, flex-credits-agentforce-costs]
 faq:
   - q: "What happened to the Salesforce DX MCP Server on 2 November 2026?"
@@ -22,11 +22,11 @@ faq:
   - q: "Can an AI agent read all Salesforce data through Hosted MCP?"
     a: "No. Every call runs with the object permissions, field-level security and sharing of the user who authorized the connection. The agent sees exactly what that person sees, and every action is attributed to them in the audit trail."
   - q: "Do MCP calls to Salesforce cost extra?"
-    a: "Salesforce says Hosted MCP Servers are intended only for customers with Flex Credits and that usage may be billed. The Headless Platform Interaction rate is not published yet; according to SalesforceBen, customers get 30 days' notice before metering starts."
+    a: "According to the rate card of 2 December 2026, a standard agent action costs 2 Flex Credits ($0.01) and an advanced one 20 ($0.10). Agents acting as a signed-in user use an allowance per licensed user first, 5,000 actions a month in Core. Salesforce does not meter yet and gives 30 days' written notice before it starts."
 draft: false
 ---
 
-MCP (Model Context Protocol) is the standard way AI tools such as Claude, ChatGPT or Cursor work with Salesforce in 2026. The local Salesforce DX MCP Server reached end of life on 2 November 2026. Salesforce's hosted MCP servers have been GA since April 2026 and always act on behalf of a signed-in user. And agentic calls will soon cost Flex Credits, at a rate Salesforce has not published. My advice: start read-only, grant access per person, and settle the budget line before the rollout.
+MCP (Model Context Protocol) is the standard way AI tools such as Claude, ChatGPT or Cursor work with Salesforce in 2026. The local Salesforce DX MCP Server reached end of life on 2 November 2026. Salesforce's hosted MCP servers have been GA since April 2026 and always act on behalf of a signed-in user. And agentic calls will cost Flex Credits once metering starts: since December 2026 the rate card lists 2 credits per standard and 20 per advanced agent action. My advice: start read-only, grant access per person, and settle the budget line before the rollout.
 
 ## What is MCP, and where does it sit in a Salesforce architecture?
 
@@ -117,9 +117,14 @@ Then there is prompt injection. In [ForcedLeak](https://thehackernews.com/2025/0
 
 ## What do MCP calls to Salesforce cost?
 
-The [Hosted MCP Servers overview](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.md) says: "intended only for customers with Flex Credits and you may be billed for server usage". The [Flex Credits rate card dated 31 Aug 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/agentforce/Flex-Credits-Rate-Card-08.31.2026.pdf) lists the meter "Headless Platform Interaction" with the rate TBA. According to [SalesforceBen](https://www.salesforceben.com/salesforce-will-charge-flex-credits-for-agentic-mcp-and-api-calls/), successful calls by registered agents via MCP or API count, metering applies only to active production orgs, customers get 30 days' notice, and existing API integrations keep their current pricing.
+The [Hosted MCP Servers overview](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.md) says: "intended only for customers with Flex Credits and you may be billed for server usage". Until November the rate card listed the meter "Headless Platform Interaction" with the rate TBA. The [Flex Credits rate card of 2 December 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) replaces it with agent actions: a standard action costs 2 Flex Credits ($0.01), an advanced one 20 ($0.10), for personal and enterprise agents alike. Salesforce explains the rules in its [announcement of 2 December 2026](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/):
 
-For planning, this means you do not know the price, but you can estimate the volume. Count users, questions per day and tool calls per question, because an agent often calls several tools for one answer. The worked numbers are in [MCP and API calls to Salesforce as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/), and the cost models as a whole in [chapter 7](/en/masterclass/ai-salesforce/costs-and-tokens/).
+- **Standard** is "a single create, read, update or delete on one object, including metadata". Work across several objects or a call that triggers a Flow or Apex counts as **advanced**, also when a simple update fires a record-triggered Flow.
+- **Personal agents** act as a signed-in user, for example Salesforce in Claude. They use a pooled monthly allowance per licensed user first: 12,500 actions in Max, 5,000 in Core and Advanced, 500 in Enterprise and Unlimited.
+- **Enterprise agents** act for the whole organization and are metered from the first action.
+- Discover and Describe calls are free, sandboxes stay free, and metering starts only after at least 30 days' written notice. Existing personal agents must be registered by 8 March 2027.
+
+For planning, this means you can now calculate the price, provided you estimate the volume. Count users, questions per day and tool calls per question, because an agent often calls several tools for one answer. The worked numbers are in [MCP and API calls to Salesforce as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/), and the cost models as a whole in [chapter 7](/en/masterclass/ai-salesforce/costs-and-tokens/).
 
 ## Walk-through: service data in Claude at a machine builder
 
@@ -132,7 +137,7 @@ This is how I would approach it:
 | Partner first | Inventory the remaining DX MCP entries now, pin 0.30.15 and switch the sandboxes to the plugin and skills. No agent is given access to a production org. |
 | Start read-only | Enable only `sobject-reads`, restrict the External Client App to a dedicated permission set, test in a sandbox first. For serial number lookups, use a Named Query instead of free SOQL. |
 | ERP stays deterministic | Order status and delivery dates from SAP are retrieved through a MuleSoft API in the API Catalog, not from a model interpreting tables. The route is described in [Agentforce and SAP order status](/en/blog/agentforce-sap-order-status-mulesoft/). |
-| Estimate volume | Assume 25 people, 20 questions a day, four tool calls per question and 21 working days: that is 42,000 calls a month. If every successful call counts, which is my assumption today, this is the number you multiply by the rate once Salesforce publishes it. |
+| Estimate volume | Assume 25 people, 20 questions a day, four tool calls per question and 21 working days: that is 42,000 calls a month. The 25 people act as themselves, so these are personal agents. With 80 Core users the pooled allowance is 400,000 actions a month, enough for this volume. Without the allowance, 42,000 standard actions would cost 84,000 credits, $420 a month. |
 | Settle data protection | The contract with Anthropic and sign-off from data protection and the works council come before the start, because in my reading the Trust Layer does not apply here. |
 
 ## Which decisions sit with the IT lead?
@@ -145,6 +150,6 @@ Salesforce puts the setup at under 30 minutes. The real work is in five decision
 | Users | Which users are given access, through which permission set? |
 | Data | Which data is readable, which is writable, and where does a Named Query do the job? |
 | Models and contracts | Which are approved: Claude, ChatGPT, a model through a cloud provider in the EU? |
-| Budget | Who pays for Headless Platform Interactions, the business unit or IT? |
+| Budget | Who pays for agent actions beyond the allowance, the business unit or IT? |
 
 These questions are part of my work on [Salesforce integration](/en/services/salesforce-integration/). [Chapter 4](/en/masterclass/ai-salesforce/external-coding-agents/) covers the external coding agents your partner can use, and the [masterclass overview](/en/masterclass/ai-salesforce/) lists all chapters.

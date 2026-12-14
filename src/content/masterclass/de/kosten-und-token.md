@@ -13,7 +13,7 @@ takeaways:
   - "Prompt-Caching ist der größte Hebel bei Coding-Agenten: Eine Beispielsession mit Claude Opus 5.5 kostet mit Cache rund 2,34 $, ohne Cache rund 12,40 $."
   - "Anthropic nennt für Claude Code rund 13 $ pro Entwickler und aktivem Tag. Seat-Preise kaufen heute ein Nutzungsbudget, keine unbegrenzte Nutzung."
   - "Core, Advanced und Max enthalten 500.000, 1 Mio. und 2,75 Mio. Flex Credits pro Org und Jahr. Ein Händleragent kann im ersten Jahr rund 3 Mio. verbrauchen."
-  - "Data 360 für Ersatzteilkataloge und der noch unbepreiste Zähler für Headless Platform Interactions fehlen in Schätzungen am häufigsten."
+  - "Data 360 für Ersatzteilkataloge und Agentenaktionen externer KI-Werkzeuge über das Kontingent hinaus fehlen in Schätzungen am häufigsten."
 articles: [flex-credits-agentforce-costs, salesforce-editions-core-advanced-max, ai-coding-costs-salesforce-project, data-360-costs-for-agents]
 faq:
   - q: "Was kostet ein Coding-Agent wie Claude Code pro Entwickler?"
@@ -23,7 +23,7 @@ faq:
   - q: "Kostet deutscher Text mehr Tokens als englischer?"
     a: "Anthropic schreibt nur, dass die Zeichen pro Token von Modell und Sprache abhängen. Eine offizielle Quote für Deutsch habe ich nicht gefunden. Zählen Sie ein typisches Lastenheft mit der kostenlosen Token-Zählung der Claude API, bevor Sie budgetieren."
   - q: "Welche Agentforce-Kosten fehlen in Schätzungen am häufigsten?"
-    a: "Prompts nach Modellstufe, Testläufe in der Sandbox, die Verarbeitung von Dokumenten in Data 360 und Headless Platform Interactions, deren Satz auf der Rate Card noch TBA ist. Im Beispiel eines Ersatzteilagenten machen Textaktionen nur 55 Prozent der monatlichen Credits aus."
+    a: "Prompts nach Modellstufe, Testläufe in der Sandbox, die Verarbeitung von Dokumenten in Data 360 und Agentenaktionen externer KI-Werkzeuge, die die Rate Card seit Dezember 2026 mit 2 oder 20 Credits bepreist. Im Beispiel eines Ersatzteilagenten machen Textaktionen nur 55 Prozent der monatlichen Credits aus."
 draft: false
 ---
 
@@ -39,7 +39,7 @@ Die beiden Rechenwelten im Vergleich:
 | Beispiele | Claude Code, Codex, Copilot, Agentforce Vibes | Händleragent, Serviceagent, Garantieprüfung |
 | Wer zahlt | Partner oder Auftraggeber, je nach Vertrag | Auftraggeber, über den Salesforce-Vertrag |
 | Größter Hebel | Caching, Modellwahl, kurze Sessions | Aktionen pro Gespräch, Dokumentenvolumen, Tests |
-| Typischer blinder Fleck | Output- und Thinking-Tokens | Data 360, Headless Platform Interactions |
+| Typischer blinder Fleck | Output- und Thinking-Tokens | Data 360, Agentenaktionen externer Werkzeuge |
 
 Agentforce Vibes liegt dazwischen. Es zählt Tokens, laut [Abrechnungsdokumentation](https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-admin-billing.html) in Einheiten von 2.000 Tokens, aufgerundet, bezahlt wird aber in Flex Credits oder über eine Flat Fee pro Nutzer.
 
@@ -142,7 +142,7 @@ Agentforce rechnet in Flex Credits ab, laut [Agentforce-Preisseite](https://www.
 | Help-Agent-Lösung | 400 / 0 | 2,00 € |
 | Data 360 Unstructured Processing, Basisstufe | 150 / 120 pro MB | 0,75 € pro MB |
 | Data 360 Queries, Basisstufe | 3 / 2,4 pro Mio. Zeilen | 0,015 € |
-| Headless Platform Interaction | TBA | offen |
+| Agentenaktion Standard / erweitert (externe Agenten) | 2 / 20, Sandbox kostenlos | 0,01 € / 0,10 € |
 
 Laut [Modellübersicht von Salesforce](https://help.salesforce.com/s/articleView?id=ai.generative_ai_large_language_model_support.htm&type=5) gelten Claude Sonnet 4.6, Sonnet 5 und GPT-5 als Standard, Claude Opus und GPT 5.5 als Advanced. Dieselbe Zusammenfassung kostet auf Opus das Vierfache. Laut Preisseite werden nicht genutzte Flex Credits nicht in die nächste Vertragslaufzeit übertragen. Flex Credits und das Modell mit 2 € pro Gespräch werden nicht in derselben Org unterstützt. Daneben gibt es Agentforce-Add-ons ab 125 € pro Nutzer und Monat, etwa für Sales und Field Service, und die Agentforce User License zu 5 € plus Flex Credits. Für Großkunden beschreibt [Forrester](https://www.forrester.com/blogs/ai-agents-become-economic-actors-salesforce-rewrites-the-rules-of-pricing) das AELA, eine Festgebühr über zwei bis drei Jahre für die Verbrauchsprodukte; Vertragsbedingungen nennt der Beitrag nicht. Wie Sie pro Aktion schätzen, steht in [Flex Credits: Agentforce-Kosten pro Aktion](/blog/flex-credits-agentforce-kosten-pro-aktion/).
 
@@ -167,10 +167,10 @@ Mit der Aufbereitung von 2.000 MB Ersatzteilkatalogen in Data 360 (300.000 Credi
 
 **Data 360.** Stützt sich ein Agent auf Handbücher, Explosionszeichnungen oder Ersatzteilkataloge, kostet 1 GB unstrukturierter Dokumente in der Basisstufe rund 150.000 Credits, etwa 750 €, und das Vierfache, wenn Explosionszeichnungen LLM-basiertes Intelligent Processing zu 600 Credits pro MB brauchen. In der Sandbox gibt es keine Mengenstaffel. Testen Sie mit einem Ausschnitt und sortieren Sie veraltete Katalogstände vorher aus. Mehr in [Data-360-Kosten für KI-Agenten](/blog/data-360-kosten-fuer-ki-agenten/).
 
-**Headless Platform Interactions.** Greifen Claude, ChatGPT oder andere Agenten über MCP oder API auf Salesforce zu, soll laut [SalesforceBen](https://www.salesforceben.com/salesforce-will-charge-flex-credits-for-agentic-mcp-and-api-calls/) jeder erfolgreiche Aufruf eines registrierten Agenten zählen, nur in aktiven Produktions-Orgs und mit 30 Tagen Vorlauf. Klassische Integrationen bleiben bei ihrer heutigen Preislogik. Wer Claude auf Salesforce-Daten nutzt, zahlt dann doppelt: Anthropic für Tokens, Salesforce für Interaktionen. Die Menge können Sie schätzen, wie in [Kapitel 3](/masterclass/ki-salesforce/mcp-und-schnittstellen/) gezeigt; den Budgetposten beschreibe ich in [MCP-Zugriffe auf Salesforce als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
+**Agentenaktionen externer Werkzeuge.** Greifen Claude, ChatGPT oder andere Agenten über MCP oder API auf Salesforce zu, berechnet die [Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) 2 Credits pro Standard- und 20 pro erweiterter Agentenaktion; bis November stand dieser Zähler als „Headless Platform Interaction“ mit dem Satz TBA in der Liste. Laut [Ankündigung von Salesforce](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/) verbrauchen Agenten, die als angemeldeter Benutzer handeln, zuerst ein gemeinsames Kontingent pro lizenziertem Benutzer, in Core 5.000 Aktionen im Monat, in Enterprise 500. Agenten, die für die ganze Organisation handeln, werden ab der ersten Aktion gemessen. Die Messung beginnt erst nach 30 Tagen schriftlicher Ankündigung. Wer Claude auf Salesforce-Daten nutzt, zahlt dann unter Umständen doppelt: Anthropic für Tokens, Salesforce für Aktionen über das Kontingent hinaus. Die Menge können Sie schätzen, wie in [Kapitel 3](/masterclass/ki-salesforce/mcp-und-schnittstellen/) gezeigt; den Budgetposten beschreibe ich in [MCP-Zugriffe auf Salesforce als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
 
 ```hinweis offen
-Der Satz für Headless Platform Interactions steht auf der Rate Card noch als TBA. Lassen Sie sich vom Account Executive bestätigen, wie Pool, mehrere Orgs und Headless Platform Interactions abgerechnet werden.
+Welche Aufrufe als erweitert zählen, entscheidet über die Rechnung: Eine einfache Änderung, die einen datensatzgesteuerten Flow auslöst, kostet 20 statt 2 Credits. Lassen Sie sich vom Account Executive bestätigen, wie Credit-Pool, Kontingent pro Lizenz und mehrere Orgs abgerechnet werden.
 ```
 
 ## Rechenbeispiel: das erste KI-Jahr eines Maschinenbauers
@@ -183,10 +183,10 @@ Nehmen wir einen Maschinenbauer mit 80 Nutzern in der Service Cloud auf Core Edi
 | Händleragent mit Data 360 und Tests | rund 3 Mio. Credits | rund 15.000 € |
 | Abzüglich Core-Pool | 500.000 Credits, falls sonst ungenutzt | minus 2.500 € |
 | Org-Assessment über Batch | einmalig | 26 $ |
-| Headless Platform Interactions | 42.000 Aufrufe im Monat | unbekannt, Satz TBA |
-| **Summe ohne HPI** | | **rund 18.750 $ plus rund 12.500 €** |
+| Agentenaktionen über Hosted MCP | 42.000 Aufrufe im Monat, im Kontingent von 80 × 5.000 Aktionen | 0 € |
+| **Summe** | | **rund 18.750 $ plus rund 12.500 €** |
 
-Zum Vergleich: Die 80 Core-Lizenzen kosten zum Listenpreis 187.200 € im Jahr. Der KI-Verbrauch ist hier nicht die große Zahl. Das Risiko liegt woanders: Arbeitet das Partnerteam standardmäßig mit Opus statt Sonnet, kann sich die Entwicklungszeile verdoppeln, wie das Session-Beispiel zeigt. Und der HPI-Satz kann die Rechnung für den Innendienst später verändern, ohne dass jemand etwas am System geändert hat.
+Zum Vergleich: Die 80 Core-Lizenzen kosten zum Listenpreis 187.200 € im Jahr. Der KI-Verbrauch ist hier nicht die große Zahl. Das Risiko liegt woanders: Arbeitet das Partnerteam standardmäßig mit Opus statt Sonnet, kann sich die Entwicklungszeile verdoppeln, wie das Session-Beispiel zeigt. Und lösen die Abläufe im Innendienst künftig Flows aus, kostet jeder Aufruf nach Verbrauch des Kontingents 20 Credits, nicht 2.
 
 ## Wie budgetieren Sie KI-Kosten im Salesforce-Projekt?
 

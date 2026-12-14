@@ -13,7 +13,7 @@ takeaways:
   - "Prompt caching is the biggest lever for coding agents: an example session on Claude Opus 5.5 costs about $2.34 with caching and about $12.40 without."
   - "Anthropic puts Claude Code at around $13 per developer per active day. Seat prices now buy a usage budget, not unlimited use."
   - "Core, Advanced and Max include 500,000, 1 million and 2.75 million Flex Credits per org and year. One dealer agent can use about 3 million in year one."
-  - "Data 360 for spare part catalogs and the still unpriced Headless Platform Interactions meter are the items most often missing from estimates."
+  - "Data 360 for spare part catalogs and agent actions by external AI tools beyond the seat allowance are the items most often missing from estimates."
 articles: [flex-credits-agentforce-costs, salesforce-editions-core-advanced-max, ai-coding-costs-salesforce-project, data-360-costs-for-agents]
 faq:
   - q: "What does a coding agent like Claude Code cost per developer?"
@@ -23,7 +23,7 @@ faq:
   - q: "Does German text cost more tokens than English?"
     a: "Anthropic only says that characters per token depend on the model and the language. I found no official ratio for German. Count a typical specification with the free token counting endpoint of the Claude API before you budget."
   - q: "Which Agentforce costs are most often missing from estimates?"
-    a: "Prompts by model tier, test runs in the sandbox, document processing in Data 360, and Headless Platform Interactions, whose rate is still TBA on the rate card. In the example of a spare parts agent, text actions are only 55 percent of the monthly credits."
+    a: "Prompts by model tier, test runs in the sandbox, document processing in Data 360, and agent actions by external AI tools, which the rate card has priced at 2 or 20 credits since December 2026. In the example of a spare parts agent, text actions are only 55 percent of the monthly credits."
 draft: false
 ---
 
@@ -39,7 +39,7 @@ The two cost worlds side by side:
 | Examples | Claude Code, Codex, Copilot, Agentforce Vibes | Dealer agent, service agent, warranty check |
 | Who pays | Partner or client, depending on the contract | Client, through the Salesforce contract |
 | Biggest lever | Caching, model choice, short sessions | Actions per conversation, document volume, tests |
-| Typical blind spot | Output and thinking tokens | Data 360, Headless Platform Interactions |
+| Typical blind spot | Output and thinking tokens | Data 360, agent actions by external tools |
 
 Agentforce Vibes falls in between. According to its [billing documentation](https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-admin-billing.html) it counts tokens in 2,000-token increments, rounded up, but you pay in Flex Credits or through a flat fee per user.
 
@@ -142,7 +142,7 @@ Agentforce bills in Flex Credits, listed on the [Agentforce pricing page](https:
 | Help Agent resolution | 400 / 0 | $2.00 |
 | Data 360 unstructured processing, base tier | 150 / 120 per MB | $0.75 per MB |
 | Data 360 queries, base tier | 3 / 2.4 per million rows | $0.015 |
-| Headless Platform Interaction | TBA | open |
+| Agent action, standard / advanced (external agents) | 2 / 20, sandbox free | $0.01 / $0.10 |
 
 According to the [Salesforce model support page](https://help.salesforce.com/s/articleView?id=ai.generative_ai_large_language_model_support.htm&type=5), Claude Sonnet 4.6, Sonnet 5 and GPT-5 count as Standard, Claude Opus and GPT 5.5 as Advanced. The same summary costs four times as much on Opus. According to the pricing page, unused Flex Credits do not roll over into the next subscription term. Flex Credits and the $2 per conversation model are not supported in the same org. Agentforce add-ons cost $125 per user and month, the Agentforce User License $5 plus Flex Credits. For large customers, [Forrester](https://www.forrester.com/blogs/ai-agents-become-economic-actors-salesforce-rewrites-the-rules-of-pricing) describes the AELA, a fixed fee over two or three years, without contract terms in that post. How to estimate per action is in [Flex Credits and Agentforce cost per action](/en/blog/flex-credits-agentforce-cost-per-action/).
 
@@ -167,10 +167,10 @@ With 2,000 MB of spare part catalogs processed in Data 360 (300,000 credits) and
 
 **Data 360.** When an agent relies on manuals, exploded drawings or spare part catalogs, 1 GB of unstructured documents costs about 150,000 credits in the base tier, roughly $750, and four times that if exploded drawings need LLM-based Intelligent Processing at 600 credits per MB. In a sandbox there are no volume tiers. Test with a subset and remove outdated catalog versions first. More in [Data 360 costs for AI agents](/en/blog/data-360-costs-for-ai-agents/).
 
-**Headless Platform Interactions.** When Claude, ChatGPT or other agents access Salesforce through MCP or API, every successful call by a registered agent is to count, according to [SalesforceBen](https://www.salesforceben.com/salesforce-will-charge-flex-credits-for-agentic-mcp-and-api-calls/), only in active production orgs and with 30 days' notice. Classic integrations keep their current pricing. Using Claude on Salesforce data then means paying twice: Anthropic for tokens, Salesforce for interactions. You can estimate the volume, as shown in [chapter 3](/en/masterclass/ai-salesforce/mcp-and-interfaces/); the budget line is in [MCP and API calls to Salesforce as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/).
+**Agent actions by external tools.** When Claude, ChatGPT or other agents access Salesforce through MCP or API, the [rate card of 2 December 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) charges 2 credits per standard and 20 per advanced agent action; until November this meter was listed as "Headless Platform Interaction" with the rate TBA. According to the [Salesforce announcement](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/), agents acting as a signed-in user first use a pooled allowance per licensed user, 5,000 actions a month in Core and 500 in Enterprise. Agents acting for the whole organization are metered from the first action. Metering starts only after 30 days' written notice. Using Claude on Salesforce data can then mean paying twice: Anthropic for tokens, Salesforce for actions beyond the allowance. You can estimate the volume, as shown in [chapter 3](/en/masterclass/ai-salesforce/mcp-and-interfaces/); the budget line is in [MCP and API calls to Salesforce as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/).
 
 ```hinweis offen
-The rate for Headless Platform Interactions is still TBA on the rate card. Get your account executive to confirm how the pool, multiple orgs and Headless Platform Interactions are billed.
+Which calls count as advanced decides the bill: a simple update that fires a record-triggered Flow costs 20 credits instead of 2. Get your account executive to confirm how the credit pool, the seat allowance and multiple orgs are billed.
 ```
 
 ## Worked example: a machine builder's first AI year
@@ -183,10 +183,10 @@ Assume a machine builder with 80 Service Cloud users on Core Edition, SAP S/4 an
 | Dealer agent with Data 360 and tests | about 3 million credits | about $15,000 |
 | Less Core pool | 500,000 credits, if otherwise unused | minus $2,500 |
 | Org assessment via Batch | one-off | $26 |
-| Headless Platform Interactions | 42,000 calls a month | unknown, rate TBA |
-| **Total without HPI** | | **about $31,000** |
+| Agent actions via Hosted MCP | 42,000 calls a month, within the allowance of 80 × 5,000 actions | $0 |
+| **Total** | | **about $31,000** |
 
-The 80 Core seats alone cost $187,200 a year at list price, so AI consumption is not the big number. The risks: a partner team defaulting to Opus instead of Sonnet can double the development line, and the HPI rate can change the back office bill later without anyone touching the system.
+The 80 Core seats alone cost $187,200 a year at list price, so AI consumption is not the big number. The risks: a partner team defaulting to Opus instead of Sonnet can double the development line, and if the back office workflows start to trigger Flows, each call costs 20 instead of 2 credits once the allowance is used up.
 
 ## How do you budget AI costs in a Salesforce program?
 

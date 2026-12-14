@@ -3,7 +3,7 @@ title: "Agentforce costs for manufacturers: Flex Credits to AELA"
 metaTitle: "Agentforce pricing 2026: $0.10 per action, full cost example"
 description: "A standard Agentforce action costs 20 Flex Credits ($0.10). Prompts, voice, Data 360 and tests add to it: a dealer service agent costs about $14,000 in year 1."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: en
 slug: flex-credits-agentforce-cost-per-action
 translationKey: flex-credits-agentforce-costs
@@ -15,7 +15,7 @@ takeaways:
   - "Prompts cost 2, 4 or 16 credits per 2,000 tokens, but only for direct LLM calls. Prompt-template actions of an agent count as actions."
   - "Pay per resolution (400 credits) beats Flex Credits only when a resolved conversation needs more than 20 actions; unresolved conversations are metered anyway."
   - "Digital Wallet breaks consumption down by agent, channel and your own tags, but does not stop an agent when a plant has used up its budget."
-  - "MCP calls from external agents are billed as Headless Platform Interactions. As of November 2026 the rate is still TBA."
+  - "Since 2 December 2026, MCP calls from external agents cost 2 Flex Credits (standard) or 20 (advanced) per action, beyond an allowance per seat."
   - "Measured against Flex Credits alone, an AELA at an assumed $150,000 a year pays off only from 30 million credits, or 1.5 million actions."
 faq:
   - q: "What does an Agentforce action cost?"
@@ -27,13 +27,13 @@ faq:
   - q: "Can I give each plant its own Flex Credit limit?"
     a: "Not as a hard limit, at least not in the documentation I opened. Digital Wallet sends threshold alerts and takes tags such as cost center, but the pool applies per org. Plant budgets are agreed internally and checked against tagged consumption."
   - q: "Do MCP calls to Salesforce cost money today?"
-    a: "Not as of November 2026. According to Salesforce, agentic usage is not metered yet, Salesforce will announce the start 30 days in advance, and sandboxes are excluded. The rate card already lists the Headless Platform Interactions meter, with the rate TBA."
+    a: "Not yet. According to Salesforce, agent usage is not metered today, metering starts only after at least 30 days' written notice, and sandboxes stay free. The rate card of 2 December 2026 prices agent actions at 2 credits (standard) or 20 (advanced). Agents acting as a signed-in user first use a pooled allowance per licensed user, for example 5,000 actions a month in Core."
   - q: "What is a Salesforce AELA?"
     a: "Salesforce describes it as a fixed-price, fixed-term agreement with unlimited access to its consumption services, no overages and no usage-based billing. Forrester names Agentforce, Data 360 and MuleSoft over two or three years. Prices are not public. Negotiate what applies after the term when you sign."
 draft: false
 ---
 
-A standard Agentforce action costs 20 Flex Credits, or $0.10. On top come prompts by model tier, voice, Data 360 for manuals and parts catalogs, sandbox tests and, soon, MCP calls from external AI agents, still without a price. Unused credits expire at the order end date. In the worked example below, a service agent for dealer requests uses credits worth just under $1,000 a month and about $14,000 in the first year, before implementation, MuleSoft and user licenses. I estimate per conversation type, buy along the go-live plan, name one budget owner for the pool and look at a flat fee only once several agents are live.
+A standard Agentforce action costs 20 Flex Credits, or $0.10. On top come prompts by model tier, voice, Data 360 for manuals and parts catalogs, sandbox tests and MCP calls from external AI agents. Unused credits expire at the order end date. In the worked example below, a service agent for dealer requests uses credits worth just under $1,000 a month and about $14,000 in the first year, before implementation, MuleSoft and user licenses. I estimate per conversation type, buy along the go-live plan, name one budget owner for the pool and look at a flat fee only once several agents are live.
 
 ## Flex Credits: a rate card with its own rate per usage type
 
@@ -42,7 +42,7 @@ Flex Credits are the currency in which Salesforce bills Agentforce consumption. 
 - **Actions:** 20 credits in production, 16 in a sandbox or scratch org. According to the [help article on billable usage types](https://help.salesforce.com/s/articleView?language=en_US&id=ai.usage_flex_credits.htm&type=5), also when they run deterministically.
 - **Voice actions:** 30 credits in production, 24 in a sandbox. Speech to text costs 150 credits per hour of audio and text to speech 6,000 per million characters, metered separately from voice actions.
 - **Data 360:** 150 credits per MB for unstructured processing, 600 for intelligent processing, and 3 credits per million rows for queries. The tiers apply per usage type and reset monthly: above 300,000 credits the rate drops in steps. Sandboxes pay a flat 120 per MB. According to [Salesforce Ben](https://www.salesforceben.com/data-360-formerly-data-cloud-deep-dive-your-guide-to-the-vector-database/), hybrid search costs twice as much as vector search, and new files rebuild the index.
-- **Headless Platform Interactions:** listed, but without a rate ("TBA").
+- **Agent actions of external agents:** 2 credits standard, 20 advanced, since the [rate card of 2 December 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf); before that "TBA".
 
 Prompts are easy to overlook, because the examples on the pricing page count only actions. They are metered per call to the LLM gateway in units of up to 2,000 tokens, so a call with 6,500 tokens counts as four prompts. The [model support page](https://help.salesforce.com/s/articleView?id=ai.generative_ai_large_language_model_support.htm&type=5) assigns every model to a tier:
 
@@ -118,19 +118,20 @@ I did not find an automatic stop. The pages I opened describe alerts only. A pla
 
 I would make one person in group IT or the [Salesforce Center of Excellence](/en/blog/salesforce-center-of-excellence-cadence/) the budget owner, set tags for legal entity, cost center and environment from day one and run six months of showback before plants pay. After that I charge a fixed rate of $5 per 1,000 credits. Write down before the first regional go-live who carries expired credits. Without a rule, the loss lands in the central IT budget and nobody notices. Which metrics to track per agent is in [Agentforce KPIs after go-live](/en/blog/agentforce-kpis-after-go-live/).
 
-## MCP calls from external agents: the meter without a price
+## MCP calls from external agents: what the new meter costs
 
-If your key account managers use Claude or ChatGPT on Salesforce data, a cost item appears that no project plans. According to [Salesforce Ben on 24 September 2026](https://www.salesforceben.com/salesforce-will-charge-flex-credits-for-agentic-mcp-and-api-calls/), citing a Salesforce help article, every successful call by a registered agent through MCP or an API classed as agentic counts as one Headless Platform Interaction. Metering has not started, Salesforce announces the start 30 days ahead, sandboxes are excluded, and existing integrations with SAP or middleware keep their terms.
+If your key account managers use Claude or ChatGPT on Salesforce data, a cost item appears that no project plans. The [rate card of 2 December 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) prices agent actions at 2 credits standard (one object), 20 advanced (several objects, Flow or Apex). According to [Salesforce](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/), metering starts after 30 days' written notice, sandboxes stay free, and users acting as themselves first use a pooled monthly allowance per licensed user (500 actions in Enterprise, 5,000 in Core).
 
-With your own Agentforce agent, you define the actions. With an external agent, its behavior determines how many calls a question needs. Take 60 key account managers with 15 questions each on 220 working days, 198,000 questions a year, and three hypothetical rates:
+Take 60 key account managers with 15 questions each on 220 working days, 198,000 questions a year, before the allowance:
 
-| Assumed rate per call | 2 calls per question | 8 calls per question |
+| Rate per call | 2 calls per question | 8 calls per question |
 |---|---|---|
-| 1 credit | $1,980 | $7,920 |
-| 4 credits | $7,920 | $31,680 |
-| 20 credits, like an action | $39,600 | $158,400 |
+| 2 credits, standard | $3,960 | $15,840 |
+| 20 credits, advanced | $39,600 | $158,400 |
 
-Tool design changes the bill as much as the rate does. A targeted tool, such as a flow that returns a dealer's order overview in one answer, saves calls on every question; who may read what through these servers is covered in [hosted MCP servers and data access](/en/blog/salesforce-hosted-mcp-servers-data-access/). You also pay twice: the AI vendor for licenses or tokens and Salesforce for the calls. Count calls per task in a sandbox, where Salesforce does not meter (the AI vendor still bills), budget a range and get the rate and a cap in writing before the announcement. Separately, direct API calls use the [org's daily API allocation](https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html), which your SAP integration shares.
+For 60 users that is 30,000 or 300,000 actions a month, against about 33,000 calls at 2 calls per question and 132,000 at 8: Core covers both, Enterprise neither.
+
+Tool design changes the bill as much as the rate does. A targeted tool, such as a flow that returns a dealer's order overview in one answer, saves calls on every question; who may read what through these servers is covered in [hosted MCP servers and data access](/en/blog/salesforce-hosted-mcp-servers-data-access/). You also pay twice: the AI vendor for licenses or tokens and Salesforce for the calls. Count calls per task in a sandbox, where Salesforce does not meter, budget a range and get the call classification and a cap in writing before metering starts. Separately, direct API calls use the [org's daily API allocation](https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html), which your SAP integration shares.
 
 ## When does an AELA beat Flex Credits?
 

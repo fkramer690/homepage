@@ -1680,7 +1680,7 @@ const drawings: Record<string, Drawing> = {
     ${check(176, 142)}${t(188, 147, l('transcripts: 30 days', 'Transkripte: 30 Tage'), { size: 7 })}`,
 
   'agent-api-own-apps': (l) => `
-    ${t(14, 18, l('ALL DEALERS, ONE IDENTITY', 'ALLE HÄNDLER, EINE IDENTITÄT'), { fill: D, size: 7 })}${tag(232, 4, 74, l('HPI rate: TBA', 'HPI-Satz: TBA'))}
+    ${t(14, 18, l('ALL DEALERS, ONE IDENTITY', 'ALLE HÄNDLER, EINE IDENTITÄT'), { fill: D, size: 7 })}${tag(232, 4, 74, l('metering: open', 'Messung: offen'))}
     ${box(14, 32, 70, 44)}${t(49, 51, l('DEALER APP', 'HÄNDLER-APP'), { fill: D, size: 7, anchor: 'middle' })}${t(49, 65, l('own login', 'eigenes Login'), { size: 7, anchor: 'middle' })}
     ${arrow(84, 54, 122)}
     ${box(122, 32, 74, 44)}${t(159, 51, 'BACKEND', { fill: D, size: 7, anchor: 'middle' })}${t(159, 65, 'client secret', { size: 7, anchor: 'middle' })}

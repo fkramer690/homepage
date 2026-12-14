@@ -3,7 +3,7 @@ title: "Salesforce-Editionen Core, Advanced, Max für Hersteller"
 metaTitle: "Salesforce Core, Advanced, Max: 195, 395 oder 550 €?"
 description: "Core, Advanced und Max kosten 195, 395 und 550 € je Nutzer und Monat. Wie weit die Flex-Credit-Pools reichen und warum Credits Max selten rechtfertigen."
 pubDate: 2026-10-27
-updatedDate: 2026-11-16
+updatedDate: 2026-12-14
 lang: de
 slug: salesforce-editionen-core-advanced-max
 translationKey: salesforce-editions-core-advanced-max
@@ -64,7 +64,7 @@ Das sind Obergrenzen, denn die Rate Card rechnet nicht nur Aktionen in Flex Cred
 - **Prompts** kosten je nach Modellklasse 2 bis 16 Credits.
 - **Sandbox-Tests** kosten 16 Credits pro Aktion; einen Agenten zu testen ist also nicht kostenlos.
 - **Data 360** berechnet im Basistarif 150 Credits pro MB für unstrukturierte Dokumente wie Handbücher und Ersatzteilkataloge. Die Seite der Manufacturing Cloud beschreibt die Core-Credits als „Flex credits for AI, Agentforce, Data, and more“.
-- **Headless Platform Interactions**, die Abrechnungseinheit für Agentenaufrufe über API oder MCP, stehen mit dem Vermerk „TBA“ in der Liste. Salesforce kündigt für Max künftig ein Kontingent an Headless-360-Kapazität an, ohne Datum. Warum daraus ein Budgetrisiko wird, beschreibe ich in [MCP-Zugriffe als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
+- **Agentenaktionen** über API oder MCP kosten laut [Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) 2 Flex Credits (Standard) oder 20 (erweitert). Bis November stand der Zähler als „Headless Platform Interaction“ mit dem Vermerk „TBA“ in der Liste. Laut [Ankündigung von Salesforce](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/) bringt jeder lizenzierte Benutzer ein gemeinsames Kontingent für persönliche Agenten mit: 5.000 Aktionen im Monat in Core und Advanced, 12.500 in Max, 500 in Enterprise und Unlimited. Warum daraus ein Budgetrisiko wird, beschreibe ich in [MCP-Zugriffe als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
 
 Zwei Vertragsdetails zählen. Credits müssen bis zum Ende der Bestellung verbraucht sein und werden nicht übertragen. Und die Preisseiten nennen den Pool pro Org, unabhängig von der Nutzerzahl: Nach dem Wortlaut der Preisseiten erhält eine Org mit 30 Nutzern dieselben 500.000 Credits wie eine mit 3.000. Betreiben Sie getrennte Orgs für Vertrieb und Service oder für Regionen, fragen Sie, wie der Pool verteilt wird. Wie Sie den Verbrauch pro Aktion schätzen, steht in [Flex Credits: Agentforce-Kosten pro Aktion](/blog/flex-credits-agentforce-kosten-pro-aktion/).
 

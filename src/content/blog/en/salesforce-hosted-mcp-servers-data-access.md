@@ -3,7 +3,7 @@ title: "Salesforce hosted MCP servers: who can read which data?"
 metaTitle: "Salesforce hosted MCP: AI reads what the user can read"
 description: "Through hosted MCP servers an AI client reads exactly what the authorizing user can access. Where the Einstein Trust Layer stops and how to start safely."
 pubDate: 2026-10-27
-updatedDate: 2026-11-23
+updatedDate: 2026-12-14
 lang: en
 slug: salesforce-hosted-mcp-servers-data-access
 translationKey: hosted-mcp-servers-data-access
@@ -62,7 +62,7 @@ If an external model should see less than the user, the standard sObject servers
 - **Custom servers.** Flows, invocable Apex, Apex REST and API Catalog endpoints can be bundled into a [custom server](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.html). Salesforce recommends focused, persona-specific servers, because "beyond a few dozen tools, an AI client struggles to select the right one". A Flow that returns a dealer overview without price fields answers the question and hides the rest.
 - **Dedicated profiles.** Salesforce's own example ties a data hygiene server to "a dedicated user profile that only data stewards can authenticate as". Those data stewards are still named users, not a shared technical user, which Salesforce calls an anti-pattern.
 
-Custom servers require development effort, but they also reduce the number of calls per question. That matters: Salesforce plans to meter every successful call of a registered agent as a Headless Platform Interaction in Flex Credits, at a rate still listed as TBA and with 30 days' notice before metering starts, see [MCP calls as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/).
+Custom servers require development effort, but they also reduce the number of calls per question. That matters: since the [rate card of 2 December 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf), an agent action costs 2 Flex Credits (standard) or 20 (advanced) beyond the allowance per licensed user, with 30 days' written notice before metering starts, see [MCP calls as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/).
 
 ## Start with sobject-reads in a sandbox
 

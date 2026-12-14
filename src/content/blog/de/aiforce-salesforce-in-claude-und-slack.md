@@ -2,7 +2,7 @@
 title: "AIforce: Salesforce in Claude und Slack erklärt"
 description: "Was AIforce ist (Salesforce in Claude, Slackforce, Agentforce Coworker), was hinter SIForce steckt und was die IT-Leitung eines Herstellers jetzt tun sollte."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: de
 slug: aiforce-salesforce-in-claude-und-slack
 translationKey: aiforce-salesforce-in-claude-slack
@@ -14,7 +14,7 @@ takeaways:
   - "SIForce beruht nur auf einem X-Post von Marc Benioff vom 9. Oktober 2026; eine Pressemitteilung fehlt. Unterlagen bleiben deshalb bei AIforce."
   - "Salesforce in Claude ist eine Beta mit 37 Vertriebs-Skills und hat keine Service-Skills. Der Service kann stattdessen Coworker mit CRM-Daten testen."
   - "Salesforce in Claude und nutzergebundene MCP-Aufrufe laufen mit den Rechten des Nutzers; zu weite Freigaben werden also im Chatfenster sichtbar."
-  - "Coworker kostet 50 US-Dollar je Nutzer, der MCP-Satz ist mit TBA angegeben, und Preise können sich ändern. Budgetieren Sie einen Piloten, keinen Rollout."
+  - "Coworker kostet 50 US-Dollar je Nutzer, MCP-Aufrufe jenseits des Kontingents 2 oder 20 Flex Credits. Preise können sich ändern: erst ein Pilot."
 faq:
   - q: "Was ist AIforce bei Salesforce?"
     a: "AIforce ist eine Interface-Schicht, die Salesforce zur Dreamforce am 15. September 2026 angekündigt hat. Sie macht Salesforce-Daten, Workflows und Berechtigungen aus Claude, Slack und der Lightning-Oberfläche nutzbar. Gestartet ist sie mit Claudeforce (Salesforce in Claude), Slackforce und Agentforce Coworker, technisch getragen vom Headless Toolkit."
@@ -75,7 +75,7 @@ Die Ankündigungen reichen weiter als das, was sich derzeit einschalten lässt. 
 quelle: Anthropic zu Salesforce in Claude; Salesforce Flex Credits Rate Card vom 03.11.2026
 ```
 
-Zu den Kosten sagt die Ankündigung: „Pricing and packaging are subject to change.“ Die Rate Card führt Headless Platform Interactions, den Zähler für agentische API- und MCP-Aufrufe, als „TBA“. Das heißt, es gibt noch keine Zahl, nicht aber, dass die Aufrufe kostenlos bleiben. Warum daraus ein Budgetposten wird, steht in [MCP-Zugriffe als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
+Zu den Kosten sagt die Ankündigung: „Pricing and packaging are subject to change.“ Seit der [Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) kosten agentische API- und MCP-Aufrufe 2 Flex Credits pro Standard- und 20 pro erweiterter Agentenaktion; bis November stand der Zähler mit „TBA“ in der Liste. Laut [Ankündigung von Salesforce](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/) gilt Salesforce in Claude als persönlicher Agent und verbraucht zuerst ein Kontingent pro lizenziertem Benutzer, 500 Aktionen im Monat in Enterprise und 5.000 in Core. Gemessen wird erst nach 30 Tagen schriftlicher Ankündigung. Warum daraus ein Budgetposten wird, steht in [MCP-Zugriffe als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
 
 ## Für Hersteller hilft AIforce heute dem Vertrieb mehr als dem Service
 

@@ -3,7 +3,7 @@ title: "Agentforce-Kosten für Hersteller: Flex Credits bis AELA"
 metaTitle: "Agentforce-Preise 2026: 0,10 € pro Aktion, Rechenbeispiel"
 description: "Eine Agentforce-Standardaktion kostet 20 Flex Credits (0,10 €). Dazu kommen Prompts, Data 360 und Tests: ein Serviceagent kostet rund 14.000 € im 1. Jahr."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: de
 slug: flex-credits-agentforce-kosten-pro-aktion
 translationKey: flex-credits-agentforce-costs
@@ -15,7 +15,7 @@ takeaways:
   - "Prompts kosten je 2.000 Tokens 2, 4 oder 16 Credits, aber nur bei direkten LLM-Aufrufen. Prompt-Template-Aktionen eines Agenten zählen als Aktion."
   - "Der Preis pro Lösung (400 Credits) schlägt Flex Credits erst, wenn ein gelöstes Gespräch mehr als 20 Aktionen braucht; ungelöste werden ohnehin gezählt."
   - "Digital Wallet schlüsselt den Verbrauch nach Agent, Kanal und eigenen Tags auf, stoppt aber keinen Agenten, wenn ein Werk sein Budget verbraucht hat."
-  - "MCP-Aufrufe externer Agenten werden als Headless Platform Interactions abgerechnet. Stand November 2026 ist der Satz noch mit TBA angegeben."
+  - "Seit 2. Dezember 2026 kosten MCP-Aufrufe externer Agenten 2 Flex Credits (Standard) oder 20 (erweitert) pro Aktion, jenseits eines Kontingents pro Lizenz."
   - "Mit Flex Credits verglichen lohnt eine AELA zu angenommenen 150.000 € im Jahr erst ab 30 Mio. Credits, also 1,5 Mio. Aktionen."
 faq:
   - q: "Was kostet eine Agentforce-Aktion?"
@@ -27,13 +27,13 @@ faq:
   - q: "Kann ich jedem Werk ein eigenes Flex-Credit-Limit geben?"
     a: "Als harte Grenze nicht, jedenfalls nicht in der Dokumentation, die ich geöffnet habe. Digital Wallet warnt bei Schwellenwerten und unterstützt Tags wie Kostenstelle, der Pool gilt aber pro Org. Werksbudgets vereinbaren Sie intern und prüfen sie gegen den getaggten Verbrauch."
   - q: "Kosten MCP-Aufrufe auf Salesforce heute schon Geld?"
-    a: "Stand November 2026 kosten sie noch nichts. Laut Salesforce wird agentische Nutzung noch nicht gemessen; Salesforce kündigt den Start der Messung 30 Tage vorher an, und Sandboxes sind ausgenommen. Die Rate Card führt den Zähler Headless Platform Interactions bereits, mit dem Satz TBA."
+    a: "Noch nicht. Laut Salesforce wird Agentennutzung heute nicht gemessen, die Messung beginnt erst nach mindestens 30 Tagen schriftlicher Ankündigung, und Sandboxes bleiben kostenlos. Die Rate Card vom 2. Dezember 2026 bepreist Agentenaktionen mit 2 Credits (Standard) oder 20 (erweitert). Agenten, die als angemeldeter Benutzer handeln, verbrauchen zuerst ein gemeinsames Kontingent pro lizenziertem Benutzer, in Core etwa 5.000 Aktionen im Monat."
   - q: "Was ist eine Salesforce AELA?"
     a: "Salesforce beschreibt sie als Vertrag mit festem Preis und fester Laufzeit, unbegrenztem Zugang zu den Verbrauchsdiensten, ohne Mehrverbrauchsgebühren und ohne nutzungsabhängige Abrechnung. Forrester nennt Agentforce, Data 360 und MuleSoft über zwei oder drei Jahre. Preise sind nicht öffentlich. Verhandeln Sie schon bei Unterschrift, was nach der Laufzeit gilt."
 draft: false
 ---
 
-Eine Standardaktion in Agentforce kostet 20 Flex Credits, also 0,10 €, doch die Kosten bestehen aus mehr als dem Preis pro Aktion. Dazu kommen Prompts nach Modellstufe, Sprachfunktionen, Data 360 für Handbücher und Ersatzteilkataloge, Testläufe in der Sandbox und bald MCP-Aufrufe externer KI-Agenten, deren Preis noch fehlt. Ungenutzte Credits verfallen zum Ende der Bestellung. Ein Serviceagent für Händleranfragen verbraucht im Rechenbeispiel unten Credits für knapp 1.000 € im Monat und rund 14.000 € im ersten Jahr, ohne Umsetzung, MuleSoft und Nutzerlizenzen. Ich schätze pro Gesprächstyp, kaufe entlang des Go-live-Plans, benenne eine Budgetverantwortliche für den Pool und prüfe eine Pauschale erst, wenn mehrere Agenten live sind.
+Eine Standardaktion in Agentforce kostet 20 Flex Credits, also 0,10 €, doch die Kosten bestehen aus mehr als dem Preis pro Aktion. Dazu kommen Prompts nach Modellstufe, Sprachfunktionen, Data 360 für Handbücher und Ersatzteilkataloge, Testläufe in der Sandbox und MCP-Aufrufe externer KI-Agenten. Ungenutzte Credits verfallen zum Ende der Bestellung. Ein Serviceagent für Händleranfragen verbraucht im Rechenbeispiel unten Credits für knapp 1.000 € im Monat und rund 14.000 € im ersten Jahr, ohne Umsetzung, MuleSoft und Nutzerlizenzen. Ich schätze pro Gesprächstyp, kaufe entlang des Go-live-Plans, benenne eine Budgetverantwortliche für den Pool und prüfe eine Pauschale erst, wenn mehrere Agenten live sind.
 
 ## Flex Credits: Rate Card mit eigenem Satz pro Nutzungsart
 
@@ -42,7 +42,7 @@ Flex Credits sind die Währung, in der Salesforce den Agentforce-Verbrauch abrec
 - **Aktionen:** 20 Credits in Produktion, 16 in Sandbox oder Scratch Org. Laut [Hilfeartikel zu den abrechenbaren Nutzungsarten](https://help.salesforce.com/s/articleView?language=en_US&id=ai.usage_flex_credits.htm&type=5) auch dann, wenn sie deterministisch laufen.
 - **Sprachaktionen:** 30 Credits in Produktion, 24 in der Sandbox. Speech to Text kostet 150 Credits pro Stunde Audio und Text to Speech 6.000 pro Million Zeichen, gezählt unabhängig von den Sprachaktionen.
 - **Data 360:** 150 Credits pro MB für Unstructured Processing, 600 für Intelligent Processing, Abfragen 3 Credits pro Million Zeilen. Die Staffel gilt pro Nutzungsart und setzt sich monatlich zurück: Oberhalb von 300.000 Credits sinkt der Satz in Stufen. In der Sandbox gilt pauschal 120 pro MB. Hybride Suche kostet laut [Salesforce Ben](https://www.salesforceben.com/data-360-formerly-data-cloud-deep-dive-your-guide-to-the-vector-database/) doppelt so viel wie Vektorsuche, und neue Dateien bauen den Index neu auf.
-- **Headless Platform Interactions:** gelistet, aber ohne Satz („TBA“).
+- **Agentenaktionen externer Agenten:** 2 Credits Standard, 20 erweitert, seit der [Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf); vorher „TBA“.
 
 Prompts übersieht man leicht, weil die Beispiele der Preisseite nur Aktionen zählen. Gezählt wird pro Aufruf des LLM-Gateways in Einheiten bis 2.000 Tokens, ein Aufruf mit 6.500 Tokens zählt als vier Prompts. Die [Seite zur Modellunterstützung](https://help.salesforce.com/s/articleView?id=ai.generative_ai_large_language_model_support.htm&type=5) ordnet jedes Modell einer Stufe zu:
 
@@ -118,19 +118,20 @@ Einen automatischen Stopp habe ich nicht gefunden. Die Seiten, die ich geöffnet
 
 Ich würde eine Person in der Konzern-IT oder im [Salesforce Center of Excellence](/blog/salesforce-center-of-excellence-format/) zur Budgetverantwortlichen machen, Tags für Gesellschaft, Kostenstelle und Umgebung ab dem ersten Tag setzen und sechs Monate Showback nutzen, bevor Werke zahlen. Danach verrechne ich zum festen Satz von 5 € pro 1.000 Credits. Halten Sie vor dem ersten regionalen Go-live schriftlich fest, wer verfallene Credits trägt. Ohne Regel trägt das zentrale IT-Budget den Verlust, und niemand merkt es. Welche Kennzahlen Sie pro Agent verfolgen, steht in [Agentforce-Kennzahlen nach dem Go-live](/blog/agentforce-kennzahlen-nach-go-live/).
 
-## MCP-Zugriffe externer Agenten: der Zähler ohne Preis
+## MCP-Zugriffe externer Agenten: was der neue Zähler kostet
 
-Nutzen Ihre Key Account Manager Claude oder ChatGPT mit Salesforce-Daten, entsteht ein Kostenposten, den kein Projekt plant. Laut [Salesforce Ben vom 24. September 2026](https://www.salesforceben.com/salesforce-will-charge-flex-credits-for-agentic-mcp-and-api-calls/), der sich auf einen Salesforce-Hilfeartikel beruft, zählt jeder erfolgreiche Aufruf eines registrierten Agenten über MCP oder eine als agentisch eingestufte API als Headless Platform Interaction. Gemessen wird noch nicht, Salesforce kündigt den Start 30 Tage vorher an, Sandboxes sind ausgenommen, und bestehende Schnittstellen zu SAP oder Middleware behalten ihre Konditionen.
+Nutzen Ihre Key Account Manager Claude oder ChatGPT mit Salesforce-Daten, entsteht ein Kostenposten, den kein Projekt plant. Die [Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) bepreist Agentenaktionen mit 2 Credits Standard (ein Objekt), 20 erweitert (mehrere Objekte, Flow oder Apex). Laut [Salesforce](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/) beginnt die Messung nach 30 Tagen schriftlicher Ankündigung, Sandboxes bleiben kostenlos, und wer als er selbst arbeitet, verbraucht zuerst ein gemeinsames Monatskontingent pro lizenziertem Benutzer (500 Aktionen in Enterprise, 5.000 in Core).
 
-Bei einem eigenen Agentforce-Agenten legen Sie die Aktionen fest. Bei einem externen Agenten bestimmt dessen Verhalten, wie viele Aufrufe eine Frage braucht. Nehmen wir 60 Key Account Manager mit je 15 Fragen an 220 Arbeitstagen, also 198.000 Fragen im Jahr, und drei hypothetische Sätze:
+Nehmen wir 60 Key Account Manager mit je 15 Fragen an 220 Arbeitstagen, also 198.000 Fragen im Jahr, vor Abzug des Kontingents:
 
-| Angenommener Satz pro Aufruf | 2 Aufrufe pro Frage | 8 Aufrufe pro Frage |
+| Satz pro Aufruf | 2 Aufrufe pro Frage | 8 Aufrufe pro Frage |
 |---|---|---|
-| 1 Credit | 1.980 € | 7.920 € |
-| 4 Credits | 7.920 € | 31.680 € |
-| 20 Credits, wie eine Aktion | 39.600 € | 158.400 € |
+| 2 Credits, Standard | 3.960 € | 15.840 € |
+| 20 Credits, erweitert | 39.600 € | 158.400 € |
 
-Das Tool-Design verändert die Rechnung so stark wie der Satz selbst. Ein gezieltes Werkzeug, etwa ein Flow, der die Auftragsübersicht eines Händlers in einer Antwort liefert, spart bei jeder Frage Aufrufe; wer über diese Server welche Daten lesen darf, behandle ich in [Hosted MCP Server und Datenzugriff](/blog/salesforce-hosted-mcp-server-datenzugriff/). Dazu zahlen Sie doppelt: den KI-Anbieter für Lizenzen oder Tokens und Salesforce für die Aufrufe. Zählen Sie Aufrufe pro Aufgabe in der Sandbox, wo Salesforce nicht misst (der KI-Anbieter rechnet trotzdem ab), budgetieren Sie eine Spanne und lassen Sie sich Satz und Obergrenze vor der Ankündigung schriftlich geben. Unabhängig davon verbrauchen direkte API-Aufrufe das [tägliche API-Kontingent der Org](https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html), das Ihre SAP-Schnittstelle mitbenutzt.
+Für 60 Benutzer sind das 30.000 oder 300.000 Aktionen im Monat, gegenüber rund 33.000 Aufrufen bei 2 Aufrufen pro Frage und 132.000 bei 8: Core deckt beides, Enterprise keines.
+
+Das Tool-Design verändert die Rechnung so stark wie der Satz selbst. Ein gezieltes Werkzeug, etwa ein Flow, der die Auftragsübersicht eines Händlers in einer Antwort liefert, spart bei jeder Frage Aufrufe; wer über diese Server welche Daten lesen darf, behandle ich in [Hosted MCP Server und Datenzugriff](/blog/salesforce-hosted-mcp-server-datenzugriff/). Dazu zahlen Sie doppelt: den KI-Anbieter für Lizenzen oder Tokens und Salesforce für die Aufrufe. Zählen Sie Aufrufe pro Aufgabe in der Sandbox, wo Salesforce nicht misst, budgetieren Sie eine Spanne und lassen Sie sich Einstufung der Aufrufe und Obergrenze schriftlich geben, bevor die Messung beginnt. Unabhängig davon verbrauchen direkte API-Aufrufe das [tägliche API-Kontingent der Org](https://developer.salesforce.com/docs/platform/salesforce-app-limits-cheatsheet/guide/salesforce-app-limits-platform-api.html), das Ihre SAP-Schnittstelle mitbenutzt.
 
 ## Wann lohnt eine AELA statt Flex Credits?
 
