@@ -3,7 +3,7 @@ title: "Hosted MCP Server: Wer liest welche Salesforce-Daten?"
 metaTitle: "Salesforce Hosted MCP: KI liest, was der Benutzer darf"
 description: "Über Hosted MCP Server liest ein KI-Client genau das, worauf der autorisierende Benutzer Zugriff hat. Wo der Einstein Trust Layer endet, wie Sie sicher starten."
 pubDate: 2026-10-27
-updatedDate: 2026-11-23
+updatedDate: 2026-12-14
 lang: de
 slug: salesforce-hosted-mcp-server-datenzugriff
 translationKey: hosted-mcp-servers-data-access
@@ -62,7 +62,7 @@ Soll ein externes Modell weniger sehen als die Person, helfen die Standard-sObje
 - **Custom Server.** Flows, Invocable Apex, Apex REST und Endpunkte aus dem API Catalog lassen sich zu einem [Custom Server](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/custom-servers.html) bündeln. Salesforce empfiehlt fokussierte Server pro Persona, weil ein KI-Client „beyond a few dozen tools“ das richtige Tool schlechter findet. Ein Flow, der eine Händlerübersicht ohne Preisfelder liefert, beantwortet die Frage und verbirgt den Rest.
 - **Eigene Profile.** Salesforce bindet im eigenen Beispiel einen Server für Datenpflege an ein Profil, das nur Data Stewards verwenden können. Das sind weiterhin namentlich bekannte Personen, keine gemeinsam genutzten technischen Benutzer, die Salesforce als Anti-Pattern bezeichnet.
 
-Custom Server kosten Aufwand, senken aber die Aufrufe pro Frage. Das wird zählen: Salesforce plant, jeden erfolgreichen Aufruf eines registrierten Agenten als Headless Platform Interaction in Flex Credits zu messen. Der Preis ist weiterhin als TBA aufgeführt, und vor Beginn der Messung gilt eine Ankündigungsfrist von 30 Tagen, siehe [MCP-Zugriffe auf Salesforce als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
+Custom Server kosten Aufwand, senken aber die Aufrufe pro Frage. Das wird zählen: Seit der [Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) kostet eine Agentenaktion jenseits des Kontingents pro lizenziertem Benutzer 2 Flex Credits (Standard) oder 20 (erweitert), und vor Beginn der Messung gilt eine schriftliche Ankündigungsfrist von 30 Tagen, siehe [MCP-Zugriffe auf Salesforce als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
 
 ## Zuerst sobject-reads in einer Sandbox
 

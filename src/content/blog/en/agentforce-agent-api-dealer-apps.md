@@ -2,7 +2,7 @@
 title: "Agentforce Agent API: agents in your own dealer apps"
 description: "How your dealer app or machine portal calls an Agentforce agent through the Agent API, and what that means for identity, security and Flex Credit costs."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: en
 slug: agentforce-agent-api-dealer-apps
 translationKey: agent-api-own-apps
@@ -14,7 +14,7 @@ takeaways:
   - "Your backend gets a token through the client credentials flow, opens a session and sends or streams messages to the agent."
   - "With client credentials every dealer reaches Salesforce under the same identity, agent user or token user, so sharing no longer separates their orders."
   - "Set the dealer account through the API at session start and let the actions filter by it in logic, never by the chat text."
-  - "Calls by registered agents will be metered as Headless Platform Interactions at a rate still TBA. Whether a dealer app calling the Agent API counts is unclear."
+  - "Agents acting for the whole organization are to be metered at 2 or 20 Flex Credits per action. Whether a dealer app calling the Agent API counts is unclear."
   - "For employees using Claude or ChatGPT, the agent fits better as a hosted MCP tool because it keeps their own user context."
 faq:
   - q: "What is the Agentforce Agent API?"
@@ -96,13 +96,13 @@ The test I would insist on before go-live: dealer A asks for an order number of 
 
 The considerations page says Agent API usage "impacts credit consumption" and links to a Salesforce Help article on generative AI usage and billing, which did not render for me. So I calculate with the action rate above, and sandbox actions cost 16 credits instead of 20.
 
-The unresolved item is the Headless Platform Interaction meter. The rate card lists it as "TBA". According to a [Salesforce Help article of 17 September 2026](https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1), every successful call a registered agent makes to Salesforce counts, "whether it arrives over Model Context Protocol (MCP) or direct API", with 30 days' notice before metering starts and only in production orgs.
+The unresolved item is the meter for agent calls. According to a [Salesforce Help article of 17 September 2026](https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1), every successful call a registered agent makes to Salesforce counts, "whether it arrives over Model Context Protocol (MCP) or direct API", only in production orgs. The [rate card of 2 December 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) replaces the former "TBA" with agent actions: 2 credits standard, 20 advanced. According to the [Salesforce announcement](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/), agents acting for the whole organization are metered from the first action, and metering starts only after 30 days' written notice.
 
 ```hinweis offen
-The article does not name the Agent API, so it remains unclear whether your dealer app counts as a registered agent whose calls are metered on top of the agent's actions. I would ask your account executive for that answer in writing.
+Neither source names the Agent API, so it remains unclear whether your dealer app counts as an agent whose calls are metered on top of the agent's actions. I would ask your account executive for that answer in writing.
 ```
 
-How to budget a meter without a price is in [MCP calls as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/).
+How to budget these agent actions is in [MCP calls as a budget risk](/en/blog/flex-credits-agentforce-cost-per-action/).
 
 ## Begin with one read-only use case such as order status
 
@@ -111,6 +111,6 @@ How to budget a meter without a price is in [MCP calls as a budget risk](/en/blo
 3. **One External Client App and one integration user per external app**, with a permission set built from the action list.
 4. **Run the cross-dealer test in a sandbox** and repeat it with every new action.
 5. **Log `externalSessionKey` with the dealer's user ID** in your app.
-6. **Get the Headless Platform Interaction question answered** before you size the Flex Credit order.
+6. **Get the agent action question answered** before you size the Flex Credit order.
 
 For the cross-dealer test, two dealer accounts in a sandbox are enough: when you are logged in as dealer A, you ask for the orders of dealer B. Interface and identity design is part of my [Salesforce integration](/en/services/salesforce-integration/) work; all interfaces are compared side by side in the masterclass chapter [MCP and interfaces](/en/masterclass/ai-salesforce/mcp-and-interfaces/).

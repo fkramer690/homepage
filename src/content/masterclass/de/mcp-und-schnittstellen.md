@@ -14,7 +14,7 @@ takeaways:
   - "Hosted MCP Servers sind seit 29. April 2026 ab Enterprise Edition GA, standardmäßig aus und arbeiten mit den Rechten des angemeldeten Benutzers."
   - "Hosted MCP kennt keine Service Accounts und keine Machine-to-Machine-Flows. Nächtliche Agenten brauchen die Agent API oder eine klassische Integration."
   - "Ob der Einstein Trust Layer greift, wenn Claude über Hosted MCP Daten liest, sagt die Salesforce-Dokumentation nicht. Es zählt der Vertrag mit dem KI-Anbieter."
-  - "Agentische MCP- und API-Aufrufe sollen als Headless Platform Interactions Flex Credits kosten. Der Satz steht auf der Rate Card noch als TBA."
+  - "Seit 2. Dezember 2026 kostet eine Agentenaktion 2 Flex Credits (Standard) oder 20 (erweitert). Wer als er selbst arbeitet, hat ein Kontingent pro Lizenz."
 articles: [salesforce-dx-mcp-server-end-of-life, mcp-explained-salesforce-it-leads, hosted-mcp-servers-data-access, flex-credits-agentforce-costs]
 faq:
   - q: "Was ist am 2. November 2026 mit dem Salesforce DX MCP Server passiert?"
@@ -22,11 +22,11 @@ faq:
   - q: "Kann ein KI-Agent über Hosted MCP alle Salesforce-Daten lesen?"
     a: "Nein. Jeder Aufruf wird mit den Objektrechten, Feldrechten und Freigaben des Benutzers ausgeführt, der die Verbindung autorisiert hat. Der Agent sieht also genau das, was diese Person sieht, und jede Aktion steht in den Audit-Daten unter ihrem Namen."
   - q: "Kosten MCP-Zugriffe auf Salesforce extra?"
-    a: "Salesforce schreibt, dass Hosted MCP Servers nur für Kunden mit Flex Credits gedacht sind und Nutzung abgerechnet werden kann. Der Satz für Headless Platform Interactions ist noch nicht veröffentlicht; laut SalesforceBen gibt es 30 Tage Vorlauf, bevor die Messung startet."
+    a: "Laut Rate Card vom 2. Dezember 2026 kostet eine Standard-Agentenaktion 2 Flex Credits, eine erweiterte 20. Agenten, die als angemeldeter Benutzer handeln, verbrauchen zuerst ein Kontingent pro lizenziertem Benutzer, in Core 5.000 Aktionen im Monat. Salesforce misst noch nicht und kündigt den Start mindestens 30 Tage vorher schriftlich an."
 draft: false
 ---
 
-MCP (Model Context Protocol) ist 2026 der Standardweg, über den KI-Werkzeuge wie Claude, ChatGPT oder Cursor mit Salesforce arbeiten. Der lokale Salesforce DX MCP Server hat am 2. November 2026 sein End of Life erreicht. Die gehosteten MCP-Server von Salesforce sind seit April 2026 GA und handeln immer im Namen eines angemeldeten Benutzers. Und agentische Zugriffe sollen künftig Flex Credits kosten, zu einem Satz, den Salesforce noch nicht veröffentlicht hat. Meine Empfehlung: lesend starten, Rechte pro Person vergeben, den Budgetposten vor dem Rollout klären.
+MCP (Model Context Protocol) ist 2026 der Standardweg, über den KI-Werkzeuge wie Claude, ChatGPT oder Cursor mit Salesforce arbeiten. Der lokale Salesforce DX MCP Server hat am 2. November 2026 sein End of Life erreicht. Die gehosteten MCP-Server von Salesforce sind seit April 2026 GA und handeln immer im Namen eines angemeldeten Benutzers. Und agentische Zugriffe kosten Flex Credits, sobald die Messung startet: Seit Dezember 2026 nennt die Rate Card 2 Credits pro Standard- und 20 pro erweiterter Agentenaktion. Meine Empfehlung: lesend starten, Rechte pro Person vergeben, den Budgetposten vor dem Rollout klären.
 
 ## Was ist MCP, und wo sitzt es in einer Salesforce-Architektur?
 
@@ -117,9 +117,14 @@ Hinzu kommt das Risiko der Prompt Injection. Bei [ForcedLeak](https://thehackern
 
 ## Was kosten MCP-Zugriffe auf Salesforce?
 
-Die [Übersicht der Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.md) sagt: „intended only for customers with Flex Credits and you may be billed for server usage“. Auf der [Flex Credits Rate Card vom 31.08.2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/agentforce/Flex-Credits-Rate-Card-08.31.2026.pdf) steht der Zähler „Headless Platform Interaction“ mit dem Satz TBA. Laut [SalesforceBen](https://www.salesforceben.com/salesforce-will-charge-flex-credits-for-agentic-mcp-and-api-calls/) zählen erfolgreiche Aufrufe registrierter Agenten über MCP oder API, gemessen wird nur in aktiven Produktions-Orgs, Kunden erhalten 30 Tage Vorlauf, und bestehende API-Integrationen behalten ihre heutige Preislogik.
+Die [Übersicht der Hosted MCP Servers](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.md) sagt: „intended only for customers with Flex Credits and you may be billed for server usage“. Bis November stand auf der Rate Card der Zähler „Headless Platform Interaction“ mit dem Satz TBA. Die [Flex Credits Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) ersetzt ihn durch Agentenaktionen: Eine Standardaktion kostet 2 Flex Credits (0,01 €), eine erweiterte 20 (0,10 €), für persönliche und für Unternehmensagenten gleichermaßen. Die Regeln erläutert Salesforce in seiner [Ankündigung vom 2. Dezember 2026](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/):
 
-Für die Planung heißt das: Den Preis kennen Sie nicht, die Menge können Sie schätzen. Zählen Sie Benutzer, Fragen pro Tag und Tool-Aufrufe pro Frage, denn ein Agent ruft für eine Antwort oft mehrere Tools auf. Die Rechnung mit Annahmen steht in [MCP-Zugriffe auf Salesforce als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/), die Kostenmodelle insgesamt in [Kapitel 7](/masterclass/ki-salesforce/kosten-und-token/).
+- **Standard** ist „a single create, read, update or delete on one object, including metadata“. Arbeit über mehrere Objekte oder ein Aufruf, der einen Flow oder Apex auslöst, zählt als **erweitert** (Advanced), auch wenn eine einfache Änderung einen datensatzgesteuerten Flow startet.
+- **Persönliche Agenten** handeln als angemeldeter Benutzer, etwa Salesforce in Claude. Sie verbrauchen zuerst ein gemeinsames Monatskontingent pro lizenziertem Benutzer: 12.500 Aktionen in Max, 5.000 in Core und Advanced, 500 in Enterprise und Unlimited.
+- **Unternehmensagenten** handeln für die ganze Organisation und werden ab der ersten Aktion gemessen.
+- Discover- und Describe-Aufrufe sind kostenlos, Sandboxes bleiben kostenlos, und die Messung beginnt erst nach mindestens 30 Tagen schriftlicher Ankündigung. Bestehende persönliche Agenten müssen bis 8. März 2027 registriert sein.
+
+Für die Planung heißt das: Den Preis können Sie jetzt berechnen, wenn Sie die Menge schätzen. Zählen Sie Benutzer, Fragen pro Tag und Tool-Aufrufe pro Frage, denn ein Agent ruft für eine Antwort oft mehrere Tools auf. Die Rechnung mit Annahmen steht in [MCP-Zugriffe auf Salesforce als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/), die Kostenmodelle insgesamt in [Kapitel 7](/masterclass/ki-salesforce/kosten-und-token/).
 
 ## Durchgespielt: Servicedaten in Claude bei einem Maschinenbauer
 
@@ -132,7 +137,7 @@ So würde ich vorgehen:
 | Partner zuerst | Jetzt die verbliebenen DX-MCP-Einträge inventarisieren, auf 0.30.15 pinnen, in den Sandboxes auf Plugin und Skills umstellen. Kein Agent erhält Zugriff auf eine Produktions-Org. |
 | Lesend starten | Nur `sobject-reads` aktivieren, die External Client App auf ein eigenes Permission Set beschränken, erst in einer Sandbox testen. Für die Suche nach Seriennummern eine Named Query statt freier SOQL. |
 | ERP bleibt deterministisch | Auftragsstatus und Liefertermine aus SAP werden über eine MuleSoft-API im API Catalog abgerufen, nicht über ein Modell, das Tabellen interpretiert. Der Weg steht in [Agentforce und SAP-Auftragsstatus](/blog/agentforce-sap-auftragsstatus/). |
-| Menge schätzen | Angenommen 25 Personen, 20 Fragen am Tag, vier Tool-Aufrufe pro Frage und 21 Arbeitstage: das sind 42.000 Aufrufe im Monat. Wenn jeder erfolgreiche Aufruf zählt, wovon ich nach heutigem Stand ausgehe, ist das die Zahl, die Sie mit dem Satz multiplizieren, sobald Salesforce ihn nennt. |
+| Menge schätzen | Angenommen 25 Personen, 20 Fragen am Tag, vier Tool-Aufrufe pro Frage und 21 Arbeitstage: das sind 42.000 Aufrufe im Monat. Die 25 Personen handeln als sie selbst, es sind also persönliche Agenten. Bei 80 Core-Benutzern umfasst das gemeinsame Kontingent 400.000 Aktionen im Monat und deckt diese Menge. Ohne Kontingent kosteten 42.000 Standardaktionen 84.000 Credits, also 420 € im Monat. |
 | Datenschutz klären | Der Vertrag mit Anthropic und die Freigabe durch Datenschutz und Betriebsrat stehen vor dem Start, weil der Trust Layer hier nach meiner Lesart nicht greift. |
 
 ## Welche Entscheidungen liegen bei der IT-Leitung?
@@ -145,6 +150,6 @@ Für die Einrichtung veranschlagt Salesforce weniger als 30 Minuten. Die eigentl
 | Benutzer | Welche Benutzer erhalten Zugriff, über welches Permission Set? |
 | Daten | Welche Daten sind lesbar, welche änderbar, und wo reicht eine Named Query? |
 | Modelle und Verträge | Welche sind zugelassen: Claude, ChatGPT, ein Modell über einen Cloud-Anbieter in der EU? |
-| Budget | Wer zahlt die Headless Platform Interactions, Fachbereich oder IT? |
+| Budget | Wer zahlt Agentenaktionen über das Kontingent hinaus, Fachbereich oder IT? |
 
 Diese Fragen gehören zu meiner Arbeit an [Salesforce-Schnittstellen](/leistungen/salesforce-schnittstellen/). Welche externen Coding-Agenten Ihr Partner dafür einsetzen kann, beschreibt [Kapitel 4](/masterclass/ki-salesforce/externe-coding-agenten/), und die Übersicht aller Kapitel finden Sie auf der [Startseite der Masterclass](/masterclass/ki-salesforce/).

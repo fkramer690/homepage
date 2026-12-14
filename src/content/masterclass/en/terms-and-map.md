@@ -37,14 +37,14 @@ I sort every AI topic in a Salesforce program into one of four layers first. Onl
 | C: AI in the product | Which AI runs for users inside the org? | Agentforce with Builder, Agent Script and the Atlas Reasoning Engine, Agentforce for Manufacturing | A service agent answers dealer questions about spare parts and delivery dates | Flex Credits per action |
 | D: AI as the interface | Where will users work with Salesforce? | AIforce: Salesforce in Claude, Slackforce, Agentforce Coworker | Key account managers prepare dealer visits in Claude | Still open, "subject to change" according to Salesforce |
 
-Billing differs sharply between the layers. Layer C is billed in Flex Credits per action according to [Salesforce](https://www.salesforce.com/news/press-releases/2025/05/15/agentforce-flexible-pricing-news/). Agentforce Vibes in layer A counts usage in token units according to its [billing documentation](https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-admin-billing.html), or runs on an unmetered license with a cap for premium models. For agentic API and MCP calls in layer B, the [rate card of 31 August 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/agentforce/Flex-Credits-Rate-Card-08.31.2026.pdf) lists a "Headless Platform Interaction" meter without a fixed rate yet.
+Billing differs sharply between the layers. Layer C is billed in Flex Credits per action according to [Salesforce](https://www.salesforce.com/news/press-releases/2025/05/15/agentforce-flexible-pricing-news/). Agentforce Vibes in layer A counts usage in token units according to its [billing documentation](https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-admin-billing.html), or runs on an unmetered license with a cap for premium models. For agentic API and MCP calls in layer B, the [rate card of 2 December 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) charges 2 credits per standard and 20 per advanced agent action. Agents acting as a signed-in user first use an allowance per licensed user, and metering starts only after 30 days' written notice.
 
 ```kennzahlen
 20 | Flex Credits per Agentforce action in layer C
 $0.10 | per action, at $500 per 100,000 credits
 2,000 | tokens at most per billing unit of Agentforce Vibes in layer A
-TBA | rate for Headless Platform Interaction in layer B
-source: Salesforce Agentforce pricing announcement, Agentforce Vibes billing documentation, Flex Credits rate card of 31 August 2026
+2 | Flex Credits per standard agent action in layer B
+source: Salesforce Agentforce pricing announcement, Agentforce Vibes billing documentation, Flex Credits rate card of 2 December 2026
 ```
 
 The layers are growing together. Salesforce describes a [development path for Agentforce agents](https://developer.salesforce.com/blogs/2026/06/master-the-agentic-development-lifecycle-for-agentforce) in which a coding agent such as Claude Code, Codex or Agentforce Vibes uses Agent Skills to write the agent definition in Agent Script. Layer A then builds layer C. Layer D is the newest and least mature. For accountability the split still holds: layer A belongs to delivery and the partner contract, B to integration architecture, C to the service and sales functions, D to the IT lead and data protection.

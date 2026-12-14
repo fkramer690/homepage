@@ -2,7 +2,7 @@
 title: "Agentforce für Hersteller: jetzt starten oder warten?"
 description: "Sollten Hersteller jetzt mit Agentforce starten? Fünf Kriterien vom Prozessvolumen über ERP-Zugriff bis zur Edition, und wo Salesforce nicht die Antwort ist."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: de
 slug: agentforce-ja-oder-nein-hersteller
 translationKey: agentforce-yes-or-no-manufacturers
@@ -79,7 +79,7 @@ quelle: Salesforce Flex Credits Rate Card (Stand 03.11.2026) und Agentforce-Prei
 ```
 
 ```hinweis offen
-Der Satz für Headless Platform Interactions, die Messgröße für agentische API- und MCP-Aufrufe, steht in der Rate Card noch als „TBA“.
+Agentische API- und MCP-Aufrufe kosten laut Rate Card vom 2. Dezember 2026 2 Credits pro Standard- und 20 pro erweiterter Agentenaktion, jenseits eines Kontingents pro lizenziertem Benutzer. Salesforce misst sie noch nicht und kündigt den Start 30 Tage vorher schriftlich an.
 ```
 
 Für die Verarbeitung unstrukturierter Dokumente wie Handbücher und Ersatzteilkataloge berechnet Data 360 außerdem 150 Credits pro verarbeitetem MB in der Grundstufe, weniger bei höherem Monatsvolumen und 120 in einer Sandbox. Wie Sie das pro Aktion schätzen, beschreibe ich in [Flex Credits: Agentforce-Kosten pro Aktion](/blog/flex-credits-agentforce-kosten-pro-aktion/).

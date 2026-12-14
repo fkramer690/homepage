@@ -2,7 +2,7 @@
 title: "Agentforce for manufacturers: start now or wait?"
 description: "Should a manufacturer start with Agentforce now? Five criteria from process volume to ERP access and editions, and where Salesforce is not the right answer."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: en
 slug: agentforce-yes-or-no-manufacturers
 translationKey: agentforce-yes-or-no-manufacturers
@@ -73,7 +73,7 @@ source: Salesforce Flex Credits rate card (as of November 3, 2026) and Agentforc
 ```
 
 ```hinweis offen
-The rate for Headless Platform Interactions, the meter for agentic API and MCP calls, is still listed as "TBA" in the rate card.
+Agentic API and MCP calls cost 2 credits per standard and 20 per advanced agent action according to the rate card of 2 December 2026, beyond an allowance per licensed user. Salesforce does not meter them yet and announces the start 30 days ahead in writing.
 ```
 
 Data 360 also charges for processing unstructured documents such as manuals and spare part catalogs: 150 credits per processed MB in the base tier, less at higher monthly volumes, and 120 in a sandbox. I explain how to estimate this per action in [Flex Credits and Agentforce cost per action](/en/blog/flex-credits-agentforce-cost-per-action/).

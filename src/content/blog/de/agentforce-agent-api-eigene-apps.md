@@ -2,7 +2,7 @@
 title: "Agentforce Agent API: Agenten in eigenen Händler-Apps"
 description: "Wie Ihre Händler-App oder Ihr Maschinenportal einen Agentforce-Agenten über die Agent API aufruft und was das für Identität, Sicherheit und Flex Credits heißt."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-14
 lang: de
 slug: agentforce-agent-api-eigene-apps
 translationKey: agent-api-own-apps
@@ -14,7 +14,7 @@ takeaways:
   - "Ihr Backend holt ein Token per Client Credentials Flow, öffnet eine Session und sendet oder streamt Nachrichten an den Agenten."
   - "Mit Client Credentials greifen alle Händler als ein Agent-User oder Token-User auf Salesforce zu. Die Freigaben trennen ihre Aufträge nicht mehr."
   - "Setzen Sie den Händler-Account beim Session-Start per API und lassen Sie jede Aktion in ihrer Logik nach diesem Account filtern, nie nach dem Chattext."
-  - "Registrierte Agenten werden künftig als Headless Platform Interactions abgerechnet, der Preis ist offen. Ob das für eine Händler-App gilt, ist unklar."
+  - "Agenten, die für die ganze Organisation handeln, sollen mit 2 oder 20 Flex Credits pro Aktion gemessen werden. Ob das für eine Händler-App gilt, ist unklar."
   - "Für Mitarbeitende mit Claude oder ChatGPT passt der Agent als Hosted-MCP-Tool besser, weil er ihren eigenen Benutzerkontext behält."
 faq:
   - q: "Was ist die Agentforce Agent API?"
@@ -96,13 +96,13 @@ Auf diesem Test würde ich vor dem Go-live bestehen: Händler A fragt in zwanzig
 
 Die Considerations-Seite sagt, dass Agent-API-Nutzung den Credit-Verbrauch beeinflusst, und verweist auf einen Salesforce-Hilfeartikel zu Nutzung und Abrechnung generativer KI, der sich bei mir nicht laden ließ. Ich rechne deshalb mit dem Aktionssatz oben; in der Sandbox kostet eine Aktion 16 statt 20 Credits.
 
-Offen ist der Zähler für Headless Platform Interactions. Die Rate Card führt ihn mit „TBA“. Laut einem [Salesforce-Hilfeartikel vom 17. September 2026](https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1) zählt künftig jeder erfolgreiche Aufruf eines registrierten Agenten bei Salesforce, „whether it arrives over Model Context Protocol (MCP) or direct API“. Die Abrechnung beginnt mit 30 Tagen Vorlauf und nur in Produktions-Orgs.
+Offen ist der Zähler für Agentenaufrufe. Laut einem [Salesforce-Hilfeartikel vom 17. September 2026](https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1) zählt künftig jeder erfolgreiche Aufruf eines registrierten Agenten bei Salesforce, „whether it arrives over Model Context Protocol (MCP) or direct API“, nur in Produktions-Orgs. Die [Rate Card vom 2. Dezember 2026](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/assets/pdf/Flex-Credits-Rate-Card-12.2.26.pdf) ersetzt das frühere „TBA“ durch Agentenaktionen: 2 Credits Standard, 20 erweitert. Laut [Ankündigung von Salesforce](https://www.salesforce.com/news/stories/agents-pricing-packaging-update/) werden Agenten, die für die ganze Organisation handeln, ab der ersten Aktion gemessen, und die Messung beginnt erst nach 30 Tagen schriftlicher Ankündigung.
 
 ```hinweis offen
-Der Artikel nennt die Agent API nicht. Offen bleibt also, ob die Aufrufe Ihrer Händler-App als Aufrufe eines registrierten Agenten gelten und zusätzlich zu den Aktionen des Agenten zählen. Diese Antwort würde ich mir vom Account Executive schriftlich geben lassen.
+Keine der beiden Quellen nennt die Agent API. Offen bleibt also, ob die Aufrufe Ihrer Händler-App als Agentenaufrufe gelten und zusätzlich zu den Aktionen des Agenten zählen. Diese Antwort würde ich mir vom Account Executive schriftlich geben lassen.
 ```
 
-Wie man einen Zähler ohne Preis budgetiert, steht in [MCP-Zugriffe als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
+Wie Sie diese Agentenaktionen budgetieren, steht in [MCP-Zugriffe als Budgetrisiko](/blog/flex-credits-agentforce-kosten-pro-aktion/).
 
 ## Mit einem lesenden Anwendungsfall wie dem Auftragsstatus beginnen
 
@@ -111,6 +111,6 @@ Wie man einen Zähler ohne Preis budgetiert, steht in [MCP-Zugriffe als Budgetri
 3. **Eine External Client App und ein Integration User pro externer App**, mit einem Permission Set, das aus der Aktionsliste abgeleitet ist.
 4. **Den Test über Händlergrenzen in der Sandbox durchführen** und bei jeder neuen Aktion wiederholen.
 5. **`externalSessionKey` in Ihrer App mit der User-ID des Händlers protokollieren**.
-6. **Die Frage zu Headless Platform Interactions klären**, bevor Sie die Flex-Credit-Bestellung dimensionieren.
+6. **Die Frage zu Agentenaktionen klären**, bevor Sie die Flex-Credit-Bestellung dimensionieren.
 
 Für den Test über Händlergrenzen reichen zwei Händler-Accounts in der Sandbox: Angemeldet als Händler A fragen Sie nach den Aufträgen von Händler B. Schnittstellen- und Identitätsdesign ist der Kern meiner Arbeit an [Salesforce-Schnittstellen](/leistungen/salesforce-schnittstellen/); alle Schnittstellen im Vergleich zeigt das Masterclass-Kapitel [MCP und Schnittstellen](/masterclass/ki-salesforce/mcp-und-schnittstellen/).
