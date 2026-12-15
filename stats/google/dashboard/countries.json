@@ -2,26 +2,26 @@
  {
   "country": "deu",
   "clicks": 33,
-  "impressions": 3202,
+  "impressions": 3207,
   "position": 36.3
  },
  {
   "country": "usa",
   "clicks": 6,
-  "impressions": 2123,
-  "position": 22.5
+  "impressions": 2147,
+  "position": 22.4
  },
  {
   "country": "ind",
   "clicks": 13,
-  "impressions": 489,
+  "impressions": 490,
   "position": 13
  },
  {
   "country": "gbr",
   "clicks": 3,
-  "impressions": 383,
-  "position": 30.6
+  "impressions": 384,
+  "position": 30.5
  },
  {
   "country": "nld",
@@ -32,8 +32,8 @@
  {
   "country": "bra",
   "clicks": 0,
-  "impressions": 214,
-  "position": 28.6
+  "impressions": 216,
+  "position": 28.4
  },
  {
   "country": "fra",
@@ -44,13 +44,13 @@
  {
   "country": "aus",
   "clicks": 3,
-  "impressions": 152,
-  "position": 27.8
+  "impressions": 153,
+  "position": 27.9
  },
  {
   "country": "can",
   "clicks": 3,
-  "impressions": 136,
+  "impressions": 137,
   "position": 16.6
  },
  {
@@ -158,8 +158,8 @@
  {
   "country": "mex",
   "clicks": 0,
-  "impressions": 40,
-  "position": 26.1
+  "impressions": 41,
+  "position": 25.6
  },
  {
   "country": "zaf",
@@ -182,8 +182,8 @@
  {
   "country": "col",
   "clicks": 0,
-  "impressions": 33,
-  "position": 32.1
+  "impressions": 34,
+  "position": 31.4
  },
  {
   "country": "idn",

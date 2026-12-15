@@ -30,17 +30,17 @@
   "visits": 30
  },
  {
-  "page": "/en/blog/salesforce-forward-deployed-engineer/",
-  "pageviews": 30,
-  "visits": 30
- },
- {
   "page": "/masterclass/",
   "pageviews": 20,
   "visits": 10
  },
  {
   "page": "/downloads/angebot-ai-native-delivery.pdf",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/en/blog/salesforce-forward-deployed-engineer/",
   "pageviews": 20,
   "visits": 20
  },
@@ -60,7 +60,7 @@
   "visits": 20
  },
  {
-  "page": "/blog/copado-gearset-provar-ki-agenten/",
+  "page": "/blog/revenue-cloud-billing-oder-sap-rechnung/",
   "pageviews": 10,
   "visits": 10
  },
@@ -80,9 +80,9 @@
   "visits": 0
  },
  {
-  "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
+  "page": "/en/blog/ai-rules-file-salesforce-repository/",
   "pageviews": 10,
-  "visits": 10
+  "visits": 0
  },
  {
   "page": "/en/",
@@ -90,9 +90,9 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/ai-rules-file-salesforce-repository/",
+  "page": "/en/blog/switching-salesforce-implementation-partner/",
   "pageviews": 10,
-  "visits": 0
+  "visits": 10
  },
  {
   "page": "/en/blog/multilingual-agentforce-agents-export-dealers/",

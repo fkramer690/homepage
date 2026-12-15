@@ -11,8 +11,8 @@
  },
  {
   "country": "US",
-  "pageviews": 260,
-  "visits": 250
+  "pageviews": 250,
+  "visits": 240
  },
  {
   "country": "AU",
@@ -21,8 +21,8 @@
  },
  {
   "country": "IN",
-  "pageviews": 60,
-  "visits": 60
+  "pageviews": 50,
+  "visits": 50
  },
  {
   "country": "GB",
@@ -76,11 +76,6 @@
  },
  {
   "country": "IE",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "country": "BR",
   "pageviews": 10,
   "visits": 10
  },

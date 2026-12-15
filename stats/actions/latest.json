@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T22:44:06.331Z",
+ "generatedAt": "2026-12-15T05:06:53.046Z",
  "window": {
   "google": {
    "from": "2026-11-17",
@@ -74,7 +74,7 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
    "path": "/en/blog/salesforce-release-schedule-what-it-checks/",
-   "impressions": 77,
+   "impressions": 78,
    "clicks": 0,
    "position": 9,
    "title": "Salesforce release schedule: Spring '27 dates and 6 checks",
@@ -87,9 +87,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
    "path": "/en/blog/meshmesh-salesforce-before-you-connect/",
-   "impressions": 64,
+   "impressions": 68,
    "clicks": 0,
-   "position": 7,
+   "position": 7.1,
    "title": "MeshMesh Salesforce beta: 5 things to settle before testing",
    "file": "src/content/blog/en/meshmesh-salesforce-before-you-connect.md",
    "topQueries": [
@@ -166,7 +166,7 @@
     }
    ],
    "hint": "Antwort auf „sfdx hardis training“ in Description und ersten Satz",
-   "new": true
+   "new": false
   },
   {
    "source": "google",
@@ -502,7 +502,7 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
    "path": "/en/blog/field-service-mobile-flow-limitations/",
-   "impressions": 161,
+   "impressions": 164,
    "clicks": 2,
    "position": 10.4,
    "title": "Field Service mobile flow limitations: Winter '27 status",
@@ -520,8 +520,8 @@
     },
     {
      "query": "field service mobile forms",
-     "impressions": 1,
-     "position": 5
+     "impressions": 3,
+     "position": 7
     }
    ],
    "hint": "Abschnitt und interne Links zu „field service mobile flow limitations“",
@@ -560,9 +560,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
    "path": "/leistungen/salesforce-architektur/",
-   "impressions": 77,
+   "impressions": 78,
    "clicks": 0,
-   "position": 17.3,
+   "position": 17.5,
    "title": "Salesforce-Architektur und Solution Design",
    "file": "src/content/services/de/salesforce-architektur.md",
    "topQueries": [
@@ -669,22 +669,9 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
-   "path": "/en/blog/agentforce-llm-choice-bring-your-own/",
-   "impressions": 48,
-   "clicks": 1,
-   "position": 11.6,
-   "title": "Agentforce LLM choice: pin one model per subagent",
-   "file": "src/content/blog/en/agentforce-llm-choice-bring-your-own.md",
-   "topQueries": [],
-   "hint": "Interne Links von verwandten Seiten",
-   "new": false
-  },
-  {
-   "source": "google",
    "page": "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
    "path": "/en/blog/gearset-copado-alternatives/",
-   "impressions": 48,
+   "impressions": 49,
    "clicks": 0,
    "position": 16.6,
    "title": "Gearset and Copado Alternatives 2026 for Salesforce DevOps",
@@ -711,9 +698,22 @@
   },
   {
    "source": "google",
+   "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+   "path": "/en/blog/agentforce-llm-choice-bring-your-own/",
+   "impressions": 48,
+   "clicks": 1,
+   "position": 11.6,
+   "title": "Agentforce LLM choice: pin one model per subagent",
+   "file": "src/content/blog/en/agentforce-llm-choice-bring-your-own.md",
+   "topQueries": [],
+   "hint": "Interne Links von verwandten Seiten",
+   "new": false
+  },
+  {
+   "source": "google",
    "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
    "path": "/en/blog/warranty-claims-dealers-salesforce/",
-   "impressions": 46,
+   "impressions": 47,
    "clicks": 0,
    "position": 11.9,
    "title": "Warranty Claims from Dealers in Salesforce",
@@ -721,7 +721,7 @@
    "topQueries": [
     {
      "query": "epicor kinetic salesforce warranty claim handoff",
-     "impressions": 12,
+     "impressions": 13,
      "position": 11.7
     },
     {
@@ -824,9 +824,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/salesforce-manufacturing-cloud-is-it-worth-it/",
    "path": "/en/blog/salesforce-manufacturing-cloud-is-it-worth-it/",
-   "impressions": 32,
+   "impressions": 34,
    "clicks": 0,
-   "position": 12.9,
+   "position": 12.5,
    "title": "Manufacturing Cloud vs Sales Cloud: Is It Worth It?",
    "file": "src/content/blog/en/salesforce-manufacturing-cloud-is-it-worth-it.md",
    "topQueries": [
@@ -843,9 +843,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/en/blog/field-service-licences-by-role/",
    "path": "/en/blog/field-service-licences-by-role/",
-   "impressions": 31,
+   "impressions": 32,
    "clicks": 0,
-   "position": 14,
+   "position": 13.9,
    "title": "Salesforce Field Service licenses: who needs which?",
    "file": "src/content/blog/en/field-service-licences-by-role.md",
    "topQueries": [],
@@ -856,9 +856,9 @@
    "source": "google",
    "page": "https://www.fk-sd.de/masterclass/ki-salesforce/",
    "path": "/masterclass/ki-salesforce/",
-   "impressions": 22,
+   "impressions": 23,
    "clicks": 0,
-   "position": 14.1,
+   "position": 13.9,
    "title": null,
    "file": null,
    "topQueries": [
@@ -869,6 +869,35 @@
     }
    ],
    "hint": "Abschnitt und interne Links zu „fertigung salesforce“",
+   "new": false
+  },
+  {
+   "source": "google",
+   "page": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
+   "path": "/blog/salesforce-field-service-servicepartner/",
+   "impressions": 22,
+   "clicks": 0,
+   "position": 17.4,
+   "title": "Salesforce Field Service: Servicepartner einbinden",
+   "file": "src/content/blog/de/salesforce-field-service-servicepartner.md",
+   "topQueries": [
+    {
+     "query": "field service dispatcher",
+     "impressions": 9,
+     "position": 15.8
+    },
+    {
+     "query": "field service partner germany",
+     "impressions": 2,
+     "position": 16.5
+    },
+    {
+     "query": "salesforce field service einführung",
+     "impressions": 2,
+     "position": 26.5
+    }
+   ],
+   "hint": "Abschnitt und interne Links zu „field service dispatcher“",
    "new": false
   },
   {
@@ -917,35 +946,6 @@
     }
    ],
    "hint": "Abschnitt und interne Links zu „sap order in mulesoft“",
-   "new": false
-  },
-  {
-   "source": "google",
-   "page": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
-   "path": "/blog/salesforce-field-service-servicepartner/",
-   "impressions": 21,
-   "clicks": 0,
-   "position": 17.3,
-   "title": "Salesforce Field Service: Servicepartner einbinden",
-   "file": "src/content/blog/de/salesforce-field-service-servicepartner.md",
-   "topQueries": [
-    {
-     "query": "field service dispatcher",
-     "impressions": 9,
-     "position": 15.8
-    },
-    {
-     "query": "salesforce field service einführung",
-     "impressions": 2,
-     "position": 26.5
-    },
-    {
-     "query": "field service management salesforce",
-     "impressions": 1,
-     "position": 10
-    }
-   ],
-   "hint": "Abschnitt und interne Links zu „field service dispatcher“",
    "new": false
   },
   {
@@ -1022,6 +1022,19 @@
   },
   {
    "source": "google",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
+   "path": "/en/blog/salesforce-document-builder-limits-workarounds/",
+   "impressions": 15,
+   "clicks": 2,
+   "position": 10.4,
+   "title": "Salesforce Document Builder limitations and workarounds",
+   "file": "src/content/blog/en/salesforce-document-builder-limits-workarounds.md",
+   "topQueries": [],
+   "hint": "Interne Links von verwandten Seiten",
+   "new": false
+  },
+  {
+   "source": "google",
    "page": "https://www.fk-sd.de/blog/ersatzteile-seriennummer-ki-agent/",
    "path": "/blog/ersatzteile-seriennummer-ki-agent/",
    "impressions": 15,
@@ -1074,19 +1087,6 @@
     }
    ],
    "hint": "Abschnitt und interne Links zu „adkar saas“",
-   "new": false
-  },
-  {
-   "source": "google",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
-   "path": "/en/blog/salesforce-document-builder-limits-workarounds/",
-   "impressions": 14,
-   "clicks": 2,
-   "position": 10.6,
-   "title": "Salesforce Document Builder limitations and workarounds",
-   "file": "src/content/blog/en/salesforce-document-builder-limits-workarounds.md",
-   "topQueries": [],
-   "hint": "Interne Links von verwandten Seiten",
    "new": false
   },
   {
@@ -1209,7 +1209,20 @@
     }
    ],
    "hint": "Abschnitt und interne Links zu „sfdx hardis“",
-   "new": true
+   "new": false
+  },
+  {
+   "source": "google",
+   "page": "https://www.fk-sd.de/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
+   "path": "/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
+   "impressions": 11,
+   "clicks": 0,
+   "position": 10.3,
+   "title": "Revenue Cloud catalog, configurator and pricing",
+   "file": "src/content/masterclass/en/product-catalog-configurator-pricing.md",
+   "topQueries": [],
+   "hint": "Interne Links von verwandten Seiten",
+   "new": false
   },
   {
    "source": "google",
@@ -1239,19 +1252,6 @@
   },
   {
    "source": "google",
-   "page": "https://www.fk-sd.de/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
-   "path": "/en/masterclass/revenue-cloud/product-catalog-configurator-pricing/",
-   "impressions": 10,
-   "clicks": 0,
-   "position": 11.2,
-   "title": "Revenue Cloud catalog, configurator and pricing",
-   "file": "src/content/masterclass/en/product-catalog-configurator-pricing.md",
-   "topQueries": [],
-   "hint": "Interne Links von verwandten Seiten",
-   "new": false
-  },
-  {
-   "source": "google",
    "page": "https://www.fk-sd.de/en/partners/recruiters/",
    "path": "/en/partners/recruiters/",
    "impressions": 10,
@@ -1272,7 +1272,7 @@
     }
    ],
    "hint": "Abschnitt und interne Links zu „sfdx-hardis“",
-   "new": true
+   "new": false
   }
  ],
  "questions": [
@@ -1384,7 +1384,7 @@
    "path": "/blog/salesforce-akzeptanz-vertrieb/",
    "file": "src/content/blog/de/salesforce-akzeptanz-vertrieb.md",
    "covered": false,
-   "new": true
+   "new": false
   },
   {
    "source": "google",
@@ -1650,14 +1650,14 @@
    "title": "Salesforce Agent Context Engine explained",
    "file": "src/content/blog/en/salesforce-agent-context-engine-explained.md",
    "count": 1,
-   "impressions": 8,
+   "impressions": 10,
    "clicks": 0,
    "queries": [
     {
      "query": "what is the agent context engine in salesforce data 360?",
-     "impressions": 8,
+     "impressions": 10,
      "clicks": 0,
-     "position": 6,
+     "position": 6.3,
      "inQuestions": false
     }
    ],
@@ -1809,7 +1809,7 @@
     }
    ],
    "hint": "Direkte Antwort auf „was passiert mit kundendaten, wenn ein teil des vertriebsteams ein anderes crm und ein anderer teil salesforce nutzt?“ ergänzen, falls die Seite sie noch nicht gibt",
-   "new": true
+   "new": false
   }
  ],
  "spam": {
@@ -1822,7 +1822,7 @@
   "nearPage1": 35,
   "questions": 16,
   "longQueries": 15,
-  "new": 5,
+  "new": 0,
   "spam": 0
  }
 }

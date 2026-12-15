@@ -174,6 +174,12 @@
   "position": 58.1
  },
  {
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 30,
+  "position": 64.2
+ },
+ {
   "query": "field service pricing",
   "clicks": 0,
   "impressions": 29,
@@ -192,12 +198,6 @@
   "position": 44.8
  },
  {
-  "query": "salesforce custom development nearshore",
-  "clicks": 0,
-  "impressions": 28,
-  "position": 63.9
- },
- {
   "query": "services scheduling dispatch",
   "clicks": 0,
   "impressions": 28,
@@ -206,8 +206,8 @@
  {
   "query": "offline field service app",
   "clicks": 0,
-  "impressions": 26,
-  "position": 61.1
+  "impressions": 27,
+  "position": 60.7
  },
  {
   "query": "field service planning",
@@ -324,6 +324,12 @@
   "position": 66.9
  },
  {
+  "query": "epicor kinetic salesforce warranty claim handoff",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 14.2
+ },
+ {
   "query": "field service dispatch",
   "clicks": 0,
   "impressions": 18,
@@ -340,12 +346,6 @@
   "clicks": 0,
   "impressions": 18,
   "position": 65.9
- },
- {
-  "query": "epicor kinetic salesforce warranty claim handoff",
-  "clicks": 0,
-  "impressions": 17,
-  "position": 14.4
  },
  {
   "query": "field software",
@@ -444,6 +444,12 @@
   "position": 73.1
  },
  {
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 6.9
+ },
+ {
   "query": "agentforce preise",
   "clicks": 0,
   "impressions": 13,
@@ -508,12 +514,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 25.7
- },
- {
-  "query": "what is the agent context engine in salesforce data 360?",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 6.8
  },
  {
   "query": "\"agentforce\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -600,6 +600,12 @@
   "position": 68.7
  },
  {
+  "query": "salesforce architecture planning",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 40.3
+ },
+ {
   "query": "salesforce architektur salzburg",
   "clicks": 0,
   "impressions": 10,
@@ -670,12 +676,6 @@
   "clicks": 0,
   "impressions": 9,
   "position": 12.9
- },
- {
-  "query": "salesforce architecture planning",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 41.1
  },
  {
   "query": "salesforce architektur klagenfurt",
@@ -1020,6 +1020,12 @@
   "position": 19.7
  },
  {
+  "query": "salesforce architektur essen",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 22.7
+ },
+ {
   "query": "salesforce architektur köln",
   "clicks": 0,
   "impressions": 6,
@@ -1068,10 +1074,22 @@
   "position": 72.4
  },
  {
+  "query": "field service mobile forms",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 33.4
+ },
+ {
   "query": "flosum vs gearset",
   "clicks": 0,
   "impressions": 5,
   "position": 21
+ },
+ {
+  "query": "gearset documentation alternative",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 17.6
  },
  {
   "query": "ki ersatzteilsuche im service",
@@ -1102,12 +1120,6 @@
   "clicks": 0,
   "impressions": 5,
   "position": 56.8
- },
- {
-  "query": "salesforce architektur essen",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 20.6
  },
  {
   "query": "salesforce architektur linz",
@@ -1276,12 +1288,6 @@
   "clicks": 0,
   "impressions": 4,
   "position": 14.3
- },
- {
-  "query": "gearset documentation alternative",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 18.3
  },
  {
   "query": "headless commerce b2b",
@@ -1552,12 +1558,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 88
- },
- {
-  "query": "field service mobile forms",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 50.3
  },
  {
   "query": "field service partner network",
@@ -2008,6 +2008,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 45.5
+ },
+ {
+  "query": "field service partner germany",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 16.5
  },
  {
   "query": "fields service erp",
@@ -2820,6 +2826,12 @@
   "position": 93
  },
  {
+  "query": "field service management software features",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
   "query": "field service management software saas",
   "clicks": 0,
   "impressions": 1,
@@ -2854,12 +2866,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 28
- },
- {
-  "query": "field service partner germany",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 14
  },
  {
   "query": "field service program",
