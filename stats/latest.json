@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:06:39.799Z",
+  "generatedAt": "2026-12-16T04:51:29.663Z",
   "range": {
     "start": "2026-11-16",
     "end": "2026-12-16"
@@ -601,7 +601,7 @@
     {
       "count": 20,
       "dimensions": {
-        "requestPath": "/en/blog/field-service-on-call-shifts/"
+        "requestPath": "/en/blog/salesforce-document-builder-limits-workarounds/"
       },
       "sum": {
         "visits": 20
@@ -610,7 +610,7 @@
     {
       "count": 20,
       "dimensions": {
-        "requestPath": "/en/blog/salesforce-document-builder-limits-workarounds/"
+        "requestPath": "/en/blog/field-service-on-call-shifts/"
       },
       "sum": {
         "visits": 20
