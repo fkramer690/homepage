@@ -18782,6 +18782,13 @@
  },
  {
   "day": "2026-12-15",
+  "query": "ki chatbot audit trail",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 91
+ },
+ {
+  "day": "2026-12-15",
   "query": "manage multiple price books with erp pricing",
   "clicks": 0,
   "impressions": 2,
@@ -18817,6 +18824,13 @@
  },
  {
   "day": "2026-12-15",
+  "query": "solution design",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 57.5
+ },
+ {
+  "day": "2026-12-15",
   "query": "agentforce preise",
   "clicks": 0,
   "impressions": 1,
@@ -18849,6 +18863,27 @@
   "clicks": 0,
   "impressions": 1,
   "position": 84
+ },
+ {
+  "day": "2026-12-15",
+  "query": "buying centerb2b",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 96
+ },
+ {
+  "day": "2026-12-15",
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-15",
+  "query": "can a new salesforce partner take over an existing implementation?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
  },
  {
   "day": "2026-12-15",
@@ -18894,10 +18929,24 @@
  },
  {
   "day": "2026-12-15",
+  "query": "field services software",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 26
+ },
+ {
+  "day": "2026-12-15",
   "query": "field-service-management-software anbieter vergleich im b2b",
   "clicks": 0,
   "impressions": 1,
   "position": 1
+ },
+ {
+  "day": "2026-12-15",
+  "query": "fieldservice",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
  },
  {
   "day": "2026-12-15",
@@ -18971,10 +19020,24 @@
  },
  {
   "day": "2026-12-15",
+  "query": "salesforce architektur dortmund",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-15",
   "query": "salesforce architektur köln",
   "clicks": 0,
   "impressions": 1,
   "position": 18
+ },
+ {
+  "day": "2026-12-15",
+  "query": "salesforce architektur linz",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
  },
  {
   "day": "2026-12-15",
@@ -19013,10 +19076,31 @@
  },
  {
   "day": "2026-12-15",
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-15",
   "query": "schedule salesforce help content publish and expire dates",
   "clicks": 0,
   "impressions": 1,
   "position": 20
+ },
+ {
+  "day": "2026-12-15",
+  "query": "sfdx hardis training",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 3
+ },
+ {
+  "day": "2026-12-15",
+  "query": "switching salesforce partners",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
  },
  {
   "day": "2026-12-15",
@@ -19031,5 +19115,103 @@
   "clicks": 0,
   "impressions": 1,
   "position": 70
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service mobile solutions",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 47.3
+ },
+ {
+  "day": "2026-12-16",
+  "query": "cloud field service management",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 52.5
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service dispatcher",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 11
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field serviceable",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 70.5
+ },
+ {
+  "day": "2026-12-16",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "day": "2026-12-16",
+  "query": "agentforce preise",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
+ },
+ {
+  "day": "2026-12-16",
+  "query": "b2b headless platform",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service app proalpha",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service management cloud",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service management software integration",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 63
+ },
+ {
+  "day": "2026-12-16",
+  "query": "headless b2b solution",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 38
+ },
+ {
+  "day": "2026-12-16",
+  "query": "how can a mid-sized french insurer improve salesforce release management without a large devops team?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-16",
+  "query": "product data erp",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 90
+ },
+ {
+  "day": "2026-12-16",
+  "query": "salesforce dx mcp",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  }
 ]

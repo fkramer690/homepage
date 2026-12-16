@@ -2,25 +2,25 @@
  {
   "country": "deu",
   "clicks": 34,
-  "impressions": 3270,
+  "impressions": 3298,
   "position": 36.1
  },
  {
   "country": "usa",
   "clicks": 6,
-  "impressions": 2199,
-  "position": 22.6
+  "impressions": 2208,
+  "position": 22.5
  },
  {
   "country": "ind",
   "clicks": 13,
-  "impressions": 504,
-  "position": 13
+  "impressions": 509,
+  "position": 12.9
  },
  {
   "country": "gbr",
   "clicks": 3,
-  "impressions": 399,
+  "impressions": 403,
   "position": 30.4
  },
  {
@@ -38,14 +38,14 @@
  {
   "country": "fra",
   "clicks": 2,
-  "impressions": 171,
+  "impressions": 173,
   "position": 9.6
  },
  {
   "country": "aus",
-  "clicks": 3,
-  "impressions": 158,
-  "position": 27.6
+  "clicks": 4,
+  "impressions": 161,
+  "position": 27.2
  },
  {
   "country": "can",
@@ -66,28 +66,28 @@
   "position": 15.6
  },
  {
+  "country": "esp",
+  "clicks": 1,
+  "impressions": 83,
+  "position": 9.3
+ },
+ {
   "country": "rus",
   "clicks": 0,
   "impressions": 83,
   "position": 21.7
  },
  {
-  "country": "esp",
-  "clicks": 1,
-  "impressions": 82,
-  "position": 9.3
- },
- {
   "country": "isr",
   "clicks": 0,
-  "impressions": 79,
+  "impressions": 80,
   "position": 9.3
  },
  {
   "country": "vnm",
   "clicks": 0,
-  "impressions": 72,
-  "position": 36.9
+  "impressions": 73,
+  "position": 36.4
  },
  {
   "country": "irl",
@@ -110,8 +110,8 @@
  {
   "country": "pol",
   "clicks": 0,
-  "impressions": 57,
-  "position": 11.8
+  "impressions": 58,
+  "position": 11.7
  },
  {
   "country": "bel",
@@ -140,14 +140,14 @@
  {
   "country": "ita",
   "clicks": 1,
-  "impressions": 44,
-  "position": 8.3
+  "impressions": 45,
+  "position": 8.2
  },
  {
   "country": "jpn",
   "clicks": 0,
-  "impressions": 44,
-  "position": 13.8
+  "impressions": 45,
+  "position": 13.6
  },
  {
   "country": "phl",
@@ -200,8 +200,8 @@
  {
   "country": "nor",
   "clicks": 0,
-  "impressions": 32,
-  "position": 10.1
+  "impressions": 33,
+  "position": 10.4
  },
  {
   "country": "are",
@@ -414,6 +414,12 @@
   "position": 8.6
  },
  {
+  "country": "cri",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 38.2
+ },
+ {
   "country": "dza",
   "clicks": 0,
   "impressions": 5,
@@ -448,12 +454,6 @@
   "clicks": 0,
   "impressions": 5,
   "position": 27
- },
- {
-  "country": "cri",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 41.3
  },
  {
   "country": "irq",

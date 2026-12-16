@@ -35,6 +35,11 @@
   "visits": 10
  },
  {
+  "page": "/en/blog/ai-coding-costs-salesforce-project/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
   "page": "/en/blog/salesforce-forward-deployed-engineer/",
   "pageviews": 20,
   "visits": 20
@@ -60,17 +65,12 @@
   "visits": 20
  },
  {
-  "page": "/en/masterclass/ai-salesforce/",
+  "page": "/leistungen/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/en/blog/ai-coding-costs-salesforce-project/",
+  "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
   "pageviews": 10,
   "visits": 10
  },
@@ -80,12 +80,12 @@
   "visits": 0
  },
  {
-  "page": "/en/masterclass/field-service/",
+  "page": "/en/blog/ai-rules-file-salesforce-repository/",
   "pageviews": 10,
   "visits": 0
  },
  {
-  "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
+  "page": "/en/blog/asset-service-lifecycle-management-add-on/",
   "pageviews": 10,
   "visits": 10
  },
@@ -95,7 +95,7 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/ai-rules-file-salesforce-repository/",
+  "page": "/en/masterclass/field-service/",
   "pageviews": 10,
   "visits": 0
  }

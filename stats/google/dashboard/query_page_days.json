@@ -23641,6 +23641,14 @@
  },
  {
   "day": "2026-12-15",
+  "query": "ki chatbot audit trail",
+  "page": "https://www.fk-sd.de/blog/audit-trail-ki-agenten-salesforce/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 91
+ },
+ {
+  "day": "2026-12-15",
   "query": "manage multiple price books with erp pricing",
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-customer-prices-price-books-erp/",
   "clicks": 0,
@@ -23670,6 +23678,14 @@
   "clicks": 0,
   "impressions": 2,
   "position": 50.5
+ },
+ {
+  "day": "2026-12-15",
+  "query": "solution design",
+  "page": "https://www.fk-sd.de/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 57.5
  },
  {
   "day": "2026-12-15",
@@ -23710,6 +23726,30 @@
   "clicks": 0,
   "impressions": 1,
   "position": 84
+ },
+ {
+  "day": "2026-12-15",
+  "query": "buying centerb2b",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-or-dealer-portal/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 96
+ },
+ {
+  "day": "2026-12-15",
+  "query": "bytte salesforce partner",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-15",
+  "query": "can a new salesforce partner take over an existing implementation?",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
  },
  {
   "day": "2026-12-15",
@@ -23761,11 +23801,27 @@
  },
  {
   "day": "2026-12-15",
+  "query": "field services software",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 26
+ },
+ {
+  "day": "2026-12-15",
   "query": "field-service-management-software anbieter vergleich im b2b",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
   "position": 1
+ },
+ {
+  "day": "2026-12-15",
+  "query": "fieldservice",
+  "page": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
  },
  {
   "day": "2026-12-15",
@@ -23865,6 +23921,14 @@
  },
  {
   "day": "2026-12-15",
+  "query": "salesforce architektur dortmund",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-15",
   "query": "salesforce architektur köln",
   "page": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
   "clicks": 0,
@@ -23874,6 +23938,14 @@
  {
   "day": "2026-12-15",
   "query": "salesforce architektur köln",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-15",
+  "query": "salesforce architektur linz",
   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
   "clicks": 0,
   "impressions": 1,
@@ -23921,11 +23993,35 @@
  },
  {
   "day": "2026-12-15",
+  "query": "sap order in mulesoft",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-15",
   "query": "schedule salesforce help content publish and expire dates",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
   "clicks": 0,
   "impressions": 1,
   "position": 20
+ },
+ {
+  "day": "2026-12-15",
+  "query": "sfdx hardis training",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 3
+ },
+ {
+  "day": "2026-12-15",
+  "query": "switching salesforce partners",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
  },
  {
   "day": "2026-12-15",
@@ -23942,5 +24038,117 @@
   "clicks": 0,
   "impressions": 1,
   "position": 70
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service mobile solutions",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 47.3
+ },
+ {
+  "day": "2026-12-16",
+  "query": "cloud field service management",
+  "page": "https://www.fk-sd.de/blog/field-service-management-software-auswahl/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 52.5
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service dispatcher",
+  "page": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 11
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field serviceable",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 70.5
+ },
+ {
+  "day": "2026-12-16",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "day": "2026-12-16",
+  "query": "agentforce preise",
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
+ },
+ {
+  "day": "2026-12-16",
+  "query": "b2b headless platform",
+  "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 55
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service app proalpha",
+  "page": "https://www.fk-sd.de/masterclass/field-service/field-service-mobile-app-dokumente/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service management cloud",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service management software integration",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 63
+ },
+ {
+  "day": "2026-12-16",
+  "query": "headless b2b solution",
+  "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 38
+ },
+ {
+  "day": "2026-12-16",
+  "query": "how can a mid-sized french insurer improve salesforce release management without a large devops team?",
+  "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-16",
+  "query": "product data erp",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 90
+ },
+ {
+  "day": "2026-12-16",
+  "query": "salesforce dx mcp",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  }
 ]
