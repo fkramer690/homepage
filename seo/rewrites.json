@@ -1,5 +1,5 @@
 {
-  "about": "Pages near page 1 (GSC position 11-20) that were reworked, with baseline values. Compare after about 4 weeks, once Google has crawled the new version (lastCrawl in stats/google/dashboard/index_urls.json). live = rank in DataForSEO live SERP (depth 50), null = not in top 50.",
+  "about": "Pages near page 1 (GSC position 11-20) that were reworked, with baseline values. Compare after about 4 weeks, once Google has crawled the new version (lastCrawl in stats/google/dashboard/index_urls.json). live = rank in DataForSEO live SERP (depth 50 until 2026-12-14, depth 30 since Google's page-4 sign-in on 2026-12-16), null = not in top 30 (\">30\"), not a loss.",
   "rounds": [
     {
       "date": "2026-11-09",
