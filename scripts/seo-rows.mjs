@@ -20,21 +20,29 @@ const path = (url) => {
   }
 };
 const LANGS = ['de', 'en'];
+// Google shows only three result pages without sign-in since 2026-12-16; DataForSEO now
+// stops at 30. Older runs (depth 50) are capped to the same depth so history stays
+// comparable: a keyword that was on 31-50 before is ">30" then and now, not a loss.
+const DEPTH = 30;
+const cap = (p) => (p != null && p <= DEPTH ? p : null);
+const NOT_RANKED = `>${DEPTH}`;
 
 const rankings = snapshots(join(statsDir, 'rankings'));
 const latest = rankings.at(-1);
 const previous = rankings.at(-2);
-const prevPos = new Map(LANGS.flatMap((l) => (previous?.[l] ?? []).map((r) => [`${l}:${r.keyword}`, r.position ?? null])));
+const prevPos = new Map(LANGS.flatMap((l) => (previous?.[l] ?? []).map((r) => [`${l}:${r.keyword}`, cap(r.position)])));
 
 const keywords = LANGS.flatMap((lang) =>
   (latest?.[lang] ?? []).filter((r) => !r.error).map((r) => ({
     key: `${lang}:${r.keyword}`,
     lang: lang.toUpperCase(),
     keyword: r.keyword,
-    position: r.position ?? null,
+    position: cap(r.position),
+    // Display value: the position, or ">30" where the keyword is not in the top 30.
+    rank: cap(r.position) ?? NOT_RANKED,
     previous: prevPos.get(`${lang}:${r.keyword}`) ?? null,
     volume: r.volume ?? null,
-    page: r.url ? path(r.url) : null,
+    page: cap(r.position) && r.url ? path(r.url) : null,
     aiOverview: r.aiOverview === undefined ? null : r.aiOverview ? 'ja' : 'nein',
     aiCited: r.aiCited === undefined ? null : r.aiCited ? 'ja' : 'nein',
     questions: (r.questions ?? []).join(' | '),
@@ -49,7 +57,9 @@ const trend = rankings.map((s) => {
     tracked: rows.length,
     top10: within(10),
     top20: within(20),
-    top50: within(50),
+    top30: within(30),
+    // Only measurable for runs with depth 50 (up to 2026-12-14); null afterwards.
+    top50: (s.depth ?? 50) >= 50 ? within(50) : null,
     aiOverviews: rows.filter((r) => r.aiOverview).length,
     aiCited: rows.filter((r) => r.aiCited).length,
   };

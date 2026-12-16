@@ -12,7 +12,11 @@ if (!login || !password) {
 
 const DOMAIN = 'fk-sd.de';
 const LOCATION = 2276; // Germany
-const DEPTH = 50;
+// Google has required a sign-in from results page 4 onwards since 2026-12-16, so DataForSEO
+// returns at most 30 organic results per keyword (it does not bill pages it cannot fetch).
+// Runs up to 2026-12-14 used depth 50. A position of null means "not in the top 30" (>30),
+// not "lost": compare older runs only within the top 30 (scripts/seo-rows.mjs caps them).
+const DEPTH = 30;
 const isOwn = (domain) => domain === DOMAIN || Boolean(domain?.endsWith(`.${DOMAIN}`));
 const auth = 'Basic ' + Buffer.from(`${login}:${password}`).toString('base64');
 let cost = 0;
@@ -199,6 +203,8 @@ console.log(JSON.stringify({
   domain: DOMAIN,
   location: 'Germany',
   depth: DEPTH,
+  // null position = not in the first DEPTH results; shown as ">30", never as a loss.
+  notRanked: `>${DEPTH}`,
   balanceBefore,
   cost: Number(cost.toFixed(4)),
   // Data quality of this run: Google's own links removed from the organic list, and
