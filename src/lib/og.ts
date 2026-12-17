@@ -81,6 +81,13 @@ async function checkFit(title: string, eyebrow: string, size: number) {
 // eyebrow: section shown top right (Blog, Leistungen, masterclass and chapter, Köln).
 // footer: author line, or a list of topics (site-wide image) joined with dots.
 export async function renderOgImage({ title, eyebrow, footer }: { title: string; eyebrow: string; footer: string | string[] }) {
+  // Every text must be a plain string: an object here renders as "[object Object]" (happened
+  // when the start page focus list became {text, path} items). Fail the build instead.
+  for (const part of [title, eyebrow, ...(Array.isArray(footer) ? footer : [footer])]) {
+    if (typeof part !== 'string' || part.includes('[object Object]')) {
+      throw new Error(`Preview image "${String(title)}": text ${JSON.stringify(part)} is not a plain string. Pass the label, not the object.`);
+    }
+  }
   const size = title.length > 48 ? 56 : 64;
   await checkFit(title, eyebrow, size);
   const text = await satori(
