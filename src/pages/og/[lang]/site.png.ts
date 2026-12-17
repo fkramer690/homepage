@@ -13,7 +13,7 @@ export const GET: APIRoute = async ({ params }) => {
   const png = await renderOgImage({
     title: t.hero.title,
     eyebrow: lang === 'de' ? 'Köln' : 'Cologne',
-    footer: t.hero.focus,
+    footer: t.hero.focus.map((f) => f.text),
   });
   return new Response(new Uint8Array(png), { headers: { 'Content-Type': 'image/png' } });
 };
