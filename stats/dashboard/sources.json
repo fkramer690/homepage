@@ -1,8 +1,8 @@
 [
  {
   "source": "Direct",
-  "pageviews": 920,
-  "visits": 920
+  "pageviews": 910,
+  "visits": 910
  },
  {
   "source": "www.fk-sd.de",
@@ -11,18 +11,13 @@
  },
  {
   "source": "www.linkedin.com",
-  "pageviews": 50,
-  "visits": 50
+  "pageviews": 40,
+  "visits": 40
  },
  {
   "source": "www.google.com",
   "pageviews": 30,
   "visits": 30
- },
- {
-  "source": "com.linkedin.android",
-  "pageviews": 20,
-  "visits": 20
  },
  {
   "source": "www.msn.cn",
@@ -46,6 +41,11 @@
  },
  {
   "source": "m.baidu.com",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "source": "com.linkedin.android",
   "pageviews": 10,
   "visits": 10
  }
