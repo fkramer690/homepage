@@ -24049,11 +24049,27 @@
  },
  {
   "day": "2026-12-16",
+  "query": "feldservice-management",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 19.5
+ },
+ {
+  "day": "2026-12-16",
   "query": "salesforce custom development nearshore",
   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
   "clicks": 0,
   "impressions": 4,
   "position": 69.3
+ },
+ {
+  "day": "2026-12-16",
+  "query": "salesforce release dates",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 31.8
  },
  {
   "day": "2026-12-16",
@@ -24121,6 +24137,14 @@
  },
  {
   "day": "2026-12-16",
+  "query": "field service agent builder",
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8.5
+ },
+ {
+  "day": "2026-12-16",
   "query": "field service delivery",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -24150,6 +24174,14 @@
   "clicks": 0,
   "impressions": 2,
   "position": 70.5
+ },
+ {
+  "day": "2026-12-16",
+  "query": "salesforce architektur luzern",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 17
  },
  {
   "day": "2026-12-16",
@@ -24185,6 +24217,22 @@
  },
  {
   "day": "2026-12-16",
+  "query": "salesforce release schedule",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 31
+ },
+ {
+  "day": "2026-12-16",
+  "query": "switch salesforce partner",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 20.5
+ },
+ {
+  "day": "2026-12-16",
   "query": "sx.e salesforce customer hierarchy synchronization",
   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
   "clicks": 0,
@@ -24209,6 +24257,14 @@
  },
  {
   "day": "2026-12-16",
+  "query": "bytte salesforce partner",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
+ },
+ {
+  "day": "2026-12-16",
   "query": "epicor kinetic salesforce warranty claim handoff",
   "page": "https://www.fk-sd.de/en/blog/warranty-claims-dealers-salesforce/",
   "clicks": 0,
@@ -24222,14 +24278,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 96
- },
- {
-  "day": "2026-12-16",
-  "query": "field service agent builder",
-  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 9
  },
  {
   "day": "2026-12-16",
@@ -24273,6 +24321,22 @@
  },
  {
   "day": "2026-12-16",
+  "query": "field service mobile flow limitations",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 3
+ },
+ {
+  "day": "2026-12-16",
+  "query": "field service software auswahl",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "day": "2026-12-16",
   "query": "field service system",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -24305,6 +24369,14 @@
  },
  {
   "day": "2026-12-16",
+  "query": "how many salesforce releases per year",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 40
+ },
+ {
+  "day": "2026-12-16",
   "query": "nearshore salesforce partner",
   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
   "clicks": 0,
@@ -24321,6 +24393,14 @@
  },
  {
   "day": "2026-12-16",
+  "query": "nearshore teams",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 49
+ },
+ {
+  "day": "2026-12-16",
   "query": "product data erp",
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
   "clicks": 0,
@@ -24334,14 +24414,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 8
- },
- {
-  "day": "2026-12-16",
-  "query": "salesforce architektur luzern",
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 16
  },
  {
   "day": "2026-12-16",
@@ -24377,6 +24449,14 @@
  },
  {
   "day": "2026-12-16",
+  "query": "salesforce project rescue services",
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-16",
   "query": "salesforce prozessberatung",
   "page": "https://www.fk-sd.de/leistungen/change-management/",
   "clicks": 0,
@@ -24385,19 +24465,35 @@
  },
  {
   "day": "2026-12-16",
-  "query": "salesforce release dates",
-  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 38
- },
- {
-  "day": "2026-12-16",
-  "query": "salesforce release schedule",
+  "query": "salesforce release calendar",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
   "clicks": 0,
   "impressions": 1,
   "position": 32
+ },
+ {
+  "day": "2026-12-16",
+  "query": "salesforce release cycle",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 46
+ },
+ {
+  "day": "2026-12-16",
+  "query": "salesforce release management",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
+ },
+ {
+  "day": "2026-12-16",
+  "query": "salesforce zeiterfassung",
+  "page": "https://www.fk-sd.de/blog/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 26
  },
  {
   "day": "2026-12-16",

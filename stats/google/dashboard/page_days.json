@@ -26547,22 +26547,29 @@
   "day": "2026-12-16",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
-  "impressions": 20,
-  "position": 58.6
+  "impressions": 25,
+  "position": 50.3
  },
  {
   "day": "2026-12-16",
   "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
   "clicks": 2,
+  "impressions": 19,
+  "position": 5.3
+ },
+ {
+  "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
   "impressions": 16,
-  "position": 4.3
+  "position": 25.4
  },
  {
   "day": "2026-12-16",
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
   "clicks": 0,
-  "impressions": 11,
-  "position": 17.5
+  "impressions": 14,
+  "position": 14.3
  },
  {
   "day": "2026-12-16",
@@ -26570,13 +26577,6 @@
   "clicks": 0,
   "impressions": 9,
   "position": 54.8
- },
- {
-  "day": "2026-12-16",
-  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 14.1
  },
  {
   "day": "2026-12-16",
@@ -26622,6 +26622,13 @@
  },
  {
   "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 18
+ },
+ {
+  "day": "2026-12-16",
   "page": "https://www.fk-sd.de/",
   "clicks": 0,
   "impressions": 2,
@@ -26643,6 +26650,13 @@
  },
  {
   "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "day": "2026-12-16",
   "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
   "clicks": 0,
   "impressions": 2,
@@ -26654,6 +26668,20 @@
   "clicks": 0,
   "impressions": 2,
   "position": 56
+ },
+ {
+  "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8.5
+ },
+ {
+  "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 3.5
  },
  {
   "day": "2026-12-16",
@@ -26675,6 +26703,20 @@
   "clicks": 0,
   "impressions": 2,
   "position": 5
+ },
+ {
+  "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 17
+ },
+ {
+  "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/blog/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 26
  },
  {
   "day": "2026-12-16",
@@ -26727,10 +26769,17 @@
  },
  {
   "day": "2026-12-16",
-  "page": "https://www.fk-sd.de/en/",
+  "page": "https://www.fk-sd.de/blog/von-salesforce-billing-zu-revenue-cloud-billing/",
   "clicks": 0,
   "impressions": 1,
-  "position": 6
+  "position": 8
+ },
+ {
+  "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 2
  },
  {
   "day": "2026-12-16",
@@ -26738,6 +26787,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 7
+ },
+ {
+  "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
  },
  {
   "day": "2026-12-16",
@@ -26752,13 +26808,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 10
- },
- {
-  "day": "2026-12-16",
-  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 9
  },
  {
   "day": "2026-12-16",
@@ -26836,13 +26885,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 1
- },
- {
-  "day": "2026-12-16",
-  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 5
  },
  {
   "day": "2026-12-16",
@@ -26930,6 +26972,13 @@
  },
  {
   "day": "2026-12-16",
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-16",
   "page": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
   "clicks": 0,
   "impressions": 1,
@@ -26944,10 +26993,10 @@
  },
  {
   "day": "2026-12-16",
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
   "clicks": 0,
   "impressions": 1,
-  "position": 16
+  "position": 49
  },
  {
   "day": "2026-12-16",
