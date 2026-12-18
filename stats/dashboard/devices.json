@@ -1,17 +1,12 @@
 [
  {
   "device": "desktop",
-  "pageviews": 1250,
-  "visits": 910
+  "pageviews": 900,
+  "visits": 900
  },
  {
   "device": "mobile",
-  "pageviews": 130,
-  "visits": 120
- },
- {
-  "device": "tablet",
-  "pageviews": 10,
-  "visits": 10
+  "pageviews": 200,
+  "visits": 100
  }
 ]

@@ -8,7 +8,7 @@
  {
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
-  "impressions": 163,
+  "impressions": 165,
   "position": 7.1
  },
  {
@@ -102,6 +102,18 @@
   "position": 24.5
  },
  {
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 42,
+  "position": 64.3
+ },
+ {
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 41,
+  "position": 46.1
+ },
+ {
   "query": "salesforce release dates",
   "clicks": 0,
   "impressions": 41,
@@ -112,18 +124,6 @@
   "clicks": 1,
   "impressions": 40,
   "position": 10.7
- },
- {
-  "query": "nearshore teams",
-  "clicks": 0,
-  "impressions": 40,
-  "position": 45.9
- },
- {
-  "query": "salesforce custom development nearshore",
-  "clicks": 0,
-  "impressions": 38,
-  "position": 64.1
  },
  {
   "query": "field service dispatcher",
@@ -240,6 +240,12 @@
   "position": 65.5
  },
  {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 25,
+  "position": 12.8
+ },
+ {
   "query": "cad vertriebsdaten",
   "clicks": 0,
   "impressions": 24,
@@ -274,12 +280,6 @@
   "clicks": 0,
   "impressions": 23,
   "position": 34.7
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 23,
-  "position": 12.9
  },
  {
   "query": "salesforce manufacturing cloud partner",
@@ -492,6 +492,12 @@
   "position": 23.4
  },
  {
+  "query": "salesforce release management",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 51.8
+ },
+ {
   "query": "switching salesforce partners",
   "clicks": 0,
   "impressions": 13,
@@ -544,12 +550,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 6.8
- },
- {
-  "query": "salesforce release management",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 51.8
  },
  {
   "query": "\"agentforce\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -996,6 +996,12 @@
   "position": 32.3
  },
  {
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 17.3
+ },
+ {
   "query": "choose the right qsr cdp implementation partner",
   "clicks": 0,
   "impressions": 6,
@@ -1096,12 +1102,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 40.7
- },
- {
-  "query": "bytte salesforce partner",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 18.2
  },
  {
   "query": "change management communication plan template",
@@ -1420,6 +1420,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 69.8
+ },
+ {
+  "query": "salesforce architektur münster",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 41.5
  },
  {
   "query": "salesforce architektur st. gallen",
@@ -1744,12 +1750,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 41.7
- },
- {
-  "query": "salesforce architektur münster",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 52
  },
  {
   "query": "salesforce ben neuste artikel",
@@ -2514,6 +2514,12 @@
   "position": 4
  },
  {
+  "query": "05 b2b-commerce & shop,05 b2b-commerce & shop,\"wie internationalisiere ich meinen online-shop (neue märkte, sprachen, währungen)?\",de",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
   "query": "7 phasen der veränderung",
   "clicks": 0,
   "impressions": 1,
@@ -2734,6 +2740,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 8
+ },
+ {
+  "query": "business central's service module or a separate field service app for an equipment dealer?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
  },
  {
   "query": "casey help agent",
