@@ -63,7 +63,7 @@ faq:
   - q: "How do you avoid becoming a bottleneck?"
     a: "I keep my work transparent. Decisions, standards and review criteria are documented where your team and your partners can see them, so nobody has to wait for me and the work does not depend on me."
 blogTags: [business case, agentforce, open source, vendor lock-in, licenses]
-readMore: [salesforce-licence-types, salesforce-editions-core-advanced-max, manufacturing-cloud-worth-it, manufacturing-cloud-add-ons-costs, field-service-worth-it, revenue-cloud-worth-it-manufacturers, commerce-extensions-custom-code, flex-credits-agentforce-costs]
+readMore: [salesforce-licence-types, salesforce-editions-core-advanced-max, manufacturing-cloud-worth-it, manufacturing-cloud-add-ons-costs, field-service-worth-it, revenue-cloud-worth-it-manufacturers, salesforce-renewal-negotiation, flex-credits-agentforce-costs]
 masterclass: manufacturing-cloud
 ---
 
