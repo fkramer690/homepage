@@ -63,7 +63,7 @@ faq:
   - q: "Wie vermeiden Sie, dass Sie zum Engpass werden?"
     a: "Ich arbeite transparent. Entscheidungen, Standards und Review-Kriterien sind so dokumentiert, dass Ihr Team und Ihre Partner jederzeit darauf zugreifen können. So muss niemand auf mich warten, und die Arbeit hängt nicht an mir."
 blogTags: [business case, agentforce, open source, vendor lock-in, lizenzen]
-readMore: [salesforce-licence-types, salesforce-editions-core-advanced-max, manufacturing-cloud-worth-it, manufacturing-cloud-add-ons-costs, field-service-worth-it, revenue-cloud-worth-it-manufacturers, commerce-extensions-custom-code, flex-credits-agentforce-costs]
+readMore: [salesforce-licence-types, salesforce-editions-core-advanced-max, manufacturing-cloud-worth-it, manufacturing-cloud-add-ons-costs, field-service-worth-it, revenue-cloud-worth-it-manufacturers, salesforce-renewal-negotiation, flex-credits-agentforce-costs]
 masterclass: manufacturing-cloud
 ---
 
