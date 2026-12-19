@@ -1,10 +1,5 @@
 [
  {
-  "page": "/en/blog/",
-  "pageviews": 220,
-  "visits": 0
- },
- {
   "page": "/",
   "pageviews": 80,
   "visits": 80
@@ -15,8 +10,8 @@
   "visits": 70
  },
  {
-  "page": "/blog/",
-  "pageviews": 50,
+  "page": "/en/blog/",
+  "pageviews": 60,
   "visits": 0
  },
  {
@@ -25,14 +20,14 @@
   "visits": 40
  },
  {
-  "page": "/en/blog/field-service-on-call-shifts/",
-  "pageviews": 20,
-  "visits": 20
- },
- {
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
   "pageviews": 20,
   "visits": 10
+ },
+ {
+  "page": "/en/blog/field-service-on-call-shifts/",
+  "pageviews": 20,
+  "visits": 20
  },
  {
   "page": "/blog/stakeholder-analyse/",
@@ -50,19 +45,9 @@
   "visits": 20
  },
  {
-  "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
-  "pageviews": 20,
-  "visits": 20
- },
- {
   "page": "/en/blog/asset-service-lifecycle-management-add-on/",
   "pageviews": 10,
   "visits": 10
- },
- {
-  "page": "/en/masterclass/field-service/",
-  "pageviews": 10,
-  "visits": 0
  },
  {
   "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
@@ -85,12 +70,27 @@
   "visits": 0
  },
  {
+  "page": "/en/masterclass/change-management/key-users-and-training/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
   "page": "/blog/copado-gearset-provar-ki-agenten/",
   "pageviews": 10,
   "visits": 10
  },
  {
+  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
   "page": "/en/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/switching-salesforce-implementation-partner/",
   "pageviews": 10,
   "visits": 10
  },

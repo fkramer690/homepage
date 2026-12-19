@@ -1,10 +1,5 @@
 [
  {
-  "day": "2026-11-18",
-  "pageviews": 240,
-  "visits": 10
- },
- {
   "day": "2026-11-19",
   "pageviews": 50,
   "visits": 50
@@ -153,5 +148,10 @@
   "day": "2026-12-18",
   "pageviews": 0,
   "visits": 0
+ },
+ {
+  "day": "2026-12-19",
+  "pageviews": 10,
+  "visits": 10
  }
 ]
