@@ -12,11 +12,11 @@
    },
    {
     "coverage": "Discovered - currently not indexed",
-    "urls": 22
+    "urls": 19
    },
    {
     "coverage": "URL is unknown to Google",
-    "urls": 2
+    "urls": 5
    },
    {
     "coverage": "Server error (5xx)",

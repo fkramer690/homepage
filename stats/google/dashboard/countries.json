@@ -2,14 +2,14 @@
  {
   "country": "deu",
   "clicks": 35,
-  "impressions": 3483,
+  "impressions": 3503,
   "position": 35.9
  },
  {
   "country": "usa",
   "clicks": 6,
-  "impressions": 2377,
-  "position": 22.3
+  "impressions": 2392,
+  "position": 22.2
  },
  {
   "country": "ind",
@@ -44,13 +44,13 @@
  {
   "country": "aus",
   "clicks": 4,
-  "impressions": 167,
-  "position": 27.2
+  "impressions": 168,
+  "position": 27.3
  },
  {
   "country": "can",
   "clicks": 3,
-  "impressions": 151,
+  "impressions": 152,
   "position": 15.9
  },
  {

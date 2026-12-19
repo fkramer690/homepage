@@ -27688,22 +27688,36 @@
   "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
   "clicks": 2,
-  "impressions": 19,
-  "position": 5.6
+  "impressions": 21,
+  "position": 5.9
  },
  {
   "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
-  "impressions": 16,
+  "impressions": 19,
   "position": 56.6
  },
  {
   "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
   "clicks": 0,
-  "impressions": 16,
-  "position": 11.2
+  "impressions": 18,
+  "position": 10.9
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 14.9
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 27.7
  },
  {
   "day": "2026-12-18",
@@ -27718,6 +27732,13 @@
   "clicks": 0,
   "impressions": 5,
   "position": 9.2
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 50.8
  },
  {
   "day": "2026-12-18",
@@ -27742,13 +27763,6 @@
  },
  {
   "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/blog/salesforce-field-service-servicepartner/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 18
- },
- {
-  "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
   "clicks": 0,
   "impressions": 4,
@@ -27756,24 +27770,31 @@
  },
  {
   "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 27.3
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-vibes-claude-code-copilot/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 5.3
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 2.3
+ },
+ {
+  "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
   "clicks": 0,
   "impressions": 3,
   "position": 49.7
- },
- {
-  "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 26
- },
- {
-  "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 45
  },
  {
   "day": "2026-12-18",
@@ -27798,10 +27819,24 @@
  },
  {
   "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5.5
+ },
+ {
+  "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/field-service-case-to-work-order/",
   "clicks": 0,
   "impressions": 2,
   "position": 29.5
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/how-to-choose-a-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 3.5
  },
  {
   "day": "2026-12-18",
@@ -27826,13 +27861,6 @@
  },
  {
   "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 42.5
- },
- {
-  "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
   "clicks": 0,
   "impressions": 2,
@@ -27840,10 +27868,38 @@
  },
  {
   "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8.5
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 18
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 44.5
+ },
+ {
+  "day": "2026-12-18",
   "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
   "clicks": 0,
   "impressions": 2,
   "position": 32.5
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/blog/b2b-commerce-oder-haendlerportal/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 84
  },
  {
   "day": "2026-12-18",
@@ -27879,6 +27935,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 62
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/blog/ki-coding-kosten-salesforce-projekt/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/blog/nearshore-teams-salesforce-acht-entwickler/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 61
  },
  {
   "day": "2026-12-18",
@@ -27945,31 +28015,17 @@
  },
  {
   "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 3
- },
- {
-  "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/blog/agentforce-vibes-claude-code-copilot/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 8
- },
- {
-  "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 2
- },
- {
-  "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/connected-apps-oauth-ai-integrations/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
  },
  {
   "day": "2026-12-18",
@@ -27994,10 +28050,24 @@
  },
  {
   "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/measuring-ai-productivity-salesforce-projects/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/nearshore-salesforce-teams-ai-agents/",
   "clicks": 0,
   "impressions": 1,
   "position": 6
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-assets-amendments-renewals/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "day": "2026-12-18",
@@ -28012,6 +28082,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 1
+ },
+ {
+  "day": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-order-orchestration-sap/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "day": "2026-12-18",
@@ -28082,13 +28159,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 11
- },
- {
-  "day": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
  },
  {
   "day": "2026-12-18",
