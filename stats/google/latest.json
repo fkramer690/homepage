@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:06:34.008Z",
+ "generatedAt": "2026-12-20T11:02:05.933Z",
  "site": "sc-domain:fk-sd.de",
  "daily": [
   {
@@ -83383,19 +83383,19 @@
    "sitemapUrls": 568,
    "inspected": 568,
    "failed": 0,
-   "indexed": 545,
+   "indexed": 546,
    "byCoverage": [
     {
      "coverage": "Submitted and indexed",
-     "urls": 545
+     "urls": 546
     },
     {
      "coverage": "Discovered - currently not indexed",
-     "urls": 21
+     "urls": 17
     },
     {
      "coverage": "URL is unknown to Google",
-     "urls": 1
+     "urls": 4
     },
     {
      "coverage": "Server error (5xx)",
@@ -83409,7 +83409,7 @@
    "url": "https://www.fk-sd.de/",
    "verdict": "PASS",
    "coverage": "Submitted and indexed",
-   "lastCrawl": "2026-12-08",
+   "lastCrawl": "2026-12-18",
    "googleCanonical": null
   },
   {
@@ -84059,7 +84059,7 @@
   {
    "url": "https://www.fk-sd.de/blog/ki-generierten-salesforce-code-pruefen/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -85018,7 +85018,7 @@
   {
    "url": "https://www.fk-sd.de/en/blog/agentforce-yes-or-no-manufacturers/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -86446,7 +86446,7 @@
   {
    "url": "https://www.fk-sd.de/en/masterclass/ai-salesforce/external-coding-agents/",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "lastCrawl": null,
    "googleCanonical": null
   },
@@ -86550,9 +86550,9 @@
   },
   {
    "url": "https://www.fk-sd.de/en/masterclass/change-management/measure-adoption-and-reinforce/",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "lastCrawl": null,
+   "verdict": "PASS",
+   "coverage": "Submitted and indexed",
+   "lastCrawl": "2026-12-20",
    "googleCanonical": null
   },
   {
