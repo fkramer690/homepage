@@ -1,23 +1,23 @@
 [
  {
-  "page": "/",
-  "pageviews": 80,
-  "visits": 80
- },
- {
-  "page": "/en/blog/what-is-agentforce/",
-  "pageviews": 70,
-  "visits": 70
- },
- {
   "page": "/en/blog/",
   "pageviews": 60,
   "visits": 0
  },
  {
+  "page": "/",
+  "pageviews": 60,
+  "visits": 60
+ },
+ {
+  "page": "/en/blog/what-is-agentforce/",
+  "pageviews": 50,
+  "visits": 50
+ },
+ {
   "page": "/en/blog/manufacturing-cloud-global-rollout/",
-  "pageviews": 40,
-  "visits": 40
+  "pageviews": 30,
+  "visits": 30
  },
  {
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
@@ -70,12 +70,12 @@
   "visits": 0
  },
  {
-  "page": "/en/masterclass/change-management/key-users-and-training/",
+  "page": "/en/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/blog/copado-gearset-provar-ki-agenten/",
+  "page": "/en/masterclass/change-management/key-users-and-training/",
   "pageviews": 10,
   "visits": 10
  },
@@ -85,7 +85,7 @@
   "visits": 10
  },
  {
-  "page": "/en/",
+  "page": "/blog/copado-gearset-provar-ki-agenten/",
   "pageviews": 10,
   "visits": 10
  },
