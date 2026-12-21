@@ -2,8 +2,8 @@
  {
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
-  "impressions": 806,
-  "position": 54.3
+  "impressions": 808,
+  "position": 54.2
  },
  {
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
@@ -26,7 +26,7 @@
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
   "clicks": 21,
-  "impressions": 301,
+  "impressions": 302,
   "position": 6.3
  },
  {
@@ -50,8 +50,8 @@
  {
   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
   "clicks": 0,
-  "impressions": 184,
-  "position": 51.9
+  "impressions": 185,
+  "position": 51.6
  },
  {
   "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
@@ -68,7 +68,7 @@
  {
   "page": "https://www.fk-sd.de/",
   "clicks": 19,
-  "impressions": 139,
+  "impressions": 141,
   "position": 10.9
  },
  {
@@ -78,16 +78,16 @@
   "position": 5.5
  },
  {
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 126,
+  "position": 17.8
+ },
+ {
   "page": "https://www.fk-sd.de/blog/field-service-management-software-auswahl/",
   "clicks": 0,
   "impressions": 123,
   "position": 51.9
- },
- {
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
-  "clicks": 0,
-  "impressions": 120,
-  "position": 18
  },
  {
   "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
@@ -102,28 +102,40 @@
   "position": 22
  },
  {
+  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
+  "clicks": 0,
+  "impressions": 113,
+  "position": 42
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-or-dealer-portal/",
   "clicks": 0,
   "impressions": 110,
   "position": 62.1
  },
  {
-  "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/",
-  "clicks": 0,
-  "impressions": 110,
-  "position": 42.2
- },
- {
   "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
   "clicks": 1,
-  "impressions": 96,
-  "position": 10.2
+  "impressions": 108,
+  "position": 9.7
  },
  {
   "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
   "clicks": 0,
   "impressions": 93,
   "position": 10.8
+ },
+ {
+  "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
+  "clicks": 0,
+  "impressions": 90,
+  "position": 16.1
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/",
+  "clicks": 1,
+  "impressions": 87,
+  "position": 19.6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
@@ -140,14 +152,14 @@
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
   "clicks": 0,
-  "impressions": 84,
+  "impressions": 86,
   "position": 9
  },
  {
-  "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
-  "clicks": 0,
-  "impressions": 84,
-  "position": 16.9
+  "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+  "clicks": 1,
+  "impressions": 83,
+  "position": 26.8
  },
  {
   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
@@ -160,12 +172,6 @@
   "clicks": 0,
   "impressions": 80,
   "position": 14.6
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/",
-  "clicks": 1,
-  "impressions": 78,
-  "position": 21.4
  },
  {
   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
@@ -186,22 +192,22 @@
   "position": 18.8
  },
  {
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 75,
+  "position": 52.7
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
   "clicks": 0,
   "impressions": 73,
   "position": 8.5
  },
  {
-  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
-  "clicks": 0,
-  "impressions": 73,
-  "position": 52.7
- },
- {
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
   "clicks": 3,
-  "impressions": 70,
-  "position": 8.2
+  "impressions": 71,
+  "position": 8.1
  },
  {
   "page": "https://www.fk-sd.de/blog/cpq-migration-revenue-cloud-phasen/",
@@ -228,15 +234,9 @@
   "position": 8.7
  },
  {
-  "page": "https://www.fk-sd.de/en/services/devops-release-management/",
-  "clicks": 1,
-  "impressions": 60,
-  "position": 36
- },
- {
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
   "clicks": 0,
-  "impressions": 60,
+  "impressions": 61,
   "position": 61.1
  },
  {
@@ -250,6 +250,12 @@
   "clicks": 0,
   "impressions": 59,
   "position": 90.2
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 58,
+  "position": 20.6
  },
  {
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/devops-tools-compared/",
@@ -268,12 +274,6 @@
   "clicks": 0,
   "impressions": 57,
   "position": 46.8
- },
- {
-  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
-  "clicks": 0,
-  "impressions": 57,
-  "position": 20.6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
@@ -296,8 +296,8 @@
  {
   "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
   "clicks": 0,
-  "impressions": 49,
-  "position": 16.2
+  "impressions": 50,
+  "position": 16.3
  },
  {
   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
@@ -316,6 +316,12 @@
   "clicks": 0,
   "impressions": 47,
   "position": 9.4
+ },
+ {
+  "page": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
+  "clicks": 0,
+  "impressions": 46,
+  "position": 10.9
  },
  {
   "page": "https://www.fk-sd.de/masterclass/ki-salesforce/",
@@ -370,12 +376,6 @@
   "clicks": 0,
   "impressions": 43,
   "position": 34.1
- },
- {
-  "page": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
-  "clicks": 0,
-  "impressions": 43,
-  "position": 11.5
  },
  {
   "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
@@ -438,6 +438,12 @@
   "position": 22.3
  },
  {
+  "page": "https://www.fk-sd.de/leistungen/change-management/",
+  "clicks": 0,
+  "impressions": 38,
+  "position": 15.2
+ },
+ {
   "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
   "clicks": 0,
   "impressions": 37,
@@ -454,12 +460,6 @@
   "clicks": 0,
   "impressions": 37,
   "position": 21.4
- },
- {
-  "page": "https://www.fk-sd.de/leistungen/change-management/",
-  "clicks": 0,
-  "impressions": 36,
-  "position": 15.4
  },
  {
   "page": "http://fk-sd.de/",
@@ -582,6 +582,12 @@
   "position": 27.5
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
+  "clicks": 0,
+  "impressions": 27,
+  "position": 24.4
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/field-service-case-to-work-order/",
   "clicks": 0,
   "impressions": 27,
@@ -600,16 +606,16 @@
   "position": 9.2
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
-  "clicks": 0,
-  "impressions": 26,
-  "position": 24.9
- },
- {
   "page": "https://www.fk-sd.de/en/blog/agentforce-eu-data-residency-models/",
   "clicks": 1,
   "impressions": 24,
   "position": 8.7
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
+  "clicks": 0,
+  "impressions": 24,
+  "position": 10.2
  },
  {
   "page": "https://www.fk-sd.de/en/blog/flex-credits-agentforce-cost-per-action/",
@@ -634,12 +640,6 @@
   "clicks": 0,
   "impressions": 24,
   "position": 8.9
- },
- {
-  "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-  "clicks": 0,
-  "impressions": 23,
-  "position": 9.8
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-hosted-mcp-servers-data-access/",
@@ -714,10 +714,22 @@
   "position": 12.2
  },
  {
+  "page": "https://www.fk-sd.de/en/masterclass/ai-salesforce/salesforce-ai-development-tools/",
+  "clicks": 0,
+  "impressions": 20,
+  "position": 15.2
+ },
+ {
   "page": "https://www.fk-sd.de/speaking/",
   "clicks": 0,
   "impressions": 20,
   "position": 28.2
+ },
+ {
+  "page": "https://www.fk-sd.de/partner/juliane-winterscheid/",
+  "clicks": 2,
+  "impressions": 19,
+  "position": 6.5
  },
  {
   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-discount-approvals/",
@@ -756,10 +768,10 @@
   "position": 56.2
  },
  {
-  "page": "https://www.fk-sd.de/partner/juliane-winterscheid/",
-  "clicks": 2,
-  "impressions": 18,
-  "position": 6.4
+  "page": "https://www.fk-sd.de/en/partners/recruiters/",
+  "clicks": 0,
+  "impressions": 19,
+  "position": 13.4
  },
  {
   "page": "https://www.fk-sd.de/blog/change-management-modelle/",
@@ -792,22 +804,10 @@
   "position": 25.6
  },
  {
-  "page": "https://www.fk-sd.de/en/masterclass/ai-salesforce/salesforce-ai-development-tools/",
-  "clicks": 0,
-  "impressions": 18,
-  "position": 16.4
- },
- {
   "page": "https://www.fk-sd.de/en/masterclass/change-management/",
   "clicks": 0,
   "impressions": 18,
   "position": 17.4
- },
- {
-  "page": "https://www.fk-sd.de/en/partners/recruiters/",
-  "clicks": 0,
-  "impressions": 18,
-  "position": 13.6
  },
  {
   "page": "https://www.fk-sd.de/blog/mcp-salesforce-erklaert-it-leitung/",
@@ -960,6 +960,12 @@
   "position": 38.5
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 22.6
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
   "clicks": 0,
   "impressions": 13,
@@ -990,6 +996,12 @@
   "position": 35.5
  },
  {
+  "page": "https://www.fk-sd.de/partner/recruiter/",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 12.6
+ },
+ {
   "page": "https://www.fk-sd.de/blog/field-service-scheduling-console-disponenten/",
   "clicks": 1,
   "impressions": 12,
@@ -1000,12 +1012,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 20.7
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 23.9
  },
  {
   "page": "https://www.fk-sd.de/en/blog/field-service-data-capture-inspection-forms/",
@@ -1054,12 +1060,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 20.2
- },
- {
-  "page": "https://www.fk-sd.de/partner/recruiter/",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 13.2
  },
  {
   "page": "https://www.fk-sd.de/blog/manufacturing-cloud-funktionen-ueberblick/",
@@ -1374,6 +1374,12 @@
   "position": 35.9
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/agentforce-vibes-claude-code-copilot/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 7.1
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/field-service-on-call-shifts/",
   "clicks": 0,
   "impressions": 7,
@@ -1446,12 +1452,6 @@
   "position": 6.8
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/agentforce-vibes-claude-code-copilot/",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 7.3
- },
- {
   "page": "https://www.fk-sd.de/en/blog/ai-coding-costs-salesforce-project/",
   "clicks": 0,
   "impressions": 6,
@@ -1500,6 +1500,12 @@
   "position": 6.7
  },
  {
+  "page": "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 19.2
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
   "clicks": 1,
   "impressions": 5,
@@ -1522,6 +1528,18 @@
   "clicks": 0,
   "impressions": 5,
   "position": 8
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 8.6
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/agentforce-kpis-after-go-live/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 8.4
  },
  {
   "page": "https://www.fk-sd.de/en/blog/ai-partner-sales-assistant-dealer-quotes/",
@@ -1558,6 +1576,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 3.4
+ },
+ {
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/building-the-pipeline/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 9.2
  },
  {
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/operations-monitoring-backup/",
@@ -1680,16 +1704,10 @@
   "position": 8.3
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 4,
-  "position": 4.5
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/agentforce-kpis-after-go-live/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 9.3
+  "position": 5.3
  },
  {
   "page": "https://www.fk-sd.de/en/blog/keep-salesforce-cpq-or-revenue-cloud/",
@@ -1732,12 +1750,6 @@
   "clicks": 0,
   "impressions": 4,
   "position": 7.3
- },
- {
-  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/building-the-pipeline/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 9.5
  },
  {
   "page": "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/warranty-and-after-sales/",
@@ -1980,6 +1992,12 @@
   "position": 4.3
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/siemens-agentforce-lessons-for-manufacturers/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 5
+ },
+ {
   "page": "https://www.fk-sd.de/en/masterclass/b2b-commerce/",
   "clicks": 0,
   "impressions": 3,
@@ -2010,10 +2028,10 @@
   "position": 43.7
  },
  {
-  "page": "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-projekt-retten/",
   "clicks": 0,
   "impressions": 3,
-  "position": 18.7
+  "position": 5.7
  },
  {
   "page": "https://www.fk-sd.de/masterclass/change-management/sponsor-und-kommunikation/",
@@ -2268,12 +2286,6 @@
   "position": 8
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/siemens-agentforce-lessons-for-manufacturers/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
- },
- {
   "page": "https://www.fk-sd.de/en/blog/spare-parts-by-serial-number-ai/",
   "clicks": 0,
   "impressions": 2,
@@ -2326,12 +2338,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 7
- },
- {
-  "page": "https://www.fk-sd.de/leistungen/salesforce-projekt-retten/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
  },
  {
   "page": "https://www.fk-sd.de/masterclass/ki-salesforce/aiforce-und-systemintegratoren/",
@@ -2470,6 +2476,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 7
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/prompt-injection-haendlerportal-agentforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "page": "https://www.fk-sd.de/blog/revenue-cloud-assets-nachtraege-verlaengerungen/",

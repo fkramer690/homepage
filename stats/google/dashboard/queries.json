@@ -104,8 +104,8 @@
  {
   "query": "nearshore teams",
   "clicks": 0,
-  "impressions": 43,
-  "position": 46.1
+  "impressions": 44,
+  "position": 46.4
  },
  {
   "query": "salesforce release schedule",
@@ -132,16 +132,16 @@
   "position": 54.8
  },
  {
+  "query": "salesforce maschinenbau",
+  "clicks": 0,
+  "impressions": 38,
+  "position": 27.9
+ },
+ {
   "query": "field service shift planning",
   "clicks": 0,
   "impressions": 37,
   "position": 74.8
- },
- {
-  "query": "salesforce maschinenbau",
-  "clicks": 0,
-  "impressions": 37,
-  "position": 28.2
  },
  {
   "query": "wechsel von cpq zu revenue cloud",
@@ -170,8 +170,8 @@
  {
   "query": "offline field service app",
   "clicks": 0,
-  "impressions": 33,
-  "position": 62.4
+  "impressions": 34,
+  "position": 62.3
  },
  {
   "query": "field service planning",
@@ -480,6 +480,12 @@
   "position": 6.7
  },
  {
+  "query": "juliane winterscheid",
+  "clicks": 2,
+  "impressions": 14,
+  "position": 5.1
+ },
+ {
   "query": "agentforce",
   "clicks": 0,
   "impressions": 14,
@@ -522,12 +528,6 @@
   "position": 21.6
  },
  {
-  "query": "juliane winterscheid",
-  "clicks": 2,
-  "impressions": 13,
-  "position": 4.8
- },
- {
   "query": "field service schedule",
   "clicks": 0,
   "impressions": 13,
@@ -544,6 +544,12 @@
   "clicks": 0,
   "impressions": 13,
   "position": 23.4
+ },
+ {
+  "query": "salesforce manufacturing cloud pricing",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 24.2
  },
  {
   "query": "vertragsmanagement mit salesforce",
@@ -582,10 +588,22 @@
   "position": 66.5
  },
  {
-  "query": "salesforce manufacturing cloud pricing",
+  "query": "salesforce architektur klagenfurt",
   "clicks": 0,
   "impressions": 12,
-  "position": 25.7
+  "position": 15.8
+ },
+ {
+  "query": "salesforce architektur salzburg",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 15.4
+ },
+ {
+  "query": "salesforce change management",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 21.4
  },
  {
   "query": "schedule salesforce help content publish and expire dates",
@@ -642,18 +660,6 @@
   "position": 39.6
  },
  {
-  "query": "salesforce architektur klagenfurt",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 16
- },
- {
-  "query": "salesforce architektur salzburg",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 15.5
- },
- {
   "query": "salesforce consultancy nearshore",
   "clicks": 0,
   "impressions": 11,
@@ -708,6 +714,12 @@
   "position": 70.4
  },
  {
+  "query": "field service agent builder",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 16.6
+ },
+ {
   "query": "field services",
   "clicks": 0,
   "impressions": 10,
@@ -744,10 +756,16 @@
   "position": 22.4
  },
  {
-  "query": "salesforce change management",
+  "query": "salesforce lizenzen verlängern",
   "clicks": 0,
   "impressions": 10,
-  "position": 23.4
+  "position": 10.1
+ },
+ {
+  "query": "switch salesforce partner",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 19.7
  },
  {
   "query": "which salesforce devops platforms support complex multi-team deployments for german manufacturers?",
@@ -772,12 +790,6 @@
   "clicks": 0,
   "impressions": 9,
   "position": 73.6
- },
- {
-  "query": "field service agent builder",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 17.7
  },
  {
   "query": "field service data",
@@ -822,6 +834,12 @@
   "position": 19.9
  },
  {
+  "query": "salesforce architektur linz",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 14.9
+ },
+ {
   "query": "salesforce b2b commerce headless",
   "clicks": 0,
   "impressions": 9,
@@ -834,22 +852,10 @@
   "position": 6.3
  },
  {
-  "query": "salesforce lizenzen verlängern",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 9.4
- },
- {
   "query": "sfdx hardis training",
   "clicks": 0,
   "impressions": 9,
   "position": 6
- },
- {
-  "query": "switch salesforce partner",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 19.7
  },
  {
   "query": "sx.e salesforce warranty claim handoff",
@@ -906,10 +912,16 @@
   "position": 13.1
  },
  {
-  "query": "salesforce architektur linz",
+  "query": "salesforce architektur luzern",
   "clicks": 0,
   "impressions": 8,
-  "position": 14.9
+  "position": 14.3
+ },
+ {
+  "query": "salesforce architektur st. gallen",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 14
  },
  {
   "query": "salesforce release management tools",
@@ -1002,12 +1014,6 @@
   "position": 18.9
  },
  {
-  "query": "salesforce architektur luzern",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 14.3
- },
- {
   "query": "salesforce dx mcp",
   "clicks": 0,
   "impressions": 7,
@@ -1048,6 +1054,12 @@
   "clicks": 0,
   "impressions": 7,
   "position": 65.4
+ },
+ {
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 7.6
  },
  {
   "query": "wo kann ich eine demo für f&e software anfragen",
@@ -1104,6 +1116,12 @@
   "position": 19.5
  },
  {
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 44.5
+ },
+ {
   "query": "produktdaten api",
   "clicks": 0,
   "impressions": 6,
@@ -1120,12 +1138,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 35
- },
- {
-  "query": "salesforce architektur st. gallen",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 14.5
  },
  {
   "query": "salesforce revenue cloud implementierung",
@@ -1156,12 +1168,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 40.7
- },
- {
-  "query": "what llms does agentforce use and can enterprises bring their own model?",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 7.5
  },
  {
   "query": "change management communication plan template",
@@ -1242,12 +1248,6 @@
   "position": 30.2
  },
  {
-  "query": "nearshore team",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 44
- },
- {
   "query": "pim salesforce",
   "clicks": 0,
   "impressions": 5,
@@ -1294,6 +1294,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 35.4
+ },
+ {
+  "query": "salesforce manufacturing cloud training",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 47
  },
  {
   "query": "salesforce revenue cloud advanced",
@@ -1446,6 +1452,12 @@
   "position": 11
  },
  {
+  "query": "flex credits agentforce",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 18.3
+ },
+ {
   "query": "gearset alternatives",
   "clicks": 0,
   "impressions": 4,
@@ -1558,6 +1570,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 35
+ },
+ {
+  "query": "salesforce lizenzmanagement",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 19.8
  },
  {
   "query": "salesforce project rescue services",
@@ -1734,12 +1752,6 @@
   "position": 87.7
  },
  {
-  "query": "flex credits agentforce",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 17.7
- },
- {
   "query": "geschäftsprozesse in salesforce",
   "clicks": 0,
   "impressions": 3,
@@ -1800,6 +1812,12 @@
   "position": 7.7
  },
  {
+  "query": "salesforce architekt freelancer",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 15
+ },
+ {
   "query": "salesforce architektur basel",
   "clicks": 0,
   "impressions": 3,
@@ -1842,10 +1860,10 @@
   "position": 9.3
  },
  {
-  "query": "salesforce manufacturing cloud training",
+  "query": "salesforce lizenzen kaufen",
   "clicks": 0,
   "impressions": 3,
-  "position": 46.3
+  "position": 16.7
  },
  {
   "query": "salesforce middleware",
@@ -1950,6 +1968,12 @@
   "position": 7.3
  },
  {
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8.3
+ },
+ {
   "query": "which vendor can verify part numbers and provide documentation?",
   "clicks": 0,
   "impressions": 3,
@@ -2014,6 +2038,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 93
+ },
+ {
+  "query": "business central's service module or a separate field service app for an equipment dealer?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2.5
  },
  {
   "query": "buying centerb2b",
@@ -2328,12 +2358,6 @@
   "position": 20.5
  },
  {
-  "query": "salesforce architekt freelancer",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 17.5
- },
- {
   "query": "salesforce casey",
   "clicks": 0,
   "impressions": 2,
@@ -2392,18 +2416,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 27.5
- },
- {
-  "query": "salesforce lizenzen kaufen",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 15
- },
- {
-  "query": "salesforce lizenzmanagement",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 18
  },
  {
   "query": "salesforce mahnwesen",
@@ -2830,12 +2842,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 8
- },
- {
-  "query": "business central's service module or a separate field service app for an equipment dealer?",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 1
  },
  {
   "query": "casey help agent",
@@ -3966,6 +3972,12 @@
   "position": 80
  },
  {
+  "query": "sfdx-hardis vs devops center",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
   "query": "ship and debit",
   "clicks": 0,
   "impressions": 1,
@@ -4134,6 +4146,12 @@
   "position": 3
  },
  {
+  "query": "welche field-service-software eignet sich für mittelständische serviceunternehmen?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
   "query": "welche kriterien sollte ein unternehmen mit bis zu 50 mitarbeitenden vor der kaufentscheidung für field-service-management-software prüfen?",
   "clicks": 0,
   "impressions": 1,
@@ -4150,12 +4168,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 9
- },
- {
-  "query": "what are the supported models in agentforce?",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 10
  },
  {
   "query": "what evidence should a buyer request from wipro before selecting it for salesforce work?",
@@ -4186,6 +4198,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 20
+ },
+ {
+  "query": "what is the valley of despair",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 3
  },
  {
   "query": "what permissions does an mcp server get on my machine?",
