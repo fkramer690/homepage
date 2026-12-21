@@ -128,6 +128,10 @@ Wenn Ihr Team in der Entwicklung mit KI-Agenten arbeiten will, braucht es diese 
 Auch Plattformänderungen gehören zum Release-Management. Jedes Salesforce-Release, etwa [Winter '27](/blog/salesforce-winter-27-aenderungen-pipeline/), kann API-Versionen, Metadaten-Verhalten oder Sicherheitseinstellungen ändern, von denen eine Pipeline abhängt. Von der Salesforce CLI erscheint zusätzlich jede Woche eine neue Version. Deshalb lege ich die Tool-Versionen in der Pipeline fest und teste Updates, bevor ich sie in den Release-Pfad übernehme.
 ```
 
+## Geht besseres Release-Management ohne großes DevOps-Team?
+
+Ja. Voraussetzung ist kein großes DevOps-Team, sondern eine Pipeline, die die wiederkehrende Arbeit übernimmt. Sobald sie jeden Pull Request validiert, die Tests ausführt und die Schritte vor und nach einem Deployment automatisiert, kann eine interne Kollegin oder ein interner Kollege sie betreiben. Zu Beginn übernehme ich einen Teil der Reviews selbst und schule diese Person, bis sie die Pipeline allein betreibt und erweitert. sfdx-hardis hat keine Lizenzgebühr, die Kosten liegen also vor allem in der Einrichtung und den Runnern, nicht in Lizenzen pro Nutzer. Ändert ein einzelner Admin von Hand und reicht das aus, lohnt sich der Aufwand nicht.
+
 ## Ein Release-Prozess für alle Partner
 
 Ein gemeinsamer Release-Prozess ist die Grundlage, um mehrere Umsetzungspartner zu steuern. Jeder Partner liefert über Pull Requests in dasselbe Repository, jede Lieferung durchläuft dieselben Prüfungen, und die Freigabe liegt beim Kunden. Deployt dagegen jeder Partner auf seine eigene Art, hält kein Governance-Rahmen. Die Regeln für Standards, Verantwortung und Reviews über mehrere Partner beschreibe ich unter [Partnersteuerung](/leistungen/partnersteuerung/).

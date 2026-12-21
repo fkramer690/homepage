@@ -1,7 +1,7 @@
 ---
 title: "Salesforce-Projektrettung, wenn die Zusammenarbeit stockt"
 headline: "Ein Salesforce-Projekt wieder auf Kurs bringen"
-description: "Ihr Salesforce-Projekt läuft aus dem Ruder? Ich kläre mit Ihnen und dem Partner, wo es steht, und bringe es mit Rückendeckung des Managements zurück auf Kurs."
+description: "Salesforce-Projektrettung: Als unabhängiger Architekt auf Kundenseite kläre ich, wo Ihr Projekt steht, und bringe es mit der IT-Leitung zurück auf Kurs."
 lang: de
 slug: salesforce-projekt-retten
 translationKey: service-project-rescue

@@ -1,8 +1,9 @@
 ---
 title: "Assets in Revenue Cloud: Nachträge und Verlängerungen"
-description: "Wie Revenue Cloud verkaufte Produkte als Assets führt, wie Nachträge, Verlängerungen und Kündigungen ablaufen und wie das zu Field-Service-Assets passt."
+metaTitle: "Revenue Cloud Assets: jede Änderung über ein neues Angebot"
+description: "Revenue Cloud legt pro verkauftem Produkt ein Asset an, sobald der Auftrag verarbeitet ist. Nachträge, Verlängerungen und Kündigungen laufen über neue Angebote."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-21
 lang: de
 slug: revenue-cloud-assets-nachtraege-verlaengerungen
 translationKey: revenue-cloud-installed-base-assets

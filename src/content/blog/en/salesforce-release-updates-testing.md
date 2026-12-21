@@ -1,9 +1,9 @@
 ---
 title: "How to Test Salesforce Release Updates Before Enforcement"
-metaTitle: "Salesforce Release Updates: Test Before Enforcement"
-description: "Salesforce enforces release updates on a scheduled date. Which ones hit manufacturer orgs by summer 2027, as of November 2026, and how to test them properly."
+metaTitle: "Salesforce release updates: test in a sandbox, then enable"
+description: "Test each Salesforce release update in a sandbox, then enable it in production before enforcement, in a window you choose. Which hit manufacturers by 2027."
 pubDate: 2026-11-09
-updatedDate: 2026-12-07
+updatedDate: 2026-12-21
 lang: en
 slug: salesforce-release-updates-testing
 translationKey: salesforce-release-updates
