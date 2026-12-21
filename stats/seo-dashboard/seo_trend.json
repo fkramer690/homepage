@@ -4,6 +4,7 @@
   "tracked": 52,
   "top10": 1,
   "top20": 2,
+  "top30": 5,
   "top50": 7,
   "aiOverviews": 51,
   "aiCited": 0
@@ -13,6 +14,7 @@
   "tracked": 78,
   "top10": 0,
   "top20": 0,
+  "top30": 0,
   "top50": 1,
   "aiOverviews": 73,
   "aiCited": 1
@@ -22,6 +24,7 @@
   "tracked": 81,
   "top10": 0,
   "top20": 3,
+  "top30": 3,
   "top50": 3,
   "aiOverviews": 79,
   "aiCited": 0
@@ -31,6 +34,7 @@
   "tracked": 81,
   "top10": 0,
   "top20": 2,
+  "top30": 4,
   "top50": 6,
   "aiOverviews": 75,
   "aiCited": 0
@@ -40,6 +44,7 @@
   "tracked": 99,
   "top10": 0,
   "top20": 1,
+  "top30": 1,
   "top50": 2,
   "aiOverviews": 96,
   "aiCited": 0
@@ -49,6 +54,7 @@
   "tracked": 99,
   "top10": 0,
   "top20": 0,
+  "top30": 0,
   "top50": 2,
   "aiOverviews": 96,
   "aiCited": 0
@@ -58,6 +64,7 @@
   "tracked": 98,
   "top10": 2,
   "top20": 3,
+  "top30": 4,
   "top50": 9,
   "aiOverviews": 94,
   "aiCited": 0
@@ -67,6 +74,7 @@
   "tracked": 99,
   "top10": 3,
   "top20": 3,
+  "top30": 4,
   "top50": 8,
   "aiOverviews": 97,
   "aiCited": 0
@@ -76,8 +84,19 @@
   "tracked": 99,
   "top10": 2,
   "top20": 4,
+  "top30": 6,
   "top50": 11,
   "aiOverviews": 99,
+  "aiCited": 0
+ },
+ {
+  "date": "2026-12-21",
+  "tracked": 99,
+  "top10": 5,
+  "top20": 5,
+  "top30": 5,
+  "top50": null,
+  "aiOverviews": 97,
   "aiCited": 0
  }
 ]

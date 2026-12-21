@@ -8,6 +8,14 @@
   "page": "/en/blog/what-is-agentforce/"
  },
  {
+  "key": "de:kübler-ross change kurve",
+  "lang": "DE",
+  "keyword": "kübler-ross change kurve",
+  "position": 42,
+  "volume": 70,
+  "page": "/blog/change-kurve/"
+ },
+ {
   "key": "de:agent f",
   "lang": "DE",
   "keyword": "agent f",
@@ -24,11 +32,27 @@
   "page": "/en/blog/field-service-management-software-selection/"
  },
  {
+  "key": "de:change-kurve nach kübler-ross",
+  "lang": "DE",
+  "keyword": "change-kurve nach kübler-ross",
+  "position": 45,
+  "volume": 70,
+  "page": "/blog/change-kurve/"
+ },
+ {
   "key": "de:fk systembau",
   "lang": "DE",
   "keyword": "fk systembau",
   "position": 49,
   "volume": 320,
   "page": "/"
+ },
+ {
+  "key": "de:change management curve",
+  "lang": "DE",
+  "keyword": "change management curve",
+  "position": 85,
+  "volume": 70,
+  "page": "/blog/change-kurve/"
  }
 ]
