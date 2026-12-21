@@ -1,8 +1,8 @@
 ---
 title: "Salesforce Winter '27: what changes for your CI/CD pipeline"
-description: "Around Winter '27 the Salesforce CLI stops printing tokens, Apex limits rise, the Developer Console is hidden, API retirements near. What release teams adjust."
+description: "Around Winter '27 the Salesforce CLI stops printing tokens, Apex limits rise, the Developer Console is hidden, API retirements begin. What release teams adjust."
 pubDate: 2026-10-23
-updatedDate: 2026-11-09
+updatedDate: 2026-12-21
 lang: en
 slug: salesforce-winter-27-what-changes-for-your-pipeline
 translationKey: salesforce-winter-27-pipeline
@@ -14,7 +14,7 @@ takeaways:
   - "The Salesforce CLI now requires Node.js 22 or later. npm installs and custom CI images need an update; the OS installers bundle Node.js 24."
   - "The Developer Console is hidden from Setup by default and in maintenance mode. In the new Web Console, Apex is read-only in production."
   - "Apex heap limits rise automatically from 6 to 10 MB for synchronous and from 12 to 25 MB for asynchronous code."
-  - "API retirement dates are close: SOAP login() needs a new permission from 1 December 2026, and inactive orgs lose SOAP login() from 15 December 2026."
+  - "SOAP login() has needed a new permission since 1 December 2026. Inactive sandboxes lost it on 15 December; inactive production orgs follow on 31 January 2027."
 faq:
   - q: "What changes in the Salesforce CLI with Winter '27?"
     a: "Strictly speaking, these are weekly CLI releases, not part of the platform release. Since CLI 2.136.8 (27 May 2026) org display no longer prints secrets such as the access token, and CLI 2.156.8 removed the temporary workaround on 28 October 2026. Secrets are now shown only by the sf org auth show commands. The CLI also requires Node.js 22 or later; the OS installers bundle Node.js 24."
@@ -26,7 +26,7 @@ faq:
     a: "SOAP login() in API versions 31.0 to 64.0 will be retired in Summer '27, and SOAP, REST and Bulk API versions 31.0 to 40.0 will stop receiving updates in Summer '27 and fail in Summer '28."
 ---
 
-Winter '27 completed its production rollout in October 2026. With the weekly CLI releases around it, it brings changes that can break a CI/CD pipeline. The most urgent change is that since 28 October the Salesforce CLI no longer prints access tokens with org display, even with the old workaround, and the CLI now needs Node.js 22. On top of that, the Developer Console is hidden from the Setup menu, Apex heap limits go up and the first API retirement dates are weeks away. The CLI changes can break CI now, and the API dates can break integrations later. This overview follows Salesforce's [developer guide to Winter '27](https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release).
+Winter '27 completed its production rollout in October 2026. With the weekly CLI releases around it, it brings changes that can break a CI/CD pipeline. The most urgent change is that since 28 October the Salesforce CLI no longer prints access tokens with org display, even with the old workaround, and the CLI now needs Node.js 22. On top of that, the Developer Console is hidden from the Setup menu, Apex heap limits go up and the first API retirement dates are already in effect. The CLI changes can break CI now, and the API dates can break integrations later. This overview follows Salesforce's [developer guide to Winter '27](https://developer.salesforce.com/blogs/2026/10/developers-guide-to-the-winter-27-release).
 
 ## What breaks first in a Salesforce pipeline?
 
@@ -68,7 +68,7 @@ Several changes help developers, and some apply automatically:
 
 ## Which API retirement dates come next?
 
-Winter '27 ships API version 68.0. None of the following retirements is in effect yet, but the first ones are weeks away, and they affect integrations more than the pipeline itself. The SOAP dates come from the [SOAP login() retirement article](https://help.salesforce.com/s/articleView?id=005132110&language=en_US&type=1):
+Winter '27 ships API version 68.0. The first two SOAP dates have passed, and the production date of 31 January 2027 is next. These retirements affect integrations more than the pipeline itself. The SOAP dates come from the [SOAP login() retirement article](https://help.salesforce.com/s/articleView?id=005132110&language=en_US&type=1):
 
 ```zeitleiste
 2026-12-01 | The SOAP API login() call requires the user permission "Use Any API Auth"
@@ -80,7 +80,7 @@ Summer '27 | SOAP, REST and Bulk API versions 31.0 to 40.0 stop receiving update
 Summer '28 | SOAP, REST and Bulk API versions 31.0 to 40.0 fail
 ```
 
-The permission addresses only the 1 December change. Infrequently run jobs, such as annual or disaster recovery processes, need to be checked before 15 December because Salesforce runs the six-month check only once. Together with the end of the username-password flow, this creates substantial work for integration teams. I describe the inventory and migration in [Salesforce password integrations end in 2027](/en/blog/salesforce-password-integrations-end-2027/).
+The permission addresses only the 1 December change. Salesforce runs the six-month check only once: in sandboxes it ran on 15 December, in production it runs on 31 January 2027. Infrequently run jobs, such as annual or disaster recovery processes, need to be checked before that date. Together with the end of the username-password flow, this creates substantial work for integration teams. I describe the inventory and migration in [Salesforce password integrations end in 2027](/en/blog/salesforce-password-integrations-end-2027/).
 
 ## What else release managers should know
 
@@ -98,6 +98,6 @@ Three releases a year mean a checklist like this every few months. A pipeline th
 2. Update Node.js to version 22 or later wherever the CLI is installed with npm or in self-built images.
 3. Agree on rules for production access now that the Developer Console is hidden.
 4. List classes and triggers with API versions below 20.0 and plan their update.
-5. Check which integration users log in via SOAP: grant the permission by 1 December, review rarely run jobs and broad IP ranges before 15 December, and plan the migration before Summer '27.
+5. Check which integration users log in via SOAP: grant the permission required since 1 December where it is still missing, review rarely run jobs and broad IP ranges before 31 January 2027, and plan the migration before Summer '27.
 6. Define who may build and activate agents, and put agent metadata under version control.
 7. Retest prompt templates and agents that depended on specific Gemini models.
