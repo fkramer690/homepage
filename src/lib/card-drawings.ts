@@ -904,6 +904,13 @@ const drawings: Record<string, Drawing> = {
     ${[l('ERP user · permission set', 'ERP-Benutzer · Permission Set'), l('Middleware user · perm. set', 'Middleware · Permission Set'), l('Marketing user · perm. set', 'Marketing · Permission Set')].map((s, i) => box(172, 28 + i * 24, 130, 18, C) + t(237, 40 + i * 24, s, { size: 6.5, anchor: 'middle' })).join('')}
     ${tag(18, 128, 150, l('5 licences included', '5 Lizenzen inklusive'))}${t(178, 141, l('API only · OAuth', 'nur API · OAuth'), { size: 7 })}`,
 
+  'salesforce-jwt-bearer-erp': (l) => `
+    ${t(18, 18, l('ERP LOGIN', 'ERP-ANMELDUNG'), { fill: D, size: 7 })}
+    ${box(18, 40, 96, 48)}${t(66, 60, 'ERP · MIDDLEWARE', { fill: D, size: 7, anchor: 'middle' })}${t(66, 76, l('private key', 'privater Schlüssel'), { size: 6.5, anchor: 'middle' })}
+    ${t(160, 56, 'JWT · RS256', { fill: C, size: 6.5, anchor: 'middle' })}${arrow(114, 64, 206, C)}
+    ${box(206, 40, 96, 48, C)}${t(254, 60, 'SALESFORCE', { fill: D, size: 7, anchor: 'middle' })}${t(254, 76, l('certificate only', 'nur Zertifikat'), { size: 6.5, anchor: 'middle' })}
+    ${tag(18, 122, 130, l('no refresh token', 'kein Refresh Token'))}${t(158, 135, l('warn 90 · 60 · 30 days', 'Warnung 90 · 60 · 30 Tage'), { size: 7 })}`,
+
   'salesforce-password-integrations-2027': (l) => `
     ${box(22, 56, 80, 48)}${t(62, 77, l('INTEGRATION', 'SCHNITTSTELLE'), { fill: D, anchor: 'middle' })}${t(62, 91, 'ERP · middleware', { size: 7, anchor: 'middle' })}
     ${box(218, 56, 80, 48)}${t(258, 77, 'SALESFORCE', { fill: D, anchor: 'middle' })}${t(258, 91, 'connected app', { size: 7, anchor: 'middle' })}
