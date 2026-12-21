@@ -1,9 +1,9 @@
 ---
 title: "Salesforce Release Updates vor der Durchsetzung testen"
-metaTitle: "Salesforce Release Updates testen: Fristen bis 2027"
-description: "Salesforce setzt Release Updates zu einem geplanten Termin durch. Welche bis Sommer 2027 Hersteller treffen (Stand 11/2026) und wie Sie sie richtig testen."
+metaTitle: "Salesforce Release Updates: erst Sandbox, dann Produktion"
+description: "Testen Sie jedes Release Update erst in einer Sandbox, dann vor der Durchsetzung in Produktion, zu einem Termin Ihrer Wahl. Welche Hersteller bis 2027 treffen."
 pubDate: 2026-11-09
-updatedDate: 2026-12-07
+updatedDate: 2026-12-21
 lang: de
 slug: salesforce-release-updates-testen
 translationKey: salesforce-release-updates

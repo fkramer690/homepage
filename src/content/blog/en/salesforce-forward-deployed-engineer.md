@@ -1,8 +1,9 @@
 ---
 title: "Salesforce forward deployed engineers explained"
-metaTitle: "Salesforce Forward Deployed Engineer (FDE) explained"
-description: "What a Salesforce forward deployed engineer does, what it costs, when it pays off for manufacturers and what IT leaders must settle before the pod starts."
+metaTitle: "Salesforce FDE: a developer for one Agentforce use case"
+description: "A Salesforce forward deployed engineer builds one Agentforce use case in your org and takes it into production. Costs, when it pays off, what IT must settle."
 pubDate: 2026-11-11
+updatedDate: 2026-12-21
 lang: en
 slug: salesforce-forward-deployed-engineer
 translationKey: salesforce-forward-deployed-engineer

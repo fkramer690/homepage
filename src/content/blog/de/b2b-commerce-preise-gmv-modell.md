@@ -1,9 +1,9 @@
 ---
 title: "B2B Commerce Preise: Was das GMV-Modell kostet"
-metaTitle: "Salesforce B2B Commerce Preise: was das GMV-Modell kostet"
+metaTitle: "B2B Commerce Preise: kein Listenpreis, sondern GMV-Gebühr"
 description: "Salesforce veröffentlicht keinen Satz für B2B Commerce. So rechnen Hersteller GMV-Gebühr, Growth oder Advanced, Käuferlizenzen und Zusatzkosten durch."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-21
 lang: de
 slug: b2b-commerce-preise-gmv-modell
 translationKey: commerce-gmv-pricing

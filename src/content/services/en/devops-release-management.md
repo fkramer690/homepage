@@ -128,6 +128,10 @@ Teams that want to use AI agents in development need this pipeline as a control 
 Platform changes are part of release management too. Each Salesforce release, such as [Winter '27](/en/blog/salesforce-winter-27-what-changes-for-your-pipeline/), can change API versions, metadata behavior or security settings that a pipeline depends on. On top of that, a new version of the Salesforce CLI comes out every week, so I pin the tool versions in the pipeline and test updates before they reach the release path.
 ```
 
+## Can a mid-sized company improve releases without a large DevOps team?
+
+Yes. The prerequisite is not a large DevOps team but a pipeline that takes over the repetitive work. Once it validates every pull request, runs the tests and automates the steps before and after a deployment, one internal colleague can run it. At the start I handle part of the reviews myself and train that colleague until they run and extend the pipeline on their own. sfdx-hardis has no license fee, so the cost lies mainly in the setup and the runners, not in licenses per user. If a single admin makes changes by hand and that is sufficient, the effort does not pay off.
+
 ## One release process for all partners
 
 A shared release process is the foundation for steering several implementation partners. Every partner delivers through pull requests into the same repository, every delivery runs through the same checks, and the approval sits with the client. If every partner deploys in its own way instead, no governance framework holds. I describe the rules for standards, ownership and reviews across several partners under [partner governance](/en/services/partner-governance/).

@@ -1,7 +1,7 @@
 ---
 title: "Salesforce project rescue when partner collaboration fails"
 headline: "Getting a Salesforce project back on track"
-description: "Is your Salesforce project going off track? I work with you and the partner to establish where it stands, then bring it back on track with management backing."
+description: "Salesforce project rescue: as an independent client-side architect, I establish where your project stands and bring it back on track, reporting to the CIO."
 lang: en
 slug: salesforce-project-rescue
 translationKey: service-project-rescue

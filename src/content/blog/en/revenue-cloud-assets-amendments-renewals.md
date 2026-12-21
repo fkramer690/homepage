@@ -1,8 +1,9 @@
 ---
 title: "Assets in Revenue Cloud: amendments and renewals"
-description: "How Revenue Cloud keeps sold products as assets, how amendments, renewals and cancellations work, and how this fits with Field Service machine assets."
+metaTitle: "Revenue Cloud assets: every change runs through a new quote"
+description: "Revenue Cloud creates an asset per sold product once the order is processed. Amendments, renewals and cancellations each run through a new quote and order."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-21
 lang: en
 slug: revenue-cloud-assets-amendments-renewals
 translationKey: revenue-cloud-installed-base-assets
