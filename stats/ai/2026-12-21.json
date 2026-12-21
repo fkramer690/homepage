@@ -1,0 +1,2828 @@
+{
+  "generatedAt": "2026-12-21T06:27:59.110Z",
+  "domain": "fk-sd.de",
+  "cost": 3.7731,
+  "models": {
+    "chat_gpt": {
+      "name": "gpt-4.1-mini",
+      "reasoning": false
+    },
+    "claude": {
+      "name": "claude-sonnet-5",
+      "reasoning": true
+    },
+    "gemini": {
+      "name": "gemini-4-hydrogen",
+      "reasoning": true
+    },
+    "perplexity": {
+      "name": "sonar",
+      "reasoning": false
+    }
+  },
+  "answers": [
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "scipiopartner.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/partnersteuerung/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "bilarna.com",
+        "bc-advisory.de",
+        "yusmpgroup.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "salesforcedictionary.com",
+        "foundhq.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/partnersteuerung/",
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/en/services/partner-governance/",
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/",
+        "https://www.fk-sd.de/en/blog/salesforce-freelancer-or-consultancy/",
+        "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
+        "https://www.fk-sd.de/salesforce-field-service-berater/",
+        "https://www.fk-sd.de/blog/salesforce-architekt-oder-systemintegrator/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "arcfinity.de",
+        "salesfive.com",
+        "salesfour.de"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "freelancermap.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/freiberuflicher-salesforce-architect/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "gulp.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "appexchange.salesforce.com",
+        "freelance.de",
+        "fratch.io",
+        "freelancermap.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/",
+        "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+        "https://www.fk-sd.de/en/partners/recruiters/",
+        "https://www.fk-sd.de/blog/salesforce-freelancer-oder-agentur/",
+        "https://www.fk-sd.de/partner/recruiter/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "freelance.de",
+        "gulp.de",
+        "fratch.io"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/freiberuflicher-salesforce-architect/"
+      ]
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "salesforce.com",
+        "help.salesforce.com",
+        "trailhead.salesforce.com",
+        "salesfive.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/masterclass/field-service/field-service-assets-wartung-teile/",
+        "https://www.fk-sd.de/masterclass/field-service/",
+        "https://www.fk-sd.de/salesforce-field-service-berater/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com",
+        "help.salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "find-your-software.de",
+        "agile-unternehmen.de",
+        "twopirconsulting.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "minusculetechnologies.com",
+        "codleo.com",
+        "routine-automation.com",
+        "kenwayconsulting.com",
+        "cargas.com",
+        "salesforce.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/masterclass/manufacturing-cloud/einordnung-und-business-case/",
+        "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
+        "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
+        "https://www.fk-sd.de/en/masterclass/manufacturing-cloud/scope-and-business-case/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com",
+        "softwarefinder.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com",
+        "help.salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "cloudmasonry.com",
+        "renderdraw.com",
+        "le-configurateur-des-industriels.com",
+        "teraquint.com",
+        "hackceleration.com",
+        "codesierra.tech",
+        "kugamon.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "mercura.io",
+        "find-your-software.de",
+        "salesforce.com",
+        "tray.ai",
+        "tacton.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
+        "https://www.fk-sd.de/masterclass/revenue-cloud/",
+        "https://www.fk-sd.de/blog/revenue-cloud-lohnt-sich-hersteller/",
+        "https://www.fk-sd.de/masterclass/revenue-cloud/von-cpq-zu-revenue-cloud/",
+        "https://www.fk-sd.de/en/blog/keep-salesforce-cpq-or-revenue-cloud/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com",
+        "namirusolutions.com",
+        "trailhead.salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "sherwen.com",
+        "accelq.com",
+        "tothenew.com",
+        "cbinsights.com",
+        "glumesit.com",
+        "gearset.com",
+        "g2.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "serpent.cloud",
+        "github.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/gearset-copado-alternativen/",
+        "https://www.fk-sd.de/masterclass/devops-release-management/devops-werkzeuge-vergleich/",
+        "https://www.fk-sd.de/masterclass/devops-release-management/release-management-grundlagen/",
+        "https://www.fk-sd.de/blog/warum-devops-salesforce-enterprise-projekte/",
+        "https://www.fk-sd.de/blog/sfdx-hardis-einfuehrung-salesforce-devops/",
+        "https://www.fk-sd.de/masterclass/devops-release-management/pipeline-aufbauen/",
+        "https://www.fk-sd.de/blog/copado-gearset-provar-ki-agenten/",
+        "https://www.fk-sd.de/masterclass/devops-release-management/einfuehrung-fahrplan/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "copado.com",
+        "gearset.com",
+        "sfdx-hardis.cloudity.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "salesforce.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/digital-wallet-agentforce-kostenkontrolle/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "eesel.ai",
+        "getclientell.com",
+        "spiritt.ai",
+        "valintry360.com",
+        "estarei.io"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com",
+        "fk-sd.de",
+        "salesfive.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/masterclass/ki-salesforce/ki-agenten-in-der-fertigung/",
+        "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+        "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
+        "https://www.fk-sd.de/masterclass/manufacturing-cloud/einordnung-und-business-case/",
+        "https://www.fk-sd.de/en/blog/manufacturing-cloud-add-ons-extra-costs/",
+        "https://www.fk-sd.de/blog/manufacturing-cloud-zusatzkosten-add-ons/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "help.salesforce.com",
+        "fk-sd.de",
+        "trailhead.salesforce.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/salesforce-service-documents-document-builder-servicebericht/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "fk-sd.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "help.salesforce.com",
+        "developer.salesforce.com",
+        "trailhead.salesforce.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/salesforce-service-documents-document-builder-servicebericht/",
+        "https://www.fk-sd.de/blog/salesforce-document-builder-grenzen-workarounds/",
+        "https://www.fk-sd.de/masterclass/field-service/field-service-mobile-app-dokumente/",
+        "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "developer.salesforce.com",
+        "docable.co"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "techilaservices.com",
+        "marini.systems",
+        "fk-sd.de",
+        "api.sap.com",
+        "sap.com",
+        "vigience.com",
+        "appseconnect.com",
+        "mulesoft.com",
+        "help.sap.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/revenue-cloud-sap-quote-to-cash-aufteilung/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "community.sap.com",
+        "salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "twopirconsulting.com",
+        "techilaservices.com",
+        "salesforcetutorial.com",
+        "help.salesforce.com",
+        "codleo.com",
+        "redresscompliance.com",
+        "sanka.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "fk-sd.de",
+        "trailhead.salesforce.com",
+        "cremanski.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
+        "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+        "https://www.fk-sd.de/blog/salesforce-lizenzen-verhandeln/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "malt.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "appexchange.salesforce.com",
+        "linkedin.com",
+        "sessionize.com",
+        "arcfinity.de",
+        "digitall.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/en/services/salesforce-architecture/",
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/",
+        "https://www.fk-sd.de/en/services/make-or-buy-licences/",
+        "https://www.fk-sd.de/leistungen/salesforce-architektur/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce-chef.de",
+        "fratch.io"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "sfdx-hardis.cloudity.com",
+        "github.com",
+        "serpent.cloud"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "serpent.cloud"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/sfdx-hardis-oder-devops-center-vergleich/",
+        "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
+        "https://www.fk-sd.de/en/masterclass/devops-release-management/devops-tools-compared/",
+        "https://www.fk-sd.de/blog/warum-devops-salesforce-enterprise-projekte/",
+        "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
+        "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+        "https://www.fk-sd.de/masterclass/devops-release-management/devops-werkzeuge-vergleich/",
+        "https://www.fk-sd.de/en/services/devops-release-management/",
+        "https://www.fk-sd.de/en/blog/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "sfdx-hardis.cloudity.com",
+        "help.salesforce.com",
+        "reddit.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "How do I govern several Salesforce implementation partners in one program?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "How do I govern several Salesforce implementation partners in one program?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "How do I govern several Salesforce implementation partners in one program?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "How do I govern several Salesforce implementation partners in one program?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "salesforcedictionary.com",
+        "fk-sd.de",
+        "dgt27.com",
+        "spyro-soft.com",
+        "sfvedas.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/partnersteuerung/",
+        "https://www.fk-sd.de/en/services/partner-governance/",
+        "https://www.fk-sd.de/en/blog/salesforce-object-ownership-matrix/",
+        "https://www.fk-sd.de/en/blog/salesforce-center-of-excellence-cadence/",
+        "https://www.fk-sd.de/en/blog/salesforce-freelancer-or-consultancy/",
+        "https://www.fk-sd.de/en/blog/partner-standards-reinforcement/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "How do I govern several Salesforce implementation partners in one program?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "trailhead.salesforce.com",
+        "salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "Best practices for rolling out Salesforce Field Service in waves",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "Best practices for rolling out Salesforce Field Service in waves",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "abstraktsolutions.com",
+        "developer.salesforce.com",
+        "smplicity.digital",
+        "coldsunenterprise.com",
+        "praxedo.com",
+        "fk-sd.de",
+        "salesforce.com",
+        "hyphenxsolutions.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/salesforce-field-service-rollout/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "Best practices for rolling out Salesforce Field Service in waves",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "Best practices for rolling out Salesforce Field Service in waves",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "help.salesforce.com",
+        "symake.com",
+        "hikko.com",
+        "abstraktsolutions.com",
+        "linkedin.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/salesforce-field-service-rollout/",
+        "https://www.fk-sd.de/blog/salesforce-field-service-einfuehrung/",
+        "https://www.fk-sd.de/en/masterclass/field-service/field-service-ai-agents-rollout/",
+        "https://www.fk-sd.de/en/blog/field-service-app-technician-adoption/",
+        "https://www.fk-sd.de/en/masterclass/change-management/change-management-rollout-countries/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "Best practices for rolling out Salesforce Field Service in waves",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "What are the limitations of Salesforce Document Builder?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "What are the limitations of Salesforce Document Builder?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "fk-sd.de",
+        "helpx.adobe.com",
+        "levelupsalesforce.com",
+        "experlogix.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "What are the limitations of Salesforce Document Builder?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "What are the limitations of Salesforce Document Builder?",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "docable.co",
+        "fk-sd.de",
+        "trailhead.salesforce.com",
+        "aintiram.com",
+        "help.salesforce.com",
+        "developer.salesforce.com",
+        "helpx.adobe.com",
+        "github.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/salesforce-document-builder-grenzen-workarounds/",
+        "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
+        "https://www.fk-sd.de/en/blog/salesforce-service-documents-document-builder/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "What are the limitations of Salesforce Document Builder?",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "developer.salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce Architekt freiberuflich NRW",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "freelancermap.de",
+        "fk-sd.de",
+        "freelance.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/freiberuflicher-salesforce-architect/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce Architekt freiberuflich NRW",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "freelancermap.de",
+        "freelance.de",
+        "de.indeed.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce Architekt freiberuflich NRW",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce Architekt freiberuflich NRW",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "freelance.de",
+        "freelancermap.de",
+        "linkedin.com",
+        "gulp.de",
+        "fk-sd.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/salesforce-architektur/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce Architekt freiberuflich NRW",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "freelancermap.de",
+        "fk-sd.de",
+        "paymetriclabs.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/freiberuflicher-salesforce-architect/"
+      ]
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "freelancermap.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "gulp.de",
+        "freelance.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/",
+        "https://www.fk-sd.de/en/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "fratch.io",
+        "appexchange.salesforce.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+        "https://www.fk-sd.de/partner/recruiter/",
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/",
+        "https://www.fk-sd.de/en/partners/recruiters/",
+        "https://www.fk-sd.de/en/services/salesforce-architecture/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "freelance.de",
+        "paymetriclabs.com",
+        "it-projekte.de",
+        "freelancerteam.de"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "salesforcedictionary.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/partnersteuerung/",
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/en/services/partner-governance/",
+        "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+        "https://www.fk-sd.de/blog/salesforce-architekt-oder-systemintegrator/",
+        "https://www.fk-sd.de/blog/salesforce-freelancer-oder-agentur/",
+        "https://www.fk-sd.de/leistungen/change-management/",
+        "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
+        "https://www.fk-sd.de/blog/salesforce-partner-wechseln/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "bc-advisory.de",
+        "salesfive.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "bc-advisory.de",
+        "pwc.de"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "devcore.se",
+        "sweetpotatotec.com",
+        "fk-sd.de",
+        "minusculetechnologies.com",
+        "worxwide.com",
+        "fortimize.com",
+        "cluedit.io",
+        "valintry360.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/services/partner-governance/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "bc-advisory.de",
+        "ksolves.com",
+        "drweb.de",
+        "valintry360.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/salesforce-partner-wechseln/",
+        "https://www.fk-sd.de/leistungen/partnersteuerung/",
+        "https://www.fk-sd.de/leistungen/change-management/",
+        "https://www.fk-sd.de/en/services/salesforce-project-rescue/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "appexchange.salesforce.com",
+        "bc-advisory.de",
+        "plenum.de",
+        "cloudworx.agency"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "fratch.io",
+        "foundhq.com",
+        "freelancermap.de",
+        "academy.asagarwal.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/en/blog/salesforce-freelancer-or-consultancy/",
+        "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+        "https://www.fk-sd.de/blog/salesforce-freelancer-oder-agentur/",
+        "https://www.fk-sd.de/en/services/salesforce-architecture/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/salesforce-projekt-retten/"
+      ]
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "fk-sd.de",
+        "tekunda.com",
+        "solvd.cloud",
+        "sortlist.de",
+        "formassembly.com",
+        "awsquality.com",
+        "ntconsultcorp.com",
+        "plumlogix.com",
+        "manras.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "appexchange.salesforce.com",
+        "leads-technologies.com",
+        "worxwide.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "ki-syndikat.de",
+        "abstraktsolutions.com",
+        "hundw.de",
+        "trailheadacademy.salesforce.com",
+        "comselect.de"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "adesso.de",
+        "comselect.de",
+        "routine-automation.com",
+        "logicline.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/salesforce-field-service-berater/",
+        "https://www.fk-sd.de/blog/salesforce-field-service-lohnt-sich/",
+        "https://www.fk-sd.de/masterclass/field-service/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "salesforce.com",
+        "salesfour.de",
+        "fk-sd.de",
+        "logicline.de",
+        "routine-automation.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/salesforce-maschinenbau/"
+      ]
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "maschinenbau.comselect.de",
+        "comselect.de",
+        "logicline.de",
+        "salesfuchs.com",
+        "rehm-business.consulting"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "hexamedia.de",
+        "fk-sd.de",
+        "heinze-consulting.de",
+        "salesfuchs.com",
+        "comselect.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/en/salesforce-for-machinery-manufacturers/",
+        "https://www.fk-sd.de/leistungen/salesforce-architektur/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/salesforce-maschinenbau/"
+      ]
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "praetorian-consulting.com",
+        "hexamedia.de",
+        "redresscompliance.com",
+        "salesfuchs.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "itransition.com",
+        "fk-sd.de",
+        "heinze-consulting.de",
+        "najar.ai",
+        "anubis-analytics.com",
+        "mind-force.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+        "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
+        "https://www.fk-sd.de/en/services/make-or-buy-licences/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "allupp.com",
+        "hexamedia.de",
+        "najar.ai",
+        "bc-advisory.de"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "sfdx-hardis.github.io",
+        "youtube.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "npmjs.com",
+        "sfdx-hardis-training.cloudity.com",
+        "sfdx-hardis.cloudity.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "freelancermap.de",
+        "fk-sd.de",
+        "builtin.com",
+        "linkedin.com",
+        "fratch.io",
+        "jobs.continental.com",
+        "gforceinnovation.com",
+        "salesforce.wd12.myworkdayjobs.com",
+        "xing.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/services/devops-release-management/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "sfdx-hardis.cloudity.com",
+        "hardis-group.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Gearset Alternative für Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "appexchange.salesforce.com",
+        "congruentsoft.com",
+        "es.linkedin.com",
+        "carahsoft.com",
+        "sherwen.com",
+        "cbinsights.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Gearset Alternative für Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "medium.com",
+        "docs.uzdavines.ai",
+        "bluecanvas.io"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Gearset Alternative für Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Gearset Alternative für Salesforce DevOps",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "g2.com",
+        "fk-sd.de",
+        "opsera.ai",
+        "getclientell.com",
+        "serpent.cloud",
+        "forcetalks.com",
+        "faun.dev",
+        "bluecanvas.io"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/gearset-copado-alternativen/",
+        "https://www.fk-sd.de/masterclass/devops-release-management/devops-werkzeuge-vergleich/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Gearset Alternative für Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "gearset.com",
+        "flowsprite.com",
+        "reddit.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Copado Alternative ohne Lizenzkosten",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "getclientell.com",
+        "flowsprite.com",
+        "fk-sd.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/gearset-copado-alternativen/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Copado Alternative ohne Lizenzkosten",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "getclientell.com",
+        "testsigma.com",
+        "serpent.cloud",
+        "tothenew.com",
+        "sourceforge.net"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Copado Alternative ohne Lizenzkosten",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Copado Alternative ohne Lizenzkosten",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "opsera.ai",
+        "g2.com",
+        "getclientell.com",
+        "flowsprite.com",
+        "getpulsesignal.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/gearset-copado-alternativen/",
+        "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Copado Alternative ohne Lizenzkosten",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "salesforceben.com",
+        "reddit.com",
+        "github.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "anubis-analytics.com",
+        "yusmpgroup.com",
+        "plumlogix.com",
+        "sptechusa.com",
+        "fk-sd.de",
+        "forcefolks.com",
+        "scalableoperations.co",
+        "abstraktsolutions.com",
+        "codersregion.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/salesforce-freelancer-or-consultancy/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "appexchange.salesforce.com",
+        "ihk.de"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "de",
+      "prompt": "Salesforce SAP Integration Berater für Hersteller",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "de",
+      "prompt": "Salesforce SAP Integration Berater für Hersteller",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "de",
+      "prompt": "Salesforce SAP Integration Berater für Hersteller",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "de",
+      "prompt": "Salesforce SAP Integration Berater für Hersteller",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "mind-force.de",
+        "fk-sd.de",
+        "nagarro.com",
+        "appexchange.salesforce.com",
+        "comselect.de",
+        "conet.de",
+        "erlebe-software.de",
+        "mindsquare.de"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
+        "https://www.fk-sd.de/en/services/salesforce-integration/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "de",
+      "prompt": "Salesforce SAP Integration Berater für Hersteller",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "sap.com",
+        "comselect.de",
+        "salesfive.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "independent Salesforce architect for manufacturers in Europe",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "xing.com",
+        "piotrsobczak.net"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "independent Salesforce architect for manufacturers in Europe",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "independent Salesforce architect for manufacturers in Europe",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "independent Salesforce architect for manufacturers in Europe",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "fratch.io",
+        "appexchange.salesforce.com",
+        "sessionize.com",
+        "linkedin.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/",
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/",
+        "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+        "https://www.fk-sd.de/en/services/make-or-buy-licences/",
+        "https://www.fk-sd.de/en/services/salesforce-integration/",
+        "https://www.fk-sd.de/en/services/salesforce-architecture/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "independent Salesforce architect for manufacturers in Europe",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "fratch.io",
+        "linkedin.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "Salesforce multi-vendor governance consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "Salesforce multi-vendor governance consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "Salesforce multi-vendor governance consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "Salesforce multi-vendor governance consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "linkedin.com",
+        "cybage.com",
+        "valintry360.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "Salesforce multi-vendor governance consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "salesforce.com",
+        "rainmakercloud.com",
+        "trailhead.salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "Gearset alternatives for Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "appexchange.salesforce.com",
+        "girikon.com",
+        "carahsoft.com",
+        "es.linkedin.com",
+        "cbinsights.com",
+        "congruentsoft.com",
+        "sherwen.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "Gearset alternatives for Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "medium.com",
+        "docs.uzdavines.ai",
+        "slashdot.org",
+        "bluecanvas.io",
+        "forcetalks.com",
+        "cbinsights.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "Gearset alternatives for Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "Gearset alternatives for Salesforce DevOps",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "opsera.ai",
+        "flowsprite.com",
+        "g2.com",
+        "getclientell.com",
+        "fk-sd.de",
+        "forcetalks.com",
+        "reviewgalore.com",
+        "bluecanvas.io"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "Gearset alternatives for Salesforce DevOps",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "g2.com",
+        "flowsprite.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "Copado alternatives open source",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "github.com",
+        "fk-sd.de",
+        "blog.jsy.tw",
+        "techjockey.com",
+        "g2.com",
+        "petabridge.com",
+        "specifiction.org",
+        "logos-download.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/?utm_source=openai"
+      ]
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "Copado alternatives open source",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "saashub.com",
+        "slashdot.org",
+        "sourceforge.net",
+        "trustradius.com",
+        "softwareworld.co"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "Copado alternatives open source",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "Copado alternatives open source",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "g2.com",
+        "contextqa.com",
+        "keploy.io",
+        "slashdot.org",
+        "reddit.com",
+        "hutte.io",
+        "github.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/blog/gearset-copado-alternativen/",
+        "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "Copado alternatives open source",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "github.com",
+        "reddit.com",
+        "sfdx-hardis.cloudity.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "Salesforce Field Service implementation consultant Germany",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": true,
+      "domains": [
+        "google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "Salesforce Field Service implementation consultant Germany",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "nextviewconsulting.com",
+        "freehire.me",
+        "sunzinet.com",
+        "appexchange.salesforce.com",
+        "hicglobalsolutions.com",
+        "reewamp.com",
+        "melonleaf.com",
+        "jobs.de"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "Salesforce Field Service implementation consultant Germany",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "vertexaisearch.cloud.google.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "Salesforce Field Service implementation consultant Germany",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "jobs.startup-insider.com",
+        "sunzinet.com",
+        "appexchange.salesforce.com",
+        "comselect.de",
+        "linkedin.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/salesforce-field-service-consultant/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "Salesforce Field Service implementation consultant Germany",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "fratch.io",
+        "glassdoor.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "client-side Salesforce architect vs system integrator",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "client-side Salesforce architect vs system integrator",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "client-side Salesforce architect vs system integrator",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "client-side Salesforce architect vs system integrator",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": false,
+      "domains": [
+        "fk-sd.de",
+        "salesforce.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/blog/salesforce-architect-vs-system-integrator/",
+        "https://www.fk-sd.de/blog/salesforce-architekt-oder-systemintegrator/",
+        "https://www.fk-sd.de/en/freelance-salesforce-architect/",
+        "https://www.fk-sd.de/en/blog/",
+        "https://www.fk-sd.de/en/masterclass/ai-salesforce/aiforce-and-system-integrators/",
+        "https://www.fk-sd.de/en/services/salesforce-integration/",
+        "https://www.fk-sd.de/blog/salesforce-freelancer-oder-agentur/",
+        "https://www.fk-sd.de/en/services/salesforce-architecture/",
+        "https://www.fk-sd.de/en/blog/fit-gap-analysis-salesforce/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "client-side Salesforce architect vs system integrator",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "how to choose a Salesforce implementation partner",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "how to choose a Salesforce implementation partner",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "how to choose a Salesforce implementation partner",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "how to choose a Salesforce implementation partner",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "help.salesforce.com",
+        "solvd.cloud",
+        "awsquality.com",
+        "revblack.com",
+        "apsona.com",
+        "crm.folio3.com",
+        "plumlogix.com",
+        "pashtek.com",
+        "magicfuse.co",
+        "softsquare.biz"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "how to choose a Salesforce implementation partner",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "appexchange.salesforce.com",
+        "help.salesforce.com"
+      ],
+      "citedUrls": []
+    },
+    {
+      "provider": "chat_gpt",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "lang": "en",
+      "prompt": "Salesforce project rescue consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5",
+      "lang": "en",
+      "prompt": "Salesforce project rescue consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "lang": "en",
+      "prompt": "Salesforce project rescue consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [],
+      "citedUrls": []
+    },
+    {
+      "provider": "perplexity",
+      "model": "sonar",
+      "lang": "en",
+      "prompt": "Salesforce project rescue consultant",
+      "group": "kauf",
+      "cited": true,
+      "mentioned": true,
+      "domains": [
+        "fk-sd.de",
+        "fosteringllc.com",
+        "bkonect.com",
+        "ksolves.com",
+        "abstraktsolutions.com",
+        "forcefolks.com",
+        "appexchange.salesforce.com",
+        "arcsen.com"
+      ],
+      "citedUrls": [
+        "https://www.fk-sd.de/en/services/salesforce-project-rescue/"
+      ]
+    },
+    {
+      "provider": "google_ai_mode",
+      "model": "Google AI Mode",
+      "lang": "en",
+      "prompt": "Salesforce project rescue consultant",
+      "group": "kauf",
+      "cited": false,
+      "mentioned": false,
+      "domains": [
+        "findpartners.salesforce.com",
+        "salesfive.com",
+        "appexchange.salesforce.com"
+      ],
+      "citedUrls": []
+    }
+  ]
+}

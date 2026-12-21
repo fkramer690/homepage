@@ -1,38 +1,30 @@
 [
  {
   "domain": "fk-sd.de",
-  "citations": 57
+  "citations": 58
  },
  {
   "domain": "vertexaisearch.cloud.google.com",
   "citations": 22
  },
  {
-  "domain": "salesforce.com",
-  "citations": 21
- },
- {
   "domain": "help.salesforce.com",
-  "citations": 21
+  "citations": 19
  },
  {
-  "domain": "freelance.de",
-  "citations": 12
- },
- {
-  "domain": "fratch.io",
-  "citations": 11
- },
- {
-  "domain": "linkedin.com",
-  "citations": 9
- },
- {
-  "domain": "g2.com",
-  "citations": 8
+  "domain": "salesforce.com",
+  "citations": 17
  },
  {
   "domain": "appexchange.salesforce.com",
+  "citations": 15
+ },
+ {
+  "domain": "fratch.io",
+  "citations": 9
+ },
+ {
+  "domain": "freelancermap.de",
   "citations": 8
  },
  {
@@ -40,19 +32,15 @@
   "citations": 8
  },
  {
-  "domain": "comselect.de",
+  "domain": "linkedin.com",
   "citations": 8
  },
  {
-  "domain": "sfdx-hardis.cloudity.com",
-  "citations": 8
- },
- {
-  "domain": "bc-advisory.de",
+  "domain": "freelance.de",
   "citations": 7
  },
  {
-  "domain": "logicline.de",
+  "domain": "g2.com",
   "citations": 7
  },
  {
@@ -60,23 +48,35 @@
   "citations": 7
  },
  {
-  "domain": "freelancermap.de",
+  "domain": "comselect.de",
+  "citations": 7
+ },
+ {
+  "domain": "bc-advisory.de",
+  "citations": 6
+ },
+ {
+  "domain": "salesfive.com",
+  "citations": 6
+ },
+ {
+  "domain": "sfdx-hardis.cloudity.com",
+  "citations": 6
+ },
+ {
+  "domain": "getclientell.com",
   "citations": 6
  },
  {
   "domain": "serpent.cloud",
-  "citations": 6
+  "citations": 5
  },
  {
-  "domain": "flosum.com",
-  "citations": 6
+  "domain": "developer.salesforce.com",
+  "citations": 5
  },
  {
   "domain": "reddit.com",
-  "citations": 6
- },
- {
-  "domain": "gulp.de",
   "citations": 5
  }
 ]

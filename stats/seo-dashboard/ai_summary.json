@@ -198,5 +198,45 @@
   "answers": 37,
   "cited": 12,
   "mentioned": 13
+ },
+ {
+  "key": "2026-12-21:chat_gpt",
+  "date": "2026-12-21",
+  "provider": "chat_gpt",
+  "answers": 37,
+  "cited": 10,
+  "mentioned": 11
+ },
+ {
+  "key": "2026-12-21:claude",
+  "date": "2026-12-21",
+  "provider": "claude",
+  "answers": 37,
+  "cited": 8,
+  "mentioned": 2
+ },
+ {
+  "key": "2026-12-21:gemini",
+  "date": "2026-12-21",
+  "provider": "gemini",
+  "answers": 37,
+  "cited": 0,
+  "mentioned": 7
+ },
+ {
+  "key": "2026-12-21:perplexity",
+  "date": "2026-12-21",
+  "provider": "perplexity",
+  "answers": 37,
+  "cited": 35,
+  "mentioned": 15
+ },
+ {
+  "key": "2026-12-21:google_ai_mode",
+  "date": "2026-12-21",
+  "provider": "google_ai_mode",
+  "answers": 37,
+  "cited": 5,
+  "mentioned": 5
  }
 ]
