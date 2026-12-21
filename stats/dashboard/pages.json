@@ -6,13 +6,13 @@
  },
  {
   "page": "/",
-  "pageviews": 60,
-  "visits": 60
+  "pageviews": 50,
+  "visits": 50
  },
  {
   "page": "/en/blog/what-is-agentforce/",
-  "pageviews": 50,
-  "visits": 50
+  "pageviews": 40,
+  "visits": 40
  },
  {
   "page": "/en/blog/manufacturing-cloud-global-rollout/",
@@ -43,11 +43,6 @@
   "page": "/en/blog/ai-coding-costs-salesforce-project/",
   "pageviews": 20,
   "visits": 20
- },
- {
-  "page": "/en/blog/asset-service-lifecycle-management-add-on/",
-  "pageviews": 10,
-  "visits": 10
  },
  {
   "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
@@ -81,6 +76,11 @@
  },
  {
   "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
   "pageviews": 10,
   "visits": 10
  },

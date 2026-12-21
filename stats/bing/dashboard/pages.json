@@ -2,32 +2,32 @@
  {
   "page": "https://www.fk-sd.de/blog/change-kurve/",
   "clicks": 0,
-  "impressions": 113,
-  "position": 7.2
+  "impressions": 125,
+  "position": 7.3
  },
  {
   "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
   "clicks": 1,
-  "impressions": 92,
-  "position": 6.7
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
-  "clicks": 0,
-  "impressions": 53,
-  "position": 7.1
+  "impressions": 121,
+  "position": 6.5
  },
  {
   "page": "https://www.fk-sd.de/blog/change-management-modelle/",
   "clicks": 1,
-  "impressions": 50,
-  "position": 5.1
+  "impressions": 61,
+  "position": 5.3
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
+  "clicks": 0,
+  "impressions": 56,
+  "position": 7.2
  },
  {
   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
   "clicks": 0,
-  "impressions": 22,
-  "position": 6.8
+  "impressions": 26,
+  "position": 7
  },
  {
   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
@@ -36,16 +36,16 @@
   "position": 9.1
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 7.2
- },
- {
   "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
   "clicks": 0,
-  "impressions": 10,
+  "impressions": 12,
   "position": 6.9
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 7.3
  },
  {
   "page": "https://www.fk-sd.de/blog/hypercare-phase-salesforce-go-live/",
@@ -78,6 +78,12 @@
   "position": 7.6
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 3.8
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
   "clicks": 0,
   "impressions": 7,
@@ -96,16 +102,16 @@
   "position": 6.2
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 4.3
+ },
+ {
   "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
   "clicks": 0,
   "impressions": 6,
   "position": 4.5
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 3.3
  },
  {
   "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
@@ -120,28 +126,28 @@
   "position": 6.4
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 5.6
+ },
+ {
   "page": "https://www.fk-sd.de/blog/nachbestellen-b2b-shop-vorlagen/",
   "clicks": 0,
   "impressions": 4,
   "position": 7
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 4.5
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 5.5
- },
- {
   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
   "clicks": 0,
   "impressions": 4,
   "position": 4.5
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 7.8
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
@@ -180,25 +186,25 @@
   "position": 5.3
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6
- },
- {
   "page": "https://www.fk-sd.de/blog/kundenpreise-b2b-commerce-preisbuecher-erp/",
   "clicks": 0,
   "impressions": 3,
   "position": 3
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
   "clicks": 0,
   "impressions": 3,
-  "position": 7.3
+  "position": 6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 7
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
   "clicks": 0,
   "impressions": 3,
   "position": 7
@@ -240,6 +246,12 @@
   "position": 8.7
  },
  {
+  "page": "https://www.fk-sd.de/blog/salesforce-well-architected-framework-neu/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 6
+ },
+ {
   "page": "https://www.fk-sd.de/blog/b2b-commerce-preise-gmv-modell/",
   "clicks": 1,
   "impressions": 2,
@@ -252,34 +264,16 @@
   "position": 4
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5.5
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
   "clicks": 0,
   "impressions": 2,
   "position": 7
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
+  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
   "clicks": 0,
   "impressions": 2,
-  "position": 9
- },
- {
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
+  "position": 5.5
  },
  {
   "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
@@ -288,10 +282,16 @@
   "position": 28
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
   "clicks": 0,
   "impressions": 2,
-  "position": 9.5
+  "position": 10
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
  },
  {
   "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
