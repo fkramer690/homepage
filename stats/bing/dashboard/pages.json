@@ -186,22 +186,16 @@
   "position": 5.3
  },
  {
-  "page": "https://www.fk-sd.de/blog/kundenpreise-b2b-commerce-preisbuecher-erp/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 3
- },
- {
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
   "clicks": 0,
   "impressions": 3,
   "position": 6
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
+  "page": "https://www.fk-sd.de/blog/kundenpreise-b2b-commerce-preisbuecher-erp/",
   "clicks": 0,
   "impressions": 3,
-  "position": 7
+  "position": 3
  },
  {
   "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
@@ -210,16 +204,22 @@
   "position": 7
  },
  {
-  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
   "clicks": 0,
   "impressions": 3,
-  "position": 8
+  "position": 7
  },
  {
   "page": "https://www.fk-sd.de/masterclass/ki-salesforce/kosten-und-token/",
   "clicks": 0,
   "impressions": 3,
   "position": 10
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8
  },
  {
   "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
@@ -282,16 +282,16 @@
   "position": 9
  },
  {
-  "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 28
- },
- {
   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
   "clicks": 0,
   "impressions": 2,
   "position": 10
+ },
+ {
+  "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 28
  },
  {
   "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",

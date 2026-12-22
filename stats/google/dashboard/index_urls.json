@@ -16,7 +16,7 @@
  {
   "url": "https://www.fk-sd.de/blog/account-forecasting-absatzprognose-vertrieb/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -114,7 +114,7 @@
  {
   "url": "https://www.fk-sd.de/blog/agentforce-sap-auftragsstatus/",
   "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
+  "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -136,13 +136,13 @@
   "url": "https://www.fk-sd.de/blog/aiforce-salesforce-in-claude-und-slack/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-10-28",
+  "lastCrawl": "2026-12-22",
   "googleCanonical": null
  },
  {
   "url": "https://www.fk-sd.de/blog/altes-erp-ohne-api-ki-agenten/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -311,7 +311,7 @@
   "url": "https://www.fk-sd.de/blog/change-management-salesforce-einfuehrung/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-11-03",
+  "lastCrawl": "2026-12-22",
   "googleCanonical": null
  },
  {
@@ -569,15 +569,15 @@
  {
   "url": "https://www.fk-sd.de/blog/garantie-pruefagent-winter-27/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
  {
   "url": "https://www.fk-sd.de/blog/garantieansprueche-haendler-salesforce/",
-  "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -653,7 +653,7 @@
  {
   "url": "https://www.fk-sd.de/blog/ki-generierten-salesforce-code-pruefen/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -723,7 +723,7 @@
  {
   "url": "https://www.fk-sd.de/blog/manufacturing-cloud-kundenportal/",
   "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
+  "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -1081,7 +1081,7 @@
   "url": "https://www.fk-sd.de/blog/salesforce-cpq-verkaufsende-status/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-10-29",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -1122,7 +1122,7 @@
  {
   "url": "https://www.fk-sd.de/blog/salesforce-field-service-einfuehrung/",
   "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
+  "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -1164,7 +1164,7 @@
  {
   "url": "https://www.fk-sd.de/blog/salesforce-field-service-terminplanung-automatisieren/",
   "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
+  "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -1612,7 +1612,7 @@
  {
   "url": "https://www.fk-sd.de/en/blog/agentforce-yes-or-no-manufacturers/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -1753,7 +1753,7 @@
   "url": "https://www.fk-sd.de/en/blog/b2b-commerce-sap-data-flows/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-10-29",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -2080,9 +2080,9 @@
  },
  {
   "url": "https://www.fk-sd.de/en/blog/field-service-multiday-jobs-crews-commissioning/",
-  "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-22",
   "googleCanonical": null
  },
  {
@@ -2109,7 +2109,7 @@
  {
   "url": "https://www.fk-sd.de/en/blog/fit-gap-analysis-salesforce/",
   "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
+  "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -2467,7 +2467,7 @@
   "url": "https://www.fk-sd.de/en/blog/revenue-cloud-worth-it-manufacturers/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-10-29",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -2502,7 +2502,7 @@
   "url": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-10-27",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -2558,7 +2558,7 @@
   "url": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-10-26",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -2964,7 +2964,7 @@
   "url": "https://www.fk-sd.de/en/blog/why-devops-matters-salesforce-enterprise/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-10-26",
+  "lastCrawl": "2026-12-22",
   "googleCanonical": null
  },
  {
@@ -3039,9 +3039,9 @@
  },
  {
   "url": "https://www.fk-sd.de/en/masterclass/ai-salesforce/external-coding-agents/",
-  "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
-  "lastCrawl": null,
+  "verdict": "PASS",
+  "coverage": "Submitted and indexed",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -3216,7 +3216,7 @@
   "url": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-12-05",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -3503,7 +3503,7 @@
   "url": "https://www.fk-sd.de/leistungen/change-management/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-12-04",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -3545,7 +3545,7 @@
   "url": "https://www.fk-sd.de/leistungen/salesforce-projekt-retten/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-11-18",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -3559,7 +3559,7 @@
   "url": "https://www.fk-sd.de/masterclass/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-11-09",
+  "lastCrawl": "2026-12-21",
   "googleCanonical": null
  },
  {
@@ -3846,7 +3846,7 @@
   "url": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-11-09",
+  "lastCrawl": "2026-12-22",
   "googleCanonical": null
  },
  {

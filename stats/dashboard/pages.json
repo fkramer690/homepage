@@ -6,8 +6,8 @@
  },
  {
   "page": "/",
-  "pageviews": 50,
-  "visits": 50
+  "pageviews": 60,
+  "visits": 60
  },
  {
   "page": "/en/blog/what-is-agentforce/",
@@ -35,14 +35,14 @@
   "visits": 20
  },
  {
-  "page": "/masterclass/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
   "page": "/en/blog/ai-coding-costs-salesforce-project/",
   "pageviews": 20,
   "visits": 20
+ },
+ {
+  "page": "/masterclass/",
+  "pageviews": 20,
+  "visits": 10
  },
  {
   "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
@@ -60,12 +60,12 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/ai-rules-file-salesforce-repository/",
+  "page": "/en/",
   "pageviews": 10,
-  "visits": 0
+  "visits": 10
  },
  {
-  "page": "/en/",
+  "page": "/blog/copado-gearset-provar-ki-agenten/",
   "pageviews": 10,
   "visits": 10
  },
@@ -75,7 +75,7 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "page": "/impressum/",
   "pageviews": 10,
   "visits": 10
  },
@@ -85,7 +85,7 @@
   "visits": 10
  },
  {
-  "page": "/blog/copado-gearset-provar-ki-agenten/",
+  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
   "pageviews": 10,
   "visits": 10
  },

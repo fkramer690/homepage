@@ -6,7 +6,7 @@
  },
  {
   "country": "US",
-  "pageviews": 220,
+  "pageviews": 210,
   "visits": 210
  },
  {
@@ -20,17 +20,17 @@
   "visits": 0
  },
  {
+  "country": "PL",
+  "pageviews": 40,
+  "visits": 40
+ },
+ {
   "country": "GB",
   "pageviews": 20,
   "visits": 20
  },
  {
   "country": "IN",
-  "pageviews": 20,
-  "visits": 20
- },
- {
-  "country": "PL",
   "pageviews": 20,
   "visits": 20
  },

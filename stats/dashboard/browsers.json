@@ -6,8 +6,8 @@
  },
  {
   "browser": "Chrome",
-  "pageviews": 280,
-  "visits": 190
+  "pageviews": 300,
+  "visits": 210
  },
  {
   "browser": "Edge",
@@ -25,12 +25,12 @@
   "visits": 30
  },
  {
-  "browser": "ChromeMobile",
-  "pageviews": 20,
+  "browser": "MobileSafari",
+  "pageviews": 10,
   "visits": 10
  },
  {
-  "browser": "MobileSafari",
+  "browser": "ChromeMobile",
   "pageviews": 10,
   "visits": 10
  }
