@@ -904,6 +904,16 @@ const drawings: Record<string, Drawing> = {
     ${[l('ERP user · permission set', 'ERP-Benutzer · Permission Set'), l('Middleware user · perm. set', 'Middleware · Permission Set'), l('Marketing user · perm. set', 'Marketing · Permission Set')].map((s, i) => box(172, 28 + i * 24, 130, 18, C) + t(237, 40 + i * 24, s, { size: 6.5, anchor: 'middle' })).join('')}
     ${tag(18, 128, 150, l('5 licences included', '5 Lizenzen inklusive'))}${t(178, 141, l('API only · OAuth', 'nur API · OAuth'), { size: 7 })}`,
 
+  'salesforce-client-credentials-rare-jobs': (l) => `
+    ${t(18, 18, l('RARE JOBS', 'SELTENE JOBS'), { fill: D, size: 7 })}${t(112, 30, l('NEW TOKEN EACH RUN', 'NEUES TOKEN JE LAUF'), { fill: C, size: 7 })}
+    ${[l('monthly · BI', 'monatlich · BI'), l('quarterly · MW', 'Quartal · MW'), l('annual · ETL', 'jährlich · ETL')].map((s, i) => box(18, 28 + i * 24, 70, 18) + t(53, 40 + i * 24, s, { size: 6.5, anchor: 'middle' })).join('')}
+    <path d="M88 37H98V61M88 61H98M88 85H98V61" fill="none" stroke="${G}" stroke-width="1.2"/>
+    ${arrow(98, 61, 112)}
+    ${box(112, 40, 90, 44)}${t(157, 58, 'MY DOMAIN', { fill: D, size: 7, anchor: 'middle' })}${t(157, 72, l('client ID + secret', 'Client-ID + Secret'), { size: 6.5, anchor: 'middle' })}
+    ${arrow(202, 62, 216, C)}
+    ${box(216, 40, 88, 44, C)}${t(260, 58, l('RUN-AS USER', 'RUN-AS-BENUTZER'), { fill: D, size: 7, anchor: 'middle' })}${t(260, 72, l('1 per integration', '1 je Schnittstelle'), { fill: C, size: 6.5, anchor: 'middle' })}
+    ${tag(18, 122, 130, l('no refresh token', 'kein Refresh Token'))}${t(158, 135, l('vault · staged rotation', 'Tresor · Secret-Wechsel'), { size: 7 })}`,
+
   'salesforce-password-integrations-2027': (l) => `
     ${box(22, 56, 80, 48)}${t(62, 77, l('INTEGRATION', 'SCHNITTSTELLE'), { fill: D, anchor: 'middle' })}${t(62, 91, 'ERP · middleware', { size: 7, anchor: 'middle' })}
     ${box(218, 56, 80, 48)}${t(258, 77, 'SALESFORCE', { fill: D, anchor: 'middle' })}${t(258, 91, 'connected app', { size: 7, anchor: 'middle' })}
