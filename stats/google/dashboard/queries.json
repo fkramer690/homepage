@@ -14,7 +14,7 @@
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 137,
+  "impressions": 138,
   "position": 60.9
  },
  {
@@ -104,8 +104,8 @@
  {
   "query": "nearshore teams",
   "clicks": 0,
-  "impressions": 44,
-  "position": 46.4
+  "impressions": 45,
+  "position": 46.7
  },
  {
   "query": "salesforce release schedule",
@@ -240,6 +240,12 @@
   "position": 4.6
  },
  {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 27,
+  "position": 12.9
+ },
+ {
   "query": "field service erp",
   "clicks": 0,
   "impressions": 26,
@@ -250,12 +256,6 @@
   "clicks": 0,
   "impressions": 26,
   "position": 9.3
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 26,
-  "position": 12.8
  },
  {
   "query": "manufacturing cloud implementeren",
@@ -570,6 +570,12 @@
   "position": 15
  },
  {
+  "query": "salesforce change management",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 20.7
+ },
+ {
   "query": "salesforce konfiguration",
   "clicks": 0,
   "impressions": 13,
@@ -610,12 +616,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 15.4
- },
- {
-  "query": "salesforce change management",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 21.4
  },
  {
   "query": "salesforce consultancy nearshore",
@@ -876,6 +876,12 @@
   "position": 12.8
  },
  {
+  "query": "what licenses do i need to use b2b commerce in commerce cloud?",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 3.8
+ },
+ {
   "query": "agentforce maschinenbau",
   "clicks": 0,
   "impressions": 8,
@@ -886,6 +892,18 @@
   "clicks": 0,
   "impressions": 8,
   "position": 51.1
+ },
+ {
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 17.3
+ },
+ {
+  "query": "change curve",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 23
  },
  {
   "query": "cpq revenue cloud integration",
@@ -936,6 +954,12 @@
   "position": 14.3
  },
  {
+  "query": "salesforce dx mcp",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 7.8
+ },
+ {
   "query": "salesforce release management tools",
   "clicks": 0,
   "impressions": 8,
@@ -978,12 +1002,6 @@
   "position": 55
  },
  {
-  "query": "bytte salesforce partner",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 16.7
- },
- {
   "query": "click software field service",
   "clicks": 0,
   "impressions": 7,
@@ -1020,16 +1038,16 @@
   "position": 2.6
  },
  {
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 46.3
+ },
+ {
   "query": "salesforce architektur",
   "clicks": 0,
   "impressions": 7,
   "position": 18.9
- },
- {
-  "query": "salesforce dx mcp",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 7.4
  },
  {
   "query": "salesforce projektmanagement",
@@ -1098,12 +1116,6 @@
   "position": 32.3
  },
  {
-  "query": "change curve",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 22
- },
- {
   "query": "choose the right qsr cdp implementation partner",
   "clicks": 0,
   "impressions": 6,
@@ -1144,12 +1156,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 19.5
- },
- {
-  "query": "nearshore team",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 44.5
  },
  {
   "query": "produktdaten api",
@@ -1338,12 +1344,6 @@
   "position": 7.6
  },
  {
-  "query": "what licenses do i need to use b2b commerce in commerce cloud?",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 4.2
- },
- {
   "query": "\"agentforce for service\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
   "clicks": 0,
   "impressions": 4,
@@ -1482,6 +1482,12 @@
   "position": 62.8
  },
  {
+  "query": "how to change curve",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 7.3
+ },
+ {
   "query": "key user training",
   "clicks": 0,
   "impressions": 4,
@@ -1572,6 +1578,12 @@
   "position": 23.3
  },
  {
+  "query": "salesforce dx mcp server",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 10.8
+ },
+ {
   "query": "salesforce field service management",
   "clicks": 0,
   "impressions": 4,
@@ -1624,6 +1636,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 43.8
+ },
+ {
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 8.3
  },
  {
   "query": "\"agentforce 360\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -1818,6 +1836,12 @@
   "position": 6.3
  },
  {
+  "query": "kübler ross kurve",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 50.3
+ },
+ {
   "query": "lösungsdesign",
   "clicks": 0,
   "impressions": 3,
@@ -1890,12 +1914,6 @@
   "position": 25.3
  },
  {
-  "query": "salesforce dx mcp server",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 9.3
- },
- {
   "query": "salesforce ki tools",
   "clicks": 0,
   "impressions": 3,
@@ -1948,6 +1966,12 @@
   "clicks": 0,
   "impressions": 3,
   "position": 70.7
+ },
+ {
+  "query": "salesforce releases",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 27
  },
  {
   "query": "salesforce vertriebsprozess",
@@ -2014,12 +2038,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 7.3
- },
- {
-  "query": "what are the supported models in agentforce?",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 8.3
  },
  {
   "query": "which vendor can verify part numbers and provide documentation?",
@@ -2304,12 +2322,6 @@
   "position": 36.5
  },
  {
-  "query": "how to change curve",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7.5
- },
- {
   "query": "how to choose a salesforce implementation partner",
   "clicks": 0,
   "impressions": 2,
@@ -2374,6 +2386,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 14
+ },
+ {
+  "query": "release management consulting",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 89
  },
  {
   "query": "release management devops",
@@ -2506,12 +2524,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 13
- },
- {
-  "query": "salesforce releases",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 23.5
  },
  {
   "query": "salesforce revenue cloud usage-based billing software",
@@ -3006,6 +3018,12 @@
   "position": 11
  },
  {
+  "query": "ducks change curve model",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 31
+ },
+ {
   "query": "dx mcp server",
   "clicks": 0,
   "impressions": 1,
@@ -3480,16 +3498,22 @@
   "position": 9
  },
  {
+  "query": "kubler ross change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 66
+ },
+ {
+  "query": "kubler ross change model",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 69
+ },
+ {
   "query": "kubler-ross model of change management",
   "clicks": 0,
   "impressions": 1,
   "position": 62
- },
- {
-  "query": "kübler ross kurve",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 69
  },
  {
   "query": "kübler-ross kurve",
@@ -3634,12 +3658,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 6
- },
- {
-  "query": "release management consulting",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 99
  },
  {
   "query": "release management in salesforce",
@@ -3876,6 +3894,12 @@
   "position": 25
  },
  {
+  "query": "salesforce lizenz",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
   "query": "salesforce lizenzen verwalten",
   "clicks": 0,
   "impressions": 1,
@@ -3898,6 +3922,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 28
+ },
+ {
+  "query": "salesforce next release",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 29
  },
  {
   "query": "salesforce order management vs linnworks pricing and total cost",
@@ -4144,6 +4174,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 90
+ },
+ {
+  "query": "the change curve in business",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 37
  },
  {
   "query": "the curve of change",
