@@ -1,74 +1,10 @@
 {
-  "generatedAt": "2026-12-23T04:51:38.900Z",
+  "generatedAt": "2026-12-23T12:15:56.274Z",
   "range": {
     "start": "2026-11-23",
     "end": "2026-12-23"
   },
-  "browsers": [
-    {
-      "count": 680,
-      "dimensions": {
-        "userAgentBrowser": "Unknown"
-      },
-      "sum": {
-        "visits": 680
-      }
-    },
-    {
-      "count": 290,
-      "dimensions": {
-        "userAgentBrowser": "Chrome"
-      },
-      "sum": {
-        "visits": 200
-      }
-    },
-    {
-      "count": 60,
-      "dimensions": {
-        "userAgentBrowser": "Edge"
-      },
-      "sum": {
-        "visits": 40
-      }
-    },
-    {
-      "count": 30,
-      "dimensions": {
-        "userAgentBrowser": "ChromeHeadless"
-      },
-      "sum": {
-        "visits": 30
-      }
-    },
-    {
-      "count": 30,
-      "dimensions": {
-        "userAgentBrowser": "Safari"
-      },
-      "sum": {
-        "visits": 30
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "userAgentBrowser": "MobileSafari"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "userAgentBrowser": "ChromeMobile"
-      },
-      "sum": {
-        "visits": 10
-      }
-    }
-  ],
+  "browsers": [],
   "countries": [
     {
       "count": 530,
@@ -424,214 +360,96 @@
       }
     }
   ],
-  "devices": [
-    {
-      "count": 1020,
-      "dimensions": {
-        "deviceType": "desktop"
-      },
-      "sum": {
-        "visits": 910
-      }
-    },
-    {
-      "count": 80,
-      "dimensions": {
-        "deviceType": "mobile"
-      },
-      "sum": {
-        "visits": 80
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "deviceType": "tablet"
-      },
-      "sum": {
-        "visits": 10
-      }
-    }
-  ],
+  "devices": [],
   "pages": [
     {
-      "count": 70,
-      "dimensions": {
-        "requestPath": "/en/blog/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 60,
-      "dimensions": {
-        "requestPath": "/"
-      },
-      "sum": {
-        "visits": 60
-      }
-    },
-    {
-      "count": 40,
-      "dimensions": {
-        "requestPath": "/en/blog/what-is-agentforce/"
-      },
-      "sum": {
-        "visits": 40
-      }
-    },
-    {
-      "count": 20,
-      "dimensions": {
-        "requestPath": "/en/blog/salesforce-architect-vs-system-integrator/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 20,
+      "count": 100,
       "dimensions": {
         "requestPath": "/en/blog/field-service-on-call-shifts/"
       },
       "sum": {
-        "visits": 20
+        "visits": 100
       }
     },
     {
-      "count": 20,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/blog/stakeholder-analyse/"
+        "requestPath": "/blog/asset-service-lifecycle-management-zusatz/"
       },
       "sum": {
-        "visits": 20
+        "visits": 100
       }
     },
     {
-      "count": 20,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/masterclass/"
+        "requestPath": "/en/blog/salesforce-sandbox-strategy-multiple-partners/"
       },
       "sum": {
-        "visits": 10
+        "visits": 100
       }
     },
     {
-      "count": 20,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/en/blog/ai-coding-costs-salesforce-project/"
+        "requestPath": "/en/masterclass/manufacturing-cloud/agreements-and-forecasting/"
       },
       "sum": {
-        "visits": 20
+        "visits": 100
       }
     },
     {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/en/blog/asset-service-lifecycle-management-add-on/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/en/masterclass/ai-salesforce/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/en/blog/multilingual-agentforce-agents-export-dealers/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/en/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
+      "count": 100,
       "dimensions": {
         "requestPath": "/en/masterclass/change-management/key-users-and-training/"
       },
       "sum": {
-        "visits": 10
+        "visits": 100
       }
     },
     {
-      "count": 10,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/en/blog/sandbox-customer-data-ai-coding-agents/"
+        "requestPath": "/blog/nearshore-teams-salesforce-acht-entwickler/"
       },
       "sum": {
-        "visits": 10
+        "visits": 100
       }
     },
     {
-      "count": 10,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/impressum/"
+        "requestPath": "/blog/b2b-store-laender-marken-haendler/"
       },
       "sum": {
-        "visits": 10
+        "visits": 100
       }
     },
     {
-      "count": 10,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/blog/copado-gearset-provar-ki-agenten/"
+        "requestPath": "/blog/forward-deployed-engineer-salesforce/"
       },
       "sum": {
-        "visits": 10
+        "visits": 100
       }
     },
     {
-      "count": 10,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/leistungen/"
+        "requestPath": "/"
       },
       "sum": {
-        "visits": 10
+        "visits": 100
       }
     },
     {
-      "count": 10,
+      "count": 100,
       "dimensions": {
-        "requestPath": "/blog/revenue-cloud-billing-oder-sap-rechnung/"
+        "requestPath": "/leistungen/change-management/"
       },
       "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/blog/vibe-coding-salesforce-prototyp-produktion/"
-      },
-      "sum": {
-        "visits": 10
+        "visits": 100
       }
     }
   ],

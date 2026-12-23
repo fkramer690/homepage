@@ -120,28 +120,28 @@
   "position": 6
  },
  {
-  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 3.3
- },
- {
   "query": "well architected framework salesforce",
   "clicks": 0,
   "impressions": 3,
   "position": 6.3
  },
  {
-  "query": "change-kurve y-achse, kompetenz, energie",
+  "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
   "clicks": 0,
   "impressions": 3,
-  "position": 3
+  "position": 3.3
  },
  {
   "query": "fk solution design gmbh",
   "clicks": 0,
   "impressions": 3,
   "position": 1
+ },
+ {
+  "query": "change-kurve y-achse, kompetenz, energie",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 3
  },
  {
   "query": "agentforce llm models reside in uae on hyperforce",
@@ -168,7 +168,7 @@
   "position": 9
  },
  {
-  "query": "scheduling console salesforce",
+  "query": "changekonzept nach lewin",
   "clicks": 0,
   "impressions": 2,
   "position": 8
@@ -186,22 +186,10 @@
   "position": 4
  },
  {
-  "query": "changekonzept nach lewin",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
   "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
   "clicks": 0,
   "impressions": 2,
   "position": 2
- },
- {
-  "query": "4-seiten-analyse nach stakeholder meetings",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
  },
  {
   "query": "salesforce well architected framework architect agent",
@@ -210,16 +198,34 @@
   "position": 7
  },
  {
-  "query": "salesforce agent context engine",
+  "query": "4-seiten-analyse nach stakeholder meetings",
   "clicks": 0,
   "impressions": 2,
-  "position": 7
+  "position": 8
+ },
+ {
+  "query": "scheduling console salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
  },
  {
   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
   "clicks": 0,
   "impressions": 2,
   "position": 7.5
+ },
+ {
+  "query": "salesforce agent context engine",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
  },
  {
   "query": "what is an fk in salesforce?",
@@ -234,22 +240,16 @@
   "position": 5
  },
  {
-  "query": "change kurve team",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
- },
- {
-  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
   "query": "fk-sd.de",
   "clicks": 0,
   "impressions": 2,
   "position": 2
+ },
+ {
+  "query": "change kurve team",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
  },
  {
   "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
@@ -270,6 +270,18 @@
   "position": 10
  },
  {
+  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "query": "fk solution design",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
   "query": "mcp server personenbezogene daten",
   "clicks": 0,
   "impressions": 2,
@@ -286,17 +298,5 @@
   "clicks": 0,
   "impressions": 2,
   "position": 9
- },
- {
-  "query": "salesforce dx mcp is end of life?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
- },
- {
-  "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
  }
 ]

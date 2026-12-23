@@ -104,7 +104,7 @@
  {
   "query": "nearshore teams",
   "clicks": 0,
-  "impressions": 45,
+  "impressions": 46,
   "position": 46.7
  },
  {
@@ -164,8 +164,8 @@
  {
   "query": "offline field service app",
   "clicks": 0,
-  "impressions": 35,
-  "position": 62.3
+  "impressions": 36,
+  "position": 62.7
  },
  {
   "query": "field service management software integration",
@@ -240,16 +240,16 @@
   "position": 4.6
  },
  {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 28,
+  "position": 12.9
+ },
+ {
   "query": "services scheduling dispatch",
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 27,
-  "position": 12.9
  },
  {
   "query": "manufacturing cloud implementeren",
@@ -300,6 +300,12 @@
   "position": 43.3
  },
  {
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 23,
+  "position": 10.3
+ },
+ {
   "query": "salesforce zertifizierte experten",
   "clicks": 0,
   "impressions": 23,
@@ -324,16 +330,16 @@
   "position": 49
  },
  {
-  "query": "salesforce project rescue company",
-  "clicks": 0,
-  "impressions": 21,
-  "position": 11
- },
- {
   "query": "solution design",
   "clicks": 0,
   "impressions": 21,
   "position": 52.7
+ },
+ {
+  "query": "change kurve",
+  "clicks": 0,
+  "impressions": 20,
+  "position": 48
  },
  {
   "query": "click field service",
@@ -358,12 +364,6 @@
   "clicks": 0,
   "impressions": 19,
   "position": 5.2
- },
- {
-  "query": "change kurve",
-  "clicks": 0,
-  "impressions": 19,
-  "position": 47.4
  },
  {
   "query": "cpq upgraden",
@@ -432,6 +432,12 @@
   "position": 16
  },
  {
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 6.7
+ },
+ {
   "query": "field software",
   "clicks": 0,
   "impressions": 17,
@@ -466,12 +472,6 @@
   "clicks": 0,
   "impressions": 16,
   "position": 76.5
- },
- {
-  "query": "what is the agent context engine in salesforce data 360?",
-  "clicks": 0,
-  "impressions": 16,
-  "position": 6.7
  },
  {
   "query": "what software manages preferred supplier lists in field service?",
@@ -546,6 +546,18 @@
   "position": 45.9
  },
  {
+  "query": "salesforce architektur klagenfurt",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 14.6
+ },
+ {
+  "query": "salesforce change management",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 20.1
+ },
+ {
   "query": "schedule salesforce help content publish and expire dates",
   "clicks": 0,
   "impressions": 14,
@@ -568,18 +580,6 @@
   "clicks": 0,
   "impressions": 13,
   "position": 35.3
- },
- {
-  "query": "salesforce architektur klagenfurt",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 15
- },
- {
-  "query": "salesforce change management",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 20.7
  },
  {
   "query": "salesforce consultancy nearshore",
@@ -684,6 +684,12 @@
   "position": 39.6
  },
  {
+  "query": "salesforce architektur linz",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 14
+ },
+ {
   "query": "salesforce dx mcp",
   "clicks": 0,
   "impressions": 11,
@@ -712,6 +718,12 @@
   "clicks": 0,
   "impressions": 11,
   "position": 71.8
+ },
+ {
+  "query": "switch salesforce partner",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 19.7
  },
  {
   "query": "b2b commerce platform with negotiable quotes",
@@ -780,10 +792,10 @@
   "position": 22.4
  },
  {
-  "query": "salesforce architektur linz",
+  "query": "salesforce architektur st. gallen",
   "clicks": 0,
   "impressions": 10,
-  "position": 14.4
+  "position": 13.7
  },
  {
   "query": "salesforce lizenz-verlängerung",
@@ -802,12 +814,6 @@
   "clicks": 0,
   "impressions": 10,
   "position": 5.9
- },
- {
-  "query": "switch salesforce partner",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 19.7
  },
  {
   "query": "what llms does agentforce use and can enterprises bring their own model?",
@@ -832,6 +838,12 @@
   "clicks": 0,
   "impressions": 9,
   "position": 62.3
+ },
+ {
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 17
  },
  {
   "query": "clicksoftware field service",
@@ -900,12 +912,6 @@
   "position": 12.2
  },
  {
-  "query": "salesforce architektur st. gallen",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 13.9
- },
- {
   "query": "salesforce b2b commerce headless",
   "clicks": 0,
   "impressions": 9,
@@ -930,12 +936,6 @@
   "position": 51.1
  },
  {
-  "query": "bytte salesforce partner",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 17.3
- },
- {
   "query": "cpq revenue cloud integration",
   "clicks": 0,
   "impressions": 8,
@@ -958,6 +958,12 @@
   "clicks": 0,
   "impressions": 8,
   "position": 53.1
+ },
+ {
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 47.8
  },
  {
   "query": "salesforce architektur luzern",
@@ -1014,6 +1020,12 @@
   "position": 55
  },
  {
+  "query": "change management curve",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 32.1
+ },
+ {
   "query": "click software field service",
   "clicks": 0,
   "impressions": 7,
@@ -1048,12 +1060,6 @@
   "clicks": 0,
   "impressions": 7,
   "position": 2.6
- },
- {
-  "query": "nearshore team",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 46.3
  },
  {
   "query": "salesforce architektur",
@@ -1120,12 +1126,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 32.3
- },
- {
-  "query": "change management curve",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 35.5
  },
  {
   "query": "change management kurve",
@@ -1354,6 +1354,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 35.4
+ },
+ {
+  "query": "salesforce lizenzmanagement",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 18.4
  },
  {
   "query": "salesforce manufacturing cloud training",
@@ -1626,12 +1632,6 @@
   "position": 31.8
  },
  {
-  "query": "salesforce lizenzmanagement",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 19.8
- },
- {
   "query": "salesforce manufacturing consulting",
   "clicks": 0,
   "impressions": 4,
@@ -1726,6 +1726,18 @@
   "clicks": 0,
   "impressions": 3,
   "position": 82.7
+ },
+ {
+  "query": "business central's service module or a separate field service app for an equipment dealer?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 4.7
+ },
+ {
+  "query": "change management graph",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 48
  },
  {
   "query": "change-management in crm-projekten",
@@ -1956,6 +1968,12 @@
   "position": 25.3
  },
  {
+  "query": "salesforce key user training",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 16.7
+ },
+ {
   "query": "salesforce lizenzen kaufen",
   "clicks": 0,
   "impressions": 3,
@@ -2008,6 +2026,12 @@
   "clicks": 0,
   "impressions": 3,
   "position": 27
+ },
+ {
+  "query": "salesforce speaker's corner",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 15.7
  },
  {
   "query": "salesforce vertriebsprozess",
@@ -2130,12 +2154,6 @@
   "position": 93
  },
  {
-  "query": "business central's service module or a separate field service app for an equipment dealer?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2.5
- },
- {
   "query": "buying centerb2b",
   "clicks": 0,
   "impressions": 2,
@@ -2154,6 +2172,12 @@
   "position": 5.5
  },
  {
+  "query": "change curve model",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 16
+ },
+ {
   "query": "change kurve kübler ross",
   "clicks": 0,
   "impressions": 2,
@@ -2170,12 +2194,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 31.5
- },
- {
-  "query": "change management graph",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 48
  },
  {
   "query": "change management kommunikation praxisbeispiel",
@@ -2418,6 +2436,18 @@
   "position": 14
  },
  {
+  "query": "prompt injection salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 24.5
+ },
+ {
+  "query": "prosci change curve",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 12
+ },
+ {
   "query": "release management consulting",
   "clicks": 0,
   "impressions": 2,
@@ -2502,12 +2532,6 @@
   "position": 26.5
  },
  {
-  "query": "salesforce key user training",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 15
- },
- {
   "query": "salesforce lizenzen",
   "clicks": 0,
   "impressions": 2,
@@ -2566,12 +2590,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 36.5
- },
- {
-  "query": "salesforce speaker's corner",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 16
  },
  {
   "query": "salesforce to sap",
@@ -2958,12 +2976,6 @@
   "position": 19
  },
  {
-  "query": "change curve model",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 14
- },
- {
   "query": "change curve model 4 stages",
   "clicks": 0,
   "impressions": 1,
@@ -3028,6 +3040,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 40
+ },
+ {
+  "query": "courbe du changement",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
  },
  {
   "query": "criteria for evaluating a qsr cdp implementation partner",
@@ -3462,6 +3480,12 @@
   "position": 7
  },
  {
+  "query": "how do copado and gearset compare for devops lifecycle support? free",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
   "query": "how do financial services companies manage salesforce releases?",
   "clicks": 0,
   "impressions": 1,
@@ -3582,6 +3606,12 @@
   "position": 9
  },
  {
+  "query": "kubler ross change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 71
+ },
+ {
   "query": "kubler ross change curve",
   "clicks": 0,
   "impressions": 1,
@@ -3604,6 +3634,18 @@
   "clicks": 0,
   "impressions": 1,
   "position": 59
+ },
+ {
+  "query": "kubler ross model of change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 70
+ },
+ {
+  "query": "kubler ross stages of change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 68
  },
  {
   "query": "kubler-ross model of change management",
@@ -3738,10 +3780,10 @@
   "position": 19
  },
  {
-  "query": "prosci change curve",
+  "query": "projektrettung",
   "clicks": 0,
   "impressions": 1,
-  "position": 14
+  "position": 6
  },
  {
   "query": "quelle plateforme de communication client s’intègre à la fois à sap et à salesforce ?",
@@ -4176,6 +4218,12 @@
   "position": 46
  },
  {
+  "query": "sap pricing in salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
   "query": "sap salesforce integration",
   "clicks": 0,
   "impressions": 1,
@@ -4294,6 +4342,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 37
+ },
+ {
+  "query": "the change curve model",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 63
  },
  {
   "query": "the curve of change",
@@ -4440,6 +4494,12 @@
   "position": 20
  },
  {
+  "query": "what is the kubler ross change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 62
+ },
+ {
   "query": "what permissions does an mcp server get on my machine?",
   "clicks": 0,
   "impressions": 1,
@@ -4504,5 +4564,11 @@
   "clicks": 0,
   "impressions": 1,
   "position": 12
+ },
+ {
+  "query": "デフォルトはなに？",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 2
  }
 ]
