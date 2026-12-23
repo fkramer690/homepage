@@ -1,13 +1,13 @@
 [
  {
   "country": "CN",
-  "pageviews": 540,
-  "visits": 540
+  "pageviews": 530,
+  "visits": 530
  },
  {
   "country": "US",
-  "pageviews": 210,
-  "visits": 210
+  "pageviews": 220,
+  "visits": 220
  },
  {
   "country": "DE",
@@ -38,11 +38,6 @@
   "country": "FI",
   "pageviews": 20,
   "visits": 20
- },
- {
-  "country": "ID",
-  "pageviews": 10,
-  "visits": 10
  },
  {
   "country": "SG",

@@ -15,11 +15,6 @@
   "visits": 40
  },
  {
-  "page": "/en/blog/manufacturing-cloud-global-rollout/",
-  "pageviews": 30,
-  "visits": 30
- },
- {
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
   "pageviews": 20,
   "visits": 10
@@ -35,13 +30,18 @@
   "visits": 20
  },
  {
+  "page": "/masterclass/",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
   "page": "/en/blog/ai-coding-costs-salesforce-project/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/masterclass/",
-  "pageviews": 20,
+  "page": "/en/blog/asset-service-lifecycle-management-add-on/",
+  "pageviews": 10,
   "visits": 10
  },
  {
@@ -65,22 +65,7 @@
   "visits": 10
  },
  {
-  "page": "/blog/copado-gearset-provar-ki-agenten/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
   "page": "/en/masterclass/change-management/key-users-and-training/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/impressum/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
   "pageviews": 10,
   "visits": 10
  },
@@ -90,12 +75,27 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/switching-salesforce-implementation-partner/",
+  "page": "/impressum/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/copado-gearset-provar-ki-agenten/",
   "pageviews": 10,
   "visits": 10
  },
  {
   "page": "/leistungen/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/revenue-cloud-billing-oder-sap-rechnung/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
   "pageviews": 10,
   "visits": 10
  }

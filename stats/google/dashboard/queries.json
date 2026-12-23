@@ -8,25 +8,25 @@
  {
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
-  "impressions": 195,
-  "position": 6.8
+  "impressions": 205,
+  "position": 6.7
  },
  {
   "query": "field service application software",
   "clicks": 0,
-  "impressions": 138,
+  "impressions": 141,
   "position": 60.9
  },
  {
   "query": "manufacturing cloud",
   "clicks": 0,
-  "impressions": 137,
-  "position": 42.5
+  "impressions": 139,
+  "position": 42.2
  },
  {
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "clicks": 0,
-  "impressions": 131,
+  "impressions": 139,
   "position": 5.5
  },
  {
@@ -38,8 +38,8 @@
  {
   "query": "field service management cloud",
   "clicks": 0,
-  "impressions": 92,
-  "position": 59
+  "impressions": 94,
+  "position": 58.9
  },
  {
   "query": "click field service management software",
@@ -50,20 +50,20 @@
  {
   "query": "salesforce nearshore development",
   "clicks": 0,
-  "impressions": 68,
-  "position": 45.2
+  "impressions": 70,
+  "position": 45
  },
  {
   "query": "ki chatbot audit trail",
   "clicks": 0,
-  "impressions": 66,
+  "impressions": 68,
   "position": 87
  },
  {
   "query": "nearshore teamerweiterung",
   "clicks": 0,
-  "impressions": 61,
-  "position": 62.2
+  "impressions": 64,
+  "position": 62
  },
  {
   "query": "how to automate technician scheduling and dispatch?",
@@ -78,16 +78,16 @@
   "position": 27.6
  },
  {
+  "query": "erp field service",
+  "clicks": 0,
+  "impressions": 51,
+  "position": 70.5
+ },
+ {
   "query": "salesforce custom development nearshore",
   "clicks": 0,
   "impressions": 51,
   "position": 64.1
- },
- {
-  "query": "erp field service",
-  "clicks": 0,
-  "impressions": 50,
-  "position": 70.7
  },
  {
   "query": "field engineer scheduling",
@@ -134,14 +134,14 @@
  {
   "query": "salesforce maschinenbau",
   "clicks": 0,
-  "impressions": 38,
-  "position": 27.9
+  "impressions": 39,
+  "position": 27.6
  },
  {
   "query": "cloud field service management",
   "clicks": 0,
-  "impressions": 37,
-  "position": 58.3
+  "impressions": 38,
+  "position": 58.4
  },
  {
   "query": "field service shift planning",
@@ -162,6 +162,18 @@
   "position": 14.8
  },
  {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 35,
+  "position": 62.3
+ },
+ {
+  "query": "field service management software integration",
+  "clicks": 0,
+  "impressions": 34,
+  "position": 68.4
+ },
+ {
   "query": "field service planning",
   "clicks": 0,
   "impressions": 34,
@@ -174,10 +186,10 @@
   "position": 84.7
  },
  {
-  "query": "offline field service app",
+  "query": "b2b headless platform",
   "clicks": 0,
-  "impressions": 34,
-  "position": 62.3
+  "impressions": 33,
+  "position": 51.6
  },
  {
   "query": "field service scheduling",
@@ -186,10 +198,10 @@
   "position": 89.1
  },
  {
-  "query": "b2b headless platform",
+  "query": "salesforce core edition",
   "clicks": 0,
   "impressions": 31,
-  "position": 51.1
+  "position": 6.4
  },
  {
   "query": "b2b portal",
@@ -204,16 +216,10 @@
   "position": 29.8
  },
  {
-  "query": "salesforce core edition",
-  "clicks": 0,
-  "impressions": 30,
-  "position": 6.3
- },
- {
-  "query": "field service management software integration",
+  "query": "field service erp",
   "clicks": 0,
   "impressions": 29,
-  "position": 67.3
+  "position": 75.9
  },
  {
   "query": "field service pricing",
@@ -228,16 +234,16 @@
   "position": 44.8
  },
  {
+  "query": "field service mobile flow limitations",
+  "clicks": 0,
+  "impressions": 28,
+  "position": 4.6
+ },
+ {
   "query": "services scheduling dispatch",
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
- },
- {
-  "query": "field service mobile flow limitations",
-  "clicks": 0,
-  "impressions": 27,
-  "position": 4.6
  },
  {
   "query": "sap order in mulesoft",
@@ -246,10 +252,10 @@
   "position": 12.9
  },
  {
-  "query": "field service erp",
+  "query": "manufacturing cloud implementeren",
   "clicks": 0,
   "impressions": 26,
-  "position": 77.1
+  "position": 65.4
  },
  {
   "query": "salesforce beratung maschinenbau",
@@ -258,10 +264,10 @@
   "position": 9.3
  },
  {
-  "query": "manufacturing cloud implementeren",
+  "query": "agentforce preise",
   "clicks": 0,
   "impressions": 25,
-  "position": 65.5
+  "position": 33.4
  },
  {
   "query": "manufacturing cloud vs service cloud",
@@ -288,6 +294,12 @@
   "position": 54.7
  },
  {
+  "query": "field service mobile solutions",
+  "clicks": 0,
+  "impressions": 24,
+  "position": 43.3
+ },
+ {
   "query": "salesforce zertifizierte experten",
   "clicks": 0,
   "impressions": 23,
@@ -300,10 +312,10 @@
   "position": 47.7
  },
  {
-  "query": "field service mobile solutions",
+  "query": "field service system",
   "clicks": 0,
   "impressions": 22,
-  "position": 43
+  "position": 73.9
  },
  {
   "query": "salesforce manufacturing cloud partner",
@@ -312,22 +324,16 @@
   "position": 49
  },
  {
-  "query": "agentforce preise",
-  "clicks": 0,
-  "impressions": 21,
-  "position": 35.2
- },
- {
-  "query": "field service system",
-  "clicks": 0,
-  "impressions": 21,
-  "position": 74
- },
- {
   "query": "salesforce project rescue company",
   "clicks": 0,
   "impressions": 21,
   "position": 11
+ },
+ {
+  "query": "solution design",
+  "clicks": 0,
+  "impressions": 21,
+  "position": 52.7
  },
  {
   "query": "click field service",
@@ -348,6 +354,18 @@
   "position": 6.9
  },
  {
+  "query": "can agentforce agents be tested and monitored before going live?",
+  "clicks": 0,
+  "impressions": 19,
+  "position": 5.2
+ },
+ {
+  "query": "change kurve",
+  "clicks": 0,
+  "impressions": 19,
+  "position": 47.4
+ },
+ {
   "query": "cpq upgraden",
   "clicks": 0,
   "impressions": 19,
@@ -366,22 +384,16 @@
   "position": 48.9
  },
  {
-  "query": "solution design",
-  "clicks": 0,
-  "impressions": 19,
-  "position": 53.5
- },
- {
   "query": "b2b portal software pricing",
   "clicks": 0,
   "impressions": 18,
   "position": 66.9
  },
  {
-  "query": "can agentforce agents be tested and monitored before going live?",
+  "query": "change curve",
   "clicks": 0,
   "impressions": 18,
-  "position": 5.1
+  "position": 18.1
  },
  {
   "query": "field service dispatch",
@@ -396,6 +408,12 @@
   "position": 9.9
  },
  {
+  "query": "product data erp",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 62.4
+ },
+ {
   "query": "salesforce manufacturing cloud implementation",
   "clicks": 0,
   "impressions": 18,
@@ -406,6 +424,12 @@
   "clicks": 0,
   "impressions": 18,
   "position": 80.2
+ },
+ {
+  "query": "switching salesforce partners",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 16
  },
  {
   "query": "field software",
@@ -420,22 +444,34 @@
   "position": 8.5
  },
  {
-  "query": "switching salesforce partners",
-  "clicks": 0,
-  "impressions": 17,
-  "position": 16.1
- },
- {
   "query": "b2b händlerplattform",
   "clicks": 0,
   "impressions": 16,
   "position": 20.5
  },
  {
+  "query": "field service partner germany",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 13.7
+ },
+ {
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 6.9
+ },
+ {
   "query": "symfony salesforce integration",
   "clicks": 0,
   "impressions": 16,
   "position": 76.5
+ },
+ {
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 6.7
  },
  {
   "query": "what software manages preferred supplier lists in field service?",
@@ -480,12 +516,6 @@
   "position": 28.3
  },
  {
-  "query": "what is the agent context engine in salesforce data 360?",
-  "clicks": 0,
-  "impressions": 15,
-  "position": 6.7
- },
- {
   "query": "juliane winterscheid",
   "clicks": 2,
   "impressions": 14,
@@ -504,12 +534,6 @@
   "position": 22.6
  },
  {
-  "query": "change kurve",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 44.7
- },
- {
   "query": "erp field service management",
   "clicks": 0,
   "impressions": 14,
@@ -522,18 +546,6 @@
   "position": 45.9
  },
  {
-  "query": "product data erp",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 69.4
- },
- {
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 7
- },
- {
   "query": "schedule salesforce help content publish and expire dates",
   "clicks": 0,
   "impressions": 14,
@@ -544,12 +556,6 @@
   "clicks": 0,
   "impressions": 14,
   "position": 21.6
- },
- {
-  "query": "field service partner germany",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 13.5
  },
  {
   "query": "field service schedule",
@@ -576,6 +582,12 @@
   "position": 20.7
  },
  {
+  "query": "salesforce consultancy nearshore",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 54
+ },
+ {
   "query": "salesforce konfiguration",
   "clicks": 0,
   "impressions": 13,
@@ -592,6 +604,12 @@
   "clicks": 0,
   "impressions": 13,
   "position": 9.3
+ },
+ {
+  "query": "what licenses do i need to use b2b commerce in commerce cloud?",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 3.6
  },
  {
   "query": "field service app",
@@ -616,12 +634,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 15.4
- },
- {
-  "query": "salesforce consultancy nearshore",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 55.2
  },
  {
   "query": "\"agentforce\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -670,6 +682,12 @@
   "clicks": 0,
   "impressions": 11,
   "position": 39.6
+ },
+ {
+  "query": "salesforce dx mcp",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 8.2
  },
  {
   "query": "salesforce erp schnittstelle",
@@ -780,10 +798,22 @@
   "position": 10.1
  },
  {
+  "query": "sfdx hardis training",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 5.9
+ },
+ {
   "query": "switch salesforce partner",
   "clicks": 0,
   "impressions": 10,
   "position": 19.7
+ },
+ {
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 7
  },
  {
   "query": "which salesforce devops platforms support complex multi-team deployments for german manufacturers?",
@@ -834,10 +864,28 @@
   "position": 12.9
  },
  {
+  "query": "gearset documentation alternative",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 16
+ },
+ {
   "query": "pim salesforce commerce",
   "clicks": 0,
   "impressions": 9,
   "position": 20.9
+ },
+ {
+  "query": "projektplanung salesforce",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 27
+ },
+ {
+  "query": "saas field service management",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 73.3
  },
  {
   "query": "salesforce architektur essen",
@@ -864,22 +912,10 @@
   "position": 25.9
  },
  {
-  "query": "sfdx hardis training",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 6
- },
- {
   "query": "sx.e salesforce warranty claim handoff",
   "clicks": 0,
   "impressions": 9,
   "position": 12.8
- },
- {
-  "query": "what licenses do i need to use b2b commerce in commerce cloud?",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 3.8
  },
  {
   "query": "agentforce maschinenbau",
@@ -900,12 +936,6 @@
   "position": 17.3
  },
  {
-  "query": "change curve",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 23
- },
- {
   "query": "cpq revenue cloud integration",
   "clicks": 0,
   "impressions": 8,
@@ -924,28 +954,10 @@
   "position": 21.5
  },
  {
-  "query": "gearset documentation alternative",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 16.4
- },
- {
   "query": "grax vs gearset",
   "clicks": 0,
   "impressions": 8,
   "position": 53.1
- },
- {
-  "query": "projektplanung salesforce",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 27.3
- },
- {
-  "query": "saas field service management",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 73.1
  },
  {
   "query": "salesforce architektur luzern",
@@ -954,28 +966,28 @@
   "position": 14.3
  },
  {
-  "query": "salesforce dx mcp",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 7.8
- },
- {
   "query": "salesforce release management tools",
   "clicks": 0,
   "impressions": 8,
   "position": 95.9
  },
  {
+  "query": "salesforce service cloud maschinenbau",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 17.8
+ },
+ {
+  "query": "salesforce zeiterfassung",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 25.8
+ },
+ {
   "query": "tourenplanung field service",
   "clicks": 0,
   "impressions": 8,
   "position": 58.3
- },
- {
-  "query": "what llms does agentforce use and can enterprises bring their own model?",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 6.9
  },
  {
   "query": "zertifizierte cloud-architektur",
@@ -1050,6 +1062,12 @@
   "position": 18.9
  },
  {
+  "query": "salesforce dx mcp server",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 10.1
+ },
+ {
   "query": "salesforce projektmanagement",
   "clicks": 0,
   "impressions": 7,
@@ -1060,18 +1078,6 @@
   "clicks": 0,
   "impressions": 7,
   "position": 17.4
- },
- {
-  "query": "salesforce service cloud maschinenbau",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 18.1
- },
- {
-  "query": "salesforce zeiterfassung",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 25.9
  },
  {
   "query": "service field management software",
@@ -1116,6 +1122,18 @@
   "position": 32.3
  },
  {
+  "query": "change management curve",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 35.5
+ },
+ {
+  "query": "change management kurve",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 56
+ },
+ {
   "query": "choose the right qsr cdp implementation partner",
   "clicks": 0,
   "impressions": 6,
@@ -1134,6 +1152,12 @@
   "position": 13.5
  },
  {
+  "query": "curve change",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 36
+ },
+ {
   "query": "field service crm",
   "clicks": 0,
   "impressions": 6,
@@ -1146,10 +1170,22 @@
   "position": 10.8
  },
  {
+  "query": "field service mobile software",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 50.7
+ },
+ {
   "query": "field service partner network",
   "clicks": 0,
   "impressions": 6,
   "position": 19.3
+ },
+ {
+  "query": "is salesforce devops center enough for enterprise teams?",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 8.3
  },
  {
   "query": "kundeportal b2b",
@@ -1218,22 +1254,16 @@
   "position": 37.4
  },
  {
-  "query": "curve change",
+  "query": "field service cases",
   "clicks": 0,
   "impressions": 5,
-  "position": 40.4
+  "position": 51
  },
  {
   "query": "field service kpi",
   "clicks": 0,
   "impressions": 5,
   "position": 72.4
- },
- {
-  "query": "field service mobile software",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 47.6
  },
  {
   "query": "field service rework",
@@ -1300,6 +1330,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 56.8
+ },
+ {
+  "query": "sales cloud core edition",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 8
  },
  {
   "query": "salesforce b2b commerce sap",
@@ -1404,6 +1440,12 @@
   "position": 37.3
  },
  {
+  "query": "curve changes",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 27
+ },
+ {
   "query": "erp salesforce integration",
   "clicks": 0,
   "impressions": 4,
@@ -1432,12 +1474,6 @@
   "clicks": 0,
   "impressions": 4,
   "position": 27.8
- },
- {
-  "query": "field service cases",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 54.3
  },
  {
   "query": "field service management salesforce",
@@ -1530,12 +1566,6 @@
   "position": 56.3
  },
  {
-  "query": "sales cloud core edition",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 8
- },
- {
   "query": "salesforce architektur dortmund",
   "clicks": 0,
   "impressions": 4,
@@ -1578,12 +1608,6 @@
   "position": 23.3
  },
  {
-  "query": "salesforce dx mcp server",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 10.8
- },
- {
   "query": "salesforce field service management",
   "clicks": 0,
   "impressions": 4,
@@ -1594,6 +1618,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 35
+ },
+ {
+  "query": "salesforce ki tools",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 31.8
  },
  {
   "query": "salesforce lizenzmanagement",
@@ -1624,6 +1654,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 43.8
+ },
+ {
+  "query": "sap integreren salesforce",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 44
  },
  {
   "query": "search by keyword/part number",
@@ -1692,18 +1728,6 @@
   "position": 82.7
  },
  {
-  "query": "change management curve",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 46.3
- },
- {
-  "query": "change management kurve",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 47.7
- },
- {
   "query": "change-management in crm-projekten",
   "clicks": 0,
   "impressions": 3,
@@ -1726,6 +1750,18 @@
   "clicks": 0,
   "impressions": 3,
   "position": 46.3
+ },
+ {
+  "query": "curve of change",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 15
+ },
+ {
+  "query": "dsgvo-konformes field-service-management",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 74.3
  },
  {
   "query": "fakturierung cloud",
@@ -1768,6 +1804,12 @@
   "clicks": 0,
   "impressions": 3,
   "position": 51.7
+ },
+ {
+  "query": "field service management system",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 10
  },
  {
   "query": "field service maschinenbau",
@@ -1830,12 +1872,6 @@
   "position": 30.7
  },
  {
-  "query": "is salesforce devops center enough for enterprise teams?",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 6.3
- },
- {
   "query": "kübler ross kurve",
   "clicks": 0,
   "impressions": 3,
@@ -1870,6 +1906,12 @@
   "clicks": 0,
   "impressions": 3,
   "position": 7.7
+ },
+ {
+  "query": "salesforce ai context layer",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 26.3
  },
  {
   "query": "salesforce architekt freelancer",
@@ -1912,12 +1954,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 25.3
- },
- {
-  "query": "salesforce ki tools",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 29.7
  },
  {
   "query": "salesforce lizenzen kaufen",
@@ -1984,12 +2020,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 51.7
- },
- {
-  "query": "sap integreren salesforce",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 38.3
  },
  {
   "query": "servicemax integration with salesforce",
@@ -2124,6 +2154,12 @@
   "position": 5.5
  },
  {
+  "query": "change kurve kübler ross",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 61
+ },
+ {
   "query": "change management adkar",
   "clicks": 0,
   "impressions": 2,
@@ -2134,6 +2170,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 31.5
+ },
+ {
+  "query": "change management graph",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 48
  },
  {
   "query": "change management kommunikation praxisbeispiel",
@@ -2190,24 +2232,6 @@
   "position": 63
  },
  {
-  "query": "curve changes",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 39.5
- },
- {
-  "query": "curve of change",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7.5
- },
- {
-  "query": "dsgvo-konformes field-service-management",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 64.5
- },
- {
   "query": "einsatzplanung serviceaufträge",
   "clicks": 0,
   "impressions": 2,
@@ -2254,12 +2278,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 93.5
- },
- {
-  "query": "field service management system",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
  },
  {
   "query": "field service manager software",
@@ -2364,6 +2382,12 @@
   "position": 85.5
  },
  {
+  "query": "kurve der veränderung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 99
+ },
+ {
   "query": "mobile field service report generation",
   "clicks": 0,
   "impressions": 2,
@@ -2374,6 +2398,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 57
+ },
+ {
+  "query": "next salesforce release",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 19.5
  },
  {
   "query": "proalpha schnittstelle salesforce",
@@ -2418,16 +2448,16 @@
   "position": 41.5
  },
  {
-  "query": "salesforce ai context layer",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 28
- },
- {
   "query": "salesforce architect pyramid",
   "clicks": 0,
   "impressions": 2,
   "position": 20.5
+ },
+ {
+  "query": "salesforce architektur innsbruck",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 12
  },
  {
   "query": "salesforce casey",
@@ -2584,6 +2614,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 80
+ },
+ {
+  "query": "the change curve",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 41.5
  },
  {
   "query": "top salesforce ci/cd tools compared",
@@ -2910,6 +2946,12 @@
   "position": 8
  },
  {
+  "query": "can i use my preferred llm with atlas agent engine?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
   "query": "casey help agent",
   "clicks": 0,
   "impressions": 1,
@@ -2920,6 +2962,18 @@
   "clicks": 0,
   "impressions": 1,
   "position": 14
+ },
+ {
+  "query": "change curve model 4 stages",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "query": "change kommunikation plan",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 25
  },
  {
   "query": "change kurve 7 phasen",
@@ -2934,22 +2988,16 @@
   "position": 42
  },
  {
-  "query": "change kurve kübler ross",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 55
- },
- {
   "query": "change management and communication plan template",
   "clicks": 0,
   "impressions": 1,
   "position": 35
  },
  {
-  "query": "change management graph",
+  "query": "change management change curve",
   "clicks": 0,
   "impressions": 1,
-  "position": 48
+  "position": 54
  },
  {
   "query": "change management referat",
@@ -2976,10 +3024,22 @@
   "position": 75
  },
  {
+  "query": "copilot betriebsvereinbarung",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 40
+ },
+ {
   "query": "criteria for evaluating a qsr cdp implementation partner",
   "clicks": 0,
   "impressions": 1,
   "position": 96
+ },
+ {
+  "query": "curva kubler ross",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
  },
  {
   "query": "customserverpro.com",
@@ -3042,6 +3102,12 @@
   "position": 12
  },
  {
+  "query": "emotional change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
   "query": "emotionale phasen im veränderungsprozess",
   "clicks": 0,
   "impressions": 1,
@@ -3082,6 +3148,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "query": "field management scheduling",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 76
  },
  {
   "query": "field service automation",
@@ -3264,6 +3336,12 @@
   "position": 16
  },
  {
+  "query": "field-service-management-software kaufentscheidung im b2b",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 14
+ },
+ {
   "query": "field-service-management-software mit flexiblen integrationen für unternehmen",
   "clicks": 0,
   "impressions": 1,
@@ -3382,6 +3460,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 7
+ },
+ {
+  "query": "how do financial services companies manage salesforce releases?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "query": "how do i know if my salesforce org is ready for agentforce",
@@ -3504,10 +3588,22 @@
   "position": 66
  },
  {
+  "query": "kubler ross change curve change management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 54
+ },
+ {
   "query": "kubler ross change model",
   "clicks": 0,
   "impressions": 1,
   "position": 69
+ },
+ {
+  "query": "kubler ross model change management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 59
  },
  {
   "query": "kubler-ross model of change management",
@@ -3558,12 +3654,6 @@
   "position": 2
  },
  {
-  "query": "next salesforce release",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 1
- },
- {
   "query": "offline forms",
   "clicks": 0,
   "impressions": 1,
@@ -3582,6 +3672,12 @@
   "position": 9
  },
  {
+  "query": "our sales team won't use any tool that isn't inside salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
   "query": "outdated cpq",
   "clicks": 0,
   "impressions": 1,
@@ -3592,6 +3688,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 2
+ },
+ {
+  "query": "pardot zertifizierter consultant",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
  },
  {
   "query": "partners experienced in complex salesforce customization and configuration for organizations evaluating solutions to improve",
@@ -3960,6 +4062,12 @@
   "position": 15
  },
  {
+  "query": "salesforce product information management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 39
+ },
+ {
   "query": "salesforce project recovery consultant",
   "clicks": 0,
   "impressions": 1,
@@ -4108,6 +4216,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 50
+ },
+ {
+  "query": "shortlist für field-service-management-software für den mittelstand erstellen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
  },
  {
   "query": "site:shopee.* intitle:\"agentforce\"",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:38:36.706Z",
+ "generatedAt": "2026-12-23T04:51:40.115Z",
  "siteUrl": "https://www.fk-sd.de/",
  "daily": [
   {
@@ -383,22 +383,16 @@
    "position": 6
   },
   {
-   "query": "veränderungskurve kühn-rosch",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 6
-  },
-  {
    "query": "salesforce fehlende sicht berechtigung",
    "clicks": 0,
    "impressions": 3,
    "position": 10
   },
   {
-   "query": "well architected framework salesforce",
+   "query": "veränderungskurve kühn-rosch",
    "clicks": 0,
    "impressions": 3,
-   "position": 6.3
+   "position": 6
   },
   {
    "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
@@ -407,16 +401,22 @@
    "position": 3.3
   },
   {
-   "query": "fk solution design gmbh",
+   "query": "well architected framework salesforce",
    "clicks": 0,
    "impressions": 3,
-   "position": 1
+   "position": 6.3
   },
   {
    "query": "change-kurve y-achse, kompetenz, energie",
    "clicks": 0,
    "impressions": 3,
    "position": 3
+  },
+  {
+   "query": "fk solution design gmbh",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 1
   },
   {
    "query": "agentforce llm models reside in uae on hyperforce",
@@ -443,7 +443,7 @@
    "position": 9
   },
   {
-   "query": "changekonzept nach lewin",
+   "query": "scheduling console salesforce",
    "clicks": 0,
    "impressions": 2,
    "position": 8
@@ -461,22 +461,16 @@
    "position": 4
   },
   {
+   "query": "changekonzept nach lewin",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
    "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
    "clicks": 0,
    "impressions": 2,
    "position": 2
-  },
-  {
-   "query": "salesforce well architected framework architect agent",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 7
-  },
-  {
-   "query": "scheduling console salesforce",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
   },
   {
    "query": "4-seiten-analyse nach stakeholder meetings",
@@ -485,10 +479,10 @@
    "position": 8
   },
   {
-   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
+   "query": "salesforce well architected framework architect agent",
    "clicks": 0,
    "impressions": 2,
-   "position": 7.5
+   "position": 7
   },
   {
    "query": "salesforce agent context engine",
@@ -497,10 +491,16 @@
    "position": 7
   },
   {
-   "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
    "clicks": 0,
    "impressions": 2,
-   "position": 4
+   "position": 7.5
+  },
+  {
+   "query": "what is an fk in salesforce?",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
   },
   {
    "query": "sfdxhardis training",
@@ -509,10 +509,16 @@
    "position": 5
   },
   {
-   "query": "what is an fk in salesforce?",
+   "query": "change kurve team",
    "clicks": 0,
    "impressions": 2,
-   "position": 8
+   "position": 6
+  },
+  {
+   "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4
   },
   {
    "query": "fk-sd.de",
@@ -539,22 +545,10 @@
    "position": 10
   },
   {
-   "query": "change kurve team",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
    "query": "mcp server personenbezogene daten",
    "clicks": 0,
    "impressions": 2,
    "position": 28
-  },
-  {
-   "query": "salesforce dx mcp is end of life?",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
   },
   {
    "query": "was ist salesforce b2b ecommerce lwr?",
@@ -569,10 +563,16 @@
    "position": 9
   },
   {
-   "query": "fk solution design",
+   "query": "salesforce dx mcp is end of life?",
    "clicks": 0,
    "impressions": 2,
-   "position": 2
+   "position": 6
+  },
+  {
+   "query": "salesforce einstein trust layer data masking zero retention agentforce limitations",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4
   }
  ],
  "pages": [
@@ -787,16 +787,16 @@
    "position": 7
   },
   {
-   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 8
-  },
-  {
    "page": "https://www.fk-sd.de/masterclass/ki-salesforce/kosten-und-token/",
    "clicks": 0,
    "impressions": 3,
    "position": 10
+  },
+  {
+   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 8
   },
   {
    "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
@@ -859,16 +859,16 @@
    "position": 10
   },
   {
-   "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 9
-  },
-  {
    "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
    "clicks": 0,
    "impressions": 2,
    "position": 28
+  },
+  {
+   "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9
   },
   {
    "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",
@@ -1189,6 +1189,12 @@
    "inIndex": 560,
    "crawledPages": 71,
    "crawlErrors": 0
+  },
+  {
+   "day": "2026-12-22",
+   "inIndex": 564,
+   "crawledPages": 65,
+   "crawlErrors": 0
   }
  ],
  "query_periods": [
@@ -1201,13 +1207,6 @@
   },
   {
    "period": "2026-10-30",
-   "query": "primäradresse im salesforce ändern",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 9
-  },
-  {
-   "period": "2026-10-30",
    "query": "new scheduling console",
    "clicks": 0,
    "impressions": 2,
@@ -1215,38 +1214,38 @@
   },
   {
    "period": "2026-10-30",
-   "query": "how to enable adjust duration of service appointments in new scheduling console salesforce field service",
+   "query": "primäradresse im salesforce ändern",
    "clicks": 0,
-   "impressions": 1,
-   "position": 7
+   "impressions": 2,
+   "position": 9
   },
   {
    "period": "2026-10-30",
-   "query": "hardifs",
+   "query": "what is rca latest name for by salesforce",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
+   "position": 4
   },
   {
    "period": "2026-10-30",
-   "query": "unter y:\\zentral\\verträge\\dienstleister\\salesforce\\verträge, agb, rechnungen\\renewal 2026 - laufzeit 11-2026 bis einschl. 10-2027",
+   "query": "change management definition kotter lewin widerstand organisation",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
+   "position": 3
   },
   {
    "period": "2026-10-30",
-   "query": "\"snelstart\" \"verkooporders\" \"post\"",
+   "query": "what is salesforce devopps now called",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
+   "position": 4
   },
   {
    "period": "2026-10-30",
-   "query": "mandantstatusrelevanzauftragstypspediteurreserv.createdsortieren002 ergebniss insgesamt (seite: 0er",
+   "query": "migrate list views scheudling console sfdc",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
+   "position": 3
   },
   {
    "period": "2026-10-30",
@@ -1271,17 +1270,38 @@
   },
   {
    "period": "2026-10-30",
-   "query": "migrate list views scheudling console sfdc",
+   "query": "mandantstatusrelevanzauftragstypspediteurreserv.createdsortieren002 ergebniss insgesamt (seite: 0er",
    "clicks": 0,
    "impressions": 1,
-   "position": 3
+   "position": 8
   },
   {
    "period": "2026-10-30",
-   "query": "new dispatch console salesforce",
+   "query": "salesforce b2b commerce extension",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-10-30",
+   "query": "how to enable adjust duration of service appointments in new scheduling console salesforce field service",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-10-30",
+   "query": "unter y:\\zentral\\verträge\\dienstleister\\salesforce\\verträge, agb, rechnungen\\renewal 2026 - laufzeit 11-2026 bis einschl. 10-2027",
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "period": "2026-10-30",
+   "query": "\"snelstart\" \"verkooporders\" \"post\"",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
   },
   {
    "period": "2026-10-30",
@@ -1313,13 +1333,6 @@
   },
   {
    "period": "2026-10-30",
-   "query": "what is salesforce devopps now called",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-10-30",
    "query": "trailhead new dispatch console",
    "clicks": 0,
    "impressions": 1,
@@ -1327,17 +1340,10 @@
   },
   {
    "period": "2026-10-30",
-   "query": "what is rca latest name for by salesforce",
+   "query": "hardifs",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-10-30",
-   "query": "change management definition kotter lewin widerstand organisation",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
+   "position": 5
   },
   {
    "period": "2026-10-30",
@@ -1355,10 +1361,10 @@
   },
   {
    "period": "2026-10-30",
-   "query": "salesforce b2b commerce extension",
+   "query": "new dispatch console salesforce",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
+   "position": 5
   },
   {
    "period": "2026-11-06",
@@ -1383,17 +1389,17 @@
   },
   {
    "period": "2026-11-06",
-   "query": "veränderungskurve kühn-rosch",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 6
-  },
-  {
-   "period": "2026-11-06",
    "query": "salesforce fehlende sicht berechtigung",
    "clicks": 0,
    "impressions": 3,
    "position": 10
+  },
+  {
+   "period": "2026-11-06",
+   "query": "veränderungskurve kühn-rosch",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6
   },
   {
    "period": "2026-11-06",
@@ -1404,20 +1410,6 @@
   },
   {
    "period": "2026-11-06",
-   "query": "salesforce well architected framework",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
-  },
-  {
-   "period": "2026-11-06",
-   "query": "well architected framework salesforce",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
-   "period": "2026-11-06",
    "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
    "clicks": 0,
    "impressions": 2,
@@ -1425,7 +1417,7 @@
   },
   {
    "period": "2026-11-06",
-   "query": "changekonzept nach lewin",
+   "query": "scheduling console salesforce",
    "clicks": 0,
    "impressions": 2,
    "position": 8
@@ -1446,24 +1438,24 @@
   },
   {
    "period": "2026-11-06",
+   "query": "salesforce well architected framework",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
+   "period": "2026-11-06",
+   "query": "changekonzept nach lewin",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
+   "period": "2026-11-06",
    "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
    "clicks": 0,
    "impressions": 2,
    "position": 2
-  },
-  {
-   "period": "2026-11-06",
-   "query": "salesforce well architected framework architect agent",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 7
-  },
-  {
-   "period": "2026-11-06",
-   "query": "scheduling console salesforce",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
   },
   {
    "period": "2026-11-06",
@@ -1474,10 +1466,17 @@
   },
   {
    "period": "2026-11-06",
-   "query": "unterschiede adkar und drei phasen modell von lewis",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2
+   "query": "salesforce well architected framework architect agent",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7
+  },
+  {
+   "period": "2026-11-06",
+   "query": "well architected framework salesforce",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
   },
   {
    "period": "2026-11-06",
@@ -1488,24 +1487,17 @@
   },
   {
    "period": "2026-11-06",
+   "query": "unterschiede adkar und drei phasen modell von lewis",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "period": "2026-11-06",
    "query": "salesforce well architecture",
    "clicks": 0,
    "impressions": 1,
    "position": 6
-  },
-  {
-   "period": "2026-11-06",
-   "query": "agent context engine salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-06",
-   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
   },
   {
    "period": "2026-11-06",
@@ -1516,17 +1508,38 @@
   },
   {
    "period": "2026-11-06",
-   "query": "changekurve team 4 stufen",
+   "query": "model viom lewin und kotter",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-06",
+   "query": "what does active hypercare in salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-06",
+   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-06",
+   "query": "buyer groups and entitlement policies in salesforce cpq",
    "clicks": 0,
    "impressions": 1,
    "position": 2
   },
   {
    "period": "2026-11-06",
-   "query": "weiterentwicklungsfade",
+   "query": "how to add scheduling console to salesforce page",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
+   "position": 10
   },
   {
    "period": "2026-11-06",
@@ -1558,17 +1571,17 @@
   },
   {
    "period": "2026-11-06",
-   "query": "hypercare-autorenchat",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-06",
    "query": "agentforce flexcredits voice minutes",
    "clicks": 0,
    "impressions": 1,
    "position": 10
+  },
+  {
+   "period": "2026-11-06",
+   "query": "die veränderungskurve steich",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
   },
   {
    "period": "2026-11-06",
@@ -1579,6 +1592,34 @@
   },
   {
    "period": "2026-11-06",
+   "query": "changekurve team 4 stufen",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "period": "2026-11-06",
+   "query": "what it is new on salesforce well architected framework ?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-06",
+   "query": "16 days hypercare after go-live",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-06",
+   "query": "agent context engine salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-06",
    "query": "was bedeutet cma im vergleich zu bill-to oder ship-to in den top kunden umsätzen im salesforce programm?",
    "clicks": 0,
    "impressions": 1,
@@ -1586,10 +1627,45 @@
   },
   {
    "period": "2026-11-06",
-   "query": "model viom lewin und kotter",
+   "query": "weiterentwicklungsfade",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-06",
+   "query": "warenkorb#R##N#3 positionen#R##N#1 produkt zum warenkorb hinzugefügt.#R##N##R##N#produkt-informationen:viskose-bluse#R##N#größe: 50 | farbe: druck_petrol#R##N#produkt-nr.: 29521250#R##N##R##N#vom merkzettel entfernen#R##N#anzahl#R##N#produkt anzahl: gib den gewünschten wert ein oder benutze die schaltflächen um die anzahl zu erhöhen oder zu reduzieren.#R##N##R##N##R##N#59,95 €#R##N##R##N##R##N#produkt-informationen:viskose-bluse#R##N#größe: 48 | farbe: druck_petrol#R##N#produkt-nr.: 29521248#R##N##R##N#zum merkzettel hinzufügen#R##N#anzahl#R##N#produkt anzahl: gib den gewünschten wert ein oder benutze die schaltflächen um die anzahl zu erhöhen oder zu reduzieren.#R##N##R##N##R##N#59,95 €#R##N##R##N##R##N#produkt-informationen:viskose-rock#R##N#größe: 50 | farbe: druck_petrol#R##N#produkt-nr.: 29516250#R##N##R##N#vom merkzettel entfernen#R##N#anzahl#R##N#produkt anzahl: gib den gewünschten wert ein oder benutze die schaltflächen um die anzahl zu erhöhen oder zu reduzieren.#R##N##R##N##R##N#69,95 €#R##N##R##N#gutscheincode#R##N##R##N#hier können sie aktions- und gutscheincodes eintragen.#R##N##R##N#warenkorb enthält 3 positionen. der gesamtwert beträgt 189",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-11-06",
+   "query": "\"pflege\" \"schulungskonzept\" \"key-user\" studie",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "period": "2026-11-06",
+   "query": "wenn ich mein veränderungsprojekt mit kotter analysiere, brauche ich dann auch lewin?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-06",
+   "query": "shop bestand",
    "clicks": 0,
    "impressions": 1,
    "position": 3
+  },
+  {
+   "period": "2026-11-06",
+   "query": "salesforce dx mcp server retirement",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
   },
   {
    "period": "2026-11-06",
@@ -1607,87 +1683,10 @@
   },
   {
    "period": "2026-11-06",
-   "query": "what does active hypercare in salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-06",
-   "query": "wenn ich mein veränderungsprojekt mit kotter analysiere, brauche ich dann auch lewin?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-06",
-   "query": "warenkorb#R##N#3 positionen#R##N#1 produkt zum warenkorb hinzugefügt.#R##N##R##N#produkt-informationen:viskose-bluse#R##N#größe: 50 | farbe: druck_petrol#R##N#produkt-nr.: 29521250#R##N##R##N#vom merkzettel entfernen#R##N#anzahl#R##N#produkt anzahl: gib den gewünschten wert ein oder benutze die schaltflächen um die anzahl zu erhöhen oder zu reduzieren.#R##N##R##N##R##N#59,95 €#R##N##R##N##R##N#produkt-informationen:viskose-bluse#R##N#größe: 48 | farbe: druck_petrol#R##N#produkt-nr.: 29521248#R##N##R##N#zum merkzettel hinzufügen#R##N#anzahl#R##N#produkt anzahl: gib den gewünschten wert ein oder benutze die schaltflächen um die anzahl zu erhöhen oder zu reduzieren.#R##N##R##N##R##N#59,95 €#R##N##R##N##R##N#produkt-informationen:viskose-rock#R##N#größe: 50 | farbe: druck_petrol#R##N#produkt-nr.: 29516250#R##N##R##N#vom merkzettel entfernen#R##N#anzahl#R##N#produkt anzahl: gib den gewünschten wert ein oder benutze die schaltflächen um die anzahl zu erhöhen oder zu reduzieren.#R##N##R##N##R##N#69,95 €#R##N##R##N#gutscheincode#R##N##R##N#hier können sie aktions- und gutscheincodes eintragen.#R##N##R##N#warenkorb enthält 3 positionen. der gesamtwert beträgt 189",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-11-06",
-   "query": "what it is new on salesforce well architected framework ?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-06",
-   "query": "buyer groups and entitlement policies in salesforce cpq",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "period": "2026-11-06",
-   "query": "die veränderungskurve steich",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-06",
-   "query": "how to add scheduling console to salesforce page",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-06",
-   "query": "\"pflege\" \"schulungskonzept\" \"key-user\" studie",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "period": "2026-11-06",
-   "query": "shop bestand",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-06",
-   "query": "16 days hypercare after go-live",
+   "query": "hypercare-autorenchat",
    "clicks": 0,
    "impressions": 1,
    "position": 9
-  },
-  {
-   "period": "2026-11-06",
-   "query": "salesforce dx mcp server retirement",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-13",
-   "query": "fk solution design gmbh",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 1
   },
   {
    "period": "2026-11-13",
@@ -1698,10 +1697,17 @@
   },
   {
    "period": "2026-11-13",
-   "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+   "query": "fk solution design gmbh",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 1
+  },
+  {
+   "period": "2026-11-13",
+   "query": "what is an fk in salesforce?",
    "clicks": 0,
    "impressions": 2,
-   "position": 4
+   "position": 8
   },
   {
    "period": "2026-11-13",
@@ -1712,10 +1718,17 @@
   },
   {
    "period": "2026-11-13",
-   "query": "what is an fk in salesforce?",
+   "query": "change kurve team",
    "clicks": 0,
    "impressions": 2,
-   "position": 8
+   "position": 6
+  },
+  {
+   "period": "2026-11-13",
+   "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4
   },
   {
    "period": "2026-11-13",
@@ -1747,66 +1760,10 @@
   },
   {
    "period": "2026-11-13",
-   "query": "change kurve team",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
-   "period": "2026-11-13",
-   "query": "uat salesforce",
+   "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
    "clicks": 0,
    "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-13",
-   "query": "salesforce devops vs lifecycle center",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-13",
-   "query": "scheduling console vs classic dispatch console",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-13",
-   "query": "salesforce hypercare channel",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-13",
-   "query": "what does aela stand for in salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-13",
-   "query": "vahs weiand change-modelle phasenmodelle nutzen grenzen lewin kotter",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-13",
-   "query": "hypercare phase wie lange",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-11-13",
-   "query": "implementierungspartner salesforce fachwort",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
+   "position": 4
   },
   {
    "period": "2026-11-13",
@@ -1817,17 +1774,17 @@
   },
   {
    "period": "2026-11-13",
+   "query": "stakeholder analyse führung",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-13",
    "query": "sales force dropping flex credits",
    "clicks": 0,
    "impressions": 1,
    "position": 5
-  },
-  {
-   "period": "2026-11-13",
-   "query": "saleforce architect well architected framework",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
   },
   {
    "period": "2026-11-13",
@@ -1845,24 +1802,17 @@
   },
   {
    "period": "2026-11-13",
-   "query": "what is aura and lwr? under managed package by trade centric",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-13",
-   "query": "is servicemax owned by salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-13",
-   "query": "what does rca stand for in technology revenue cloud",
+   "query": "in api version 67.0 classes without an ẽplicit sharing declaration run in with sharing mode",
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "period": "2026-11-13",
+   "query": "change-kurve y-achse",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
   },
   {
    "period": "2026-11-13",
@@ -1873,10 +1823,122 @@
   },
   {
    "period": "2026-11-13",
-   "query": "in api version 67.0 classes without an ẽplicit sharing declaration run in with sharing mode",
+   "query": "uat salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-13",
+   "query": "trauerkurve change was hilft in welcher phase?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-13",
+   "query": "what is aura and lwr? under managed package by trade centric",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-13",
+   "query": "implementierungspartner salesforce fachwort",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "period": "2026-11-13",
+   "query": "what does rca stand for in technology revenue cloud",
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "period": "2026-11-13",
+   "query": "is servicemax written on salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-13",
+   "query": "sfdx hardis delta deployment",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-13",
+   "query": "saleforce architect well architected framework",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-13",
+   "query": "change management kommunikationsplan beispiel stakeholder meilensteine",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-13",
+   "query": "kommunikationsplan change phasen ziele",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-13",
+   "query": "agentforce einstein trust layer audit trail data 360 session tracing siem",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-13",
+   "query": "integrate legacy erp without api database read-only replica csv export rpa",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-13",
+   "query": "vahs weiand change-modelle phasenmodelle nutzen grenzen lewin kotter",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-13",
+   "query": "scheduling console vs classic dispatch console",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-13",
+   "query": "hypercare phase wie lange",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-11-13",
+   "query": "lewin, kotter and adkar",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-13",
+   "query": "wann endet eine hypercare-phase?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
   },
   {
    "period": "2026-11-13",
@@ -1901,80 +1963,31 @@
   },
   {
    "period": "2026-11-13",
-   "query": "change management kommunikationsplan beispiel stakeholder meilensteine",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-13",
-   "query": "kommunikationsplan change phasen ziele",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-13",
-   "query": "is servicemax written on salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-13",
-   "query": "sfdx hardis delta deployment",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-13",
-   "query": "change veränderungskurve emotional",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-13",
-   "query": "stakeholder analyse führung",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-13",
-   "query": "agentforce einstein trust layer audit trail data 360 session tracing siem",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-13",
-   "query": "lewin, kotter and adkar",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-13",
-   "query": "wann endet eine hypercare-phase?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-13",
-   "query": "change-kurve y-achse",
+   "query": "was ist eine stakeholder analyse im falle ikea und willow, es geht um die näheungsverschwendungsreduziering und das soll aber weitgehend auf eine eigene innerbetriebliche betriebliche analyse aussein nicht eine zwischenbetriebliche",
    "clicks": 0,
    "impressions": 1,
    "position": 2
   },
   {
    "period": "2026-11-13",
-   "query": "trauerkurve change was hilft in welcher phase?",
+   "query": "b2b commerce lwr experience cloud cart-export-job-list route metadata",
    "clicks": 0,
    "impressions": 1,
-   "position": 3
+   "position": 4
+  },
+  {
+   "period": "2026-11-13",
+   "query": "salesforce hypercare channel",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-13",
+   "query": "salesforce devops vs lifecycle center",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
   },
   {
    "period": "2026-11-13",
@@ -1985,28 +1998,21 @@
   },
   {
    "period": "2026-11-13",
-   "query": "does the salesforce agent context engine allow me to configure my company's semantics and terminology?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-13",
-   "query": "integrate legacy erp without api database read-only replica csv export rpa",
+   "query": "is servicemax owned by salesforce",
    "clicks": 0,
    "impressions": 1,
    "position": 3
   },
   {
    "period": "2026-11-13",
-   "query": "was ist eine stakeholder analyse im falle ikea und willow, es geht um die näheungsverschwendungsreduziering und das soll aber weitgehend auf eine eigene innerbetriebliche betriebliche analyse aussein nicht eine zwischenbetriebliche",
+   "query": "what does aela stand for in salesforce",
    "clicks": 0,
    "impressions": 1,
-   "position": 2
+   "position": 9
   },
   {
    "period": "2026-11-13",
-   "query": "b2b commerce lwr experience cloud cart-export-job-list route metadata",
+   "query": "change veränderungskurve emotional",
    "clicks": 0,
    "impressions": 1,
    "position": 4
@@ -2041,6 +2047,13 @@
   },
   {
    "period": "2026-11-20",
+   "query": "salesforce well architected framework",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "period": "2026-11-20",
    "query": "aela flex credits",
    "clicks": 0,
    "impressions": 2,
@@ -2055,24 +2068,10 @@
   },
   {
    "period": "2026-11-20",
-   "query": "salesforce well architected framework",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
-   "period": "2026-11-20",
    "query": "mcp server personenbezogene daten",
    "clicks": 0,
    "impressions": 2,
    "position": 28
-  },
-  {
-   "period": "2026-11-20",
-   "query": "salesforce dx mcp is end of life?",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
   },
   {
    "period": "2026-11-20",
@@ -2090,10 +2089,10 @@
   },
   {
    "period": "2026-11-20",
-   "query": "fk solution design",
+   "query": "salesforce dx mcp is end of life?",
    "clicks": 0,
    "impressions": 2,
-   "position": 2
+   "position": 6
   },
   {
    "period": "2026-11-20",
@@ -2104,6 +2103,13 @@
   },
   {
    "period": "2026-11-20",
+   "query": "fk solution design",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 2
+  },
+  {
+   "period": "2026-11-20",
    "query": "salesforce well-architected framework",
    "clicks": 0,
    "impressions": 1,
@@ -2111,80 +2117,17 @@
   },
   {
    "period": "2026-11-20",
-   "query": "meshmesh salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-20",
-   "query": "was ist drei-phasen-modell nach kurt lewin acht-stufen-modell nach john kotter adkar-modell?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-20",
-   "query": "buyer account in b2b commers lightning or visualforce",
+   "query": "well architected framework salesforce",
    "clicks": 0,
    "impressions": 1,
    "position": 7
   },
   {
    "period": "2026-11-20",
-   "query": "salesfocce dx mcp server end of life",
+   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
    "clicks": 0,
    "impressions": 1,
    "position": 6
-  },
-  {
-   "period": "2026-11-20",
-   "query": "veränderungskurve emotionaler reaktionen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-20",
-   "query": "hypercare, salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-20",
-   "query": "migrate to service agent from einstein bot",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-20",
-   "query": "kubler-ross change curve seven stages",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-20",
-   "query": "well-architected framework salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-20",
-   "query": "penny perfect meaning in sales",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-11-20",
-   "query": "b2b gmv",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
   },
   {
    "period": "2026-11-20",
@@ -2195,17 +2138,31 @@
   },
   {
    "period": "2026-11-20",
-   "query": "meshmesm salesforce",
+   "query": "was ist drei-phasen-modell nach kurt lewin acht-stufen-modell nach john kotter adkar-modell?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-20",
+   "query": "prosci change modelle",
    "clicks": 0,
    "impressions": 1,
    "position": 6
   },
   {
    "period": "2026-11-20",
-   "query": "5 pillars of salesforce architect framework just the names",
+   "query": "agent context engine in snowflake vs salesforce data 360",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 10
+  },
+  {
+   "period": "2026-11-20",
+   "query": "b2b gmv",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "period": "2026-11-20",
@@ -2216,10 +2173,17 @@
   },
   {
    "period": "2026-11-20",
-   "query": "where wpuld customers go on a stakeholder analysis matrix",
+   "query": "penny perfect meaning in sales",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
+   "position": 8
+  },
+  {
+   "period": "2026-11-20",
+   "query": "well-architected framework salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
   },
   {
    "period": "2026-11-20",
@@ -2230,10 +2194,10 @@
   },
   {
    "period": "2026-11-20",
-   "query": "well architected framework salesforce",
+   "query": "lifecycle center in sfdc . is t a replacement to evops?",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
+   "position": 10
   },
   {
    "period": "2026-11-20",
@@ -2251,14 +2215,21 @@
   },
   {
    "period": "2026-11-20",
-   "query": "agent context engine in snowflake vs salesforce data 360",
+   "query": "migrate to service agent from einstein bot",
    "clicks": 0,
    "impressions": 1,
    "position": 10
   },
   {
    "period": "2026-11-20",
-   "query": "preisliste salesforce revenue cloud und sales cloud",
+   "query": "kubler-ross change curve seven stages",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-20",
+   "query": "5 pillars of salesforce architect framework just the names",
    "clicks": 0,
    "impressions": 1,
    "position": 4
@@ -2279,35 +2250,7 @@
   },
   {
    "period": "2026-11-20",
-   "query": "nutzer objekt matrix",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-20",
    "query": "is there a cost for meshmesh salesforce product",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-20",
-   "query": "salesforce is retiring the oauth 2.0 username-password flow on february 20, 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-20",
-   "query": "lifecycle center in sfdc . is t a replacement to evops?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-20",
-   "query": "salesforce dx mcp server reaches end of life on nov",
    "clicks": 0,
    "impressions": 1,
    "position": 5
@@ -2342,10 +2285,73 @@
   },
   {
    "period": "2026-11-20",
-   "query": "prosci change modelle",
+   "query": "meshmesm salesforce",
    "clicks": 0,
    "impressions": 1,
    "position": 6
+  },
+  {
+   "period": "2026-11-20",
+   "query": "veränderungskurve emotionaler reaktionen",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-20",
+   "query": "buyer account in b2b commers lightning or visualforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-20",
+   "query": "salesfocce dx mcp server end of life",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-20",
+   "query": "preisliste salesforce revenue cloud und sales cloud",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-20",
+   "query": "where wpuld customers go on a stakeholder analysis matrix",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-20",
+   "query": "hypercare, salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-20",
+   "query": "nutzer objekt matrix",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-20",
+   "query": "salesforce dx mcp server reaches end of life on nov",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-20",
+   "query": "meshmesh salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
   },
   {
    "period": "2026-11-27",
@@ -2363,17 +2369,17 @@
   },
   {
    "period": "2026-11-27",
-   "query": "änderung salesforce oauth 2.0 username-password flow",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
    "query": "agent context engine salesforce",
    "clicks": 0,
    "impressions": 4,
    "position": 4
+  },
+  {
+   "period": "2026-11-27",
+   "query": "änderung salesforce oauth 2.0 username-password flow",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 6
   },
   {
    "period": "2026-11-27",
@@ -2384,38 +2390,10 @@
   },
   {
    "period": "2026-11-27",
-   "query": "stakeholder analyse kreis",
+   "query": "stakeholder analyse spinnennetz",
    "clicks": 0,
    "impressions": 2,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
-   "query": "meshmesh beta salesforce",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
-  },
-  {
-   "period": "2026-11-27",
-   "query": "open source sfdx hardis",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "query": "veränderungskurve streich",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 10
-  },
-  {
-   "period": "2026-11-27",
-   "query": "aela flex credits",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4
+   "position": 3
   },
   {
    "period": "2026-11-27",
@@ -2426,17 +2404,31 @@
   },
   {
    "period": "2026-11-27",
-   "query": "veränderungskurfe bei menschen  bei veränderungen",
+   "query": "meshmesh beta salesforce",
    "clicks": 0,
    "impressions": 2,
    "position": 8
   },
   {
    "period": "2026-11-27",
-   "query": "stakeholder analyse spinnennetz",
+   "query": "aela flex credits",
    "clicks": 0,
    "impressions": 2,
-   "position": 3
+   "position": 4
+  },
+  {
+   "period": "2026-11-27",
+   "query": "veränderungskurve streich",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "stakeholder analyse kreis",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7
   },
   {
    "period": "2026-11-27",
@@ -2447,13 +2439,6 @@
   },
   {
    "period": "2026-11-27",
-   "query": "wei sollte eine stakeholder analyse aussehen",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
    "query": "salesforce well-architected principles",
    "clicks": 0,
    "impressions": 2,
@@ -2461,10 +2446,24 @@
   },
   {
    "period": "2026-11-27",
-   "query": "salesforce aura oder lbr",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1
+   "query": "veränderungskurfe bei menschen  bei veränderungen",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
+   "period": "2026-11-27",
+   "query": "wei sollte eine stakeholder analyse aussehen",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7
+  },
+  {
+   "period": "2026-11-27",
+   "query": "open source sfdx hardis",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
   },
   {
    "period": "2026-11-27",
@@ -2475,38 +2474,10 @@
   },
   {
    "period": "2026-11-27",
-   "query": "salesforce revenue cloud e-invoicing germany peppol native 2026",
-   "clicks": 0,
+   "query": "salesforce aura oder lbr",
+   "clicks": 1,
    "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "query": "does servicemax still run on salesforce and what has changed since ptc acquired it",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce meshmesh",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-11-27",
-   "query": "wie wird die gesellshcfat in einer stakeholder matrix von einem unternehmen eingstuft?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "period": "2026-11-27",
-   "query": "wo gehören zuhörer und zuschauer in einer stakeholder matrix hin bei einem konzertprojekt?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
+   "position": 1
   },
   {
    "period": "2026-11-27",
@@ -2517,6 +2488,27 @@
   },
   {
    "period": "2026-11-27",
+   "query": "salesforce well-architected framework",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "well architected salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce aela",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-27",
    "query": "salesforce well architected framework",
    "clicks": 0,
    "impressions": 1,
@@ -2524,17 +2516,10 @@
   },
   {
    "period": "2026-11-27",
-   "query": "salesforce post go live support hypercare service levels",
+   "query": "asset hierarchy 10000 salesforce limit salesforce",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
-   "query": "revenue cloud quote approvals discount controls",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
+   "position": 5
   },
   {
    "period": "2026-11-27",
@@ -2552,98 +2537,49 @@
   },
   {
    "period": "2026-11-27",
-   "query": "salesforce cpq end of sale official announcement support -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-27",
-   "query": "kotter 8 schritte lewin adkar vergleich veränderungsmodelle",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "query": "•#TAB#change-kurve als reflexionsmodell",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
-   "query": "kotter vs lewins vs adkar",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce implementation hypercare post launch support requirements",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce cpq end of sale certification status",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
-   "query": "change-kurve in der karriere",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce aela",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-27",
-   "query": "empolis mcp server ki schnittstelle",
+   "query": "salesforce cpq end of sale existing customer support policy -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
    "clicks": 0,
    "impressions": 1,
    "position": 8
   },
   {
    "period": "2026-11-27",
-   "query": "data capture flow vs field service mobile flow",
+   "query": "what is salesforce rca and is it extension of revenue cloud or fresh topic",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-27",
+   "query": "cutom metadata salesforce runs in nuser mode with api version 67",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-27",
+   "query": "unterschiede adkar, kotter und lewin changemodelele",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-27",
+   "query": "kurve der akzeptanz streich",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce revenue cloud vs apttus vs steelbrick -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
    "clicks": 0,
    "impressions": 1,
    "position": 4
   },
   {
    "period": "2026-11-27",
-   "query": "how to connect meshmesh with salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "query": "asset hierarchy 10000 salesforce limit salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce product service campaign",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-27",
-   "query": "leaving salesforce commerce cloud extensions custom code",
+   "query": "\"salesforce\" \"mcp\" replacement deprecated \"dx mcp server\" 2026 hosted",
    "clicks": 0,
    "impressions": 1,
    "position": 5
@@ -2654,6 +2590,139 @@
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce b2b commerce checkout credit limit purchase order terms",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce cpq end of sale official announcement support -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce meshmesh",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-11-27",
+   "query": "wie wird die gesellshcfat in einer stakeholder matrix von einem unternehmen eingstuft?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "period": "2026-11-27",
+   "query": "how to connect meshmesh with salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "query": "kotter 8 schritte lewin adkar vergleich veränderungsmodelle",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce implementation hypercare post launch support requirements",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-27",
+   "query": "wie wird die gesellshcfat in einer stakeholder matrix eingstuft?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce cpq end of sale certification status",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-27",
+   "query": "solution architect systems integrator owns target",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "period": "2026-11-27",
+   "query": "change-kurve in der karriere",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-27",
+   "query": "erstelle ich zuerst stakeholder liste und danach das stakeholder register und in welcher prohjektphased",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "empolis mcp server ki schnittstelle",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-11-27",
+   "query": "leaving salesforce commerce cloud extensions custom code",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-27",
+   "query": "what is buyer group member in salesforce b2b",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce revenue cloud e-invoicing germany peppol native 2026",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "query": "does servicemax still run on salesforce and what has changed since ptc acquired it",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-27",
+   "query": "meshmesh in salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-27",
+   "query": "kotter vs lewins vs adkar",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
   },
   {
    "period": "2026-11-27",
@@ -2671,6 +2740,13 @@
   },
   {
    "period": "2026-11-27",
+   "query": "salesforce post go live support hypercare service levels",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-27",
    "query": "salesforce oauth username password retirement: end of life",
    "clicks": 0,
    "impressions": 1,
@@ -2678,10 +2754,24 @@
   },
   {
    "period": "2026-11-27",
-   "query": "salesforce cpq end of sale existing customer support policy -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "query": "data capture flow vs field service mobile flow",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
+   "position": 4
+  },
+  {
+   "period": "2026-11-27",
+   "query": "wo gehören zuhörer und zuschauer in einer stakeholder matrix hin bei einem konzertprojekt?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-27",
+   "query": "•#TAB#change-kurve als reflexionsmodell",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
   },
   {
    "period": "2026-11-27",
@@ -2692,10 +2782,45 @@
   },
   {
    "period": "2026-11-27",
-   "query": "salesforce well-architected framework",
+   "query": "penny perfect pricing isn't working in salesforce",
    "clicks": 0,
    "impressions": 1,
    "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "salesforce integration fixed fee vs time materials",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-27",
+   "query": "provar automation gearset",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "rca revenue cloud sf login what rca stand for sale",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-27",
+   "query": "revenue cloud quote approvals discount controls",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "period": "2026-11-27",
+   "query": "fin des user password salesforce 2027",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
   },
   {
    "period": "2026-11-27",
@@ -2713,69 +2838,6 @@
   },
   {
    "period": "2026-11-27",
-   "query": "cgcloud penny perfect pricing isn't working in salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 67
-  },
-  {
-   "period": "2026-11-27",
-   "query": "wie wird die gesellshcfat in einer stakeholder matrix eingstuft?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-27",
-   "query": "meshmesh in salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-27",
-   "query": "unterschiede adkar, kotter und lewin changemodelele",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-27",
-   "query": "cutom metadata salesforce runs in nuser mode with api version 67",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-27",
-   "query": "erstelle ich zuerst stakeholder liste und danach das stakeholder register und in welcher prohjektphased",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-27",
-   "query": "kurve der akzeptanz streich",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce integration fixed fee vs time materials",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
-   "query": "solution architect systems integrator owns target",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "period": "2026-11-27",
    "query": "salesforce meshmesh with github what can it do",
    "clicks": 0,
    "impressions": 1,
@@ -2783,10 +2845,10 @@
   },
   {
    "period": "2026-11-27",
-   "query": "well architected salesforce",
+   "query": "salesforce product service campaign",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
+   "position": 5
   },
   {
    "period": "2026-11-27",
@@ -2797,66 +2859,10 @@
   },
   {
    "period": "2026-11-27",
-   "query": "provar automation gearset",
+   "query": "cgcloud penny perfect pricing isn't working in salesforce",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce revenue cloud vs apttus vs steelbrick -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-27",
-   "query": "rca revenue cloud sf login what rca stand for sale",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-27",
-   "query": "\"salesforce\" \"mcp\" replacement deprecated \"dx mcp server\" 2026 hosted",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-27",
-   "query": "penny perfect pricing isn't working in salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-27",
-   "query": "what is buyer group member in salesforce b2b",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "query": "what is salesforce rca and is it extension of revenue cloud or fresh topic",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-27",
-   "query": "fin des user password salesforce 2027",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-27",
-   "query": "salesforce b2b commerce checkout credit limit purchase order terms",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
+   "position": 67
   },
   {
    "period": "2026-12-04",
@@ -2881,17 +2887,10 @@
   },
   {
    "period": "2026-12-04",
-   "query": "mit ki salesforce coding prüfen",
+   "query": "offline limitations of flows in salesforce field service mobile flow",
    "clicks": 0,
    "impressions": 2,
    "position": 2
-  },
-  {
-   "period": "2026-12-04",
-   "query": "kommunikationsplan change management",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5
   },
   {
    "period": "2026-12-04",
@@ -2909,17 +2908,17 @@
   },
   {
    "period": "2026-12-04",
-   "query": "offline limitations of flows in salesforce field service mobile flow",
+   "query": "kommunikationsplan change management",
    "clicks": 0,
    "impressions": 2,
-   "position": 2
+   "position": 5
   },
   {
    "period": "2026-12-04",
-   "query": "agent context engine salesforce",
+   "query": "mit ki salesforce coding prüfen",
    "clicks": 0,
-   "impressions": 1,
-   "position": 9
+   "impressions": 2,
+   "position": 2
   },
   {
    "period": "2026-12-04",
@@ -2930,17 +2929,24 @@
   },
   {
    "period": "2026-12-04",
-   "query": "what does salesforce rca stand for",
+   "query": "field service mobile flow limitation",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 3
   },
   {
    "period": "2026-12-04",
-   "query": "5 lens well architect salesforce",
+   "query": "agent context engine salesforce",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 9
+  },
+  {
+   "period": "2026-12-04",
+   "query": "is there and b2b agency commerce extension available?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
   },
   {
    "period": "2026-12-04",
@@ -2965,115 +2971,17 @@
   },
   {
    "period": "2026-12-04",
-   "query": "field service mobile flow limitation",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-12-04",
-   "query": "stakeholdermatrix festlegung partizipativ etc",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-04",
-   "query": "l2 hyper care war room - cv salesforce go-live",
+   "query": "stakeholder analyse bei einem labor",
    "clicks": 0,
    "impressions": 1,
    "position": 4
   },
   {
    "period": "2026-12-04",
-   "query": "interesse einfluss matrix",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-04",
-   "query": "salesforce product service campaign limitations",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-12-04",
-   "query": "what is salesforce \"mesh mesh\" beta?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-12-04",
-   "query": "salesforce release schedule 2027 - how do you know which production wave you are in",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-12-04",
-   "query": "lewin’s three stages, kotter’s eight steps, and adkar",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-12-04",
-   "query": "salesforce main services agreement subscriptions cannot be decreased during term",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-12-04",
-   "query": "was eine stakeholder matrix",
+   "query": "salesforce well architected agent",
    "clicks": 0,
    "impressions": 1,
    "position": 10
-  },
-  {
-   "period": "2026-12-04",
-   "query": "salesforce new scheduling console",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-12-04",
-   "query": "does agentforce vibes beat gh copilot w codex (or other non anthropic models)?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-12-04",
-   "query": "differences for adkar, kotters lewins change",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-04",
-   "query": "adkar, lewin and kotter's similarities",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-12-04",
-   "query": "is there and b2b agency commerce extension available?",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-12-04",
-   "query": "salesforce username password flow retirement spring 27",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
   },
   {
    "period": "2026-12-04",
@@ -3091,14 +2999,84 @@
   },
   {
    "period": "2026-12-04",
-   "query": "salesforceusername-password flow disabled für integration user",
+   "query": "5 lens well architect salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-04",
+   "query": "stakeholder anyse beispiel",
    "clicks": 0,
    "impressions": 1,
    "position": 8
   },
   {
    "period": "2026-12-04",
-   "query": "stakeholder matrix wen informieren",
+   "query": "salesforce release schedule 2027 - how do you know which production wave you are in",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-12-04",
+   "query": "differences for adkar, kotters lewins change",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-12-04",
+   "query": "salesforce main services agreement subscriptions cannot be decreased during term",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-04",
+   "query": "salesforce product service campaign limitations",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-12-04",
+   "query": "what is salesforce \"mesh mesh\" beta?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-12-04",
+   "query": "l2 hyper care war room - cv salesforce go-live",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-04",
+   "query": "interesse einfluss matrix",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-12-04",
+   "query": "adkar, lewin and kotter's similarities",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-12-04",
+   "query": "was eine stakeholder matrix",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-12-04",
+   "query": "salesforce new scheduling console",
    "clicks": 0,
    "impressions": 1,
    "position": 10
@@ -3112,10 +3090,66 @@
   },
   {
    "period": "2026-12-04",
+   "query": "salesforce username password flow retirement spring 27",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-12-04",
+   "query": "what does salesforce rca stand for",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-04",
    "query": "sales-uat",
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "period": "2026-12-04",
+   "query": "change kurve bei it projekten",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-12-04",
+   "query": "beispiel kommunikationsplan change",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-04",
+   "query": "lewin’s three stages, kotter’s eight steps, and adkar",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-12-04",
+   "query": "salesforceusername-password flow disabled für integration user",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-12-04",
+   "query": "stakeholdermatrix festlegung partizipativ etc",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-12-04",
+   "query": "wie analysiert man maßnahmen eines unternehmens nach stakeholder",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
   },
   {
    "period": "2026-12-04",
@@ -3133,31 +3167,10 @@
   },
   {
    "period": "2026-12-04",
-   "query": "wie analysiert man maßnahmen eines unternehmens nach stakeholder",
+   "query": "stakeholder matrix wen informieren",
    "clicks": 0,
    "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-12-04",
-   "query": "stakeholder analyse bei einem labor",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-12-04",
-   "query": "stakeholder anyse beispiel",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-12-04",
-   "query": "change kurve bei it projekten",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
+   "position": 10
   },
   {
    "period": "2026-12-04",
@@ -3168,17 +3181,17 @@
   },
   {
    "period": "2026-12-04",
-   "query": "salesforce well architected agent",
+   "query": "does agentforce vibes beat gh copilot w codex (or other non anthropic models)?",
    "clicks": 0,
    "impressions": 1,
    "position": 10
   },
   {
-   "period": "2026-12-04",
-   "query": "beispiel kommunikationsplan change",
+   "period": "2026-12-11",
+   "query": "steakholder analyse matrix",
    "clicks": 0,
-   "impressions": 1,
-   "position": 4
+   "impressions": 2,
+   "position": 9
   },
   {
    "period": "2026-12-11",
@@ -3189,31 +3202,10 @@
   },
   {
    "period": "2026-12-11",
-   "query": "salesforce enhanced scheduling optimisation deadline to switch",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 3
-  },
-  {
-   "period": "2026-12-11",
    "query": "alternativen zum adkar model",
    "clicks": 0,
    "impressions": 2,
    "position": 8
-  },
-  {
-   "period": "2026-12-11",
-   "query": "fde reade salesforce",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 9
-  },
-  {
-   "period": "2026-12-11",
-   "query": "3 phasen modell nach kotter",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 7
   },
   {
    "period": "2026-12-11",
@@ -3231,14 +3223,7 @@
   },
   {
    "period": "2026-12-11",
-   "query": "einfluss-betroffenheit-matrix",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5
-  },
-  {
-   "period": "2026-12-11",
-   "query": "steakholder analyse matrix",
+   "query": "fde reade salesforce",
    "clicks": 0,
    "impressions": 2,
    "position": 9
@@ -3252,24 +3237,31 @@
   },
   {
    "period": "2026-12-11",
+   "query": "einfluss-betroffenheit-matrix",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "period": "2026-12-11",
+   "query": "3 phasen modell nach kotter",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7
+  },
+  {
+   "period": "2026-12-11",
+   "query": "salesforce enhanced scheduling optimisation deadline to switch",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 3
+  },
+  {
+   "period": "2026-12-11",
    "query": "new scheduling console",
    "clicks": 0,
    "impressions": 1,
    "position": 9
-  },
-  {
-   "period": "2026-12-11",
-   "query": "change management models: lewin, kotter, adkar compared",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-12-11",
-   "query": "fdifference between data capture flow and field service mobile flow",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
   },
   {
    "period": "2026-12-11",
@@ -3280,70 +3272,7 @@
   },
   {
    "period": "2026-12-11",
-   "query": "stakeholders matrix analytics finance reports examples",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-12-11",
-   "query": "uat und production unterschied salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-12-11",
-   "query": "1 neue benachrichtigungen#R##N##R##N##R##N#app launcher#R##N#field service console#R##N#kalend",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-12-11",
-   "query": "stakeholder-analyse interessen macht matrix gesprächsvorbereitung",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-12-11",
-   "query": "projektmanagement methoden transformationsprojekte change management kotter adkar hybrid",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "period": "2026-12-11",
-   "query": "agentic well architected framework salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-12-11",
-   "query": "salesforce retirning password and auhentication in feb 2027, what does that mean for integration user profiles",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-12-11",
-   "query": "wie kann man neben der einfluss-interessen-matrix auch noch stakeholder ordnen und identifizieren",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-11",
    "query": "salesforce agent context engine",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-12-11",
-   "query": "veränderungskurve nach kübler-ross (1969).",
    "clicks": 0,
    "impressions": 1,
    "position": 10
@@ -3364,17 +3293,66 @@
   },
   {
    "period": "2026-12-11",
-   "query": "dynamics 365 field service braucht jeder anwender eine abo",
+   "query": "projektmanagement methoden transformationsprojekte change management kotter adkar hybrid",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
+   "position": 2
   },
   {
    "period": "2026-12-11",
-   "query": "stakeholderanalyse personenbezogene daten dsgvo excel rechtsgrundlage",
+   "query": "salesforce well-architected deployment",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
+   "position": 10
+  },
+  {
+   "period": "2026-12-11",
+   "query": "tailhead new scheduling console",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-12-11",
+   "query": "agentic well architected framework salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-12-11",
+   "query": "stakeholder-analyse interessen macht matrix gesprächsvorbereitung",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-11",
+   "query": "salesforce retirning password and auhentication in feb 2027, what does that mean for integration user profiles",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-12-11",
+   "query": "salesforce dokumentation planungskonsole",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-12-11",
+   "query": "1 neue benachrichtigungen#R##N##R##N##R##N#app launcher#R##N#field service console#R##N#kalend",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-11",
+   "query": "veränderungskurve nach kübler-ross (1969).",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
   },
   {
    "period": "2026-12-11",
@@ -3392,24 +3370,52 @@
   },
   {
    "period": "2026-12-11",
-   "query": "salesforce well-architected deployment",
+   "query": "dynamics 365 field service braucht jeder anwender eine abo",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
+   "position": 5
   },
   {
    "period": "2026-12-11",
-   "query": "salesforce dokumentation planungskonsole",
+   "query": "wie kann man neben der einfluss-interessen-matrix auch noch stakeholder ordnen und identifizieren",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
+   "position": 7
   },
   {
    "period": "2026-12-11",
-   "query": "tailhead new scheduling console",
+   "query": "fdifference between data capture flow and field service mobile flow",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
+   "position": 4
+  },
+  {
+   "period": "2026-12-11",
+   "query": "change management models: lewin, kotter, adkar compared",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-12-11",
+   "query": "stakeholders matrix analytics finance reports examples",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-12-11",
+   "query": "uat und production unterschied salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-11",
+   "query": "stakeholderanalyse personenbezogene daten dsgvo excel rechtsgrundlage",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "period": "2026-12-18",
@@ -3427,7 +3433,28 @@
   },
   {
    "period": "2026-12-18",
-   "query": "well architected salesforce",
+   "query": "change kurve skeptiker pioniere",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
+   "period": "2026-12-18",
+   "query": "einfluss und betroffenheit stakeholder",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "period": "2026-12-18",
+   "query": "kurve akzeptanz trauer von änderungen",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "period": "2026-12-18",
+   "query": "emotionskurve streich was können führungskräfte tun",
    "clicks": 0,
    "impressions": 2,
    "position": 8
@@ -3441,21 +3468,7 @@
   },
   {
    "period": "2026-12-18",
-   "query": "kurve akzeptanz trauer von änderungen",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 10
-  },
-  {
-   "period": "2026-12-18",
-   "query": "change kurve skeptiker pioniere",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
-  },
-  {
-   "period": "2026-12-18",
-   "query": "emotionskurve streich was können führungskräfte tun",
+   "query": "well architected salesforce",
    "clicks": 0,
    "impressions": 2,
    "position": 8
@@ -3463,13 +3476,6 @@
   {
    "period": "2026-12-18",
    "query": "kübler und ross kurve und christoph streich",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 5
-  },
-  {
-   "period": "2026-12-18",
-   "query": "einfluss und betroffenheit stakeholder",
    "clicks": 0,
    "impressions": 2,
    "position": 5
@@ -3490,73 +3496,17 @@
   },
   {
    "period": "2026-12-18",
-   "query": "salesforce aela",
+   "query": "modern vs classic dispatcher console in fsl",
    "clicks": 0,
    "impressions": 1,
-   "position": 6
+   "position": 7
   },
   {
    "period": "2026-12-18",
-   "query": "field service mobile flow limitation",
+   "query": "fdifference between data capture flow and field service mobile flow",
    "clicks": 0,
    "impressions": 1,
    "position": 5
-  },
-  {
-   "period": "2026-12-18",
-   "query": "what is active hypercare on salesforce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-18",
-   "query": "kurve akzeptanz von änderungen",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-18",
-   "query": "elemente gehören zur stakeholder-analyse",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-12-18",
-   "query": "new scheduling console in fsm salesfroce",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-12-18",
-   "query": "sfdx hardis",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-12-18",
-   "query": "durchführen einer einfachen stakeholder analyse und maßnahmen danach",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-12-18",
-   "query": "stakeholdermatrix beispile",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-12-18",
-   "query": "change-management-ansatz wie lewin/kotte",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
   },
   {
    "period": "2026-12-18",
@@ -3567,10 +3517,31 @@
   },
   {
    "period": "2026-12-18",
-   "query": "change management phasenmodell kotter lewin phasen",
+   "query": "change-management-ansatz wie lewin/kotte",
    "clicks": 0,
    "impressions": 1,
-   "position": 6
+   "position": 8
+  },
+  {
+   "period": "2026-12-18",
+   "query": "durchführen einer einfachen stakeholder analyse und maßnahmen danach",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-12-18",
+   "query": "field service headless skills orchestration configuration feature skills website company context setup",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-18",
+   "query": "whats is adkar. lewins change and kotlers 8 mondel",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
   },
   {
    "period": "2026-12-18",
@@ -3581,10 +3552,52 @@
   },
   {
    "period": "2026-12-18",
-   "query": "beispiel: die avantgarde automobile austria ag plant ein neues werk. bei den stakeholder:innen gibt es befürworter:innen, gegner:innen und neutrale. und stakeholder:innen mit großem oder geringem einfluss. welches instrument nutzt das unternehmen am",
+   "query": "sfdx hardis",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
+   "position": 9
+  },
+  {
+   "period": "2026-12-18",
+   "query": "salesforce aela",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-12-18",
+   "query": "kurve akzeptanz von änderungen",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-12-18",
+   "query": "stakeholdermatrix beispile",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-12-18",
+   "query": "messzahlen bei stakeholderanalysw",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-12-18",
+   "query": "change management phasenmodell kotter lewin phasen",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-12-18",
+   "query": "what is active hypercare on salesforce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
   },
   {
    "period": "2026-12-18",
@@ -3602,6 +3615,34 @@
   },
   {
    "period": "2026-12-18",
+   "query": "elemente gehören zur stakeholder-analyse",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-12-18",
+   "query": "new scheduling console in fsm salesfroce",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-12-18",
+   "query": "change-management modelle lewin kotter adkar vergleich",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-18",
+   "query": "migrate an aura site to lwr",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-12-18",
    "query": "welche changemodelle gibt es: kotter, akkar",
    "clicks": 0,
    "impressions": 1,
@@ -3616,6 +3657,13 @@
   },
   {
    "period": "2026-12-18",
+   "query": "sfalesforce mcp",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-12-18",
    "query": "stakeholder-analyse-matrix-template",
    "clicks": 0,
    "impressions": 1,
@@ -3623,52 +3671,17 @@
   },
   {
    "period": "2026-12-18",
-   "query": "classic dispatch console trailhead",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-12-18",
-   "query": "change-management modelle lewin kotter adkar vergleich",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-12-18",
-   "query": "field service headless skills orchestration configuration feature skills website company context setup",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-12-18",
-   "query": "messzahlen bei stakeholderanalysw",
+   "query": "field service mobile flow limitation",
    "clicks": 0,
    "impressions": 1,
    "position": 5
   },
   {
    "period": "2026-12-18",
-   "query": "is hypercare a term specific for it? or salesforce?",
+   "query": "beispiel: die avantgarde automobile austria ag plant ein neues werk. bei den stakeholder:innen gibt es befürworter:innen, gegner:innen und neutrale. und stakeholder:innen mit großem oder geringem einfluss. welches instrument nutzt das unternehmen am",
    "clicks": 0,
    "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-18",
-   "query": "fdifference between data capture flow and field service mobile flow",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-12-18",
-   "query": "modern vs classic dispatcher console in fsl",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
+   "position": 1
   },
   {
    "period": "2026-12-18",
@@ -3679,6 +3692,13 @@
   },
   {
    "period": "2026-12-18",
+   "query": "is hypercare a term specific for it? or salesforce?",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-12-18",
    "query": "salesforce asset level",
    "clicks": 0,
    "impressions": 1,
@@ -3686,24 +3706,10 @@
   },
   {
    "period": "2026-12-18",
-   "query": "whats is adkar. lewins change and kotlers 8 mondel",
+   "query": "classic dispatch console trailhead",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-12-18",
-   "query": "migrate an aura site to lwr",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-12-18",
-   "query": "sfalesforce mcp",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
+   "position": 10
   }
  ],
  "page_periods": [
@@ -3758,17 +3764,17 @@
   },
   {
    "period": "2026-10-30",
-   "page": "https://www.fk-sd.de/blog/shop-bestellungen-erp-auftrag/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-10-30",
    "page": "https://www.fk-sd.de/blog/sfdx-hardis-oder-devops-center-vergleich/",
    "clicks": 0,
    "impressions": 1,
    "position": 5
+  },
+  {
+   "period": "2026-10-30",
+   "page": "https://www.fk-sd.de/blog/shop-bestellungen-erp-auftrag/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
   },
   {
    "period": "2026-11-06",
@@ -3800,13 +3806,6 @@
   },
   {
    "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 4
-  },
-  {
-   "period": "2026-11-06",
    "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
    "clicks": 0,
    "impressions": 5,
@@ -3814,10 +3813,10 @@
   },
   {
    "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
    "clicks": 0,
-   "impressions": 3,
-   "position": 10
+   "impressions": 5,
+   "position": 4
   },
   {
    "period": "2026-11-06",
@@ -3828,14 +3827,49 @@
   },
   {
    "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
+   "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 10
+  },
+  {
+   "period": "2026-11-06",
+   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
+   "period": "2026-11-06",
+   "page": "https://www.fk-sd.de/blog/salesforce-uat-abnahmetest-fachbereich/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4
+  },
+  {
+   "period": "2026-11-06",
+   "page": "https://www.fk-sd.de/blog/merchandising-agent-teilekatalog/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4
+  },
+  {
+   "period": "2026-11-06",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
    "clicks": 0,
    "impressions": 2,
    "position": 7
   },
   {
    "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
+   "page": "https://www.fk-sd.de/blog/nachbestellen-b2b-shop-vorlagen/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4
+  },
+  {
+   "period": "2026-11-06",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
    "clicks": 0,
    "impressions": 2,
    "position": 7
@@ -3849,38 +3883,10 @@
   },
   {
    "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/blog/salesforce-uat-abnahmetest-fachbereich/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4
-  },
-  {
-   "period": "2026-11-06",
    "page": "https://www.fk-sd.de/blog/salesforce-dx-mcp-server-ende/",
    "clicks": 0,
    "impressions": 2,
    "position": 9
-  },
-  {
-   "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
-  },
-  {
-   "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/blog/merchandising-agent-teilekatalog/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4
-  },
-  {
-   "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/blog/nachbestellen-b2b-shop-vorlagen/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4
   },
   {
    "period": "2026-11-06",
@@ -3898,6 +3904,20 @@
   },
   {
    "period": "2026-11-06",
+   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/devops-tools-compared/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
+  },
+  {
+   "period": "2026-11-06",
+   "page": "https://www.fk-sd.de/en/blog/flex-credits-agentforce-cost-per-action/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-06",
    "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
    "clicks": 0,
    "impressions": 1,
@@ -3912,21 +3932,7 @@
   },
   {
    "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/devops-tools-compared/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  {
-   "period": "2026-11-06",
    "page": "https://www.fk-sd.de/en/ai-masterclass/aiforce-and-system-integrators/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-06",
-   "page": "https://www.fk-sd.de/en/blog/flex-credits-agentforce-cost-per-action/",
    "clicks": 0,
    "impressions": 1,
    "position": 10
@@ -3954,6 +3960,13 @@
   },
   {
    "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 9
+  },
+  {
+   "period": "2026-11-13",
    "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
    "clicks": 0,
    "impressions": 3,
@@ -3972,27 +3985,6 @@
    "clicks": 0,
    "impressions": 3,
    "position": 3
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 9
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 3
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 7
   },
   {
    "period": "2026-11-13",
@@ -4017,10 +4009,24 @@
   },
   {
    "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
+   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 3
+  },
+  {
+   "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 7
+  },
+  {
+   "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
    "clicks": 0,
    "impressions": 1,
-   "position": 3
+   "position": 2
   },
   {
    "period": "2026-11-13",
@@ -4031,7 +4037,21 @@
   },
   {
    "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/einstein-trust-layer-what-it-protects/",
+   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
    "clicks": 0,
    "impressions": 1,
    "position": 5
@@ -4052,24 +4072,17 @@
   },
   {
    "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
+   "page": "https://www.fk-sd.de/blog/salesforce-dx-mcp-server-ende/",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 6
   },
   {
    "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+   "page": "https://www.fk-sd.de/en/blog/einstein-trust-layer-what-it-protects/",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
+   "position": 5
   },
   {
    "period": "2026-11-13",
@@ -4080,38 +4093,10 @@
   },
   {
    "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/blog/salesforce-dx-mcp-server-ende/",
+   "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
    "clicks": 0,
    "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/legacy-erp-without-api-ai-agents/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
+   "position": 4
   },
   {
    "period": "2026-11-13",
@@ -4122,6 +4107,13 @@
   },
   {
    "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-13",
    "page": "https://www.fk-sd.de/blog/b2b-webshop-business-case-hersteller/",
    "clicks": 0,
    "impressions": 1,
@@ -4129,10 +4121,10 @@
   },
   {
    "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
+   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 7
   },
   {
    "period": "2026-11-13",
@@ -4143,10 +4135,24 @@
   },
   {
    "period": "2026-11-13",
-   "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
+   "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
    "clicks": 0,
    "impressions": 1,
-   "position": 2
+   "position": 4
+  },
+  {
+   "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-13",
+   "page": "https://www.fk-sd.de/en/blog/legacy-erp-without-api-ai-agents/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
   },
   {
    "period": "2026-11-13",
@@ -4192,13 +4198,6 @@
   },
   {
    "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 8
-  },
-  {
-   "period": "2026-11-20",
    "page": "https://www.fk-sd.de/masterclass/ki-salesforce/kosten-und-token/",
    "clicks": 0,
    "impressions": 3,
@@ -4206,17 +4205,17 @@
   },
   {
    "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 8
+  },
+  {
+   "period": "2026-11-20",
    "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
    "clicks": 1,
    "impressions": 2,
    "position": 4
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 10
   },
   {
    "period": "2026-11-20",
@@ -4234,10 +4233,10 @@
   },
   {
    "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
    "clicks": 0,
    "impressions": 2,
-   "position": 9
+   "position": 8
   },
   {
    "period": "2026-11-20",
@@ -4248,6 +4247,13 @@
   },
   {
    "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10
+  },
+  {
+   "period": "2026-11-20",
    "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
    "clicks": 0,
    "impressions": 2,
@@ -4255,10 +4261,31 @@
   },
   {
    "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
+   "page": "https://www.fk-sd.de/en/blog/einstein-bots-to-agentforce-upgrade/",
    "clicks": 0,
    "impressions": 2,
-   "position": 8
+   "position": 9
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/blog/b2b-commerce-preise-gmv-modell/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   },
   {
    "period": "2026-11-20",
@@ -4269,10 +4296,80 @@
   },
   {
    "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",
+   "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
    "clicks": 0,
    "impressions": 1,
-   "position": 10
+   "position": 4
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/partner/juliane-winterscheid/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/blog/revenue-cloud-editionen-preise/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-20",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 8
   },
   {
    "period": "2026-11-20",
@@ -4290,101 +4387,10 @@
   },
   {
    "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/blog/b2b-commerce-preise-gmv-modell/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-20",
    "page": "https://www.fk-sd.de/en/blog/change-curve/",
    "clicks": 0,
    "impressions": 1,
    "position": 7
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/blog/revenue-cloud-editionen-preise/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
-  },
-  {
-   "period": "2026-11-20",
-   "page": "https://www.fk-sd.de/partner/juliane-winterscheid/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
   },
   {
    "period": "2026-11-27",
@@ -4402,17 +4408,17 @@
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 8
-  },
-  {
-   "period": "2026-11-27",
    "page": "https://www.fk-sd.de/blog/change-management-modelle/",
    "clicks": 0,
    "impressions": 5,
    "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
+   "clicks": 0,
+   "impressions": 5,
+   "position": 8
   },
   {
    "period": "2026-11-27",
@@ -4437,14 +4443,14 @@
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
    "clicks": 0,
    "impressions": 3,
    "position": 8
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
    "clicks": 0,
    "impressions": 3,
    "position": 8
@@ -4458,6 +4464,13 @@
   },
   {
    "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
    "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
    "clicks": 0,
    "impressions": 2,
@@ -4465,21 +4478,7 @@
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 38
-  },
-  {
-   "period": "2026-11-27",
    "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
    "clicks": 0,
    "impressions": 2,
    "position": 6
@@ -4493,17 +4492,10 @@
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
+   "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
    "clicks": 0,
    "impressions": 2,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/ship-and-debit-price-protection-distributors/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
+   "position": 38
   },
   {
    "period": "2026-11-27",
@@ -4521,31 +4513,24 @@
   },
   {
    "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/ship-and-debit-price-protection-distributors/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
+   "period": "2026-11-27",
    "page": "https://www.fk-sd.de/blog/b2b-commerce-versionen-visualforce-aura-lwr/",
    "clicks": 1,
    "impressions": 1,
    "position": 1
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 5
   },
   {
    "period": "2026-11-27",
@@ -4556,6 +4541,27 @@
   },
   {
    "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
+  },
+  {
+   "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
+  },
+  {
+   "period": "2026-11-27",
    "page": "https://www.fk-sd.de/en/blog/b2b-store-aura-to-lwr-migration/",
    "clicks": 0,
    "impressions": 1,
@@ -4563,10 +4569,24 @@
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+   "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
    "clicks": 0,
    "impressions": 1,
-   "position": 4
+   "position": 5
+  },
+  {
+   "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/e-invoicing-germany-2027-revenue-cloud/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 6
+  },
+  {
+   "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/fixed-price-vs-time-and-materials-ai/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 7
   },
   {
    "period": "2026-11-27",
@@ -4577,10 +4597,10 @@
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
    "clicks": 0,
    "impressions": 1,
-   "position": 5
+   "position": 8
   },
   {
    "period": "2026-11-27",
@@ -4598,10 +4618,10 @@
   },
   {
    "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-discount-approvals/",
+   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
    "clicks": 0,
    "impressions": 1,
-   "position": 1
+   "position": 5
   },
   {
    "period": "2026-11-27",
@@ -4612,31 +4632,17 @@
   },
   {
    "period": "2026-11-27",
+   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-discount-approvals/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
+   "period": "2026-11-27",
    "page": "https://www.fk-sd.de/en/blog/b2b-checkout-purchase-order-card-invoice/",
    "clicks": 0,
    "impressions": 1,
    "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/e-invoicing-germany-2027-revenue-cloud/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 6
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
-  },
-  {
-   "period": "2026-11-27",
-   "page": "https://www.fk-sd.de/en/blog/fixed-price-vs-time-and-materials-ai/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 7
   },
   {
    "period": "2026-12-04",
@@ -4647,17 +4653,17 @@
   },
   {
    "period": "2026-12-04",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 8
-  },
-  {
-   "period": "2026-12-04",
    "page": "https://www.fk-sd.de/blog/change-management-modelle/",
    "clicks": 0,
    "impressions": 10,
    "position": 5
+  },
+  {
+   "period": "2026-12-04",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 8
   },
   {
    "period": "2026-12-04",
@@ -4703,13 +4709,6 @@
   },
   {
    "period": "2026-12-04",
-   "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-verhandeln/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8
-  },
-  {
-   "period": "2026-12-04",
    "page": "https://www.fk-sd.de/blog/meshmesh-salesforce-org-pruefen/",
    "clicks": 0,
    "impressions": 2,
@@ -4717,7 +4716,14 @@
   },
   {
    "period": "2026-12-04",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
+   "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-verhandeln/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 8
+  },
+  {
+   "period": "2026-12-04",
+   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
    "clicks": 0,
    "impressions": 1,
    "position": 10
@@ -4731,17 +4737,17 @@
   },
   {
    "period": "2026-12-04",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 10
+  },
+  {
+   "period": "2026-12-04",
    "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
    "clicks": 0,
    "impressions": 1,
    "position": 4
-  },
-  {
-   "period": "2026-12-04",
-   "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
   },
   {
    "period": "2026-12-04",
@@ -4752,17 +4758,10 @@
   },
   {
    "period": "2026-12-04",
-   "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
    "clicks": 0,
    "impressions": 1,
-   "position": 3
-  },
-  {
-   "period": "2026-12-04",
-   "page": "https://www.fk-sd.de/en/blog/salesforce-development-standards-definition-of-done/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
+   "position": 8
   },
   {
    "period": "2026-12-04",
@@ -4773,6 +4772,13 @@
   },
   {
    "period": "2026-12-04",
+   "page": "https://www.fk-sd.de/en/blog/salesforce-development-standards-definition-of-done/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-04",
    "page": "https://www.fk-sd.de/blog/mcp-salesforce-erklaert-it-leitung/",
    "clicks": 0,
    "impressions": 1,
@@ -4780,10 +4786,10 @@
   },
   {
    "period": "2026-12-04",
-   "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
+   "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
+   "position": 3
   },
   {
    "period": "2026-12-11",
@@ -4822,17 +4828,10 @@
   },
   {
    "period": "2026-12-11",
-   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+   "page": "https://www.fk-sd.de/blog/forward-deployed-engineer-salesforce/",
    "clicks": 0,
    "impressions": 2,
-   "position": 6
-  },
-  {
-   "period": "2026-12-11",
-   "page": "https://www.fk-sd.de/en/blog/field-service-enhanced-scheduling-optimization-switch/",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 3
+   "position": 9
   },
   {
    "period": "2026-12-11",
@@ -4843,9 +4842,30 @@
   },
   {
    "period": "2026-12-11",
-   "page": "https://www.fk-sd.de/blog/forward-deployed-engineer-salesforce/",
+   "page": "https://www.fk-sd.de/en/blog/field-service-enhanced-scheduling-optimization-switch/",
    "clicks": 0,
    "impressions": 2,
+   "position": 3
+  },
+  {
+   "period": "2026-12-11",
+   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6
+  },
+  {
+   "period": "2026-12-11",
+   "page": "https://www.fk-sd.de/blog/salesforce-uat-abnahmetest-fachbereich/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 4
+  },
+  {
+   "period": "2026-12-11",
+   "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",
+   "clicks": 0,
+   "impressions": 1,
    "position": 9
   },
   {
@@ -4857,24 +4877,10 @@
   },
   {
    "period": "2026-12-11",
-   "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 9
-  },
-  {
-   "period": "2026-12-11",
    "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
    "clicks": 0,
    "impressions": 1,
    "position": 10
-  },
-  {
-   "period": "2026-12-11",
-   "page": "https://www.fk-sd.de/blog/salesforce-uat-abnahmetest-fachbereich/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
   },
   {
    "period": "2026-12-11",
@@ -4941,6 +4947,13 @@
   },
   {
    "period": "2026-12-18",
+   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 5
+  },
+  {
+   "period": "2026-12-18",
    "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
    "clicks": 0,
    "impressions": 2,
@@ -4955,10 +4968,10 @@
   },
   {
    "period": "2026-12-18",
-   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
    "clicks": 0,
-   "impressions": 2,
-   "position": 5
+   "impressions": 1,
+   "position": 8
   },
   {
    "period": "2026-12-18",
@@ -4969,10 +4982,10 @@
   },
   {
    "period": "2026-12-18",
-   "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
    "clicks": 0,
    "impressions": 1,
-   "position": 8
+   "position": 9
   },
   {
    "period": "2026-12-18",
@@ -4983,10 +4996,10 @@
   },
   {
    "period": "2026-12-18",
-   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+   "page": "https://www.fk-sd.de/en/blog/field-service-asset-hierarchy-machines/",
    "clicks": 0,
    "impressions": 1,
-   "position": 9
+   "position": 10
   },
   {
    "period": "2026-12-18",
@@ -4997,24 +5010,17 @@
   },
   {
    "period": "2026-12-18",
-   "page": "https://www.fk-sd.de/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
-  },
-  {
-   "period": "2026-12-18",
-   "page": "https://www.fk-sd.de/en/blog/field-service-asset-hierarchy-machines/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
-  },
-  {
-   "period": "2026-12-18",
    "page": "https://www.fk-sd.de/en/blog/field-service-headless-setup-ai-assistant/",
    "clicks": 0,
    "impressions": 1,
    "position": 4
+  },
+  {
+   "period": "2026-12-18",
+   "page": "https://www.fk-sd.de/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
   }
  ]
 }
