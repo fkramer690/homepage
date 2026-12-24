@@ -12,7 +12,7 @@
  {
   "country": "DE",
   "pageviews": 140,
-  "visits": 100
+  "visits": 90
  },
  {
   "country": "AU",
@@ -58,11 +58,6 @@
   "country": "EG",
   "pageviews": 10,
   "visits": 10
- },
- {
-  "country": "ES",
-  "pageviews": 10,
-  "visits": 0
  },
  {
   "country": "IE",

@@ -1,52 +1,102 @@
 [
  {
-  "page": "/en/blog/field-service-on-call-shifts/",
-  "pageviews": 100,
-  "visits": 100
- },
- {
-  "page": "/blog/asset-service-lifecycle-management-zusatz/",
-  "pageviews": 100,
-  "visits": 100
- },
- {
-  "page": "/en/blog/salesforce-sandbox-strategy-multiple-partners/",
-  "pageviews": 100,
-  "visits": 100
- },
- {
-  "page": "/en/masterclass/manufacturing-cloud/agreements-and-forecasting/",
-  "pageviews": 100,
-  "visits": 100
- },
- {
-  "page": "/en/masterclass/change-management/key-users-and-training/",
-  "pageviews": 100,
-  "visits": 100
- },
- {
-  "page": "/blog/nearshore-teams-salesforce-acht-entwickler/",
-  "pageviews": 100,
-  "visits": 100
- },
- {
-  "page": "/blog/b2b-store-laender-marken-haendler/",
-  "pageviews": 100,
-  "visits": 100
- },
- {
-  "page": "/blog/forward-deployed-engineer-salesforce/",
-  "pageviews": 100,
-  "visits": 100
+  "page": "/en/blog/",
+  "pageviews": 70,
+  "visits": 10
  },
  {
   "page": "/",
-  "pageviews": 100,
-  "visits": 100
+  "pageviews": 60,
+  "visits": 60
  },
  {
-  "page": "/leistungen/change-management/",
-  "pageviews": 100,
-  "visits": 100
+  "page": "/en/blog/what-is-agentforce/",
+  "pageviews": 40,
+  "visits": 40
+ },
+ {
+  "page": "/en/blog/salesforce-architect-vs-system-integrator/",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/field-service-on-call-shifts/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/blog/stakeholder-analyse/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/masterclass/ki-salesforce/",
+  "pageviews": 20,
+  "visits": 0
+ },
+ {
+  "page": "/masterclass/",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/ai-coding-costs-salesforce-project/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/en/blog/asset-service-lifecycle-management-add-on/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/masterclass/ai-salesforce/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/multilingual-agentforce-agents-export-dealers/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/copado-gearset-provar-ki-agenten/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/masterclass/change-management/key-users-and-training/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/impressum/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/switching-salesforce-implementation-partner/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/leistungen/",
+  "pageviews": 10,
+  "visits": 10
  }
 ]
