@@ -104,20 +104,26 @@
  {
   "query": "nearshore teams",
   "clicks": 0,
-  "impressions": 46,
-  "position": 46.7
+  "impressions": 47,
+  "position": 46.9
  },
  {
   "query": "salesforce release dates",
   "clicks": 0,
-  "impressions": 43,
+  "impressions": 44,
   "position": 22.8
  },
  {
   "query": "salesforce release schedule",
   "clicks": 0,
-  "impressions": 43,
-  "position": 24.5
+  "impressions": 44,
+  "position": 24.6
+ },
+ {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 41,
+  "position": 65.3
  },
  {
   "query": "sfdx-hardis",
@@ -166,12 +172,6 @@
   "clicks": 0,
   "impressions": 36,
   "position": 69.2
- },
- {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 36,
-  "position": 62.7
  },
  {
   "query": "field service planning",
@@ -228,6 +228,12 @@
   "position": 88.3
  },
  {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 29,
+  "position": 12.9
+ },
+ {
   "query": "devops release management",
   "clicks": 0,
   "impressions": 28,
@@ -240,28 +246,22 @@
   "position": 4.6
  },
  {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 28,
-  "position": 12.9
- },
- {
   "query": "services scheduling dispatch",
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
  },
  {
+  "query": "change curve",
+  "clicks": 0,
+  "impressions": 27,
+  "position": 21.7
+ },
+ {
   "query": "agentforce preise",
   "clicks": 0,
   "impressions": 26,
   "position": 33.5
- },
- {
-  "query": "change curve",
-  "clicks": 0,
-  "impressions": 26,
-  "position": 21.6
  },
  {
   "query": "field service mobile solutions",
@@ -342,6 +342,12 @@
   "position": 49
  },
  {
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 22,
+  "position": 6.6
+ },
+ {
   "query": "solution design",
   "clicks": 0,
   "impressions": 21,
@@ -396,12 +402,6 @@
   "position": 15.9
  },
  {
-  "query": "what is the agent context engine in salesforce data 360?",
-  "clicks": 0,
-  "impressions": 19,
-  "position": 6.7
- },
- {
   "query": "b2b portal software pricing",
   "clicks": 0,
   "impressions": 18,
@@ -444,6 +444,12 @@
   "position": 80.2
  },
  {
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 18,
+  "position": 6.8
+ },
+ {
   "query": "field software",
   "clicks": 0,
   "impressions": 17,
@@ -472,12 +478,6 @@
   "clicks": 0,
   "impressions": 16,
   "position": 28.2
- },
- {
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 16,
-  "position": 6.9
  },
  {
   "query": "symfony salesforce integration",
@@ -606,6 +606,12 @@
   "position": 23.4
  },
  {
+  "query": "salesforce release cycle",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 42.4
+ },
+ {
   "query": "vertragsmanagement mit salesforce",
   "clicks": 0,
   "impressions": 13,
@@ -648,6 +654,12 @@
   "position": 9.6
  },
  {
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 6.4
+ },
+ {
   "query": "which salesforce devops platforms support complex multi-team deployments for german manufacturers?",
   "clicks": 0,
   "impressions": 12,
@@ -666,10 +678,22 @@
   "position": 37.9
  },
  {
+  "query": "change management curve",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 32.9
+ },
+ {
   "query": "dispatching field service",
   "clicks": 0,
   "impressions": 11,
   "position": 88.2
+ },
+ {
+  "query": "field service agent builder",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 15.8
  },
  {
   "query": "field serviceable",
@@ -720,12 +744,6 @@
   "position": 26.2
  },
  {
-  "query": "salesforce release cycle",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 40.9
- },
- {
   "query": "salesforce sap integration",
   "clicks": 0,
   "impressions": 11,
@@ -744,22 +762,16 @@
   "position": 19.7
  },
  {
-  "query": "what llms does agentforce use and can enterprises bring their own model?",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 6.5
- },
- {
   "query": "b2b commerce platform with negotiable quotes",
   "clicks": 0,
   "impressions": 10,
   "position": 62.2
  },
  {
-  "query": "change management curve",
+  "query": "bytte salesforce partner",
   "clicks": 0,
   "impressions": 10,
-  "position": 34.5
+  "position": 17
  },
  {
   "query": "click field service edge",
@@ -778,12 +790,6 @@
   "clicks": 0,
   "impressions": 10,
   "position": 70.4
- },
- {
-  "query": "field service agent builder",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 16.6
  },
  {
   "query": "field services",
@@ -834,6 +840,12 @@
   "position": 22.4
  },
  {
+  "query": "salesforce architektur luzern",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 13.2
+ },
+ {
   "query": "salesforce architektur st. gallen",
   "clicks": 0,
   "impressions": 10,
@@ -870,12 +882,6 @@
   "position": 62.3
  },
  {
-  "query": "bytte salesforce partner",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 17
- },
- {
   "query": "clicksoftware field service",
   "clicks": 0,
   "impressions": 9,
@@ -906,6 +912,12 @@
   "position": 12.9
  },
  {
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 9,
+  "position": 46.9
+ },
+ {
   "query": "pim salesforce commerce",
   "clicks": 0,
   "impressions": 9,
@@ -922,12 +934,6 @@
   "clicks": 0,
   "impressions": 9,
   "position": 12.2
- },
- {
-  "query": "salesforce architektur luzern",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 13.7
  },
  {
   "query": "salesforce b2b commerce headless",
@@ -988,12 +994,6 @@
   "clicks": 0,
   "impressions": 8,
   "position": 7.3
- },
- {
-  "query": "nearshore team",
-  "clicks": 0,
-  "impressions": 8,
-  "position": 47.8
  },
  {
   "query": "salesforce dx mcp server",
@@ -1128,6 +1128,12 @@
   "position": 65.4
  },
  {
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 7.9
+ },
+ {
   "query": "wo kann ich eine demo für f&e software anfragen",
   "clicks": 0,
   "impressions": 7,
@@ -1168,6 +1174,12 @@
   "clicks": 0,
   "impressions": 6,
   "position": 13.5
+ },
+ {
+  "query": "curve of change",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 18.3
  },
  {
   "query": "field service crm",
@@ -1224,6 +1236,12 @@
   "position": 35
  },
  {
+  "query": "salesforce b2b commerce sap",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 16.7
+ },
+ {
   "query": "salesforce field service",
   "clicks": 0,
   "impressions": 6,
@@ -1246,12 +1264,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 40.7
- },
- {
-  "query": "what are the supported models in agentforce?",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 8.5
  },
  {
   "query": "change management communication plan template",
@@ -1348,12 +1360,6 @@
   "clicks": 0,
   "impressions": 5,
   "position": 8
- },
- {
-  "query": "salesforce b2b commerce sap",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 18
  },
  {
   "query": "salesforce contracts",
@@ -1480,12 +1486,6 @@
   "clicks": 0,
   "impressions": 4,
   "position": 27
- },
- {
-  "query": "curve of change",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 20
  },
  {
   "query": "erp salesforce integration",
@@ -2172,6 +2172,12 @@
   "position": 18.5
  },
  {
+  "query": "agentforce supported models",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
+ },
+ {
   "query": "b2b headless",
   "clicks": 0,
   "impressions": 2,
@@ -2206,6 +2212,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 5.5
+ },
+ {
+  "query": "change curve model 4 stages",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4.5
  },
  {
   "query": "change kurve kübler ross",
@@ -2442,6 +2454,18 @@
   "position": 85.5
  },
  {
+  "query": "kubler ross change curve",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 48
+ },
+ {
+  "query": "kubler ross model change management",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 60
+ },
+ {
   "query": "kurve der veränderung",
   "clicks": 0,
   "impressions": 2,
@@ -2614,6 +2638,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 36.5
+ },
+ {
+  "query": "salesforce schnittstellen",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 23
  },
  {
   "query": "salesforce to sap",
@@ -2832,12 +2862,6 @@
   "position": 57
  },
  {
-  "query": "agentforce supported models",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 9
- },
- {
   "query": "agents factory",
   "clicks": 0,
   "impressions": 1,
@@ -3012,12 +3036,6 @@
   "position": 54
  },
  {
-  "query": "change curve model 4 stages",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 8
- },
- {
   "query": "change curve valley of despair",
   "clicks": 0,
   "impressions": 1,
@@ -3088,6 +3106,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 42
+ },
+ {
+  "query": "courbe changement",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
  },
  {
   "query": "courbe du changement",
@@ -3672,12 +3696,6 @@
   "position": 71
  },
  {
-  "query": "kubler ross change curve",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 66
- },
- {
   "query": "kubler ross change curve change management",
   "clicks": 0,
   "impressions": 1,
@@ -3688,12 +3706,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 69
- },
- {
-  "query": "kubler ross model change management",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 59
  },
  {
   "query": "kubler ross model of change",
@@ -3874,6 +3886,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 57
+ },
+ {
+  "query": "release management tools for salesforce",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
  },
  {
   "query": "remote video assistance",
@@ -4216,12 +4234,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 11
- },
- {
-  "query": "salesforce schnittstellen",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 26
  },
  {
   "query": "salesforce service max",

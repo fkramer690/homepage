@@ -28340,8 +28340,8 @@
   "query": "change curve",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
-  "impressions": 7,
-  "position": 32.1
+  "impressions": 8,
+  "position": 31.1
  },
  {
   "day": "2026-12-23",
@@ -28353,6 +28353,22 @@
  },
  {
   "day": "2026-12-23",
+  "query": "offline field service app",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 84.2
+ },
+ {
+  "day": "2026-12-23",
+  "query": "change management curve",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 34.3
+ },
+ {
+  "day": "2026-12-23",
   "query": "nearshore teamerweiterung",
   "page": "https://www.fk-sd.de/blog/nearshore-teams-salesforce-acht-entwickler/",
   "clicks": 0,
@@ -28361,11 +28377,35 @@
  },
  {
   "day": "2026-12-23",
-  "query": "change management curve",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6.5
+ },
+ {
+  "day": "2026-12-23",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#definitions-data-package-graph-and-memories",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6.5
+ },
+ {
+  "day": "2026-12-23",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#what-problem-does-the-agent-context-engine-solve",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 6.5
+ },
+ {
+  "day": "2026-12-23",
+  "query": "curve of change",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 3,
-  "position": 40
+  "position": 21.7
  },
  {
   "day": "2026-12-23",
@@ -28374,6 +28414,14 @@
   "clicks": 0,
   "impressions": 3,
   "position": 66.7
+ },
+ {
+  "day": "2026-12-23",
+  "query": "what are the supported models in agentforce?",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 7.3
  },
  {
   "day": "2026-12-23",
@@ -28497,6 +28545,14 @@
  },
  {
   "day": "2026-12-23",
+  "query": "salesforce architektur luzern",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
+ },
+ {
+  "day": "2026-12-23",
   "query": "salesforce lizenz-verlängerung",
   "page": "https://www.fk-sd.de/blog/salesforce-editionen-core-advanced-max/",
   "clicks": 0,
@@ -28513,6 +28569,30 @@
  },
  {
   "day": "2026-12-23",
+  "query": "salesforce project rescue",
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
+ },
+ {
+  "day": "2026-12-23",
+  "query": "salesforce release cycle",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 50.5
+ },
+ {
+  "day": "2026-12-23",
+  "query": "salesforce release dates",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 23
+ },
+ {
+  "day": "2026-12-23",
   "query": "sfdc events",
   "page": "https://www.fk-sd.de/speaking/",
   "clicks": 0,
@@ -28521,11 +28601,11 @@
  },
  {
   "day": "2026-12-23",
-  "query": "what are the supported models in agentforce?",
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
   "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
   "clicks": 0,
   "impressions": 2,
-  "position": 9
+  "position": 3.5
  },
  {
   "day": "2026-12-23",
@@ -28561,6 +28641,14 @@
  },
  {
   "day": "2026-12-23",
+  "query": "agentforce supported models",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-23",
   "query": "b2b headless platform",
   "page": "https://www.fk-sd.de/en/blog/headless-b2b-commerce-own-frontend/",
   "clicks": 0,
@@ -28585,11 +28673,27 @@
  },
  {
   "day": "2026-12-23",
+  "query": "bytte salesforce partner",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-23",
   "query": "change curve change management",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
   "position": 54
+ },
+ {
+  "day": "2026-12-23",
+  "query": "change curve model 4 stages",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
  },
  {
   "day": "2026-12-23",
@@ -28641,19 +28745,19 @@
  },
  {
   "day": "2026-12-23",
+  "query": "courbe changement",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-23",
   "query": "curve change",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
   "position": 17
- },
- {
-  "day": "2026-12-23",
-  "query": "curve of change",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 35
  },
  {
   "day": "2026-12-23",
@@ -28670,6 +28774,14 @@
   "clicks": 0,
   "impressions": 1,
   "position": 65
+ },
+ {
+  "day": "2026-12-23",
+  "query": "field service agent builder",
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
  },
  {
   "day": "2026-12-23",
@@ -28777,6 +28889,14 @@
  },
  {
   "day": "2026-12-23",
+  "query": "kubler ross change curve",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 30
+ },
+ {
+  "day": "2026-12-23",
   "query": "kübler ross kurve",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
@@ -28793,11 +28913,35 @@
  },
  {
   "day": "2026-12-23",
+  "query": "nearshore team",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 40
+ },
+ {
+  "day": "2026-12-23",
+  "query": "nearshore teams",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 56
+ },
+ {
+  "day": "2026-12-23",
   "query": "projektplanung salesforce",
   "page": "https://www.fk-sd.de/blog/",
   "clicks": 0,
   "impressions": 1,
   "position": 25
+ },
+ {
+  "day": "2026-12-23",
+  "query": "release management tools for salesforce",
+  "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
  },
  {
   "day": "2026-12-23",
@@ -28833,11 +28977,11 @@
  },
  {
   "day": "2026-12-23",
-  "query": "salesforce architektur luzern",
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "query": "salesforce b2b commerce sap",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-sap-data-flows/",
   "clicks": 0,
   "impressions": 1,
-  "position": 9
+  "position": 10
  },
  {
   "day": "2026-12-23",
@@ -28905,11 +29049,19 @@
  },
  {
   "day": "2026-12-23",
-  "query": "salesforce release dates",
+  "query": "salesforce release schedule",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
   "clicks": 0,
   "impressions": 1,
-  "position": 25
+  "position": 28
+ },
+ {
+  "day": "2026-12-23",
+  "query": "salesforce schnittstellen",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
  },
  {
   "day": "2026-12-23",
@@ -28937,6 +29089,14 @@
  },
  {
   "day": "2026-12-23",
+  "query": "sap order in mulesoft",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
+ },
+ {
+  "day": "2026-12-23",
   "query": "switching salesforce partners",
   "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
   "clicks": 0,
@@ -28961,30 +29121,6 @@
  },
  {
   "day": "2026-12-23",
-  "query": "what is the agent context engine in salesforce data 360?",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 7
- },
- {
-  "day": "2026-12-23",
-  "query": "what is the agent context engine in salesforce data 360?",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#definitions-data-package-graph-and-memories",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 7
- },
- {
-  "day": "2026-12-23",
-  "query": "what is the agent context engine in salesforce data 360?",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#what-problem-does-the-agent-context-engine-solve",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 7
- },
- {
-  "day": "2026-12-23",
   "query": "what is the best way to build an approval app across salesforce and sap",
   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
   "clicks": 0,
@@ -28992,11 +29128,11 @@
   "position": 79
  },
  {
-  "day": "2026-12-23",
-  "query": "what llms does agentforce use and can enterprises bring their own model?",
-  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "day": "2026-12-24",
+  "query": "kubler ross model change management",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
-  "position": 1
+  "position": 61
  }
 ]
