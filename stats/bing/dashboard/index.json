@@ -322,5 +322,11 @@
   "inIndex": 567,
   "crawledPages": 58,
   "crawlErrors": 0
+ },
+ {
+  "day": "2026-12-24",
+  "inIndex": 568,
+  "crawledPages": 112,
+  "crawlErrors": 0
  }
 ]

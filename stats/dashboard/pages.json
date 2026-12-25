@@ -6,8 +6,8 @@
  },
  {
   "page": "/",
-  "pageviews": 60,
-  "visits": 60
+  "pageviews": 50,
+  "visits": 50
  },
  {
   "page": "/en/blog/what-is-agentforce/",
@@ -45,6 +45,16 @@
   "visits": 20
  },
  {
+  "page": "/en/blog/salesforce-adoption-sales-team/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/en/blog/asset-service-lifecycle-management-add-on/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
   "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
   "pageviews": 10,
   "visits": 10
@@ -65,24 +75,9 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "page": "/en/masterclass/change-management/key-users-and-training/",
   "pageviews": 10,
   "visits": 10
- },
- {
-  "page": "/en/blog/servicemax-asset-360-salesforce-field-service/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/en/blog/change-curve/",
-  "pageviews": 10,
-  "visits": 0
  },
  {
   "page": "/impressum/",
@@ -90,12 +85,17 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
+  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/blog/revenue-cloud-billing-oder-sap-rechnung/",
+  "page": "/en/blog/switching-salesforce-implementation-partner/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/leistungen/",
   "pageviews": 10,
   "visits": 10
  }
