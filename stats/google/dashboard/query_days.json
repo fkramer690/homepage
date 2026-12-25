@@ -23388,6 +23388,13 @@
  },
  {
   "day": "2026-12-24",
+  "query": "change curve",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 32.4
+ },
+ {
+  "day": "2026-12-24",
   "query": "construction field service scheduling",
   "clicks": 0,
   "impressions": 8,
@@ -23409,13 +23416,6 @@
  },
  {
   "day": "2026-12-24",
-  "query": "change curve",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 29.4
- },
- {
-  "day": "2026-12-24",
   "query": "field service management software integration",
   "clicks": 0,
   "impressions": 5,
@@ -23430,24 +23430,24 @@
  },
  {
   "day": "2026-12-24",
-  "query": "field workforce scheduling",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 82.5
- },
- {
-  "day": "2026-12-24",
   "query": "what llms does agentforce use and can enterprises bring their own model?",
   "clicks": 0,
-  "impressions": 4,
+  "impressions": 5,
   "position": 2.8
  },
  {
   "day": "2026-12-24",
   "query": "curve of change",
   "clicks": 0,
-  "impressions": 3,
-  "position": 21
+  "impressions": 4,
+  "position": 24
+ },
+ {
+  "day": "2026-12-24",
+  "query": "field workforce scheduling",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 82.5
  },
  {
   "day": "2026-12-24",
@@ -23472,10 +23472,24 @@
  },
  {
   "day": "2026-12-24",
+  "query": "salesforce b2b commerce sap",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 13.3
+ },
+ {
+  "day": "2026-12-24",
   "query": "salesforce nearshore development",
   "clicks": 0,
   "impressions": 3,
   "position": 42.3
+ },
+ {
+  "day": "2026-12-24",
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 5
  },
  {
   "day": "2026-12-24",
@@ -23500,6 +23514,13 @@
  },
  {
   "day": "2026-12-24",
+  "query": "change curve model 4 stages",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7.5
+ },
+ {
+  "day": "2026-12-24",
   "query": "change management curve",
   "clicks": 0,
   "impressions": 2,
@@ -23518,6 +23539,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 9
+ },
+ {
+  "day": "2026-12-24",
+  "query": "field service agent builder",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
  },
  {
   "day": "2026-12-24",
@@ -23556,10 +23584,17 @@
  },
  {
   "day": "2026-12-24",
-  "query": "salesforce b2b commerce sap",
+  "query": "offline field service app",
   "clicks": 0,
   "impressions": 2,
-  "position": 14
+  "position": 88.5
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce architektur salzburg",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 13.5
  },
  {
   "day": "2026-12-24",
@@ -23577,6 +23612,13 @@
  },
  {
   "day": "2026-12-24",
+  "query": "adkar modell",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 74
+ },
+ {
+  "day": "2026-12-24",
   "query": "ai code review tools salesforce",
   "clicks": 0,
   "impressions": 1,
@@ -23591,17 +23633,17 @@
  },
  {
   "day": "2026-12-24",
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-24",
   "query": "change curve model",
   "clicks": 0,
   "impressions": 1,
   "position": 19
- },
- {
-  "day": "2026-12-24",
-  "query": "change curve model 4 stages",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
  },
  {
   "day": "2026-12-24",
@@ -23745,10 +23787,38 @@
  },
  {
   "day": "2026-12-24",
+  "query": "how much does revenue cloud billing cost?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-24",
   "query": "kubler ross model change management",
   "clicks": 0,
   "impressions": 1,
   "position": 61
+ },
+ {
+  "day": "2026-12-24",
+  "query": "kubler ross model of change management",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 64
+ },
+ {
+  "day": "2026-12-24",
+  "query": "kubler ross stages of change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-24",
+  "query": "kubler ross transition curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 32
  },
  {
   "day": "2026-12-24",
@@ -23773,10 +23843,17 @@
  },
  {
   "day": "2026-12-24",
-  "query": "offline field service app",
+  "query": "nearshore team",
   "clicks": 0,
   "impressions": 1,
-  "position": 87
+  "position": 56
+ },
+ {
+  "day": "2026-12-24",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
  },
  {
   "day": "2026-12-24",
@@ -23815,6 +23892,27 @@
  },
  {
   "day": "2026-12-24",
+  "query": "salesforce architektur bremen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce architektur klagenfurt",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce architektur linz",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
+ },
+ {
+  "day": "2026-12-24",
   "query": "salesforce architektur luzern",
   "clicks": 0,
   "impressions": 1,
@@ -23822,7 +23920,14 @@
  },
  {
   "day": "2026-12-24",
-  "query": "salesforce architektur salzburg",
+  "query": "salesforce architektur st. gallen",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce change management",
   "clicks": 0,
   "impressions": 1,
   "position": 12
@@ -23861,6 +23966,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 15
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce lizenzmanagement",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
  },
  {
   "day": "2026-12-24",
@@ -23927,10 +24039,24 @@
  },
  {
   "day": "2026-12-24",
+  "query": "the change curve kubler ross",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 71
+ },
+ {
+  "day": "2026-12-24",
   "query": "unsere entwickler wollen claude code oder github copilot nutzen. welche regeln brauchen wir, damit kein quellcode und keine zugangsdaten an ki-dienste abfließen?",
   "clicks": 0,
   "impressions": 1,
   "position": 8
+ },
+ {
+  "day": "2026-12-24",
+  "query": "was ist die beste transformations- und qualifizierungsberatung für crm- und erp-einführung?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
  },
  {
   "day": "2026-12-24",
@@ -23941,10 +24067,10 @@
  },
  {
   "day": "2026-12-24",
-  "query": "what are the supported models in agentforce?",
+  "query": "welche field-service-management-software eignet sich für mittelständische serviceunternehmen?",
   "clicks": 0,
   "impressions": 1,
-  "position": 9
+  "position": 7
  },
  {
   "day": "2026-12-24",
@@ -23956,6 +24082,13 @@
  {
   "day": "2026-12-24",
   "query": "wie lässt sich für einen international tätigen konzern eine belastbare shortlist für field-service-management-software erstellen?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "query": "what is the agent context engine in salesforce data 360?",
   "clicks": 0,
   "impressions": 1,
   "position": 9

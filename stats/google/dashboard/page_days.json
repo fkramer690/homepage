@@ -31216,8 +31216,8 @@
   "day": "2026-12-24",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
-  "impressions": 39,
-  "position": 23.7
+  "impressions": 53,
+  "position": 27.6
  },
  {
   "day": "2026-12-24",
@@ -31228,6 +31228,13 @@
  },
  {
   "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 19,
+  "position": 54.2
+ },
+ {
+  "day": "2026-12-24",
   "page": "https://www.fk-sd.de/en/blog/field-service-multiday-jobs-crews-commissioning/",
   "clicks": 0,
   "impressions": 19,
@@ -31235,17 +31242,17 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
   "clicks": 0,
-  "impressions": 18,
-  "position": 56.8
+  "impressions": 17,
+  "position": 4.5
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
   "clicks": 0,
-  "impressions": 13,
-  "position": 4.5
+  "impressions": 10,
+  "position": 5
  },
  {
   "day": "2026-12-24",
@@ -31263,6 +31270,20 @@
  },
  {
   "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/blog/ki-coding-betriebsrat-dsgvo/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 11.7
+ },
+ {
+  "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 14.1
+ },
+ {
+  "day": "2026-12-24",
   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
   "clicks": 0,
   "impressions": 6,
@@ -31277,24 +31298,10 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 5.6
- },
- {
-  "day": "2026-12-24",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
   "clicks": 0,
   "impressions": 5,
   "position": 8
- },
- {
-  "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/blog/ki-coding-betriebsrat-dsgvo/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 15.8
  },
  {
   "day": "2026-12-24",
@@ -31319,6 +31326,13 @@
  },
  {
   "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/masterclass/change-management/change-management-adkar-diagnose/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 59.8
+ },
+ {
+  "day": "2026-12-24",
   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
   "clicks": 0,
   "impressions": 3,
@@ -31330,6 +31344,20 @@
   "clicks": 0,
   "impressions": 3,
   "position": 66.3
+ },
+ {
+  "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 1
+ },
+ {
+  "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-sap-data-flows/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 13.3
  },
  {
   "day": "2026-12-24",
@@ -31361,10 +31389,17 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/masterclass/change-management/change-management-adkar-diagnose/",
+  "page": "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
   "clicks": 0,
   "impressions": 3,
-  "position": 55
+  "position": 15.7
+ },
+ {
+  "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 52.7
  },
  {
   "day": "2026-12-24",
@@ -31410,10 +31445,17 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-sap-data-flows/",
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
   "clicks": 0,
   "impressions": 2,
-  "position": 14
+  "position": 8
+ },
+ {
+  "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 88.5
  },
  {
   "day": "2026-12-24",
@@ -31424,10 +31466,24 @@
  },
  {
   "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5.5
+ },
+ {
+  "day": "2026-12-24",
   "page": "https://www.fk-sd.de/en/blog/salesforce-editions-core-advanced-max/",
   "clicks": 0,
   "impressions": 2,
   "position": 8.5
+ },
+ {
+  "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 15.5
  },
  {
   "day": "2026-12-24",
@@ -31452,6 +31508,13 @@
  },
  {
   "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
+  "day": "2026-12-24",
   "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
   "clicks": 0,
   "impressions": 2,
@@ -31459,17 +31522,17 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+  "page": "https://www.fk-sd.de/leistungen/change-management/",
   "clicks": 0,
   "impressions": 2,
-  "position": 17
+  "position": 8
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
   "clicks": 0,
   "impressions": 2,
-  "position": 11.5
+  "position": 10
  },
  {
   "day": "2026-12-24",
@@ -31515,6 +31578,13 @@
  },
  {
   "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-reorder-order-templates/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-24",
   "page": "https://www.fk-sd.de/en/blog/einstein-trust-layer-what-it-protects/",
   "clicks": 0,
   "impressions": 1,
@@ -31526,13 +31596,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 9
- },
- {
-  "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 87
  },
  {
   "day": "2026-12-24",
@@ -31550,10 +31613,17 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
+  "page": "https://www.fk-sd.de/en/blog/measuring-ai-productivity-salesforce-projects/",
   "clicks": 0,
   "impressions": 1,
-  "position": 1
+  "position": 3
+ },
+ {
+  "day": "2026-12-24",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-or-sap-invoicing/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
  },
  {
   "day": "2026-12-24",
@@ -31592,17 +31662,10 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "page": "https://www.fk-sd.de/en/masterclass/ai-salesforce/teamwork-and-delivery/",
   "clicks": 0,
   "impressions": 1,
-  "position": 14
- },
- {
-  "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/en/services/salesforce-architecture/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 2
+  "position": 5
  },
  {
   "day": "2026-12-24",
@@ -31613,9 +31676,37 @@
  },
  {
   "day": "2026-12-24",
-  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "page": "https://www.fk-sd.de/leistungen/",
   "clicks": 0,
   "impressions": 1,
-  "position": 57
+  "position": 15
+ },
+ {
+  "day": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
+ },
+ {
+  "day": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#definitions-data-package-graph-and-memories",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#what-problem-does-the-agent-context-engine-solve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
  }
 ]

@@ -29161,6 +29161,14 @@
  },
  {
   "day": "2026-12-24",
+  "query": "change curve",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 32.4
+ },
+ {
+  "day": "2026-12-24",
   "query": "construction field service scheduling",
   "page": "https://www.fk-sd.de/en/blog/field-service-multiday-jobs-crews-commissioning/",
   "clicks": 0,
@@ -29174,14 +29182,6 @@
   "clicks": 0,
   "impressions": 6,
   "position": 65.7
- },
- {
-  "day": "2026-12-24",
-  "query": "change curve",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 29.4
  },
  {
   "day": "2026-12-24",
@@ -29209,18 +29209,10 @@
  },
  {
   "day": "2026-12-24",
-  "query": "field workforce scheduling",
-  "page": "https://www.fk-sd.de/en/blog/field-service-multiday-jobs-crews-commissioning/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 82.5
- },
- {
-  "day": "2026-12-24",
   "query": "what llms does agentforce use and can enterprises bring their own model?",
   "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
   "clicks": 0,
-  "impressions": 4,
+  "impressions": 5,
   "position": 2.8
  },
  {
@@ -29228,8 +29220,16 @@
   "query": "curve of change",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
-  "impressions": 3,
-  "position": 21
+  "impressions": 4,
+  "position": 24
+ },
+ {
+  "day": "2026-12-24",
+  "query": "field workforce scheduling",
+  "page": "https://www.fk-sd.de/en/blog/field-service-multiday-jobs-crews-commissioning/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 82.5
  },
  {
   "day": "2026-12-24",
@@ -29241,11 +29241,27 @@
  },
  {
   "day": "2026-12-24",
+  "query": "salesforce b2b commerce sap",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-sap-data-flows/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 13.3
+ },
+ {
+  "day": "2026-12-24",
   "query": "salesforce nearshore development",
   "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
   "clicks": 0,
   "impressions": 3,
   "position": 42.3
+ },
+ {
+  "day": "2026-12-24",
+  "query": "what are the supported models in agentforce?",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 5
  },
  {
   "day": "2026-12-24",
@@ -29289,6 +29305,14 @@
  },
  {
   "day": "2026-12-24",
+  "query": "change curve model 4 stages",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7.5
+ },
+ {
+  "day": "2026-12-24",
   "query": "change management curve",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
@@ -29310,6 +29334,14 @@
   "clicks": 0,
   "impressions": 2,
   "position": 9
+ },
+ {
+  "day": "2026-12-24",
+  "query": "field service agent builder",
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
  },
  {
   "day": "2026-12-24",
@@ -29361,11 +29393,11 @@
  },
  {
   "day": "2026-12-24",
-  "query": "salesforce b2b commerce sap",
-  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-sap-data-flows/",
+  "query": "offline field service app",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
   "clicks": 0,
   "impressions": 2,
-  "position": 14
+  "position": 88.5
  },
  {
   "day": "2026-12-24",
@@ -29385,6 +29417,14 @@
  },
  {
   "day": "2026-12-24",
+  "query": "adkar modell",
+  "page": "https://www.fk-sd.de/masterclass/change-management/change-management-adkar-diagnose/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 74
+ },
+ {
+  "day": "2026-12-24",
   "query": "ai code review tools salesforce",
   "page": "https://www.fk-sd.de/en/blog/reviewing-ai-generated-salesforce-code/",
   "clicks": 0,
@@ -29401,19 +29441,19 @@
  },
  {
   "day": "2026-12-24",
+  "query": "bytte salesforce partner",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-24",
   "query": "change curve model",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
   "position": 19
- },
- {
-  "day": "2026-12-24",
-  "query": "change curve model 4 stages",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
  },
  {
   "day": "2026-12-24",
@@ -29609,11 +29649,43 @@
  },
  {
   "day": "2026-12-24",
+  "query": "how much does revenue cloud billing cost?",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-24",
   "query": "kubler ross model change management",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
   "position": 61
+ },
+ {
+  "day": "2026-12-24",
+  "query": "kubler ross model of change management",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 64
+ },
+ {
+  "day": "2026-12-24",
+  "query": "kubler ross stages of change",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 43
+ },
+ {
+  "day": "2026-12-24",
+  "query": "kubler ross transition curve",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 32
  },
  {
   "day": "2026-12-24",
@@ -29649,6 +29721,14 @@
  },
  {
   "day": "2026-12-24",
+  "query": "nearshore team",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 56
+ },
+ {
+  "day": "2026-12-24",
   "query": "nearshore teamerweiterung",
   "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
   "clicks": 0,
@@ -29657,11 +29737,11 @@
  },
  {
   "day": "2026-12-24",
-  "query": "offline field service app",
-  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+  "query": "nearshore teams",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
   "clicks": 0,
   "impressions": 1,
-  "position": 87
+  "position": 45
  },
  {
   "day": "2026-12-24",
@@ -29705,6 +29785,30 @@
  },
  {
   "day": "2026-12-24",
+  "query": "salesforce architektur bremen",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce architektur klagenfurt",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce architektur linz",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 18
+ },
+ {
+  "day": "2026-12-24",
   "query": "salesforce architektur luzern",
   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
   "clicks": 0,
@@ -29714,7 +29818,31 @@
  {
   "day": "2026-12-24",
   "query": "salesforce architektur salzburg",
+  "page": "https://www.fk-sd.de/leistungen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce architektur salzburg",
   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce architektur st. gallen",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce change management",
+  "page": "https://www.fk-sd.de/leistungen/change-management/",
   "clicks": 0,
   "impressions": 1,
   "position": 12
@@ -29758,6 +29886,14 @@
   "clicks": 0,
   "impressions": 1,
   "position": 15
+ },
+ {
+  "day": "2026-12-24",
+  "query": "salesforce lizenzmanagement",
+  "page": "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
  },
  {
   "day": "2026-12-24",
@@ -29833,11 +29969,27 @@
  },
  {
   "day": "2026-12-24",
+  "query": "the change curve kubler ross",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 71
+ },
+ {
+  "day": "2026-12-24",
   "query": "unsere entwickler wollen claude code oder github copilot nutzen. welche regeln brauchen wir, damit kein quellcode und keine zugangsdaten an ki-dienste abfließen?",
   "page": "https://www.fk-sd.de/blog/ki-coding-betriebsrat-dsgvo/",
   "clicks": 0,
   "impressions": 1,
   "position": 8
+ },
+ {
+  "day": "2026-12-24",
+  "query": "was ist die beste transformations- und qualifizierungsberatung für crm- und erp-einführung?",
+  "page": "https://www.fk-sd.de/leistungen/change-management/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
  },
  {
   "day": "2026-12-24",
@@ -29849,11 +30001,11 @@
  },
  {
   "day": "2026-12-24",
-  "query": "what are the supported models in agentforce?",
-  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "query": "welche field-service-management-software eignet sich für mittelständische serviceunternehmen?",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 1,
-  "position": 9
+  "position": 7
  },
  {
   "day": "2026-12-24",
@@ -29867,6 +30019,30 @@
   "day": "2026-12-24",
   "query": "wie lässt sich für einen international tätigen konzern eine belastbare shortlist für field-service-management-software erstellen?",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#definitions-data-package-graph-and-memories",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#what-problem-does-the-agent-context-engine-solve",
   "clicks": 0,
   "impressions": 1,
   "position": 9

@@ -75,7 +75,17 @@
   "visits": 10
  },
  {
-  "page": "/en/masterclass/change-management/key-users-and-training/",
+  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/servicemax-asset-360-salesforce-field-service/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
   "pageviews": 10,
   "visits": 10
  },
@@ -85,17 +95,7 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
   "page": "/en/blog/switching-salesforce-implementation-partner/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/leistungen/",
   "pageviews": 10,
   "visits": 10
  }
