@@ -1,14 +1,21 @@
 {
- "generatedAt": "2026-12-25T12:24:40.089Z",
+ "generatedAt": "2026-12-26T05:06:30.492Z",
  "rows": [
   [
    "2026-11-26",
    "termin",
    "/",
    2
+  ],
+  [
+   "2026-12-25",
+   "formular",
+   "/",
+   1
   ]
  ],
  "totals": {
-  "termin": 2
+  "termin": 2,
+  "formular": 1
  }
 }

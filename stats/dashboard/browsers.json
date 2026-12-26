@@ -1,13 +1,13 @@
 [
  {
   "browser": "Unknown",
-  "pageviews": 730,
-  "visits": 730
+  "pageviews": 750,
+  "visits": 750
  },
  {
   "browser": "Chrome",
-  "pageviews": 270,
-  "visits": 180
+  "pageviews": 250,
+  "visits": 160
  },
  {
   "browser": "Edge",
@@ -21,8 +21,8 @@
  },
  {
   "browser": "Safari",
-  "pageviews": 30,
-  "visits": 30
+  "pageviews": 20,
+  "visits": 20
  },
  {
   "browser": "MobileSafari",
