@@ -8,8 +8,8 @@
  {
   "query": "what does a typical salesforce devops rollout look like?",
   "clicks": 0,
-  "impressions": 221,
-  "position": 6.7
+  "impressions": 222,
+  "position": 6.6
  },
  {
   "query": "what makes a salesforce devops platform enterprise-ready?",
@@ -102,16 +102,16 @@
   "position": 50.4
  },
  {
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 49,
+  "position": 47
+ },
+ {
   "query": "field service management software integration",
   "clicks": 0,
   "impressions": 48,
   "position": 64.6
- },
- {
-  "query": "nearshore teams",
-  "clicks": 0,
-  "impressions": 48,
-  "position": 46.9
  },
  {
   "query": "change curve",
@@ -132,16 +132,16 @@
   "position": 69.2
  },
  {
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 44,
+  "position": 66.9
+ },
+ {
   "query": "salesforce release schedule",
   "clicks": 0,
   "impressions": 44,
   "position": 24.6
- },
- {
-  "query": "offline field service app",
-  "clicks": 0,
-  "impressions": 43,
-  "position": 66.4
  },
  {
   "query": "field service dispatcher",
@@ -228,6 +228,12 @@
   "position": 29.8
  },
  {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 30,
+  "position": 12.9
+ },
+ {
   "query": "agentforce preise",
   "clicks": 0,
   "impressions": 29,
@@ -244,12 +250,6 @@
   "clicks": 0,
   "impressions": 29,
   "position": 11.8
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 29,
-  "position": 12.9
  },
  {
   "query": "advanced field service",
@@ -274,6 +274,12 @@
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
+ },
+ {
+  "query": "field service system",
+  "clicks": 0,
+  "impressions": 27,
+  "position": 72.9
  },
  {
   "query": "manufacturing cloud vs service cloud",
@@ -310,12 +316,6 @@
   "clicks": 0,
   "impressions": 26,
   "position": 14
- },
- {
-  "query": "field service system",
-  "clicks": 0,
-  "impressions": 25,
-  "position": 74
  },
  {
   "query": "cad vertriebsdaten",
@@ -360,6 +360,12 @@
   "position": 15
  },
  {
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 21,
+  "position": 6.6
+ },
+ {
   "query": "solution design",
   "clicks": 0,
   "impressions": 21,
@@ -382,12 +388,6 @@
   "clicks": 0,
   "impressions": 20,
   "position": 61.8
- },
- {
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 20,
-  "position": 6.7
  },
  {
   "query": "salesforce release management",
@@ -618,6 +618,12 @@
   "position": 18.1
  },
  {
+  "query": "curve of change",
+  "clicks": 0,
+  "impressions": 13,
+  "position": 19.5
+ },
+ {
   "query": "field service agent builder",
   "clicks": 0,
   "impressions": 13,
@@ -672,12 +678,6 @@
   "position": 3.6
  },
  {
-  "query": "curve of change",
-  "clicks": 0,
-  "impressions": 12,
-  "position": 18.8
- },
- {
   "query": "field service app",
   "clicks": 0,
   "impressions": 12,
@@ -730,6 +730,12 @@
   "clicks": 0,
   "impressions": 12,
   "position": 69.8
+ },
+ {
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 6.8
  },
  {
   "query": "\"agentforce\" (inurl:softonic or inurl:apkcombo or inurl:apkpure or inurl:apkmirror or inurl:aptoide or inurl:droid or inurl:apps2app or inurl:androidapks or inurl:uptown or inurl:appbrain or inurl:apkdownload or inurl:apk)",
@@ -790,6 +796,12 @@
   "clicks": 0,
   "impressions": 11,
   "position": 3.9
+ },
+ {
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 11,
+  "position": 46.5
  },
  {
   "query": "revenue cloud advanced vs revenue cloud",
@@ -894,12 +906,6 @@
   "position": 81.3
  },
  {
-  "query": "nearshore team",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 47.8
- },
- {
   "query": "projekte in salesforce verwalten",
   "clicks": 0,
   "impressions": 10,
@@ -928,12 +934,6 @@
   "clicks": 0,
   "impressions": 10,
   "position": 13
- },
- {
-  "query": "what are the supported models in agentforce?",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 7
  },
  {
   "query": "agentforce maschinenbau",
@@ -1054,6 +1054,12 @@
   "clicks": 0,
   "impressions": 8,
   "position": 53.1
+ },
+ {
+  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
+  "clicks": 0,
+  "impressions": 8,
+  "position": 9.8
  },
  {
   "query": "salesforce release management tools",
@@ -1248,12 +1254,6 @@
   "position": 14.5
  },
  {
-  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 10
- },
- {
   "query": "kundeportal b2b",
   "clicks": 0,
   "impressions": 6,
@@ -1360,6 +1360,12 @@
   "clicks": 0,
   "impressions": 5,
   "position": 72.4
+ },
+ {
+  "query": "field service management system",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 29.2
  },
  {
   "query": "field service rework",
@@ -1914,12 +1920,6 @@
   "position": 51.7
  },
  {
-  "query": "field service management system",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 10
- },
- {
   "query": "field service maschinenbau",
   "clicks": 0,
   "impressions": 3,
@@ -2250,6 +2250,12 @@
   "position": 9
  },
  {
+  "query": "automated release management for salesforce devops",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 19.5
+ },
+ {
   "query": "b2b headless",
   "clicks": 0,
   "impressions": 2,
@@ -2290,6 +2296,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 5.5
+ },
+ {
+  "query": "change curve stages",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 14.5
  },
  {
   "query": "change kurve kübler ross",
@@ -2554,6 +2566,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 48
+ },
+ {
+  "query": "kubler ross change model",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 60.5
  },
  {
   "query": "kubler ross model change management",
@@ -3048,12 +3066,6 @@
   "position": 15
  },
  {
-  "query": "automated release management for salesforce devops",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 20
- },
- {
   "query": "automatisiertes testen von salesforce",
   "clicks": 0,
   "impressions": 1,
@@ -3154,12 +3166,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 37
- },
- {
-  "query": "change curve stages",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 15
  },
  {
   "query": "change curve valley of despair",
@@ -3834,16 +3840,22 @@
   "position": 54
  },
  {
-  "query": "kubler ross change model",
+  "query": "kubler ross change curve reference",
   "clicks": 0,
   "impressions": 1,
-  "position": 69
+  "position": 38
  },
  {
   "query": "kubler ross curve",
   "clicks": 0,
   "impressions": 1,
   "position": 65
+ },
+ {
+  "query": "kubler ross curve change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "query": "kubler ross model of change management",
@@ -4594,6 +4606,12 @@
   "clicks": 0,
   "impressions": 1,
   "position": 11
+ },
+ {
+  "query": "the kubler ross change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
  },
  {
   "query": "top field-service-management-software-anbieter für unternehmen mit 51 bis 499 mitarbeitenden",

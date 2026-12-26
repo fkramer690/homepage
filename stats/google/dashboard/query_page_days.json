@@ -30073,19 +30073,27 @@
  },
  {
   "day": "2026-12-25",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 3.2
+ },
+ {
+  "day": "2026-12-25",
+  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 9.6
+ },
+ {
+  "day": "2026-12-25",
   "query": "is salesforce devops center enough for enterprise teams?",
   "page": "https://www.fk-sd.de/en/blog/why-devops-matters-salesforce-enterprise/",
   "clicks": 0,
   "impressions": 5,
   "position": 8
- },
- {
-  "day": "2026-12-25",
-  "query": "what does a typical salesforce devops rollout look like?",
-  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 3.2
  },
  {
   "day": "2026-12-25",
@@ -30105,6 +30113,14 @@
  },
  {
   "day": "2026-12-25",
+  "query": "curve of change",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 15.7
+ },
+ {
+  "day": "2026-12-25",
   "query": "enterprise field service management",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -30113,11 +30129,11 @@
  },
  {
   "day": "2026-12-25",
-  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
-  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "query": "field service system",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
   "impressions": 3,
-  "position": 10
+  "position": 64.7
  },
  {
   "day": "2026-12-25",
@@ -30161,19 +30177,19 @@
  },
  {
   "day": "2026-12-25",
+  "query": "change curve stages",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 14.5
+ },
+ {
+  "day": "2026-12-25",
   "query": "change management salesforce projekt",
   "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
   "clicks": 0,
   "impressions": 2,
   "position": 4
- },
- {
-  "day": "2026-12-25",
-  "query": "curve of change",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 9.5
  },
  {
   "day": "2026-12-25",
@@ -30198,6 +30214,14 @@
   "clicks": 0,
   "impressions": 2,
   "position": 62
+ },
+ {
+  "day": "2026-12-25",
+  "query": "field service management system",
+  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 58
  },
  {
   "day": "2026-12-25",
@@ -30249,6 +30273,22 @@
  },
  {
   "day": "2026-12-25",
+  "query": "salesforce project rescue",
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "day": "2026-12-25",
+  "query": "what are the supported models in agentforce?",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
+ },
+ {
+  "day": "2026-12-25",
   "query": "what is the agent context engine in salesforce data 360?",
   "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
   "clicks": 0,
@@ -30297,6 +30337,14 @@
  },
  {
   "day": "2026-12-25",
+  "query": "automated release management for salesforce devops",
+  "page": "https://www.fk-sd.de/en/services/devops-release-management/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-25",
   "query": "b2b shop oder händlerportal",
   "page": "https://www.fk-sd.de/blog/b2b-commerce-oder-haendlerportal/",
   "clicks": 0,
@@ -30310,14 +30358,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 37
- },
- {
-  "day": "2026-12-25",
-  "query": "change curve stages",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 15
  },
  {
   "day": "2026-12-25",
@@ -30449,14 +30489,6 @@
  },
  {
   "day": "2026-12-25",
-  "query": "field service system",
-  "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 74
- },
- {
-  "day": "2026-12-25",
   "query": "how can a mid-sized french insurer improve salesforce release management without a large devops team?",
   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
   "clicks": 0,
@@ -30489,11 +30521,35 @@
  },
  {
   "day": "2026-12-25",
+  "query": "kubler ross change curve reference",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 38
+ },
+ {
+  "day": "2026-12-25",
+  "query": "kubler ross change model",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
+ },
+ {
+  "day": "2026-12-25",
   "query": "kubler ross curve",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
   "position": 65
+ },
+ {
+  "day": "2026-12-25",
+  "query": "kubler ross curve change",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "day": "2026-12-25",
@@ -30518,6 +30574,30 @@
   "clicks": 0,
   "impressions": 1,
   "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "query": "nearshore team",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 33
+ },
+ {
+  "day": "2026-12-25",
+  "query": "nearshore teams",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
+ },
+ {
+  "day": "2026-12-25",
+  "query": "offline field service app",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 88
  },
  {
   "day": "2026-12-25",
@@ -30641,14 +30721,6 @@
  },
  {
   "day": "2026-12-25",
-  "query": "salesforce project rescue",
-  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
- },
- {
-  "day": "2026-12-25",
   "query": "salesforce release",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
   "clicks": 0,
@@ -30689,6 +30761,14 @@
  },
  {
   "day": "2026-12-25",
+  "query": "sap order in mulesoft",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
+ },
+ {
+  "day": "2026-12-25",
   "query": "sfdx hardis training",
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-free-devops-training/",
   "clicks": 0,
@@ -30710,6 +30790,14 @@
   "clicks": 0,
   "impressions": 1,
   "position": 25
+ },
+ {
+  "day": "2026-12-25",
+  "query": "the kubler ross change curve",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
  },
  {
   "day": "2026-12-25",

@@ -24130,17 +24130,24 @@
  },
  {
   "day": "2026-12-25",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 3.2
+ },
+ {
+  "day": "2026-12-25",
+  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 9.6
+ },
+ {
+  "day": "2026-12-25",
   "query": "is salesforce devops center enough for enterprise teams?",
   "clicks": 0,
   "impressions": 5,
   "position": 8
- },
- {
-  "day": "2026-12-25",
-  "query": "what does a typical salesforce devops rollout look like?",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 3.2
  },
  {
   "day": "2026-12-25",
@@ -24158,6 +24165,13 @@
  },
  {
   "day": "2026-12-25",
+  "query": "curve of change",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 15.7
+ },
+ {
+  "day": "2026-12-25",
   "query": "enterprise field service management",
   "clicks": 0,
   "impressions": 3,
@@ -24165,10 +24179,10 @@
  },
  {
   "day": "2026-12-25",
-  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
+  "query": "field service system",
   "clicks": 0,
   "impressions": 3,
-  "position": 10
+  "position": 64.7
  },
  {
   "day": "2026-12-25",
@@ -24207,17 +24221,17 @@
  },
  {
   "day": "2026-12-25",
+  "query": "change curve stages",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 14.5
+ },
+ {
+  "day": "2026-12-25",
   "query": "change management salesforce projekt",
   "clicks": 0,
   "impressions": 2,
   "position": 4
- },
- {
-  "day": "2026-12-25",
-  "query": "curve of change",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 9.5
  },
  {
   "day": "2026-12-25",
@@ -24239,6 +24253,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 62
+ },
+ {
+  "day": "2026-12-25",
+  "query": "field service management system",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 58
  },
  {
   "day": "2026-12-25",
@@ -24284,6 +24305,20 @@
  },
  {
   "day": "2026-12-25",
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "day": "2026-12-25",
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
+ },
+ {
+  "day": "2026-12-25",
   "query": "what is the agent context engine in salesforce data 360?",
   "clicks": 0,
   "impressions": 2,
@@ -24312,6 +24347,13 @@
  },
  {
   "day": "2026-12-25",
+  "query": "automated release management for salesforce devops",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-25",
   "query": "b2b shop oder händlerportal",
   "clicks": 0,
   "impressions": 1,
@@ -24323,13 +24365,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 37
- },
- {
-  "day": "2026-12-25",
-  "query": "change curve stages",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 15
  },
  {
   "day": "2026-12-25",
@@ -24438,13 +24473,6 @@
  },
  {
   "day": "2026-12-25",
-  "query": "field service system",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 74
- },
- {
-  "day": "2026-12-25",
   "query": "how can a mid-sized french insurer improve salesforce release management without a large devops team?",
   "clicks": 0,
   "impressions": 1,
@@ -24473,10 +24501,31 @@
  },
  {
   "day": "2026-12-25",
+  "query": "kubler ross change curve reference",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 38
+ },
+ {
+  "day": "2026-12-25",
+  "query": "kubler ross change model",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
+ },
+ {
+  "day": "2026-12-25",
   "query": "kubler ross curve",
   "clicks": 0,
   "impressions": 1,
   "position": 65
+ },
+ {
+  "day": "2026-12-25",
+  "query": "kubler ross curve change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "day": "2026-12-25",
@@ -24498,6 +24547,27 @@
   "clicks": 0,
   "impressions": 1,
   "position": 9
+ },
+ {
+  "day": "2026-12-25",
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 33
+ },
+ {
+  "day": "2026-12-25",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 53
+ },
+ {
+  "day": "2026-12-25",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 88
  },
  {
   "day": "2026-12-25",
@@ -24606,13 +24676,6 @@
  },
  {
   "day": "2026-12-25",
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
- },
- {
-  "day": "2026-12-25",
   "query": "salesforce release",
   "clicks": 0,
   "impressions": 1,
@@ -24648,6 +24711,13 @@
  },
  {
   "day": "2026-12-25",
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
+ },
+ {
+  "day": "2026-12-25",
   "query": "sfdx hardis training",
   "clicks": 0,
   "impressions": 1,
@@ -24666,6 +24736,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 25
+ },
+ {
+  "day": "2026-12-25",
+  "query": "the kubler ross change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 57
  },
  {
   "day": "2026-12-25",

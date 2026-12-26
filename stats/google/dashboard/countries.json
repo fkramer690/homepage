@@ -2,38 +2,38 @@
  {
   "country": "deu",
   "clicks": 36,
-  "impressions": 4203,
-  "position": 35.6
+  "impressions": 4211,
+  "position": 35.5
  },
  {
   "country": "usa",
   "clicks": 7,
-  "impressions": 2924,
+  "impressions": 2939,
   "position": 20.8
  },
  {
   "country": "ind",
   "clicks": 13,
-  "impressions": 610,
+  "impressions": 611,
   "position": 11.9
  },
  {
   "country": "gbr",
   "clicks": 3,
-  "impressions": 555,
+  "impressions": 559,
   "position": 31
  },
  {
   "country": "nld",
   "clicks": 2,
-  "impressions": 292,
-  "position": 44.6
+  "impressions": 293,
+  "position": 44.5
  },
  {
   "country": "bra",
   "clicks": 0,
-  "impressions": 273,
-  "position": 27.2
+  "impressions": 276,
+  "position": 26.9
  },
  {
   "country": "fra",
@@ -44,8 +44,8 @@
  {
   "country": "aus",
   "clicks": 4,
-  "impressions": 191,
-  "position": 27.7
+  "impressions": 192,
+  "position": 28
  },
  {
   "country": "can",
@@ -92,8 +92,8 @@
  {
   "country": "arg",
   "clicks": 0,
-  "impressions": 82,
-  "position": 26.9
+  "impressions": 83,
+  "position": 26.6
  },
  {
   "country": "vnm",
@@ -102,16 +102,16 @@
   "position": 33.5
  },
  {
+  "country": "dnk",
+  "clicks": 0,
+  "impressions": 79,
+  "position": 21.7
+ },
+ {
   "country": "pol",
   "clicks": 1,
   "impressions": 75,
   "position": 9.9
- },
- {
-  "country": "dnk",
-  "clicks": 0,
-  "impressions": 75,
-  "position": 19.7
  },
  {
   "country": "jpn",
@@ -288,6 +288,12 @@
   "position": 24.1
  },
  {
+  "country": "tun",
+  "clicks": 0,
+  "impressions": 14,
+  "position": 41.9
+ },
+ {
   "country": "hkg",
   "clicks": 0,
   "impressions": 13,
@@ -298,12 +304,6 @@
   "clicks": 0,
   "impressions": 13,
   "position": 7.8
- },
- {
-  "country": "tun",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 44.2
  },
  {
   "country": "ven",
@@ -348,6 +348,12 @@
   "position": 41.6
  },
  {
+  "country": "bol",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 29.5
+ },
+ {
   "country": "cze",
   "clicks": 0,
   "impressions": 10,
@@ -364,12 +370,6 @@
   "clicks": 1,
   "impressions": 9,
   "position": 7.6
- },
- {
-  "country": "bol",
-  "clicks": 0,
-  "impressions": 9,
-  "position": 32.2
  },
  {
   "country": "chn",
