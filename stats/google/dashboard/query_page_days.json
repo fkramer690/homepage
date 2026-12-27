@@ -30849,6 +30849,14 @@
  },
  {
   "day": "2026-12-26",
+  "query": "change curve",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 7,
+  "position": 23.3
+ },
+ {
+  "day": "2026-12-26",
   "query": "field service management software integration",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -30857,19 +30865,19 @@
  },
  {
   "day": "2026-12-26",
-  "query": "change curve",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
-  "clicks": 0,
-  "impressions": 6,
-  "position": 17.3
- },
- {
-  "day": "2026-12-26",
   "query": "nearshore teamerweiterung",
   "page": "https://www.fk-sd.de/blog/nearshore-teams-salesforce-acht-entwickler/",
   "clicks": 0,
   "impressions": 4,
   "position": 57
+ },
+ {
+  "day": "2026-12-26",
+  "query": "kubler ross change curve",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 49.3
  },
  {
   "day": "2026-12-26",
@@ -30977,11 +30985,11 @@
  },
  {
   "day": "2026-12-26",
-  "query": "kubler ross change curve",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "query": "offline field service app",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
   "clicks": 0,
   "impressions": 2,
-  "position": 49.5
+  "position": 93
  },
  {
   "day": "2026-12-26",
@@ -30998,6 +31006,14 @@
   "clicks": 0,
   "impressions": 2,
   "position": 11.5
+ },
+ {
+  "day": "2026-12-26",
+  "query": "salesforce consultancy nearshore",
+  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 42
  },
  {
   "day": "2026-12-26",
@@ -31041,6 +31057,14 @@
  },
  {
   "day": "2026-12-26",
+  "query": "what are the supported models in agentforce?",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6.5
+ },
+ {
+  "day": "2026-12-26",
   "query": "what does a typical salesforce devops rollout look like?",
   "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/rollout-roadmap/",
   "clicks": 0,
@@ -31062,6 +31086,22 @@
   "clicks": 0,
   "impressions": 1,
   "position": 83
+ },
+ {
+  "day": "2026-12-26",
+  "query": "betriebsrat will wissen ob bei einer cloud-dokumentenlösung nachvollziehbar bleibt wer wann auf welche dokumente zugegriffen hat und ob mitarbeiter überwacht werden können. welche enterprise content management systeme haben granulare berechtigungskonzepte und transparente logging-funktionen die auch den betriebsrat überzeugen?",
+  "page": "https://www.fk-sd.de/blog/ki-coding-betriebsrat-dsgvo/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
+  "day": "2026-12-26",
+  "query": "bytte salesforce partner",
+  "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "day": "2026-12-26",
@@ -31105,11 +31145,27 @@
  },
  {
   "day": "2026-12-26",
+  "query": "cpq einführung für saas: dealhub oder salesforce revenue cloud, und wer implementiert das?",
+  "page": "https://www.fk-sd.de/blog/salesforce-cpq-revenue-cloud-unterschiede/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-26",
   "query": "curve changes",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
   "position": 16
+ },
+ {
+  "day": "2026-12-26",
+  "query": "curve of change",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 31
  },
  {
   "day": "2026-12-26",
@@ -31161,6 +31217,14 @@
  },
  {
   "day": "2026-12-26",
+  "query": "field service agent builder",
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
+ },
+ {
+  "day": "2026-12-26",
   "query": "field service applications",
   "page": "https://www.fk-sd.de/en/blog/field-service-management-software-selection/",
   "clicks": 0,
@@ -31198,6 +31262,14 @@
   "clicks": 0,
   "impressions": 1,
   "position": 8
+ },
+ {
+  "day": "2026-12-26",
+  "query": "field service rework",
+  "page": "https://www.fk-sd.de/en/blog/field-service-case-to-work-order/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 63
  },
  {
   "day": "2026-12-26",
@@ -31265,6 +31337,22 @@
  },
  {
   "day": "2026-12-26",
+  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
+  "page": "https://www.fk-sd.de/en/masterclass/devops-release-management/release-planning-salesforce-releases/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "day": "2026-12-26",
+  "query": "ist visioncheckout dsgvo- und ai-act-konform? was speichert die kamera an der kasse, und welche unterlagen bekommt unser betriebsrat vor der einführung?",
+  "page": "https://www.fk-sd.de/blog/ki-coding-betriebsrat-dsgvo/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "day": "2026-12-26",
   "query": "kubler ross curve",
   "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
@@ -31289,11 +31377,27 @@
  },
  {
   "day": "2026-12-26",
-  "query": "offline field service app",
-  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
+  "query": "manufacturing cloud erp",
+  "page": "https://www.fk-sd.de/masterclass/manufacturing-cloud/",
   "clicks": 0,
   "impressions": 1,
-  "position": 99
+  "position": 25
+ },
+ {
+  "day": "2026-12-26",
+  "query": "nearshore team",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 41
+ },
+ {
+  "day": "2026-12-26",
+  "query": "nearshore teams",
+  "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 56
  },
  {
   "day": "2026-12-26",
@@ -31329,19 +31433,19 @@
  },
  {
   "day": "2026-12-26",
+  "query": "salesforce architektur salzburg",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
+ },
+ {
+  "day": "2026-12-26",
   "query": "salesforce change management methodology",
   "page": "https://www.fk-sd.de/en/services/change-management-salesforce/",
   "clicks": 0,
   "impressions": 1,
   "position": 88
- },
- {
-  "day": "2026-12-26",
-  "query": "salesforce consultancy nearshore",
-  "page": "https://www.fk-sd.de/en/services/program-management-nearshore/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 42
  },
  {
   "day": "2026-12-26",
@@ -31361,6 +31465,22 @@
  },
  {
   "day": "2026-12-26",
+  "query": "salesforce lizenzen verlängern",
+  "page": "https://www.fk-sd.de/leistungen/make-or-buy-lizenzen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
+ },
+ {
+  "day": "2026-12-26",
+  "query": "salesforce pim",
+  "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 23
+ },
+ {
+  "day": "2026-12-26",
   "query": "salesforce project rescue",
   "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
   "clicks": 0,
@@ -31369,11 +31489,35 @@
  },
  {
   "day": "2026-12-26",
+  "query": "salesforce projektmanagement",
+  "page": "https://www.fk-sd.de/blog/change-management-prozess-salesforce/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
+ },
+ {
+  "day": "2026-12-26",
   "query": "salesforce release management",
   "page": "https://www.fk-sd.de/en/services/devops-release-management/",
   "clicks": 0,
   "impressions": 1,
   "position": 18
+ },
+ {
+  "day": "2026-12-26",
+  "query": "salesforce sap integration",
+  "page": "https://www.fk-sd.de/en/services/salesforce-integration/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 38
+ },
+ {
+  "day": "2026-12-26",
+  "query": "salesforce schnittstellen",
+  "page": "https://www.fk-sd.de/leistungen/salesforce-schnittstellen/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 40
  },
  {
   "day": "2026-12-26",
