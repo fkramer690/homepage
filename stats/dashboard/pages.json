@@ -1,18 +1,18 @@
 [
  {
   "page": "/en/blog/",
-  "pageviews": 70,
+  "pageviews": 60,
   "visits": 10
  },
  {
   "page": "/",
-  "pageviews": 50,
-  "visits": 50
+  "pageviews": 40,
+  "visits": 40
  },
  {
   "page": "/en/blog/what-is-agentforce/",
-  "pageviews": 40,
-  "visits": 40
+  "pageviews": 30,
+  "visits": 30
  },
  {
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
@@ -25,32 +25,22 @@
   "visits": 20
  },
  {
-  "page": "/blog/stakeholder-analyse/",
-  "pageviews": 20,
-  "visits": 20
- },
- {
-  "page": "/masterclass/ki-salesforce/",
-  "pageviews": 20,
-  "visits": 0
- },
- {
-  "page": "/masterclass/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
   "page": "/en/blog/ai-coding-costs-salesforce-project/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/en/blog/salesforce-adoption-sales-team/",
+  "page": "/blog/stakeholder-analyse/",
   "pageviews": 20,
   "visits": 20
  },
  {
   "page": "/blog/data-360-kosten-fuer-ki-agenten/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/en/blog/salesforce-adoption-sales-team/",
   "pageviews": 20,
   "visits": 20
  },
@@ -80,7 +70,7 @@
   "visits": 10
  },
  {
-  "page": "/en/masterclass/change-management/key-users-and-training/",
+  "page": "/en/masterclass/b2b-commerce/prices-cart-checkout/",
   "pageviews": 10,
   "visits": 10
  },
@@ -90,7 +80,17 @@
   "visits": 10
  },
  {
+  "page": "/en/blog/change-curve/",
+  "pageviews": 10,
+  "visits": 0
+ },
+ {
   "page": "/impressum/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/en/masterclass/change-management/key-users-and-training/",
   "pageviews": 10,
   "visits": 10
  },
