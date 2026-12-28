@@ -10,7 +10,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie viel verdient man bei Salesforce? | Was macht ein Salesforce Berater? | Was verdient man als Salesforce Consultant? | Was versteht man unter Salesforce?"
+  "questions": "Wie viel verdient man bei Salesforce? | Was versteht man unter Salesforce? | Was verdient man als Salesforce Consultant? | Was ist ein CRM-Berater?"
  },
  {
   "key": "de:salesforce freelancer",
@@ -23,17 +23,17 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie viel verdient man bei Salesforce? | Wie kann ich als Freelancer Geld verdienen? | Was kostet Salesforce pro Monat? | Ist Salesforce Konkurrent von SAP?"
+  "questions": "Wie viel verdient man bei Salesforce? | Wie kann ich als Freelancer Geld verdienen? | Was ist besser, SAP oder Salesforce? | Was kostet Salesforce im Monat?"
  },
  {
   "key": "de:salesforce architekt freelancer",
   "lang": "DE",
   "keyword": "salesforce architekt freelancer",
-  "position": null,
-  "rank": ">30",
-  "previous": 9,
+  "position": 24,
+  "rank": 24,
+  "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/freiberuflicher-salesforce-architect",
   "aiOverview": "ja",
   "aiCited": "nein",
   "questions": ""
@@ -49,7 +49,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What does a Salesforce solution architect do? | How much does a Salesforce solution architect make? | Is Salesforce still in demand in 2026? | Will solution architect be replaced by AI?"
+  "questions": "What does a Salesforce solution architect do? | How much does a Salesforce solution architect make? | Is Solution Architect replaced by AI? | Is a Salesforce certificate worth IT?"
  },
  {
   "key": "de:salesforce beratung mittelstand",
@@ -60,7 +60,7 @@
   "previous": null,
   "volume": null,
   "page": null,
-  "aiOverview": "nein",
+  "aiOverview": "ja",
   "aiCited": "nein",
   "questions": ""
  },
@@ -68,24 +68,24 @@
   "key": "de:salesforce partnersteuerung",
   "lang": "DE",
   "keyword": "salesforce partnersteuerung",
-  "position": null,
-  "rank": ">30",
+  "position": 1,
+  "rank": 1,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Leistungen",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Ist Salesforce wie SAP? | Wem gehört Salesforce? | Was kann man mit Salesforce machen? | Ist Salesforce ein CRM-System?"
+  "questions": "Ist Salesforce wie SAP? | Was kostet Salesforce im Monat? | Wer steckt hinter Salesforce? | Welche bekannten CRM-Systeme gibt es?"
  },
  {
   "key": "de:salesforce devops beratung",
   "lang": "DE",
   "keyword": "salesforce devops beratung",
-  "position": null,
-  "rank": ">30",
+  "position": 4,
+  "rank": 4,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Leistungen",
   "aiOverview": "ja",
   "aiCited": "nein",
   "questions": ""
@@ -94,14 +94,14 @@
   "key": "de:salesforce release management",
   "lang": "DE",
   "keyword": "salesforce release management",
-  "position": null,
-  "rank": ">30",
+  "position": 19,
+  "rank": 19,
   "previous": null,
   "volume": 10,
-  "page": null,
+  "page": "/services",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is release management? | How many Salesforce releases per year? | Does Salesforce have a TMS? | What is the salary of a Release Manager?"
+  "questions": "What is the purpose of release management? | How many Salesforce releases per year? | What is the salary of a release manager? | What is the difference between release management and deployment management?"
  },
  {
   "key": "de:sfdx-hardis",
@@ -133,27 +133,27 @@
   "key": "de:salesforce nearshore",
   "lang": "DE",
   "keyword": "salesforce nearshore",
-  "position": 6,
-  "rank": 6,
-  "previous": null,
+  "position": 5,
+  "rank": 5,
+  "previous": 6,
   "volume": null,
   "page": "/services",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Why is Salesforce falling? | Can Salesforce track your location? | Why are so many people leaving Salesforce? | Which companies in Germany are using Salesforce?"
+  "questions": ""
  },
  {
   "key": "de:salesforce lizenzen",
   "lang": "DE",
   "keyword": "salesforce lizenzen",
-  "position": null,
-  "rank": ">30",
+  "position": 18,
+  "rank": 18,
   "previous": null,
   "volume": 30,
-  "page": null,
+  "page": "/Leistungen",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie teuer ist eine Salesforce Lizenz? | Was ist besser, SAP oder Salesforce? | Was versteht man unter Salesforce? | Welche Salesforce Module gibt es?"
+  "questions": "Wie teuer ist eine Salesforce Lizenz? | Was versteht man unter Salesforce? | Was ist besser, SAP oder Salesforce? | Welche Arten von Salesforce-Zertifizierungen gibt es?"
  },
  {
   "key": "de:salesforce field service",
@@ -166,59 +166,59 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What does Salesforce field service do? | What is a field service? | How much does Salesforce field service cost? | What is field service in CRM?"
+  "questions": "What does Salesforce Field Service do? | What is a field service? | What is field service in CRM? | What's the difference between CRM and FSM?"
  },
  {
   "key": "de:salesforce field service einführung",
   "lang": "DE",
   "keyword": "salesforce field service einführung",
-  "position": null,
-  "rank": ">30",
-  "previous": 15,
+  "position": 15,
+  "rank": 15,
+  "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was macht man im Field Service? | Wie viel verdient man bei Salesforce? | Was ist besser, SAP oder Salesforce? | Was bedeutet Field Service Management?"
+  "questions": "Was macht man im Field Service? | Wie viel verdient man bei Salesforce? | Was ist besser, SAP oder Salesforce? | Was ist ein Field Service Manager?"
  },
  {
   "key": "de:field service lizenzen salesforce",
   "lang": "DE",
   "keyword": "field service lizenzen salesforce",
-  "position": null,
-  "rank": ">30",
+  "position": 8,
+  "rank": 8,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie hoch sind die Lizenzkosten für Salesforce? | Ist Trailhead kostenlos? | Wer ist besser, Salesforce oder SAP? | Welche Arten von Salesforce-Zertifizierungen gibt es?"
+  "questions": "Wie hoch sind die Lizenzkosten für Salesforce? | Ist Trailhead kostenlos? | Was ist Salesforce Field Service? | Wer ist besser, Salesforce oder SAP?"
  },
  {
   "key": "de:salesforce manufacturing cloud",
   "lang": "DE",
   "keyword": "salesforce manufacturing cloud",
-  "position": null,
-  "rank": ">30",
+  "position": 16,
+  "rank": 16,
   "previous": null,
   "volume": 20,
-  "page": null,
+  "page": "/masterclass",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is Manufacturing Cloud in Salesforce? | What is SFMC called now? | Why is Salesforce falling? | What is the difference between Sfdc and SFMC?"
+  "questions": "What is Manufacturing Cloud Salesforce? | Why are so many people leaving Salesforce? | What is the difference between Sfdc and SFMc? | Why is Salesforce falling?"
  },
  {
   "key": "de:manufacturing cloud funktionen",
   "lang": "DE",
   "keyword": "manufacturing cloud funktionen",
-  "position": null,
-  "rank": ">30",
+  "position": 10,
+  "rank": 10,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist ein PaaS Beispiel? | Welche Funktionen bietet die Cloud? | Welche Funktionen bietet SAP Sales Cloud? | Was sind die Vorteile von SaaS?"
+  "questions": ""
  },
  {
   "key": "de:salesforce revenue cloud",
@@ -231,7 +231,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is Salesforce revenue Cloud? | Is Salesforce CPQ now revenue Cloud? | What is Salesforce's sales Cloud revenue? | How much is Salesforce revenue Cloud?"
+  "questions": "What is Salesforce revenue Cloud? | Is Salesforce CPQ now revenue Cloud? | Is revenue Cloud better than CPQ? | Why is Salesforce falling?"
  },
  {
   "key": "de:salesforce cpq revenue cloud",
@@ -244,7 +244,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Are Salesforce CPQ and revenue Cloud the same? | Is Salesforce still selling CPQ? | Is there revenue Cloud in Salesforce? | Is Salesforce CPQ in demand?"
+  "questions": "Is Salesforce CPQ part of revenue Cloud? | What is the difference between Salesforce CPQ and revenue Cloud? | Is Salesforce still selling CPQ? | What is Salesforce revenue Cloud?"
  },
  {
   "key": "de:salesforce cpq end of sale",
@@ -257,7 +257,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Is Salesforce phasing out CPQ? | What is replacing CPQ in Salesforce? | Is Salesforce CPQ in demand? | Why is Salesforce falling?"
+  "questions": "Is Salesforce phasing out CPQ? | Is CPQ being phased out? | What is replacing CPQ in Salesforce? | Is Salesforce CPQ in demand?"
  },
  {
   "key": "de:salesforce b2b commerce",
@@ -270,7 +270,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist B2B-Commerce? | Was ist besser, SAP oder Salesforce? | Was kostet Salesforce im Monat? | Was ist ein B2B SaaS?"
+  "questions": "Was ist besser, SAP oder Salesforce? | Was versteht man unter B2C? | Was kostet Salesforce im Monat? | Was ist das Geschäftsmodell von Salesforce?"
  },
  {
   "key": "de:b2b commerce preise salesforce",
@@ -283,7 +283,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie hoch sind die Kosten für Salesforce? | Was macht die SAP Commerce Cloud? | Wie hoch ist der Unternehmenswert von Salesforce? | Welche Arten von Salesforce-Zertifizierungen gibt es?"
+  "questions": ""
  },
  {
   "key": "de:agentforce hersteller",
@@ -296,20 +296,20 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wer steckt hinter Salesforce? | Welche Hersteller von künstlicher Intelligenz gibt es? | Wo befindet sich der Firmensitz von Salesforce? | Welche Unternehmen gehören zu Salesforce?"
+  "questions": "Wer steckt hinter Salesforce? | Welche Hersteller von CRM-Software gibt es? | Ist Salesforce wie SAP? | Wo befindet sich der Firmensitz von Salesforce?"
  },
  {
   "key": "de:agentforce kosten",
   "lang": "DE",
   "keyword": "agentforce kosten",
-  "position": null,
-  "rank": ">30",
+  "position": 18,
+  "rank": 18,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie teuer ist eine Salesforce Lizenz? | Ist Salesforce kostenlos? | Welche Arten von Salesforce-Zertifizierungen gibt es?"
+  "questions": "Wie teuer ist eine Salesforce Lizenz? | Ist Salesforce kostenlos?"
  },
  {
   "key": "de:flex credits agentforce",
@@ -317,12 +317,12 @@
   "keyword": "flex credits agentforce",
   "position": null,
   "rank": ">30",
-  "previous": 17,
+  "previous": null,
   "volume": 10,
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "Was kostet Salesforce im Monat? | Was ist Agentforce?"
  },
  {
   "key": "de:salesforce sap integration",
@@ -333,9 +333,9 @@
   "previous": null,
   "volume": 30,
   "page": null,
-  "aiOverview": "nein",
+  "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "Can Salesforce integrate with SAP? | Does Salesforce compete with SAP? | Are SAP BTP and CPI the same? | Does Salesforce integrate with ERP?"
  },
  {
   "key": "de:salesforce document builder",
@@ -348,17 +348,17 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Can Salesforce generate documents? | Does Salesforce have a document management system? | Does Salesforce still use Process Builder? | Can Salesforce generate PDFs?"
+  "questions": ""
  },
  {
   "key": "de:salesforce well-architected",
   "lang": "DE",
   "keyword": "salesforce well-architected",
-  "position": null,
-  "rank": ">30",
+  "position": 25,
+  "rank": 25,
   "previous": null,
   "volume": 10,
-  "page": null,
+  "page": "/blog",
   "aiOverview": "ja",
   "aiCited": "nein",
   "questions": ""
@@ -367,11 +367,11 @@
   "key": "de:sap to salesforce",
   "lang": "DE",
   "keyword": "sap to salesforce",
-  "position": null,
-  "rank": ">30",
+  "position": 28,
+  "rank": 28,
   "previous": null,
   "volume": 170,
-  "page": null,
+  "page": "/services",
   "aiOverview": "ja",
   "aiCited": "nein",
   "questions": "Can Salesforce be connected to SAP? | Is SAP bigger than Salesforce? | What is better, SAP or Salesforce? | Who is SAP's biggest competitor?"
@@ -387,7 +387,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is a Salesforce implementation partner? | Who are the top Salesforce implementation partners? | How much does it cost to hire a Salesforce implementation partner? | What does an implementation partner do?"
+  "questions": "What is a Salesforce implementation partner? | Who are the top Salesforce implementation partners? | How much does it cost to hire a Salesforce implementation partner? | Who is the implementation partner?"
  },
  {
   "key": "de:salesforce partner deutschland",
@@ -413,7 +413,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist besser, SAP oder Salesforce? | Wie viel kostet die Lizenz für Sales Navigator? | Wie viel kostet CRM-Software? | Wie viel kostet eine Hubspot Lizenz?"
+  "questions": "Was ist besser, SAP oder Salesforce? | Welche CRM-Software ist die beste? | Was ist besser, Salesforce oder HubSpot? | Wie viel kostet die Lizenz für Sales Navigator?"
  },
  {
   "key": "de:was ist agentforce",
@@ -426,46 +426,46 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was macht Salesforce genau? | Wie funktioniert Agentic AI? | Was kostet Salesforce im Monat? | Ist Salesforce wie SAP?"
+  "questions": "Was macht Salesforce genau? | Was ist Agentic AI und wie funktioniert sie? | Was ist ein Agent einfach erklärt? | Was kostet Salesforce im Monat?"
  },
  {
   "key": "de:salesforce field service license",
   "lang": "DE",
   "keyword": "salesforce field service license",
-  "position": null,
-  "rank": ">30",
+  "position": 15,
+  "rank": 15,
   "previous": null,
   "volume": 10,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "How much does Salesforce field service cost? | What is Salesforce field service? | How to enable field service in Salesforce? | What does FLS mean in Salesforce?"
+  "questions": "What is Sfdc field service? | How much does Salesforce field service cost? | What are the different types of Salesforce licenses? | What does FLS mean in Salesforce?"
  },
  {
   "key": "de:salesforce manufacturing cloud vs sales cloud",
   "lang": "DE",
   "keyword": "salesforce manufacturing cloud vs sales cloud",
-  "position": null,
-  "rank": ">30",
+  "position": 8,
+  "rank": 8,
   "previous": null,
   "volume": 10,
-  "page": null,
+  "page": "/Masterclasses",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is the difference between Salesforce and sales Cloud? | What is Salesforce Manufacturing Cloud? | What is the difference between Sfdc and SFMc? | What are the 6 Salesforce clouds?"
+  "questions": "What is Salesforce Manufacturing Cloud? | What is the difference between Salesforce and sales Cloud? | What is the difference between Sfdc and SFMc? | What are the 6 Salesforce clouds?"
  },
  {
   "key": "de:salesforce manufacturing cloud pricing",
   "lang": "DE",
   "keyword": "salesforce manufacturing cloud pricing",
-  "position": 5,
-  "rank": 5,
-  "previous": null,
+  "position": 11,
+  "rank": 11,
+  "previous": 5,
   "volume": 10,
   "page": "/masterclass",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "What is Salesforce Manufacturing Cloud? | How much does sfmc cost? | Why is Salesforce so expensive? | How much does a Salesforce cloud license cost?"
  },
  {
   "key": "de:salesforce cpq end of life",
@@ -497,14 +497,14 @@
   "key": "de:salesforce change management",
   "lang": "DE",
   "keyword": "salesforce change management",
-  "position": null,
-  "rank": ">30",
+  "position": 12,
+  "rank": 12,
   "previous": null,
   "volume": 10,
-  "page": null,
+  "page": "/services",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Does Salesforce have a TMS? | Why is Salesforce falling? | What are the 5 stages of change management? | What is the 4M change process?"
+  "questions": "Does Salesforce have a TMS? | Why is Salesforce falling? | What is the 4M change process? | What are the 7 steps of change management?"
  },
  {
   "key": "de:change management beratung",
@@ -517,7 +517,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was gehört alles zum Change Management? | Was ist das 5-Phasen-Modell für Change Management? | Wie viel verdient ein Change Manager? | Welche 4 Handlungsfelder gibt es im Change Management?"
+  "questions": "Was gehört alles zum Change Management? | Welche 4 Handlungsfelder gibt es im Change Management? | Was ist das 5-Phasen-Modell des Change Managements? | Warum scheitern Change Management?"
  },
  {
   "key": "de:change management crm",
@@ -530,7 +530,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What are the top 10 change management models? | What are the 7 C's of change management? | What is the best change management software? | Can AI replace change management?"
+  "questions": "What are the 7 types of change management models? | What are the top 10 change management models? | What is the best change management software? | What is the 4M change process?"
  },
  {
   "key": "de:crm einführung",
@@ -543,7 +543,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was versteht man unter CRM? | Welche 3 Arten von CRM gibt es? | Wie kann ich ein CRM aufbauen? | Was sind die 4 Ziele eines CRMs?"
+  "questions": "Was versteht man unter CRM? | Welche 3 Arten von CRM gibt es? | Welche 10 CRM-Systeme sind die besten? | Was sind die 15 CRM-Prinzipien?"
  },
  {
   "key": "de:adkar modell",
@@ -556,7 +556,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist das ADKAR-Modell? | Was ist das 7-Phasen-Modell im Veränderungsmanagement? | Was sind die 8 Stufen des Kotter-Modells? | Was ist das 5-Phasen-Modell des Change Managements?"
+  "questions": "Was ist ein ADKAR-Modell? | Was ist das 7-Phasen-Modell im Veränderungsmanagement? | Was sind die 8 Stufen des Kotter-Modells? | Was bedeutet \"ADKAR\" auf Deutsch?"
  },
  {
   "key": "de:change management masterclass",
@@ -582,7 +582,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was verdient ein Key-User? | Was muss man als Key Account Manager können? | Ist ein Key Account Manager eine Führungskraft? | Was verdient man als Key Account?"
+  "questions": "Was verdient ein Key-User? | Was macht ein Key Account Mitarbeiter? | Ist ein Key Account Manager eine Führungskraft? | Was verdient man als Key Account?"
  },
  {
   "key": "de:hypercare phase",
@@ -595,17 +595,17 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie lange dauert eine Hypercare-Phase? | Was sind die 5 Phasen eines Projektes? | Was sind die 4 Projektphasen? | Welche Phasen gibt es in der Projektplanung?"
+  "questions": "Wie lange dauert eine Hypercare-Phase? | Was versteht man unter Hypercare? | Was kommt nach der Hypercare-Phase? | Was ist ein Synonym für Hypercare?"
  },
  {
   "key": "de:juliane winterscheid",
   "lang": "DE",
   "keyword": "juliane winterscheid",
-  "position": 7,
-  "rank": 7,
+  "position": 9,
+  "rank": 9,
   "previous": 7,
   "volume": 10,
-  "page": "/Partner",
+  "page": "/Leistungen",
   "aiOverview": "ja",
   "aiCited": "nein",
   "questions": ""
@@ -621,7 +621,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist Change Management einfach erklärt? | Was ist das 5-Phasen-Modell für Change Management? | Welche 4 Handlungsfelder gibt es im Change Management? | Warum scheitern Change Management?"
+  "questions": "Was versteht man unter Change Management? | Warum scheitern Change Management? | Was ist das 5-Phasen-Modell für Change Management? | Welche 4 Handlungsfelder gibt es im Change Management?"
  },
  {
   "key": "de:change management definition",
@@ -634,7 +634,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist das 5-Phasen-Modell des Change Managements? | Was ist das 7-Phasen-Modell? | Welche 4 Handlungsfelder gibt es im Change Management? | Welche Beispiele gibt es für Change Management?"
+  "questions": "Was ist das 7-Phasen-Modell? | Was ist das 5-Phasen-Modell des Change Managements? | Welche 4 Handlungsfelder gibt es im Change Management? | Welche Beispiele gibt es für Change Management?"
  },
  {
   "key": "de:was ist change management",
@@ -647,7 +647,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie viel verdient man als Change Manager? | Was ist das 5-Phasen-Modell für Change Management? | Welche Beispiele gibt es für Change Management? | Welche 4 Handlungsfelder gibt es im Change Management?"
+  "questions": "Wie viel verdient man als Change Manager? | Was ist das 5-Phasen-Modell für Change Management? | Welche 4 Handlungsfelder gibt es im Change Management? | Welche Beispiele gibt es für Change Management?"
  },
  {
   "key": "de:change management modelle",
@@ -660,7 +660,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Welche Arten von Change-Management gibt es? | Was ist das 5-Phasen-Modell des Change Managements? | Was ist das 7-Phasen-Modell im Veränderungsmanagement? | Was sind die 8 Stufen des Kotter-Modells?"
+  "questions": "Welche Arten von Change Management gibt es? | Was ist das 5-Phasen-Modell des Change Managements? | Was ist das 7-Phasen-Modell im Veränderungsmanagement? | Was sind die 8 Stufen des Kotter-Modells?"
  },
  {
   "key": "de:stakeholder analyse",
@@ -673,7 +673,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie macht man eine Stakeholder-Analyse? | Was ist eine Stakeholderanalyse? | Welche 4 Schritte umfasst die Stakeholderanalyse? | Was ist Stakeholder einfach erklärt?"
+  "questions": "Wie macht man eine Stakeholder-Analyse? | Was gehört zu einer Stakeholderanalyse? | Welche 4 Schritte umfasst die Stakeholderanalyse? | Was ist Stakeholder einfach erklärt?"
  },
  {
   "key": "de:stakeholder analyse vorlage",
@@ -686,7 +686,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wie erstellt man eine Stakeholderanalyse? | Welche Beispiele gibt es für eine Stakeholderanalyse? | Was ist die Stakeholder-Analyse-Matrix?"
+  "questions": "Wie mache ich eine Stakeholder-Analyse? | Was gehört zu einer Stakeholderanalyse? | Welche 4 Schritte umfasst die Stakeholderanalyse? | Welche Beispiele gibt es für eine Stakeholderanalyse?"
  },
  {
   "key": "de:change kurve",
@@ -699,7 +699,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist die Change-Kurve? | Was sind die 8 Stufen der Veränderung nach Kotter? | Welche 7 Phasen der Veränderung gibt es? | Welche 4 Phasen umfasst der Change-Prozess?"
+  "questions": "Was sind die 8 Stufen der Veränderung nach Kotter? | Welche 7 Phasen der Veränderung gibt es? | Was ist das 5-Phasen-Modell für Change Management? | Was ist Change Management einfach erklärt?"
  },
  {
   "key": "de:veränderungskurve",
@@ -725,7 +725,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist ein Kommunikationsplan? | Welche sind die 4 Kommunikationsstile? | Welche 6 Kommunikationsstrategien gibt es? | Was sind die 4 Säulen der Internen Kommunikation?"
+  "questions": "Was ist ein Kommunikationsplan? | Welche 6 Kommunikationsstrategien gibt es? | Welche 5 Kommunikationskanäle gibt es? | Wie erstellt man ein Kommunikationskonzept?"
  },
  {
   "key": "de:kommunikationsplan vorlage",
@@ -770,11 +770,11 @@
   "key": "de:salesforce partner wechseln",
   "lang": "DE",
   "keyword": "salesforce partner wechseln",
-  "position": null,
-  "rank": ">30",
+  "position": 23,
+  "rank": 23,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
   "questions": ""
@@ -783,50 +783,50 @@
   "key": "de:salesforce projekt retten",
   "lang": "DE",
   "keyword": "salesforce projekt retten",
-  "position": null,
-  "rank": ">30",
+  "position": 5,
+  "rank": 5,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Leistungen",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Warum fällt die Salesforce Aktie so stark? | Wie viel verdient man bei Salesforce? | Gibt es aktuell Störungen bei Salesforce? | Was ist los mit der Salesforce Aktie?"
+  "questions": ""
  },
  {
   "key": "de:salesforce beratung maschinenbau",
   "lang": "DE",
   "keyword": "salesforce beratung maschinenbau",
-  "position": null,
-  "rank": ">30",
+  "position": 12,
+  "rank": 12,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/salesforce-maschinenbau",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Wer ist führend im Maschinenbau? | Was macht Salesforce genau? | Wer sind die größten Maschinenbauer in Deutschland? | Was ist Maschinen- und Anlagenbau?"
+  "questions": "Was kostet Salesforce im Monat? | Was heißt Salesforce auf Deutsch? | Was macht Salesforce genau? | Welche Firmen arbeiten mit Salesforce?"
  },
  {
   "key": "de:salesforce architekt freiberuflich",
   "lang": "DE",
   "keyword": "salesforce architekt freiberuflich",
-  "position": 5,
-  "rank": 5,
-  "previous": 25,
+  "position": 10,
+  "rank": 10,
+  "previous": 5,
   "volume": null,
-  "page": "/Partner",
+  "page": "/freiberuflicher-salesforce-architect",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Ist ein Architekt ein Freiberufler? | Wer ist besser, Salesforce oder SAP? | Wo sitzt Salesforce in Deutschland?"
+  "questions": ""
  },
  {
   "key": "de:salesforce field service berater",
   "lang": "DE",
   "keyword": "salesforce field service berater",
-  "position": null,
-  "rank": ">30",
-  "previous": 27,
+  "position": 21,
+  "rank": 21,
+  "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
   "questions": "Was verdient man als Salesforce Consultant? | Wie viel verdient man bei Salesforce? | Was ist besser, SAP oder Salesforce? | Wer steckt hinter Salesforce?"
@@ -848,40 +848,40 @@
   "key": "de:salesforce sap integration berater",
   "lang": "DE",
   "keyword": "salesforce sap integration berater",
-  "position": null,
-  "rank": ">30",
+  "position": 25,
+  "rank": 25,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/services",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Can Salesforce integrate with SAP? | What is the salary of a SAP consultant in Germany? | What are the top 5 Salesforce integration patterns? | Who is bigger, SAP or Salesforce?"
+  "questions": "Can Salesforce integrate with SAP? | Who is bigger, SAP or Salesforce? | What are the top SAP consulting companies in Germany? | Who is Salesforce's biggest client?"
  },
  {
   "key": "de:salesforce implementierungspartner auswählen",
   "lang": "DE",
   "keyword": "salesforce implementierungspartner auswählen",
-  "position": null,
-  "rank": ">30",
+  "position": 21,
+  "rank": 21,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was verdient man als Salesforce Consultant? | Wer ist besser, Salesforce oder SAP? | Was kostet Salesforce im Monat? | Wo sitzt Salesforce in Deutschland?"
+  "questions": "Was verdient man als Salesforce Consultant? | Was ist besser, SAP oder Salesforce? | Was kostet Salesforce im Monat? | Wo sitzt Salesforce in Deutschland?"
  },
  {
   "key": "de:salesforce freelancer oder agentur",
   "lang": "DE",
   "keyword": "salesforce freelancer oder agentur",
-  "position": null,
-  "rank": ">30",
+  "position": 5,
+  "rank": 5,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/Blog",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Was ist der Unterschied zwischen Freiberufler und Freelancer? | Welche Freelancer-Plattformen sind am besten? | Wie viel verdient man bei Salesforce? | Wer darf sich Agentur nennen?"
+  "questions": "Was sind die Vor- und Nachteile eines Freelancers? | Was verdient man als Salesforce Consultant? | Was ist besser, SAP oder Salesforce? | Sind Freelancer Jobs seriös?"
  },
  {
   "key": "en:salesforce solution architect freelance",
@@ -907,20 +907,20 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "How much does a Salesforce consultant cost? | Is Salesforce still in demand in 2026? | How much do Salesforce consultants get paid? | Is it difficult to get hired at Salesforce?"
+  "questions": "How much does a Salesforce consultant cost? | How much do Salesforce consultants get paid? | Will AI replace Salesforce consultants? | Which companies in Germany use Salesforce?"
  },
  {
   "key": "en:salesforce partner governance",
   "lang": "EN",
   "keyword": "salesforce partner governance",
-  "position": null,
-  "rank": ">30",
+  "position": 3,
+  "rank": 3,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Why are so many people leaving Salesforce? | What are the different levels of Salesforce partners? | What are the top 10 data governance tools? | Why is Salesforce falling?"
+  "questions": ""
  },
  {
   "key": "en:salesforce devops consulting",
@@ -928,7 +928,7 @@
   "keyword": "salesforce devops consulting",
   "position": 6,
   "rank": 6,
-  "previous": null,
+  "previous": 6,
   "volume": null,
   "page": "/",
   "aiOverview": "ja",
@@ -946,20 +946,20 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "Is sfdx deprecated? | What does SFDX stand for? | What is sfdx in salesforce? | What is Salesforce DevOps?"
  },
  {
   "key": "en:sfdx-hardis vs devops center",
   "lang": "EN",
   "keyword": "sfdx-hardis vs devops center",
-  "position": null,
-  "rank": ">30",
+  "position": 2,
+  "rank": 2,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Which is better, Salesforce or DevOps? | What are the top 5 DevOps tools? | Will DevOps become obsolete? | Who is the biggest competitor of Salesforce?"
+  "questions": "Which is better, Salesforce or DevOps? | What are the top 5 DevOps tools? | Is DevOps outdated? | What is replacing Azure DevOps?"
  },
  {
   "key": "en:salesforce field service implementation",
@@ -972,20 +972,20 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is field service Salesforce? | Why are people leaving Salesforce? | What is the difference between Sfdc and SFMc? | What is the best software for field service management?"
+  "questions": ""
  },
  {
   "key": "en:salesforce manufacturing cloud features",
   "lang": "EN",
   "keyword": "salesforce manufacturing cloud features",
-  "position": null,
-  "rank": ">30",
+  "position": 26,
+  "rank": 26,
   "previous": null,
   "volume": 10,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What does Salesforce Manufacturing Cloud do? | What is the difference between Sfdc and SFMC? | What are the 6 Salesforce clouds? | What are the key features of Salesforce service Cloud?"
+  "questions": ""
  },
  {
   "key": "en:salesforce revenue cloud pricing",
@@ -998,7 +998,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is the pricing procedure in Salesforce revenue Cloud? | Is there revenue Cloud in Salesforce? | Is revenue Cloud replacing CPQ? | How much does a Salesforce sales Cloud license cost?"
+  "questions": "What is the pricing procedure in Salesforce revenue Cloud? | Is there revenue Cloud in Salesforce? | Is revenue Cloud replacing CPQ? | Is revenue Cloud better than CPQ?"
  },
  {
   "key": "en:salesforce cpq vs revenue cloud",
@@ -1011,7 +1011,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Is Salesforce revenue Cloud the same as CPQ? | What's replacing Salesforce CPQ? | Is Salesforce phasing out CPQ? | What is Salesforce revenue Cloud?"
+  "questions": "Is Salesforce revenue Cloud the same as CPQ? | What's replacing Salesforce CPQ? | Is Salesforce phasing out CPQ? | Is CPQ being phased out?"
  },
  {
   "key": "en:salesforce b2b commerce pricing",
@@ -1024,7 +1024,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is B2B commerce in Salesforce? | How much does Salesforce Commerce Cloud cost? | What does B2B price mean? | How much does Salesforce for small business cost?"
+  "questions": "What is B2B Commerce in Salesforce? | What is the pricing for Salesforce Commerce Cloud? | How does B2B pricing work? | How much is BigCommerce B2B?"
  },
  {
   "key": "en:agentforce flex credits",
@@ -1037,7 +1037,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What are flex credits in Salesforce? | How much are Salesforce Flex credits? | How do flex credits work? | Is Agentforce Specialist still free?"
+  "questions": "What are flex credits in Salesforce? | How much are Salesforce Flex credits? | What are flex credits? | Is Agentforce Specialist still free?"
  },
  {
   "key": "en:salesforce document builder limitations",
@@ -1063,33 +1063,33 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "What is a well-architected framework? | Is Salesforce in AWS or Azure? | What is the framework used by Salesforce? | What are the five pillars of a well-architected framework?"
  },
  {
   "key": "en:salesforce change management",
   "lang": "EN",
   "keyword": "salesforce change management",
-  "position": null,
-  "rank": ">30",
+  "position": 12,
+  "rank": 12,
   "previous": null,
   "volume": 10,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Does Salesforce have a TMS? | Why is Salesforce falling? | What are the 5 stages of change management? | Is change management obsolete?"
+  "questions": "Does Salesforce have a TMS? | Why is Salesforce falling? | What is the 4M change process? | Is change management obsolete?"
  },
  {
   "key": "en:salesforce change management consulting",
   "lang": "EN",
   "keyword": "salesforce change management consulting",
-  "position": null,
-  "rank": ">30",
+  "position": 10,
+  "rank": 10,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "How much does a Salesforce consultant cost? | What does a change management consultant do? | Will AI replace Salesforce consultants? | What is change management in Salesforce?"
+  "questions": "Does Salesforce have a TMS? | How much do Salesforce consultants get paid? | Why are so many people leaving Salesforce? | What is a change management consultant?"
  },
  {
   "key": "en:adkar model",
@@ -1102,7 +1102,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is the ADKAR Model? | What are the 5 stages of ADKAR? | Is ADKAR still relevant today? | What is Lewin's 3 stage model?"
+  "questions": "What is the ADKAR model? | What are the 5 steps of ADKAR? | Is ADKAR still relevant today? | What's the difference between Prosci and ADKAR?"
  },
  {
   "key": "en:salesforce user adoption",
@@ -1115,7 +1115,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is user adoption? | Why is Salesforce falling? | How to get list of users in Salesforce? | How to improve CRM adoption?"
+  "questions": "What is user adoption? | Why is Salesforce falling? | How to increase user adoption? | How to improve CRM adoption?"
  },
  {
   "key": "en:salesforce adoption dashboard",
@@ -1141,7 +1141,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is change management in simple terms? | Is change management just HR? | What are the 5 stages of change management? | What are the 7 steps of change management?"
+  "questions": "What is change management in simple terms? | What is the 30-60-90 rule for managers? | What are the 5 stages of change management? | What are the 7 steps of change management?"
  },
  {
   "key": "en:change management models",
@@ -1154,7 +1154,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is Kurt Lewin's 3 step model? | What is McKinsey 7S change model? | What is Kotter's model of change management? | What are the 7 C's of change management?"
+  "questions": "What are the 7 types of change management models? | What are the top 10 change management models? | What is Lewin's 3 stage model? | What is Kotter's change management model?"
  },
  {
   "key": "en:stakeholder analysis template",
@@ -1167,20 +1167,20 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "How to write a stakeholder analysis? | How can I create a stakeholder analysis in Excel? | What are the 7 principles of stakeholder management? | What is the best stakeholder mapping tool?"
+  "questions": "How do you write a stakeholder analysis? | What are some good templates for stakeholder analysis? | What are the 7 principles of stakeholder management? | How can I create a stakeholder analysis in Excel?"
  },
  {
   "key": "en:change curve",
   "lang": "EN",
   "keyword": "change curve",
-  "position": null,
-  "rank": ">30",
+  "position": 28,
+  "rank": 28,
   "previous": null,
   "volume": 390,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What is the change curve? | What are the four stages of the change curve? | What is the cost of change? | What is Kubler Ross's theory?"
+  "questions": "What is the change curve? | What are the four phases of the change curve? | What is the Kübler-Ross Change Curve theory? | What is the change cycle?"
  },
  {
   "key": "en:change management communication plan",
@@ -1193,7 +1193,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "What are the 7 C's of change management? | What is Lewin's 3-step model? | What are the 7 steps of change management? | What are the 5 steps of change management?"
+  "questions": "How to write a change management communication plan? | What are the 7 C's of change management? | What are the 7 steps of change management? | What are the 5 steps of change management?"
  },
  {
   "key": "en:gearset alternatives",
@@ -1204,9 +1204,9 @@
   "previous": null,
   "volume": 10,
   "page": null,
-  "aiOverview": "ja",
+  "aiOverview": "nein",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "Is Gearset a Salesforce product? | Which DevOps tool is best for deployment? | Is Gearset free? | What does gearset software do?"
  },
  {
   "key": "en:copado alternatives",
@@ -1219,20 +1219,20 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": "Is Copado only for Salesforce? | Is Copado a unicorn? | What will replace Azure DevOps? | Who are Flosum's main competitors?"
+  "questions": "Is Copado only for Salesforce? | Why do we use Copado in Salesforce? | Is Copado a DevOps tool? | Is there anything better than GitHub Copilot?"
  },
  {
   "key": "en:salesforce project rescue",
   "lang": "EN",
   "keyword": "salesforce project rescue",
-  "position": null,
-  "rank": ">30",
+  "position": 3,
+  "rank": 3,
   "previous": null,
   "volume": null,
-  "page": null,
+  "page": "/",
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "Why is Salesforce falling? | Does Salesforce have a project management tool? | How long will Salesforce survive? | Why are companies moving away from Salesforce?"
  },
  {
   "key": "en:salesforce multi vendor governance",
@@ -1245,7 +1245,7 @@
   "page": null,
   "aiOverview": "ja",
   "aiCited": "nein",
-  "questions": ""
+  "questions": "Why is Salesforce struggling? | What is vendor governance? | What is a multitenant architecture in Salesforce? | What are the top 10 data governance tools?"
  },
  {
   "key": "en:how to choose a salesforce implementation partner",
