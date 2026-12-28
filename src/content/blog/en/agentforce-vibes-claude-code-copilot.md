@@ -1,8 +1,9 @@
 ---
 title: "Agentforce Vibes, Claude Code, Codex or Copilot?"
-description: "Which coding agent should your Salesforce team or partner use? A client-side decision by contracts, EU data residency, cost model and governance."
+metaTitle: "Agentforce Vibes, Claude Code or Copilot: the client decides"
+description: "The coding agent for Salesforce is a client decision, not a developer preference: existing contracts, EU data residency, cost model and governance decide it."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-28
 lang: en
 slug: agentforce-vibes-claude-code-copilot
 translationKey: vibes-claude-code-copilot-comparison

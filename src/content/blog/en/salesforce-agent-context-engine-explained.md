@@ -1,8 +1,9 @@
 ---
 title: "Salesforce Agent Context Engine explained"
-description: "What the Salesforce Agent Context Engine does, how it gives AI agents governed context from Data 360, and what companies should prepare before using it."
+metaTitle: "Salesforce Agent Context Engine: governed context per task"
+description: "The Agent Context Engine gives AI agents only the context they need and may see: a small, governed data package from Data 360 per request. What to prepare."
 pubDate: 2026-10-23
-updatedDate: 2026-11-09
+updatedDate: 2026-12-28
 lang: en
 slug: salesforce-agent-context-engine-explained
 translationKey: agent-context-engine

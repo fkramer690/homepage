@@ -1,8 +1,9 @@
 ---
 title: "Salesforce Agent Context Engine: einfach erklärt"
-description: "Was die Salesforce Agent Context Engine leistet, wie sie KI-Agenten geregelten Kontext aus Data 360 liefert und was Unternehmen vorab vorbereiten sollten."
+metaTitle: "Agent Context Engine: geregelter Kontext pro Aufgabe"
+description: "Die Agent Context Engine gibt KI-Agenten nur den Kontext, den sie brauchen und sehen dürfen: ein geregeltes Datenpaket aus Data 360 pro Anfrage."
 pubDate: 2026-10-23
-updatedDate: 2026-11-09
+updatedDate: 2026-12-28
 lang: de
 slug: salesforce-agent-context-engine-erklaert
 translationKey: agent-context-engine

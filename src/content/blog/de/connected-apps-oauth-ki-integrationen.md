@@ -1,8 +1,9 @@
 ---
 title: "Connected Apps und KI-Tools: Lehren aus Salesloft Drift"
-description: "Was der Salesloft-Drift-Vorfall über Connected Apps, OAuth-Tokens und KI-Integrationen in Salesforce lehrt und welche Kontrollen Hersteller jetzt brauchen."
+metaTitle: "Connected Apps und KI-Tools: OAuth-Tokens sind das Risiko"
+description: "Salesloft Drift zeigte: Eine Connected App kann ein unüberwachter Zugang zur Org sein. Angreifer exportierten Daten mit gestohlenen OAuth-Tokens."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-28
 lang: de
 slug: connected-apps-oauth-ki-integrationen
 translationKey: oauth-connected-apps-ai-lessons

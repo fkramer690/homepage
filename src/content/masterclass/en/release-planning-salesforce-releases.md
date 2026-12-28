@@ -7,6 +7,7 @@ course: devops
 translationKey: devops-08
 chapter: 8
 pubDate: 2026-10-28
+updatedDate: 2026-12-28
 short: "Release planning"
 summary: "How to align your release calendar with the three Salesforce releases, release updates and retirements."
 takeaways:
@@ -25,6 +26,10 @@ faq:
     a: "Salesforce enforces it with the release named under Enforcement Scheduled or Enforced In. After the Complete Steps By date it shows as overdue. The change then applies without your test."
   - q: "Can we deploy during the sandbox preview?"
     a: "Yes, as long as the path to production runs only through sandboxes on the production release. Deploying from a preview sandbox to production easily fails on metadata the older API version does not know."
+  - q: "What if an urgent hotfix is due at the same time as a planned release?"
+    a: "Ship it through the hotfix path from chapter 3, not inside the planned release and not as a special release. Approved hotfixes are the only changes allowed into production during a freeze window. The planned release keeps its date, so partners keep shipping small packages on the fixed cadence."
+  - q: "How do you stop a Salesforce platform release from becoming a weeks-long project?"
+    a: "Treat it as a fixed slot in the calendar, not as a project. Keep at least one sandbox on the preview and run regression, SAP interface and release update tests there. Keep preview sandboxes out of the path to production. After each release, every release update gets an owner and a date of your choosing. Raise the API version once a year in a package of its own."
 draft: false
 ---
 

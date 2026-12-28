@@ -1,11 +1,12 @@
 ---
 title: "Coding agents for Salesforce: Claude Code, Codex, Copilot"
-description: "Which external coding agent fits your Salesforce team or partner? A comparison by integration, data residency, cost and governance for manufacturers."
+description: "Every major coding agent can do Salesforce work in 2026; rules file, review and pipeline matter more than the tool. Compared by integration, residency and cost."
 lang: en
 slug: external-coding-agents
 translationKey: masterclass-04
 chapter: 4
 pubDate: 2026-10-27
+updatedDate: 2026-12-28
 short: "External coding agents"
 summary: "Claude Code, Codex, Copilot and DevOps agents compared: what the tool decides and what contract, data residency and rules decide."
 takeaways:
