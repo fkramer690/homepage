@@ -895,6 +895,13 @@ const drawings: Record<string, Drawing> = {
     <path d="M118 32H304" stroke="${L}"/>
     ${cross(30, 128)}${t(42, 131, l('no retirement date published (27.10.2026)', 'kein Abkündigungsdatum veröffentlicht (27.10.2026)'), { size: 7.5 })}`,
 
+  'salesforce-refresh-token-idle': (l) => `
+    ${t(18, 18, l('REFRESH TOKEN · 30 IDLE DAYS', 'REFRESH TOKEN · 30 TAGE LEERLAUF'), { fill: D, size: 7 })}
+    ${box(18, 28, 140, 22, C)}${t(26, 42, l('daily SAP interface', 'tägliche SAP-Schnittstelle'), { fill: C, size: 7 })}${check(166, 39)}${t(182, 42, l('token stays valid', 'Token bleibt gültig'), { size: 7 })}
+    ${box(18, 56, 140, 22)}${t(26, 70, l('monthly on the 1st', 'monatlich am 1.'), { size: 7 })}${cross(170, 67)}${t(182, 70, l('31-day gaps', 'Lücken von 31 Tagen'), { size: 7 })}
+    ${box(18, 84, 140, 22)}${t(26, 98, l('annual price list', 'jährliche Preisliste'), { size: 7 })}${cross(170, 95)}${t(182, 98, l('expired since Nov', 'seit November abgelaufen'), { size: 7 })}
+    ${tag(18, 124, 180, l('Login History: OAuth Refresh Token', 'Anmeldeverlauf: OAuth Refresh Token'))}${t(206, 137, l('last 6 months', 'letzte 6 Monate'), { size: 7 })}`,
+
   'salesforce-integration-users-cleanup': (l) => `
     ${t(18, 18, l('TODAY', 'HEUTE'), { fill: D, size: 7 })}${t(172, 18, l('TARGET', 'ZIEL'), { fill: C, size: 7 })}
     ${['ERP', 'Middleware', 'Marketing'].map((s, i) => box(18, 28 + i * 24, 56, 18) + t(46, 40 + i * 24, s, { size: 6.5, anchor: 'middle' })).join('')}
