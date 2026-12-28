@@ -7,6 +7,7 @@ course: devops
 translationKey: devops-08
 chapter: 8
 pubDate: 2026-10-28
+updatedDate: 2026-12-28
 short: "Release-Planung"
 summary: "Wie Sie Ihren Release-Kalender mit den drei Salesforce-Releases, Release Updates und Abschaltungen abstimmen."
 takeaways:
@@ -25,6 +26,10 @@ faq:
     a: "Salesforce setzt es mit dem Release durch, das in der Spalte Enforcement Scheduled or Enforced In steht. Nach dem Datum Complete Steps By wird es als überfällig angezeigt. Dann gilt die Änderung ohne Ihren Test."
   - q: "Darf während der Sandbox Preview deployt werden?"
     a: "Ja, solange der Weg nach Produktion nur über Sandboxes auf dem Produktionsrelease läuft. Aus einer Preview-Sandbox nach Produktion zu deployen, scheitert leicht an Metadaten, die die ältere API-Version nicht kennt."
+  - q: "Was tun, wenn ein dringender Hotfix mit einem geplanten Release zusammenfällt?"
+    a: "Er läuft über den Hotfix-Pfad aus Kapitel 3, nicht im geplanten Release und nicht als Sonder-Release. Freigegebene Hotfixes sind die einzigen Änderungen, die während eines Freeze-Fensters in Produktion dürfen. Das geplante Release behält seinen Termin, und die Partner liefern weiter kleine Pakete im festen Takt."
+  - q: "Wie verhindert man, dass jedes Salesforce-Release zum wochenlangen Projekt wird?"
+    a: "Indem es ein fester Termin im Kalender ist und kein Projekt. Mindestens eine Sandbox liegt bewusst auf der Preview, dort laufen Regressionstests, SAP-Schnittstellentests und die Tests der Release Updates. Preview-Sandboxen bleiben aus dem Pfad nach Produktion heraus. Nach jedem Release bekommt jedes Release Update einen Verantwortlichen und einen Termin Ihrer Wahl. Die API-Version heben Sie einmal im Jahr in einem eigenen Paket an."
 draft: false
 ---
 

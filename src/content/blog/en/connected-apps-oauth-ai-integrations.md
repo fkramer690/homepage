@@ -1,8 +1,9 @@
 ---
 title: "Connected apps and AI tools: lessons from Salesloft Drift"
-description: "What the Salesloft Drift breach teaches about connected apps, OAuth tokens and AI integrations in Salesforce, and which controls manufacturers need now."
+metaTitle: "Connected apps and AI tools: OAuth tokens are the risk"
+description: "Salesloft Drift showed that a connected app can be an unmonitored way into your org: attackers exported data with stolen OAuth tokens. The controls you need."
 pubDate: 2026-10-27
-updatedDate: 2026-11-09
+updatedDate: 2026-12-28
 lang: en
 slug: connected-apps-oauth-ai-integrations
 translationKey: oauth-connected-apps-ai-lessons

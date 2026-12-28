@@ -1,8 +1,9 @@
 ---
 title: "B2B Commerce Lizenzen für Käufer: Wer braucht welche?"
-description: "Welche Salesforce-Lizenzen Käufer, Buyer Manager, Merchandiser und Vertrieb in B2B Commerce brauchen, Member oder Login und welche Limits Sie früh prüfen."
+metaTitle: "B2B Commerce Lizenzen: Käufer brauchen nur External Apps"
+description: "Ein einfacher B2B-Commerce-Käufer braucht nur External Apps oder External Apps Login. Buyer Manager brauchen Customer Community Plus oder höher."
 pubDate: 2026-10-28
-updatedDate: 2026-11-09
+updatedDate: 2026-12-28
 lang: de
 slug: b2b-commerce-lizenzen-kaeufer
 translationKey: commerce-buyer-licences
