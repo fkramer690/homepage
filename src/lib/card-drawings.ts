@@ -423,6 +423,17 @@ const drawings: Record<string, Drawing> = {
     <path d="M122 92V70" stroke="${G}" stroke-width="1.2"/><path d="M176 107H198V70" fill="none" stroke="${C}" stroke-width="1.3"/>${t(204, 100, 'auto-create', { fill: C, size: 7 })}
     ${t(14, 146, l('Maintenance plan: work order without case, 3x a day', 'Wartungsplan: Arbeitsauftrag ohne Case, 3x am Tag'), { size: 7 })}`,
 
+  'field-service-work-order-line-items-work-plans': (l) => `
+    ${box(16, 16, 110, 36)}${t(26, 31, l('WORK ORDER', 'ARBEITSAUFTRAG'), { fill: D, size: 7 })}${t(26, 44, l('the job', 'der Auftrag'), { size: 6.5 })}
+    ${arrow(126, 34, 194, C)}
+    ${box(196, 16, 108, 36, C)}${t(206, 31, l('APPOINTMENT', 'SERVICETERMIN'), { fill: C, size: 7 })}${t(206, 44, l('when, where, who', 'wann, wo, wer'), { size: 6.5 })}
+    <path d="M71 52V64M48 64H192M48 64V76M120 64V76M192 64V76" fill="none" stroke="${G}" stroke-width="1.2"/>
+    ${[0, 1, 2].map((i) => box(16 + i * 72, 76, 64, 34) + t(23 + i * 72, 90, l('Line item ', 'Position ') + (i + 1), { fill: D, size: 6.5 }) + t(23 + i * 72, 102, l('Machine ', 'Maschine ') + (i + 1), { size: 6.5 })).join('')}
+    ${arrow(224, 93, 242, C)}
+    ${box(244, 66, 60, 62, C)}${t(250, 80, l('WORK PLAN', 'ARBEITSPLAN'), { fill: C, size: 6 })}
+    ${[0, 1, 2].map((i) => check(250, 88 + i * 12, i < 2 ? C : G) + t(262, 94 + i * 12, l('step ', 'Schritt ') + (i + 1), { size: 6 })).join('')}
+    ${t(16, 148, l('Line items: what is done. Work plan: how.', 'Positionen: was erledigt wird. Arbeitsplan: wie.'), { size: 7 })}`,
+
   'field-service-licences-by-role': (l) => `
     ${t(18, 20, l('ROLE → LICENSE (PER USER / MONTH)', 'ROLLE → LIZENZ (PRO NUTZER / MONAT)'), { fill: D, size: 7.5 })}
     ${[[l('Hotline', 'Hotline'), 'Service Cloud Core', l('$195', '195 €'), G], [l('Hotline + dispatch', 'Hotline + Disposition'), 'Field Service Plus', l('$230', '230 €'), C], [l('Dispatcher', 'Disposition'), 'Dispatcher', l('$175', '175 €'), G], [l('Technician', 'Techniker'), 'Technician', l('$175', '175 €'), G], [l('Partner technician', 'Partnertechniker'), 'Contractor Plus', l('$80 or $32/login', '80 € oder 32 €/Login'), G]]
