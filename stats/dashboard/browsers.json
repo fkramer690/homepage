@@ -1,8 +1,8 @@
 [
  {
   "browser": "Unknown",
-  "pageviews": 740,
-  "visits": 740
+  "pageviews": 720,
+  "visits": 720
  },
  {
   "browser": "Chrome",
@@ -11,8 +11,8 @@
  },
  {
   "browser": "Edge",
-  "pageviews": 50,
-  "visits": 30
+  "pageviews": 40,
+  "visits": 20
  },
  {
   "browser": "ChromeHeadless",

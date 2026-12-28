@@ -1,8 +1,8 @@
 [
  {
   "source": "Direct",
-  "pageviews": 950,
-  "visits": 950
+  "pageviews": 940,
+  "visits": 940
  },
  {
   "source": "www.fk-sd.de",
@@ -10,17 +10,7 @@
   "visits": 0
  },
  {
-  "source": "www.linkedin.com",
-  "pageviews": 20,
-  "visits": 20
- },
- {
   "source": "www.google.com",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "source": "stats.xaudaily.com",
   "pageviews": 10,
   "visits": 10
  },
@@ -31,6 +21,11 @@
  },
  {
   "source": "m.baidu.com",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "source": "www.linkedin.com",
   "pageviews": 10,
   "visits": 10
  }

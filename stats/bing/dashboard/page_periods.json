@@ -50,17 +50,17 @@
  },
  {
   "period": "2026-10-30",
-  "page": "https://www.fk-sd.de/blog/shop-bestellungen-erp-auftrag/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 8
- },
- {
-  "period": "2026-10-30",
   "page": "https://www.fk-sd.de/blog/sfdx-hardis-oder-devops-center-vergleich/",
   "clicks": 0,
   "impressions": 1,
   "position": 5
+ },
+ {
+  "period": "2026-10-30",
+  "page": "https://www.fk-sd.de/blog/shop-bestellungen-erp-auftrag/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
  },
  {
   "period": "2026-11-06",
@@ -106,13 +106,6 @@
  },
  {
   "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 10
- },
- {
-  "period": "2026-11-06",
   "page": "https://www.fk-sd.de/blog/salesforce-key-user-netzwerk/",
   "clicks": 0,
   "impressions": 3,
@@ -120,24 +113,10 @@
  },
  {
   "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
+  "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
   "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
+  "impressions": 3,
+  "position": 10
  },
  {
   "period": "2026-11-06",
@@ -148,17 +127,10 @@
  },
  {
   "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/blog/salesforce-dx-mcp-server-ende/",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
   "clicks": 0,
   "impressions": 2,
-  "position": 9
- },
- {
-  "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
+  "position": 7
  },
  {
   "period": "2026-11-06",
@@ -176,6 +148,34 @@
  },
  {
   "period": "2026-11-06",
+  "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "period": "2026-11-06",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
+ },
+ {
+  "period": "2026-11-06",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "period": "2026-11-06",
+  "page": "https://www.fk-sd.de/blog/salesforce-dx-mcp-server-ende/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 9
+ },
+ {
+  "period": "2026-11-06",
   "page": "https://www.fk-sd.de/blog/b2b-commerce-preise-gmv-modell/",
   "clicks": 1,
   "impressions": 1,
@@ -183,17 +183,10 @@
  },
  {
   "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "page": "https://www.fk-sd.de/en/blog/flex-credits-agentforce-cost-per-action/",
   "clicks": 0,
   "impressions": 1,
-  "position": 9
- },
- {
-  "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/blog/ship-and-debit-preisschutz-haendler/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 8
+  "position": 10
  },
  {
   "period": "2026-11-06",
@@ -204,10 +197,10 @@
  },
  {
   "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/en/ai-masterclass/aiforce-and-system-integrators/",
+  "page": "https://www.fk-sd.de/blog/ship-and-debit-preisschutz-haendler/",
   "clicks": 0,
   "impressions": 1,
-  "position": 10
+  "position": 8
  },
  {
   "period": "2026-11-06",
@@ -218,7 +211,14 @@
  },
  {
   "period": "2026-11-06",
-  "page": "https://www.fk-sd.de/en/blog/flex-credits-agentforce-cost-per-action/",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "period": "2026-11-06",
+  "page": "https://www.fk-sd.de/en/ai-masterclass/aiforce-and-system-integrators/",
   "clicks": 0,
   "impressions": 1,
   "position": 10
@@ -274,27 +274,6 @@
  },
  {
   "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 3
- },
- {
-  "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/blog/ship-and-debit-preisschutz-haendler/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
- },
- {
-  "period": "2026-11-13",
   "page": "https://www.fk-sd.de/blog/hypercare-phase-salesforce-go-live/",
   "clicks": 0,
   "impressions": 2,
@@ -309,10 +288,24 @@
  },
  {
   "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
+  "page": "https://www.fk-sd.de/blog/ship-and-debit-preisschutz-haendler/",
   "clicks": 0,
-  "impressions": 1,
-  "position": 2
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 3
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 7
  },
  {
   "period": "2026-11-13",
@@ -320,6 +313,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 9
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 2
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
  },
  {
   "period": "2026-11-13",
@@ -337,10 +344,31 @@
  },
  {
   "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/blog/salesforce-dx-mcp-server-ende/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
+ },
+ {
+  "period": "2026-11-13",
   "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
   "clicks": 0,
   "impressions": 1,
   "position": 5
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "period": "2026-11-13",
@@ -351,17 +379,17 @@
  },
  {
   "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
+  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
   "clicks": 0,
   "impressions": 1,
-  "position": 1
+  "position": 5
  },
  {
   "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
   "clicks": 0,
   "impressions": 1,
-  "position": 10
+  "position": 3
  },
  {
   "period": "2026-11-13",
@@ -379,13 +407,6 @@
  },
  {
   "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/blog/b2b-webshop-business-case-hersteller/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 1
- },
- {
-  "period": "2026-11-13",
   "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
   "clicks": 0,
   "impressions": 1,
@@ -393,10 +414,24 @@
  },
  {
   "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/en/blog/ai-coding-tools-works-council-gdpr/",
+  "page": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
   "clicks": 0,
   "impressions": 1,
-  "position": 3
+  "position": 1
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/blog/b2b-webshop-business-case-hersteller/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
+  "period": "2026-11-13",
+  "page": "https://www.fk-sd.de/blog/sfdx-hardis-kostenloses-devops-training/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "period": "2026-11-13",
@@ -411,41 +446,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 3
- },
- {
-  "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/blog/salesforce-dx-mcp-server-ende/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
- },
- {
-  "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 5
- },
- {
-  "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/blog/sfdx-hardis-kostenloses-devops-training/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 10
- },
- {
-  "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 5
- },
- {
-  "period": "2026-11-13",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 4
  },
  {
   "period": "2026-11-20",
@@ -484,17 +484,17 @@
  },
  {
   "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 8
- },
- {
-  "period": "2026-11-20",
   "page": "https://www.fk-sd.de/masterclass/ki-salesforce/kosten-und-token/",
   "clicks": 0,
   "impressions": 3,
   "position": 10
+ },
+ {
+  "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 8
  },
  {
   "period": "2026-11-20",
@@ -505,10 +505,10 @@
  },
  {
   "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
+  "position": 6
  },
  {
   "period": "2026-11-20",
@@ -526,17 +526,17 @@
  },
  {
   "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "period": "2026-11-20",
   "page": "https://www.fk-sd.de/blog/salesforce-hosted-mcp-server-datenzugriff/",
   "clicks": 0,
   "impressions": 2,
   "position": 28
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
  },
  {
   "period": "2026-11-20",
@@ -554,10 +554,52 @@
  },
  {
   "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/",
+  "page": "https://www.fk-sd.de/blog/b2b-commerce-preise-gmv-modell/",
   "clicks": 0,
   "impressions": 1,
   "position": 1
+ },
+ {
+  "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
  },
  {
   "period": "2026-11-20",
@@ -575,52 +617,17 @@
  },
  {
   "period": "2026-11-20",
+  "page": "https://www.fk-sd.de/en/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
+ },
+ {
+  "period": "2026-11-20",
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-versions-visualforce-aura-lwr/",
   "clicks": 0,
   "impressions": 1,
   "position": 7
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 7
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 10
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 10
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-end-of-sale-status/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 8
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 7
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 4
  },
  {
   "period": "2026-11-20",
@@ -638,7 +645,7 @@
  },
  {
   "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/change-curve/",
+  "page": "https://www.fk-sd.de/en/blog/change-management-communication-plan/",
   "clicks": 0,
   "impressions": 1,
   "position": 7
@@ -652,17 +659,10 @@
  },
  {
   "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/blog/b2b-commerce-preise-gmv-modell/",
+  "page": "https://www.fk-sd.de/en/blog/change-curve/",
   "clicks": 0,
   "impressions": 1,
-  "position": 1
- },
- {
-  "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/en/blog/penny-perfect-pricing-erp-prices/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 8
+  "position": 7
  },
  {
   "period": "2026-11-20",
@@ -673,10 +673,10 @@
  },
  {
   "period": "2026-11-20",
-  "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
+  "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
   "clicks": 0,
   "impressions": 1,
-  "position": 5
+  "position": 7
  },
  {
   "period": "2026-11-27",
@@ -694,17 +694,17 @@
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 8
- },
- {
-  "period": "2026-11-27",
   "page": "https://www.fk-sd.de/blog/change-management-modelle/",
   "clicks": 0,
   "impressions": 5,
   "position": 6
+ },
+ {
+  "period": "2026-11-27",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 8
  },
  {
   "period": "2026-11-27",
@@ -750,7 +750,7 @@
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+  "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
   "clicks": 0,
   "impressions": 2,
   "position": 6
@@ -764,6 +764,13 @@
  },
  {
   "period": "2026-11-27",
+  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
+ },
+ {
+  "period": "2026-11-27",
   "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
   "clicks": 0,
   "impressions": 2,
@@ -771,17 +778,10 @@
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "page": "https://www.fk-sd.de/blog/salesforce-passwort-integrationen-2027/",
   "clicks": 0,
   "impressions": 2,
-  "position": 6
- },
- {
-  "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/buyer-groups-entitlements-product-visibility/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 6
+  "position": 4
  },
  {
   "period": "2026-11-27",
@@ -789,6 +789,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 38
+ },
+ {
+  "period": "2026-11-27",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
  },
  {
   "period": "2026-11-27",
@@ -803,13 +810,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 8
- },
- {
-  "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/blog/salesforce-passwort-integrationen-2027/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 4
  },
  {
   "period": "2026-11-27",
@@ -841,17 +841,38 @@
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 3
- },
- {
-  "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
   "clicks": 0,
   "impressions": 1,
   "position": 5
+ },
+ {
+  "period": "2026-11-27",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "period": "2026-11-27",
+  "page": "https://www.fk-sd.de/en/blog/e-invoicing-germany-2027-revenue-cloud/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
+ },
+ {
+  "period": "2026-11-27",
+  "page": "https://www.fk-sd.de/en/blog/b2b-checkout-purchase-order-card-invoice/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
+ },
+ {
+  "period": "2026-11-27",
+  "page": "https://www.fk-sd.de/en/blog/fixed-price-vs-time-and-materials-ai/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
  },
  {
   "period": "2026-11-27",
@@ -862,24 +883,17 @@
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-architect-vs-system-integrator/",
   "clicks": 0,
   "impressions": 1,
-  "position": 9
+  "position": 2
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/blog/aela-agentforce-pauschale-oder-credits/",
+  "page": "https://www.fk-sd.de/en/blog/servicemax-vs-salesforce-field-service/",
   "clicks": 0,
   "impressions": 1,
-  "position": 5
- },
- {
-  "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/b2b-checkout-purchase-order-card-invoice/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
+  "position": 3
  },
  {
   "period": "2026-11-27",
@@ -897,24 +911,10 @@
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/fixed-price-vs-time-and-materials-ai/",
+  "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
   "clicks": 0,
   "impressions": 1,
-  "position": 7
- },
- {
-  "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/e-invoicing-germany-2027-revenue-cloud/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
- },
- {
-  "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-architect-vs-system-integrator/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 2
+  "position": 9
  },
  {
   "period": "2026-11-27",
@@ -925,10 +925,10 @@
  },
  {
   "period": "2026-11-27",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-release-schedule-what-it-checks/",
+  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
   "clicks": 0,
   "impressions": 1,
-  "position": 8
+  "position": 5
  },
  {
   "period": "2026-12-04",
@@ -939,17 +939,17 @@
  },
  {
   "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
-  "clicks": 0,
-  "impressions": 10,
-  "position": 8
- },
- {
-  "period": "2026-12-04",
   "page": "https://www.fk-sd.de/blog/change-management-modelle/",
   "clicks": 0,
   "impressions": 10,
   "position": 5
+ },
+ {
+  "period": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
+  "clicks": 0,
+  "impressions": 10,
+  "position": 8
  },
  {
   "period": "2026-12-04",
@@ -967,17 +967,17 @@
  },
  {
   "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
-  "clicks": 0,
-  "impressions": 4,
-  "position": 7
- },
- {
-  "period": "2026-12-04",
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
   "clicks": 0,
   "impressions": 4,
   "position": 3
+ },
+ {
+  "period": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/change-management-models/",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 7
  },
  {
   "period": "2026-12-04",
@@ -995,13 +995,6 @@
  },
  {
   "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-verhandeln/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "period": "2026-12-04",
   "page": "https://www.fk-sd.de/blog/meshmesh-salesforce-org-pruefen/",
   "clicks": 0,
   "impressions": 2,
@@ -1009,23 +1002,9 @@
  },
  {
   "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-development-standards-definition-of-done/",
+  "page": "https://www.fk-sd.de/blog/salesforce-lizenzen-verhandeln/",
   "clicks": 0,
-  "impressions": 1,
-  "position": 4
- },
- {
-  "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
- },
- {
-  "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
-  "clicks": 0,
-  "impressions": 1,
+  "impressions": 2,
   "position": 8
  },
  {
@@ -1034,6 +1013,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 4
+ },
+ {
+  "period": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "period": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
  },
  {
   "period": "2026-12-04",
@@ -1051,17 +1044,24 @@
  },
  {
   "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "page": "https://www.fk-sd.de/en/blog/product-recalls-service-campaigns/",
   "clicks": 0,
   "impressions": 1,
-  "position": 10
+  "position": 8
  },
  {
   "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-development-standards-definition-of-done/",
   "clicks": 0,
   "impressions": 1,
-  "position": 10
+  "position": 4
+ },
+ {
+  "period": "2026-12-04",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
  },
  {
   "period": "2026-12-04",
@@ -1072,10 +1072,10 @@
  },
  {
   "period": "2026-12-04",
-  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-product-names-rlm-rca/",
+  "page": "https://www.fk-sd.de/en/blog/commerce-extensions-custom-code/",
   "clicks": 0,
   "impressions": 1,
-  "position": 4
+  "position": 6
  },
  {
   "period": "2026-12-11",
@@ -1121,13 +1121,6 @@
  },
  {
   "period": "2026-12-11",
-  "page": "https://www.fk-sd.de/blog/field-service-scheduling-console-disponenten/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
-  "period": "2026-12-11",
   "page": "https://www.fk-sd.de/blog/forward-deployed-engineer-salesforce/",
   "clicks": 0,
   "impressions": 2,
@@ -1142,14 +1135,14 @@
  },
  {
   "period": "2026-12-11",
-  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "page": "https://www.fk-sd.de/blog/field-service-scheduling-console-disponenten/",
   "clicks": 0,
-  "impressions": 1,
-  "position": 4
+  "impressions": 2,
+  "position": 10
  },
  {
   "period": "2026-12-11",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
   "clicks": 0,
   "impressions": 1,
   "position": 10
@@ -1163,17 +1156,24 @@
  },
  {
   "period": "2026-12-11",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-password-integrations-end-2027/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "period": "2026-12-11",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "period": "2026-12-11",
   "page": "https://www.fk-sd.de/en/blog/api-67-apex-user-mode-fewer-records/",
   "clicks": 0,
   "impressions": 1,
   "position": 7
- },
- {
-  "period": "2026-12-11",
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 10
  },
  {
   "period": "2026-12-11",
@@ -1233,13 +1233,6 @@
  },
  {
   "period": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5
- },
- {
-  "period": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
   "clicks": 0,
   "impressions": 2,
@@ -1251,6 +1244,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 4
+ },
+ {
+  "period": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/field-service-mobile-flow-limitations/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
  },
  {
   "period": "2026-12-18",
@@ -1268,10 +1268,10 @@
  },
  {
   "period": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
   "clicks": 0,
   "impressions": 1,
-  "position": 6
+  "position": 9
  },
  {
   "period": "2026-12-18",
@@ -1282,17 +1282,24 @@
  },
  {
   "period": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 9
- },
- {
-  "period": "2026-12-18",
   "page": "https://www.fk-sd.de/en/blog/field-service-asset-hierarchy-machines/",
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "period": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/aela-agentforce-flat-fee-vs-credits/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
+ },
+ {
+  "period": "2026-12-18",
+  "page": "https://www.fk-sd.de/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
  },
  {
   "period": "2026-12-18",
@@ -1302,10 +1309,115 @@
   "position": 4
  },
  {
-  "period": "2026-12-18",
-  "page": "https://www.fk-sd.de/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/blog/stakeholder-analyse/",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 7
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/blog/salesforce-uat-abnahmetest-fachbereich/",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 7
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/blog/change-management-modelle/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 6
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/revenue-cloud-assets-amendments-renewals/",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/blog/change-kurve/",
   "clicks": 0,
   "impressions": 1,
-  "position": 1
+  "position": 6
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-well-architected-framework-2026/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/blog/salesforce-key-user-netzwerk/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 3
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-hypercare-after-go-live/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 10
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/field-service-scheduling-console-dispatchers/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/agentforce-eu-data-residency-models/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/en/blog/salesforce-release-updates-testing/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/downloads/fabian-kramer-cv.pdf",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 8
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/blog/agentforce-vibes-claude-code-copilot-vergleich/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
+ },
+ {
+  "period": "2026-12-25",
+  "page": "https://www.fk-sd.de/salesforce-maschinenbau/",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
  }
 ]
