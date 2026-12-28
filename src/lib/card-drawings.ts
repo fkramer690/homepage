@@ -2190,6 +2190,18 @@ const drawings: Record<string, Drawing> = {
     ${t(18, 114, l('planning: impact, sponsor, metrics', 'Planung: Impact, Sponsor, Kennzahlen'), { size: 7 })}
     ${t(18, 130, l('go-live: switch-off date for old lists', 'Go-live: Abschaltdatum alter Listen'), { size: 7 })}
     ${t(18, 146, l('Prosci 3-phase process', 'Prosci-Prozess in 3 Phasen'), { size: 7 })}`,
+
+  'sap-invoices-dealer-portal': (l) => `
+    ${t(18, 18, l('WHO FILTERS BY CUSTOMER NUMBER?', 'WER FILTERT NACH KUNDENNUMMER?'), { fill: D, size: 7 })}
+    ${box(18, 28, 76, 44)}${t(56, 45, 'SAP', { fill: D, size: 7.5, anchor: 'middle' })}${t(56, 61, l('all invoices', 'alle Rechnungen'), { size: 7, anchor: 'middle' })}
+    ${arrow(96, 50, 120)}
+    ${box(122, 28, 76, 44, C)}${t(160, 45, 'FILTER', { fill: C, size: 7.5, anchor: 'middle' })}${t(160, 61, l('customer no.', 'Kundennr.'), { size: 7, anchor: 'middle' })}
+    ${arrow(200, 50, 224, C)}
+    ${box(226, 28, 76, 44)}${t(264, 45, l('Dealer A', 'Händler A'), { fill: D, size: 7.5, anchor: 'middle' })}${t(264, 61, l('own only', 'nur eigene'), { size: 7, anchor: 'middle' })}
+    <path d="M18 86H302" stroke="${L}"/>
+    ${t(18, 104, l('external objects: no sharing', 'externe Objekte: keine Freigaben'), { size: 7 })}
+    ${t(18, 120, l('restriction rule: one equals check', 'Restriction Rule: ein Gleich-Vergleich'), { size: 7 })}
+    ${tag(18, 130, 130, l('test with 2 dealers', 'Test mit 2 Händlern'))}`,
 };
 
 export const hasDrawing = (key: string) => key in drawings;
