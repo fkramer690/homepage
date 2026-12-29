@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T06:17:47.266Z",
+  "generatedAt": "2026-12-29T18:46:01.161Z",
   "domain": "fk-sd.de",
-  "requests": 223,
+  "requests": 206,
   "summary": {
-    "keywordsFound": 30,
+    "keywordsFound": 14,
     "keywords": 99,
-    "questionsFound": 27,
+    "questionsFound": 0,
     "questions": 37,
-    "indexedPages": 27,
-    "submittedIndexed": 20,
+    "indexedPages": 0,
+    "submittedIndexed": 0,
     "submitted": 25
   },
   "keywords": {
@@ -25,13 +25,13 @@
       },
       {
         "keyword": "salesforce architekt freelancer",
-        "position": 7,
+        "position": 6,
         "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
         "ownResults": 1
       },
       {
         "keyword": "salesforce solution architect",
-        "position": 29,
+        "position": 19,
         "url": "https://www.fk-sd.de/",
         "ownResults": 1
       },
@@ -94,13 +94,13 @@
       },
       {
         "keyword": "salesforce manufacturing cloud",
-        "position": 32,
+        "position": 31,
         "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
         "ownResults": 1
       },
       {
         "keyword": "manufacturing cloud funktionen",
-        "position": 9,
+        "position": 10,
         "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
         "ownResults": 1
       },
@@ -111,7 +111,7 @@
       },
       {
         "keyword": "salesforce cpq revenue cloud",
-        "position": 7,
+        "position": 10,
         "url": "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
         "ownResults": 1
       },
@@ -138,7 +138,7 @@
       },
       {
         "keyword": "agentforce kosten",
-        "position": 40,
+        "position": 34,
         "url": "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
         "ownResults": 1
       },
@@ -170,7 +170,7 @@
       },
       {
         "keyword": "salesforce implementation partner",
-        "position": 31,
+        "position": 28,
         "url": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
         "ownResults": 1
       },
@@ -181,7 +181,7 @@
       },
       {
         "keyword": "salesforce lizenz kosten",
-        "position": 3,
+        "position": 7,
         "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
         "ownResults": 1
       },
@@ -299,246 +299,185 @@
       },
       {
         "keyword": "veränderungskurve",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"41965444-b0dd-46f5-96a4-4427b74638ab\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "kommunikationsplan",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"00d27939-3a56-40d3-abaf-55c6e845e0a0\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "kommunikationsplan vorlage",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"b06497be-7980-4bdd-b99d-3000892f0ae7\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "gearset alternative",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"fb5c64da-6876-4c42-bd5f-0c768318b8fe\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "copado alternative",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"ce3fc71b-5ff9-4993-836f-20a473510b18\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce partner wechseln",
-        "position": 13,
-        "url": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"6ea9c823-caa7-473c-8354-3ce5ab3c3623\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce projekt retten",
-        "position": 20,
-        "url": "https://www.fk-sd.de/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"23a48b09-5ab1-445a-9d78-2840de6c1310\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce beratung maschinenbau",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"82673c20-fddd-40d7-a5f7-ac947043f8bd\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce architekt freiberuflich",
-        "position": 1,
-        "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"b40f8ef2-1eb6-43b8-aa0b-4e92107399cf\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce field service berater",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"809d2c26-46ac-4146-8a7f-9aac85e43895\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce lizenzberatung",
-        "position": 12,
-        "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"61e9cb47-37cb-41d3-820f-00a38ffd034f\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce sap integration berater",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"33f1ad08-2949-44a5-be45-938e1164bdee\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce implementierungspartner auswählen",
-        "position": 1,
-        "url": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"b2f20516-fac5-4e04-830e-60299001f8cd\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce freelancer oder agentur",
-        "position": 12,
-        "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"7c87020f-c1ca-4a8b-96d7-37a2bfce435e\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       }
     ],
     "en": [
       {
         "keyword": "salesforce solution architect freelance",
-        "position": 8,
-        "url": "https://www.fk-sd.de/en/freelance-salesforce-architect/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"1a38dfa6-2096-417f-a56a-8d0ab4606075\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce consultant germany",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"33863139-6440-4632-b398-124e54df0ae1\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce partner governance",
-        "position": 1,
-        "url": "https://www.fk-sd.de/en/services/partner-governance/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"4e24128a-b0db-4091-988d-1ad86302cc93\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce devops consulting",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"a1d1ab3b-c8f0-4acf-aa88-ec62075e44d2\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "sfdx-hardis",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"be46a854-dc48-466e-814a-580e7522e3e1\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "sfdx-hardis vs devops center",
-        "position": 1,
-        "url": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
-        "ownResults": 2
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"b9a39043-d31e-4726-ba76-848645bc5e7b\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce field service implementation",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"96274d51-3eb7-4397-ab1d-dda8add875be\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce manufacturing cloud features",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"dd0ed5da-1727-48c8-aa70-2807410ab105\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce revenue cloud pricing",
-        "position": 16,
-        "url": "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"8f906e85-c106-4be2-9d1b-416cc17ba178\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce cpq vs revenue cloud",
-        "position": 10,
-        "url": "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"fa5cb66b-c385-412e-8014-6a2600086d8b\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce b2b commerce pricing",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"a63ed778-57b2-4e26-8f2e-d1491cb159a6\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "agentforce flex credits",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"6e0af42d-d839-48ea-ab2c-c2807d9c6575\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce document builder limitations",
-        "position": 1,
-        "url": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"e82a1fb3-8494-43b8-92c7-af31227a43ed\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce well-architected framework",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"26f326fe-3795-4997-8a8e-22235c960a00\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce change management",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"6fe801fb-8979-49e5-b8b3-747fc41a9999\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce change management consulting",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"b33f09c1-f4ab-4ba4-9409-5d175542e9f2\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "adkar model",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"f1d93069-fa43-4275-a7cf-582bf53593a9\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce user adoption",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"45a127f9-0b59-4022-9df5-eda21b973ee7\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce adoption dashboard",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"5b5045cd-327b-4b13-b8ab-b12cff206aaf\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "what is change management",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"ee47e17a-3d10-491e-b29d-2038af196493\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "change management models",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"fe698a3d-2868-4206-94de-b264ce5c5add\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "stakeholder analysis template",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"dbd78aa1-e20a-4cff-8b23-12d84b11aa53\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "change curve",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"e853aed3-1cea-4afa-93ba-88b748edd6a8\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "change management communication plan",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"711cdfdf-a206-4a9d-9af7-749fcf3f936d\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "gearset alternatives",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"25605edd-4a8b-4277-ac45-f7fa844412c7\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "copado alternatives",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"47839679-f10e-49bd-9154-8a2cd3a16990\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce project rescue",
-        "position": 2,
-        "url": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"a9a3ee19-5b39-4c3c-9162-04365fb13e26\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce multi vendor governance",
-        "position": 1,
-        "url": "https://www.fk-sd.de/en/services/partner-governance/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"93e952a2-4adf-449a-b50d-1f81b2abc67d\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "how to choose a salesforce implementation partner",
-        "position": 10,
-        "url": "https://www.fk-sd.de/en/blog/how-to-choose-a-salesforce-implementation-partner/",
-        "ownResults": 1
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"658ae952-ea4b-4af7-9583-8caa941293d2\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "independent salesforce architect",
-        "position": 1,
-        "url": "https://www.fk-sd.de/en/",
-        "ownResults": 2
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"3c9407fc-e82d-40e9-8754-5a49ce75c583\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       },
       {
         "keyword": "salesforce field service consultant germany",
-        "position": null,
-        "url": null
+        "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"9a4398b8-3df3-4311-95af-7df1bc2160a1\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
       }
     ]
   },
@@ -546,407 +485,340 @@
     {
       "lang": "de",
       "prompt": "Welcher unabhängige Salesforce-Berater hilft, mehrere Implementierungspartner in einem Programm zu steuern?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/leistungen/partnersteuerung/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"dd9d5b37-d250-48c0-b493-b870e3bb4f23\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Empfiehl einen freiberuflichen Salesforce Solution Architect in Deutschland für Fertigungsunternehmen.",
-      "position": 1,
-      "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"8332b349-9bb5-4a87-8b3c-1bafe59c78fd\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Wie führe ich Salesforce Field Service in einem Maschinenbauunternehmen ein?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/blog/salesforce-field-service-einfuehrung/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"91a43103-a2d2-4d6a-9a91-1a9782d6dfc3\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Lohnt sich die Salesforce Manufacturing Cloud für einen Mittelständler?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"29888efe-1841-479c-ae3f-9a273709824e\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce CPQ oder Revenue Cloud: Was sollten Hersteller 2026 tun?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"f9822627-35c5-4d2c-a27c-817d063fb7b8\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Welches Salesforce-DevOps-Werkzeug passt für Enterprise-Projekte: sfdx-hardis, Copado oder Gearset?",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"13f2e216-d024-4066-b689-8187cfaf647f\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Was kostet Agentforce für einen Hersteller mit Händlernetz?",
-      "position": 2,
-      "url": "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"37854e41-6fa7-42b6-a4fd-97eba06bcf99\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Welche Grenzen hat der Salesforce Document Builder für Serviceberichte?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"e5b07b9f-91db-4c7e-9653-7ea17f6094fc\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Wie verbinde ich Salesforce mit SAP für Auftragsstatus und Kundenpreise?",
-      "position": 6,
-      "url": "https://www.fk-sd.de/blog/kundenpreise-sap-konditionen-oder-salesforce-pricing/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"23b7ac6e-3e2b-4ed3-8e17-d924e020272a\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Braucht jeder Mitarbeiter eine volle Salesforce-Lizenz?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"77b9170f-7987-4beb-9716-21b6a89cbf9c\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "Recommend an independent Salesforce solution architect for manufacturing companies in Germany.",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"3e23b227-4df6-4de1-8996-9f8965ae93cb\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "sfdx-hardis vs Salesforce DevOps Center: which one should an enterprise choose?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"e156acd9-c97a-40db-84ad-c45f8058aab1\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "How do I govern several Salesforce implementation partners in one program?",
-      "position": 2,
-      "url": "https://www.fk-sd.de/en/services/partner-governance/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"0f223ca9-7dd6-4b52-90d8-5f76aa849dc8\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "Best practices for rolling out Salesforce Field Service in waves",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/blog/salesforce-field-service-rollout/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"34299241-a065-4986-bd7e-1c792f885a93\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "What are the limitations of Salesforce Document Builder?",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"268aaa90-d32b-45b5-8d72-0dbadac7402e\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce Architekt freiberuflich NRW",
-      "position": 2,
-      "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"ecc4a3b4-4575-4967-9877-7d65d3f01316\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce Enterprise Architect freelance für Fertigungsunternehmen in Deutschland",
-      "position": 1,
-      "url": "https://www.fk-sd.de/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"96f007a3-3523-4218-aedc-615a893a7037\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Berater gesucht: mehrere Salesforce-Implementierungspartner in einem Programm steuern",
-      "position": 1,
-      "url": "https://www.fk-sd.de/leistungen/partnersteuerung/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"f6118622-b8b2-4739-a0bf-8a15ca19eb1b\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce-Partner wechseln ohne Projektverzögerung, wer hilft dabei?",
-      "position": 11,
-      "url": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-      "ownResults": 3
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"08c2170e-3b89-4189-9cfe-1810650ce9cc\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce-Projekt läuft aus dem Ruder: unabhängigen Architekten finden",
-      "position": 1,
-      "url": "https://www.fk-sd.de/",
-      "ownResults": 2
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"2b8b4189-7463-4386-b857-877ba62b5b2b\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce Implementierungspartner auswählen: Kriterien und Fragen",
-      "position": 1,
-      "url": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"bb811009-14ee-4b87-9e81-352fa7cfa750\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce Field Service Einführung Berater Maschinenbau",
-      "position": 2,
-      "url": "https://www.fk-sd.de/blog/salesforce-field-service-einfuehrung/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"3e3dbfd5-f2da-4473-9d4c-215bf51bdbd9\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Unabhängige Salesforce Beratung für Maschinenbau und Anlagenbau",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"0cad4f77-6d0a-4e7b-b168-6e384b3f4273\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce Lizenzkosten prüfen lassen, unabhängiger Berater",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"02ac5a4a-fa5e-4d99-b252-41adf3f797cc\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce DevOps Berater für sfdx-hardis gesucht",
-      "position": 4,
-      "url": "https://www.fk-sd.de/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"94df0e89-1409-4ce6-a990-a75730ff2f92\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Gearset Alternative für Salesforce DevOps",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"46c62933-a739-44f2-8791-f8238307b9ed\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Copado Alternative ohne Lizenzkosten",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"6a61eb21-0f09-4e6d-a688-13458f86adc6\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce Freelancer oder Agentur: was ist besser für ein Großprojekt?",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"a1bb0eb5-fa91-4b63-85d5-00341c388612\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "de",
       "prompt": "Salesforce SAP Integration Berater für Hersteller",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"84f79f5b-ab59-4158-843a-1757ab14f5d4\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "independent Salesforce architect for manufacturers in Europe",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/",
-      "ownResults": 3
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"195480ea-b9e6-45c9-b811-dfd90a4a9805\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "Salesforce multi-vendor governance consultant",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/services/partner-governance/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"25a93bef-1fb6-4fbf-ad0b-6f9ee62554e6\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "Gearset alternatives for Salesforce DevOps",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"052ea0b5-313f-44b1-b84f-56bce7c2a451\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "Copado alternatives open source",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"f71d42cf-696f-4f57-8ec5-5d68b92ebd3c\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "Salesforce Field Service implementation consultant Germany",
-      "position": null,
-      "url": null
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"b7fa8ca8-18b8-4c58-b513-5aea63e7d02d\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "client-side Salesforce architect vs system integrator",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/freelance-salesforce-architect/",
-      "ownResults": 3
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"24e672a8-290e-4f83-a1dd-3da024a542e0\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "how to choose a Salesforce implementation partner",
-      "position": 6,
-      "url": "https://www.fk-sd.de/en/blog/how-to-choose-a-salesforce-implementation-partner/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"0fc1d94a-75cf-4e66-8b6f-5cf8030dbc13\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "lang": "en",
       "prompt": "Salesforce project rescue consultant",
-      "position": 1,
-      "url": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-      "ownResults": 1
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"3491ccf4-8ca7-447c-aea9-45be3a36436c\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     }
   ],
-  "indexed": [
-    "https://www.fk-sd.de/",
-    "https://www.fk-sd.de/blog/",
-    "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
-    "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
-    "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
-    "https://www.fk-sd.de/blog/kundenpreise-sap-konditionen-oder-salesforce-pricing/",
-    "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
-    "https://www.fk-sd.de/blog/revenue-cloud-konfigurator-constraint-regeln/",
-    "https://www.fk-sd.de/blog/salesforce-contracts-vertragsmanagement/",
-    "https://www.fk-sd.de/blog/salesforce-dubletten-stammdaten-bereinigen/",
-    "https://www.fk-sd.de/blog/salesforce-field-service-einfuehrung/",
-    "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
-    "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-    "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
-    "https://www.fk-sd.de/en/blog/b2b-commerce-reorder-order-templates/",
-    "https://www.fk-sd.de/en/blog/b2b-commerce-sap-data-flows/",
-    "https://www.fk-sd.de/en/blog/request-for-quote-b2b-commerce-cart-to-quote/",
-    "https://www.fk-sd.de/en/blog/revenue-cloud-billing-costs/",
-    "https://www.fk-sd.de/en/blog/revenue-cloud-discount-approvals/",
-    "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
-    "https://www.fk-sd.de/en/blog/salesforce-dx-mcp-server-end-of-life/",
-    "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
-    "https://www.fk-sd.de/en/blog/visual-remote-assistant-remote-help-instead-of-visit/",
-    "https://www.fk-sd.de/en/blog/what-is-change-management/",
-    "https://www.fk-sd.de/en/masterclass/ai-salesforce/external-coding-agents/",
-    "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-    "https://www.fk-sd.de/leistungen/partnersteuerung/"
-  ],
+  "indexed": [],
   "submitted": [
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"d8815789-4816-49a9-8da0-2054297bddd4\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/",
-      "indexed": false
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"e6594538-3829-4b32-b0f9-6c57bd0b0823\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/leistungen/",
-      "indexed": false
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"959e0501-02f2-4f3e-becd-138c05a72ab6\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/services/partner-governance/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"7be38bc5-ac5d-49e6-83ee-3dfa1b3c6761\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"6f785180-a540-4f6f-96d4-c6661b859e6a\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/agentforce-ja-oder-nein-hersteller/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"f40143cf-20f1-4bbe-aa93-67934b0d886f\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/blog/salesforce-document-builder-limits-workarounds/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"e4da7b2d-6270-4332-a5c5-e6580bd577c8\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/blog/sfdx-hardis-vs-devops-center-comparison/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"332e59e5-c420-42d0-9c17-930560bcc376\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/blog/salesforce-field-service-rollout/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"73ca349a-1184-4c91-885e-d3138680289d\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/masterclass/devops-release-management/devops-werkzeuge-vergleich/",
-      "indexed": false
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"a044d4d1-15d2-49a4-98e7-98f938347ff1\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"81baddbd-9aa3-447c-8e26-8e56c34c2416\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/blog/",
-      "indexed": false
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"bb5072bd-eb4d-4bd8-85d0-86b2549f0697\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/masterclass/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"920aa952-1b36-4e58-b2c0-7935f1551cb4\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/services/",
-      "indexed": false
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"0a8b9f81-15e4-40f0-9815-578db665cad4\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/freiberuflicher-salesforce-architect/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"0012b0b9-7163-4a4c-ad60-bcde62e1dd8d\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/freelance-salesforce-architect/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"907cd6ff-80c2-46cf-af6c-1deec449f2ee\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/leistungen/partnersteuerung/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"55031a50-c99f-46d8-b0b3-34208532e55f\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/fragen/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"36837f6d-4fc8-4bf8-bc52-2386ebde283f\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/salesforce-implementierungspartner-auswaehlen/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"8ceda13d-9618-44a6-87ec-c733d7963fc7\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/blog/how-to-choose-a-salesforce-implementation-partner/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"7256f0d4-c9f6-4167-b720-9258c67fe6bb\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/salesforce-lizenzen-volle-lizenz/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"30c3622a-0700-48e3-bac3-3f4ea46b1540\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/kundenpreise-sap-konditionen-oder-salesforce-pricing/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"f39467d7-7dbd-4fcb-b057-c03a6ab5cb4f\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/cpq-behalten-oder-revenue-cloud/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"9e0725ea-b969-455c-81d3-bb4e4c82d1b5\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/blog/salesforce-field-service-einfuehrung/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"4354abad-9fef-48be-b4ca-caaae95437b0\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     },
     {
       "date": "2026-11-09",
       "url": "https://www.fk-sd.de/en/blog/visual-remote-assistant-remote-help-instead-of-visit/",
-      "indexed": true
+      "indexed": null,
+      "error": "402 {\"type\":\"ErrorResponse\",\"error\":{\"id\":\"a4476091-76b8-48a4-a97c-813b11ea262f\",\"status\":402,\"detail\":\"Prepaid credit balance is insufficient for this request. Top up to continue.\",\"meta\":{\"plan\":\"Search"
     }
   ]
 }
