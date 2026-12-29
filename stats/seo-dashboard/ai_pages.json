@@ -1,0 +1,650 @@
+[
+ {
+  "key": "/en/freelance-salesforce-architect/",
+  "page": "/en/freelance-salesforce-architect/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 9,
+  "total": 9
+ },
+ {
+  "key": "/",
+  "page": "/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 8,
+  "total": 8
+ },
+ {
+  "key": "/leistungen/partnersteuerung/",
+  "page": "/leistungen/partnersteuerung/",
+  "aiOverview": 0,
+  "aiMode": 1,
+  "aiPrompts": 5,
+  "total": 6
+ },
+ {
+  "key": "/leistungen/salesforce-architektur/",
+  "page": "/leistungen/salesforce-architektur/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 6,
+  "total": 6
+ },
+ {
+  "key": "/en/services/partner-governance/",
+  "page": "/en/services/partner-governance/",
+  "aiOverview": 1,
+  "aiMode": 0,
+  "aiPrompts": 4,
+  "total": 5
+ },
+ {
+  "key": "/blog/gearset-copado-alternativen/",
+  "page": "/blog/gearset-copado-alternativen/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 5,
+  "total": 5
+ },
+ {
+  "key": "/en/services/salesforce-architecture/",
+  "page": "/en/services/salesforce-architecture/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 5,
+  "total": 5
+ },
+ {
+  "key": "/en/blog/salesforce-freelancer-or-consultancy/",
+  "page": "/en/blog/salesforce-freelancer-or-consultancy/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 4,
+  "total": 4
+ },
+ {
+  "key": "/freiberuflicher-salesforce-architect/",
+  "page": "/freiberuflicher-salesforce-architect/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 4,
+  "total": 4
+ },
+ {
+  "key": "/blog/salesforce-freelancer-oder-agentur/",
+  "page": "/blog/salesforce-freelancer-oder-agentur/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 4,
+  "total": 4
+ },
+ {
+  "key": "/en/blog/salesforce-document-builder-limits-workarounds/",
+  "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 4,
+  "total": 4
+ },
+ {
+  "key": "/en/blog/gearset-copado-alternatives/",
+  "page": "/en/blog/gearset-copado-alternatives/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 4,
+  "total": 4
+ },
+ {
+  "key": "/masterclass/manufacturing-cloud/",
+  "page": "/masterclass/manufacturing-cloud/",
+  "aiOverview": 2,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 3
+ },
+ {
+  "key": "/salesforce-maschinenbau/",
+  "page": "/salesforce-maschinenbau/",
+  "aiOverview": 0,
+  "aiMode": 1,
+  "aiPrompts": 2,
+  "total": 3
+ },
+ {
+  "key": "/blog/salesforce-implementierungspartner-auswaehlen/",
+  "page": "/blog/salesforce-implementierungspartner-auswaehlen/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/salesforce-field-service-berater/",
+  "page": "/salesforce-field-service-berater/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/blog/salesforce-architekt-oder-systemintegrator/",
+  "page": "/blog/salesforce-architekt-oder-systemintegrator/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/masterclass/devops-release-management/devops-werkzeuge-vergleich/",
+  "page": "/masterclass/devops-release-management/devops-werkzeuge-vergleich/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/en/",
+  "page": "/en/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/en/services/make-or-buy-licences/",
+  "page": "/en/services/make-or-buy-licences/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/en/services/salesforce-project-rescue/",
+  "page": "/en/services/salesforce-project-rescue/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/en/services/salesforce-integration/",
+  "page": "/en/services/salesforce-integration/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 3,
+  "total": 3
+ },
+ {
+  "key": "/leistungen/projektsteuerung-nearshore/",
+  "page": "/leistungen/projektsteuerung-nearshore/",
+  "aiOverview": 0,
+  "aiMode": 1,
+  "aiPrompts": 1,
+  "total": 2
+ },
+ {
+  "key": "/en/partners/recruiters/",
+  "page": "/en/partners/recruiters/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/partner/recruiter/",
+  "page": "/partner/recruiter/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/masterclass/field-service/",
+  "page": "/masterclass/field-service/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
+  "page": "/blog/manufacturing-cloud-wann-lohnt-sie-sich/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/masterclass/manufacturing-cloud/einordnung-und-business-case/",
+  "page": "/masterclass/manufacturing-cloud/einordnung-und-business-case/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/blog/warum-devops-salesforce-enterprise-projekte/",
+  "page": "/blog/warum-devops-salesforce-enterprise-projekte/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/blog/salesforce-service-documents-document-builder-servicebericht/",
+  "page": "/blog/salesforce-service-documents-document-builder-servicebericht/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/blog/salesforce-document-builder-grenzen-workarounds/",
+  "page": "/blog/salesforce-document-builder-grenzen-workarounds/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/blog/salesforce-lizenzen-volle-lizenz/",
+  "page": "/blog/salesforce-lizenzen-volle-lizenz/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/leistungen/make-or-buy-lizenzen/",
+  "page": "/leistungen/make-or-buy-lizenzen/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/en/blog/sfdx-hardis-vs-devops-center-comparison/",
+  "page": "/en/blog/sfdx-hardis-vs-devops-center-comparison/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "page": "/en/blog/sfdx-hardis-open-source-salesforce-devops/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/en/services/devops-release-management/",
+  "page": "/en/services/devops-release-management/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/en/blog/",
+  "page": "/en/blog/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/en/blog/salesforce-field-service-rollout/",
+  "page": "/en/blog/salesforce-field-service-rollout/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/leistungen/change-management/",
+  "page": "/leistungen/change-management/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/blog/salesforce-partner-wechseln/",
+  "page": "/blog/salesforce-partner-wechseln/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 2,
+  "total": 2
+ },
+ {
+  "key": "/en/masterclass/manufacturing-cloud/",
+  "page": "/en/masterclass/manufacturing-cloud/",
+  "aiOverview": 1,
+  "aiMode": 0,
+  "aiPrompts": 0,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/sfdx-hardis-free-devops-training/",
+  "page": "/en/blog/sfdx-hardis-free-devops-training/",
+  "aiOverview": 1,
+  "aiMode": 0,
+  "aiPrompts": 0,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/field-service/field-service-assets-wartung-teile/",
+  "page": "/masterclass/field-service/field-service-assets-wartung-teile/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/masterclass/manufacturing-cloud/scope-and-business-case/",
+  "page": "/en/masterclass/manufacturing-cloud/scope-and-business-case/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/cpq-behalten-oder-revenue-cloud/",
+  "page": "/blog/cpq-behalten-oder-revenue-cloud/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/revenue-cloud/",
+  "page": "/masterclass/revenue-cloud/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/revenue-cloud-lohnt-sich-hersteller/",
+  "page": "/blog/revenue-cloud-lohnt-sich-hersteller/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/revenue-cloud/von-cpq-zu-revenue-cloud/",
+  "page": "/masterclass/revenue-cloud/von-cpq-zu-revenue-cloud/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/keep-salesforce-cpq-or-revenue-cloud/",
+  "page": "/en/blog/keep-salesforce-cpq-or-revenue-cloud/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/devops-release-management/release-management-grundlagen/",
+  "page": "/masterclass/devops-release-management/release-management-grundlagen/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/",
+  "page": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/devops-release-management/pipeline-aufbauen/",
+  "page": "/masterclass/devops-release-management/pipeline-aufbauen/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/copado-gearset-provar-ki-agenten/",
+  "page": "/blog/copado-gearset-provar-ki-agenten/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/devops-release-management/einfuehrung-fahrplan/",
+  "page": "/masterclass/devops-release-management/einfuehrung-fahrplan/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/digital-wallet-agentforce-kostenkontrolle/",
+  "page": "/blog/digital-wallet-agentforce-kostenkontrolle/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/ki-salesforce/ki-agenten-in-der-fertigung/",
+  "page": "/masterclass/ki-salesforce/ki-agenten-in-der-fertigung/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "page": "/blog/flex-credits-agentforce-kosten-pro-aktion/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/agentforce-ja-oder-nein-hersteller/",
+  "page": "/blog/agentforce-ja-oder-nein-hersteller/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/manufacturing-cloud-add-ons-extra-costs/",
+  "page": "/en/blog/manufacturing-cloud-add-ons-extra-costs/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/manufacturing-cloud-zusatzkosten-add-ons/",
+  "page": "/blog/manufacturing-cloud-zusatzkosten-add-ons/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/masterclass/field-service/field-service-mobile-app-dokumente/",
+  "page": "/masterclass/field-service/field-service-mobile-app-dokumente/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/revenue-cloud-sap-quote-to-cash-aufteilung/",
+  "page": "/blog/revenue-cloud-sap-quote-to-cash-aufteilung/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/salesforce-lizenzen-verhandeln/",
+  "page": "/blog/salesforce-lizenzen-verhandeln/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/sfdx-hardis-oder-devops-center-vergleich/",
+  "page": "/blog/sfdx-hardis-oder-devops-center-vergleich/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/masterclass/devops-release-management/devops-tools-compared/",
+  "page": "/en/masterclass/devops-release-management/devops-tools-compared/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/salesforce-object-ownership-matrix/",
+  "page": "/en/blog/salesforce-object-ownership-matrix/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/salesforce-center-of-excellence-cadence/",
+  "page": "/en/blog/salesforce-center-of-excellence-cadence/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/partner-standards-reinforcement/",
+  "page": "/en/blog/partner-standards-reinforcement/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/salesforce-field-service-einfuehrung/",
+  "page": "/blog/salesforce-field-service-einfuehrung/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/masterclass/field-service/field-service-ai-agents-rollout/",
+  "page": "/en/masterclass/field-service/field-service-ai-agents-rollout/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/field-service-app-technician-adoption/",
+  "page": "/en/blog/field-service-app-technician-adoption/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/masterclass/change-management/change-management-rollout-countries/",
+  "page": "/en/masterclass/change-management/change-management-rollout-countries/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/salesforce-service-documents-document-builder/",
+  "page": "/en/blog/salesforce-service-documents-document-builder/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/leistungen/salesforce-projekt-retten/",
+  "page": "/leistungen/salesforce-projekt-retten/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/blog/salesforce-field-service-lohnt-sich/",
+  "page": "/blog/salesforce-field-service-lohnt-sich/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/salesforce-for-machinery-manufacturers/",
+  "page": "/en/salesforce-for-machinery-manufacturers/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/leistungen/salesforce-schnittstellen/",
+  "page": "/leistungen/salesforce-schnittstellen/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/salesforce-field-service-consultant/",
+  "page": "/en/salesforce-field-service-consultant/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/salesforce-architect-vs-system-integrator/",
+  "page": "/en/blog/salesforce-architect-vs-system-integrator/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/masterclass/ai-salesforce/aiforce-and-system-integrators/",
+  "page": "/en/masterclass/ai-salesforce/aiforce-and-system-integrators/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ },
+ {
+  "key": "/en/blog/fit-gap-analysis-salesforce/",
+  "page": "/en/blog/fit-gap-analysis-salesforce/",
+  "aiOverview": 0,
+  "aiMode": 0,
+  "aiPrompts": 1,
+  "total": 1
+ }
+]

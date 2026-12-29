@@ -1,0 +1,352 @@
+[
+ {
+  "key": "aiMode:salesforce.com",
+  "feature": "AI Mode",
+  "domain": "salesforce.com",
+  "keywords": 38,
+  "share": 38
+ },
+ {
+  "key": "aiMode:help.salesforce.com",
+  "feature": "AI Mode",
+  "domain": "help.salesforce.com",
+  "keywords": 18,
+  "share": 18
+ },
+ {
+  "key": "aiMode:trailhead.salesforce.com",
+  "feature": "AI Mode",
+  "domain": "trailhead.salesforce.com",
+  "keywords": 9,
+  "share": 9
+ },
+ {
+  "key": "aiMode:appexchange.salesforce.com",
+  "feature": "AI Mode",
+  "domain": "appexchange.salesforce.com",
+  "keywords": 6,
+  "share": 6
+ },
+ {
+  "key": "aiMode:youtube.com",
+  "feature": "AI Mode",
+  "domain": "youtube.com",
+  "keywords": 6,
+  "share": 6
+ },
+ {
+  "key": "aiMode:fratch.io",
+  "feature": "AI Mode",
+  "domain": "fratch.io",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiMode:prosci.com",
+  "feature": "AI Mode",
+  "domain": "prosci.com",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiMode:haufe-akademie.de",
+  "feature": "AI Mode",
+  "domain": "haufe-akademie.de",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiMode:freelance.de",
+  "feature": "AI Mode",
+  "domain": "freelance.de",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiMode:salesforceben.com",
+  "feature": "AI Mode",
+  "domain": "salesforceben.com",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiMode:de.wikipedia.org",
+  "feature": "AI Mode",
+  "domain": "de.wikipedia.org",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiMode:reddit.com",
+  "feature": "AI Mode",
+  "domain": "reddit.com",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiMode:fk-sd.de",
+  "feature": "AI Mode",
+  "domain": "fk-sd.de",
+  "keywords": 3,
+  "share": 3
+ },
+ {
+  "key": "aiMode:sfdx-hardis.cloudity.com",
+  "feature": "AI Mode",
+  "domain": "sfdx-hardis.cloudity.com",
+  "keywords": 3,
+  "share": 3
+ },
+ {
+  "key": "aiMode:github.com",
+  "feature": "AI Mode",
+  "domain": "github.com",
+  "keywords": 3,
+  "share": 3
+ },
+ {
+  "key": "aiMode:developer.salesforce.com",
+  "feature": "AI Mode",
+  "domain": "developer.salesforce.com",
+  "keywords": 3,
+  "share": 3
+ },
+ {
+  "key": "aiMode:architect.salesforce.com",
+  "feature": "AI Mode",
+  "domain": "architect.salesforce.com",
+  "keywords": 3,
+  "share": 3
+ },
+ {
+  "key": "aiMode:esmt.berlin",
+  "feature": "AI Mode",
+  "domain": "esmt.berlin",
+  "keywords": 3,
+  "share": 3
+ },
+ {
+  "key": "aiMode:opsera.ai",
+  "feature": "AI Mode",
+  "domain": "opsera.ai",
+  "keywords": 3,
+  "share": 3
+ },
+ {
+  "key": "aiMode:stepstone.de",
+  "feature": "AI Mode",
+  "domain": "stepstone.de",
+  "keywords": 2,
+  "share": 2
+ },
+ {
+  "key": "aiMode:de.indeed.com",
+  "feature": "AI Mode",
+  "domain": "de.indeed.com",
+  "keywords": 2,
+  "share": 2
+ },
+ {
+  "key": "aiMode:comselect.de",
+  "feature": "AI Mode",
+  "domain": "comselect.de",
+  "keywords": 2,
+  "share": 2
+ },
+ {
+  "key": "aiMode:hexamedia.de",
+  "feature": "AI Mode",
+  "domain": "hexamedia.de",
+  "keywords": 2,
+  "share": 2
+ },
+ {
+  "key": "aiMode:salesfive.com",
+  "feature": "AI Mode",
+  "domain": "salesfive.com",
+  "keywords": 2,
+  "share": 2
+ },
+ {
+  "key": "aiMode:hyphenxsolutions.com",
+  "feature": "AI Mode",
+  "domain": "hyphenxsolutions.com",
+  "keywords": 2,
+  "share": 2
+ },
+ {
+  "key": "aiOverview:youtube.com",
+  "feature": "AI Overview",
+  "domain": "youtube.com",
+  "keywords": 48,
+  "share": 50
+ },
+ {
+  "key": "aiOverview:salesforce.com",
+  "feature": "AI Overview",
+  "domain": "salesforce.com",
+  "keywords": 34,
+  "share": 35
+ },
+ {
+  "key": "aiOverview:help.salesforce.com",
+  "feature": "AI Overview",
+  "domain": "help.salesforce.com",
+  "keywords": 21,
+  "share": 22
+ },
+ {
+  "key": "aiOverview:linkedin.com",
+  "feature": "AI Overview",
+  "domain": "linkedin.com",
+  "keywords": 16,
+  "share": 17
+ },
+ {
+  "key": "aiOverview:trailhead.salesforce.com",
+  "feature": "AI Overview",
+  "domain": "trailhead.salesforce.com",
+  "keywords": 13,
+  "share": 14
+ },
+ {
+  "key": "aiOverview:reddit.com",
+  "feature": "AI Overview",
+  "domain": "reddit.com",
+  "keywords": 12,
+  "share": 13
+ },
+ {
+  "key": "aiOverview:salesforceben.com",
+  "feature": "AI Overview",
+  "domain": "salesforceben.com",
+  "keywords": 9,
+  "share": 9
+ },
+ {
+  "key": "aiOverview:appexchange.salesforce.com",
+  "feature": "AI Overview",
+  "domain": "appexchange.salesforce.com",
+  "keywords": 8,
+  "share": 8
+ },
+ {
+  "key": "aiOverview:de.wikipedia.org",
+  "feature": "AI Overview",
+  "domain": "de.wikipedia.org",
+  "keywords": 7,
+  "share": 7
+ },
+ {
+  "key": "aiOverview:esmt.berlin",
+  "feature": "AI Overview",
+  "domain": "esmt.berlin",
+  "keywords": 6,
+  "share": 6
+ },
+ {
+  "key": "aiOverview:haufe-akademie.de",
+  "feature": "AI Overview",
+  "domain": "haufe-akademie.de",
+  "keywords": 6,
+  "share": 6
+ },
+ {
+  "key": "aiOverview:stepstone.de",
+  "feature": "AI Overview",
+  "domain": "stepstone.de",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiOverview:medium.com",
+  "feature": "AI Overview",
+  "domain": "medium.com",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiOverview:codleo.com",
+  "feature": "AI Overview",
+  "domain": "codleo.com",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiOverview:minusculetechnologies.com",
+  "feature": "AI Overview",
+  "domain": "minusculetechnologies.com",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiOverview:fk-sd.de",
+  "feature": "AI Overview",
+  "domain": "fk-sd.de",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiOverview:prosci.com",
+  "feature": "AI Overview",
+  "domain": "prosci.com",
+  "keywords": 5,
+  "share": 5
+ },
+ {
+  "key": "aiOverview:gehalt.de",
+  "feature": "AI Overview",
+  "domain": "gehalt.de",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiOverview:de.linkedin.com",
+  "feature": "AI Overview",
+  "domain": "de.linkedin.com",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiOverview:routine-automation.com",
+  "feature": "AI Overview",
+  "domain": "routine-automation.com",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiOverview:salesfive.com",
+  "feature": "AI Overview",
+  "domain": "salesfive.com",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiOverview:freelancermap.de",
+  "feature": "AI Overview",
+  "domain": "freelancermap.de",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiOverview:uneecops.com",
+  "feature": "AI Overview",
+  "domain": "uneecops.com",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiOverview:studyflix.de",
+  "feature": "AI Overview",
+  "domain": "studyflix.de",
+  "keywords": 4,
+  "share": 4
+ },
+ {
+  "key": "aiOverview:g2.com",
+  "feature": "AI Overview",
+  "domain": "g2.com",
+  "keywords": 4,
+  "share": 4
+ }
+]

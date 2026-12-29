@@ -7,7 +7,9 @@
   "top30": 5,
   "top50": 7,
   "aiOverviews": 51,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-11-02",
@@ -17,7 +19,9 @@
   "top30": 0,
   "top50": 1,
   "aiOverviews": 73,
-  "aiCited": 1
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-11-07",
@@ -27,7 +31,9 @@
   "top30": 3,
   "top50": 3,
   "aiOverviews": 79,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-11-09",
@@ -37,7 +43,9 @@
   "top30": 4,
   "top50": 6,
   "aiOverviews": 75,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-11-16",
@@ -47,7 +55,9 @@
   "top30": 1,
   "top50": 2,
   "aiOverviews": 96,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-11-23",
@@ -57,7 +67,9 @@
   "top30": 0,
   "top50": 2,
   "aiOverviews": 96,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-11-30",
@@ -67,7 +79,9 @@
   "top30": 4,
   "top50": 9,
   "aiOverviews": 94,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-12-07",
@@ -77,7 +91,9 @@
   "top30": 4,
   "top50": 8,
   "aiOverviews": 97,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-12-14",
@@ -87,7 +103,9 @@
   "top30": 6,
   "top50": 11,
   "aiOverviews": 99,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-12-21",
@@ -97,7 +115,9 @@
   "top30": 5,
   "top50": null,
   "aiOverviews": 97,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
  },
  {
   "date": "2026-12-28",
@@ -107,6 +127,20 @@
   "top30": 34,
   "top50": null,
   "aiOverviews": 98,
-  "aiCited": 0
+  "aiCited": null,
+  "aiMode": null,
+  "aiModeCited": null
+ },
+ {
+  "date": "2026-12-29",
+  "tracked": 97,
+  "top10": 14,
+  "top20": 25,
+  "top30": 30,
+  "top50": null,
+  "aiOverviews": 96,
+  "aiCited": 5,
+  "aiMode": 97,
+  "aiModeCited": 3
  }
 ]
