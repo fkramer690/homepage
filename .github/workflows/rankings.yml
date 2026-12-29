@@ -1,7 +1,7 @@
 name: Fetch rankings
 
-# Weekly Google positions, search volumes and AI Overview citations from DataForSEO
-# for the keywords in seo/keywords.json, stored on the "stats" branch next to the
+# Weekly Google positions, search volumes, AI Overview and Google AI Mode citations (with the
+# real target URLs, resolve_goto_urls) from DataForSEO for the keywords in seo/keywords.json, stored on the "stats" branch next to the
 # analytics, plus the rows the analytics dashboard reads (stats/seo-dashboard/).
 # Started every Monday at 5:47 Berlin time by the daily dashboard task (a Claude scheduled
 # task), because GitHub's own cron started this run up to eight hours late. No cron here, so

@@ -15,6 +15,7 @@ const NAMES = /fk-sd\.de|FK Solution Design|Fabian Kramer/i;
 const LOCATION = 2276; // Germany
 const auth = 'Basic ' + Buffer.from(`${login}:${password}`).toString('base64');
 let cost = 0;
+let gotoLeft = 0; // AI Mode links DataForSEO could not resolve (still google.com/goto)
 
 // Live calls fail now and then with a server error; one retry fixes most.
 async function call(path, body, retries = 1) {
@@ -106,11 +107,17 @@ for (const { lang, prompt, group } of config.prompts) {
 
   try {
     const [serp] = await call('serp/google/ai_mode/live/advanced', [
-      { keyword: prompt, location_code: LOCATION, language_code: lang },
+      // DataForSEO resolves Google's goto redirects for AI Mode by default since 2026-12;
+      // set explicitly so a changed default cannot bring google.com links back.
+      { keyword: prompt, location_code: LOCATION, language_code: lang, resolve_goto_urls: true },
     ]);
     const ai = (serp?.items ?? []).find((i) => i.type === 'ai_overview');
-    const raw = JSON.stringify(ai ?? {});
-    const urls = [...raw.matchAll(/"url":"([^"]+)"/g)].map((m) => m[1]);
+    // Sources are the references and links of the answer's elements (not images).
+    const urls = (ai?.items ?? [])
+      .flatMap((e) => [...(e.references ?? []), ...(e.links ?? [])])
+      .map((r) => r?.url)
+      .filter(Boolean);
+    gotoLeft += urls.filter((u) => /^(www\.)?google\.[a-z.]+$/.test(hostOf(u) ?? '')).length;
     answers.push({
       provider: 'google_ai_mode',
       model: 'Google AI Mode',
@@ -119,7 +126,7 @@ for (const { lang, prompt, group } of config.prompts) {
       ...tag,
       cited: urls.some((u) => hostOf(u)?.endsWith(DOMAIN)),
       mentioned: NAMES.test(ai?.markdown ?? ''),
-      domains: [...new Set(urls.map(hostOf).filter(Boolean))],
+      domains: [...new Set(urls.map(hostOf).filter((h) => h && !/^google\./.test(h)))],
       citedUrls: ownUrls(urls),
     });
   } catch (err) {
@@ -128,11 +135,17 @@ for (const { lang, prompt, group } of config.prompts) {
   }
 }
 
+// Citations per fk-sd.de page across all providers, for the dashboard's page list.
+const pageCounts = new Map();
+for (const a of answers) for (const u of a.citedUrls ?? []) pageCounts.set(u, (pageCounts.get(u) ?? 0) + 1);
+console.error(`unresolved AI Mode goto links: ${gotoLeft}`);
 console.error(`cost of this run ${cost.toFixed(4)} USD`);
 console.log(JSON.stringify({
   generatedAt: new Date().toISOString(),
   domain: DOMAIN,
   cost: Number(cost.toFixed(4)),
+  gotoLeft,
+  pages: [...pageCounts].sort((a, b) => b[1] - a[1]),
   models,
   answers,
 }, null, 2));

@@ -45,6 +45,13 @@ const keywords = LANGS.flatMap((lang) =>
     page: cap(r.position) && r.url ? path(r.url) : null,
     aiOverview: r.aiOverview === undefined ? null : r.aiOverview ? 'ja' : 'nein',
     aiCited: r.aiCited === undefined ? null : r.aiCited ? 'ja' : 'nein',
+    aiPage: r.aiCitedUrls?.length ? path(r.aiCitedUrls[0]) : null,
+    // Google AI Mode for the same keyword (runs from 2026-12-29 on): cited page, and whether
+    // it is a page outside the organic top 30.
+    aiMode: !r.aiMode || r.aiMode.error ? null : r.aiMode.cited ? 'ja' : r.aiMode.mentioned ? 'genannt' : 'nein',
+    aiModePage: r.aiMode?.citedUrls?.length ? path(r.aiMode.citedUrls[0]) : null,
+    aiModeOutsideTop: r.aiModeOutsideTop ? 'ja' : null,
+    aiModeSources: (r.aiMode?.sources ?? []).slice(0, 3).join(', '),
     questions: (r.questions ?? []).join(' | '),
   })),
 );
@@ -61,7 +68,11 @@ const trend = rankings.map((s) => {
     // Only measurable for runs with depth 50 (up to 2026-12-14); null afterwards.
     top50: (s.depth ?? 50) >= 50 ? within(50) : null,
     aiOverviews: rows.filter((r) => r.aiOverview).length,
-    aiCited: rows.filter((r) => r.aiCited).length,
+    // AI Overview sources were google.com redirects until 2026-12-28, so aiCited is 0 there
+    // by construction; trustworthy from the first run with resolved links (citations field).
+    aiCited: s.citations ? rows.filter((r) => r.aiCited).length : null,
+    aiMode: s.citations ? rows.filter((r) => r.aiMode?.shown).length : null,
+    aiModeCited: s.citations ? rows.filter((r) => r.aiMode?.cited).length : null,
   };
 });
 
@@ -108,8 +119,36 @@ const aiDomains = [...domainCounts]
   .slice(0, 20)
   .map(([domain, citations]) => ({ domain, citations }));
 
+// Share of voice from the latest ranking run: which domains Google's AI answers cite for
+// the tracked keywords, and which fk-sd.de pages, with real target URLs.
+const citations = latest?.citations;
+const sov = (feature) =>
+  (citations?.[feature]?.domains ?? []).map(([domain, keywords]) => ({
+    key: `${feature}:${domain}`,
+    feature: feature === 'aiMode' ? 'AI Mode' : 'AI Overview',
+    domain,
+    keywords,
+    share: citations[feature].answers ? Math.round((keywords / citations[feature].answers) * 100) : null,
+  }));
+const pageRows = new Map();
+const addPage = (url, field, n) => {
+  const p = path(url);
+  if (!p) return;
+  const row = pageRows.get(p) ?? { page: p, aiOverview: 0, aiMode: 0, aiPrompts: 0 };
+  row[field] += n;
+  pageRows.set(p, row);
+};
+for (const [u, n] of citations?.aiOverview?.pages ?? []) addPage(u, 'aiOverview', n);
+for (const [u, n] of citations?.aiMode?.pages ?? []) addPage(u, 'aiMode', n);
+for (const a of aiLatest?.answers ?? []) for (const u of a.citedUrls ?? []) addPage(u, 'aiPrompts', 1);
+const aiPages = [...pageRows.values()]
+  .map((r) => ({ key: r.page, ...r, total: r.aiOverview + r.aiMode + r.aiPrompts }))
+  .sort((a, b) => b.total - a.total);
+
 const tables = {
   seo_keywords: keywords,
+  seo_ai_sov: [...sov('aiMode'), ...sov('aiOverview')],
+  ai_pages: aiPages,
   seo_trend: trend,
   seo_ranked: ranked,
   ai_summary: aiSummary,
