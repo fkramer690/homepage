@@ -14,7 +14,7 @@
  {
   "query": "what makes a salesforce devops platform enterprise-ready?",
   "clicks": 0,
-  "impressions": 195,
+  "impressions": 196,
   "position": 5.3
  },
  {
@@ -44,7 +44,7 @@
  {
   "query": "field service management cloud",
   "clicks": 0,
-  "impressions": 105,
+  "impressions": 106,
   "position": 59.2
  },
  {
@@ -52,6 +52,12 @@
   "clicks": 0,
   "impressions": 84,
   "position": 61.4
+ },
+ {
+  "query": "change curve",
+  "clicks": 0,
+  "impressions": 83,
+  "position": 23.5
  },
  {
   "query": "click field service management software",
@@ -70,12 +76,6 @@
   "clicks": 0,
   "impressions": 81,
   "position": 83.4
- },
- {
-  "query": "change curve",
-  "clicks": 0,
-  "impressions": 79,
-  "position": 22.2
  },
  {
   "query": "field service management software integration",
@@ -108,6 +108,12 @@
   "position": 27.6
  },
  {
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 52,
+  "position": 47.6
+ },
+ {
   "query": "salesforce manufacturing cloud",
   "clicks": 0,
   "impressions": 52,
@@ -120,10 +126,10 @@
   "position": 14.4
  },
  {
-  "query": "nearshore teams",
+  "query": "is salesforce devops center enough for enterprise teams?",
   "clicks": 0,
-  "impressions": 51,
-  "position": 47.6
+  "impressions": 50,
+  "position": 7.6
  },
  {
   "query": "field service shift planning",
@@ -134,14 +140,8 @@
  {
   "query": "offline field service app",
   "clicks": 0,
-  "impressions": 48,
-  "position": 68.8
- },
- {
-  "query": "is salesforce devops center enough for enterprise teams?",
-  "clicks": 0,
-  "impressions": 47,
-  "position": 7.7
+  "impressions": 49,
+  "position": 69.1
  },
  {
   "query": "salesforce release dates",
@@ -198,6 +198,12 @@
   "position": 14
  },
  {
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 36,
+  "position": 7.4
+ },
+ {
   "query": "agentforce preise",
   "clicks": 0,
   "impressions": 35,
@@ -216,16 +222,16 @@
   "position": 84.7
  },
  {
-  "query": "what is the agent context engine in salesforce data 360?",
-  "clicks": 0,
-  "impressions": 34,
-  "position": 7.4
- },
- {
   "query": "advanced field service",
   "clicks": 0,
   "impressions": 33,
   "position": 45.2
+ },
+ {
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 33,
+  "position": 5.1
  },
  {
   "query": "field service scheduling",
@@ -234,16 +240,16 @@
   "position": 89.1
  },
  {
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 32,
+  "position": 12.9
+ },
+ {
   "query": "salesforce core edition",
   "clicks": 0,
   "impressions": 31,
   "position": 6.4
- },
- {
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 31,
-  "position": 12.9
  },
  {
   "query": "b2b portal",
@@ -306,6 +312,12 @@
   "position": 44.8
  },
  {
+  "query": "predictive maintenance salesforce",
+  "clicks": 0,
+  "impressions": 28,
+  "position": 14
+ },
+ {
   "query": "salesforce project rescue",
   "clicks": 0,
   "impressions": 28,
@@ -316,18 +328,6 @@
   "clicks": 0,
   "impressions": 28,
   "position": 75.9
- },
- {
-  "query": "what llms does agentforce use and can enterprises bring their own model?",
-  "clicks": 0,
-  "impressions": 28,
-  "position": 5
- },
- {
-  "query": "predictive maintenance salesforce",
-  "clicks": 0,
-  "impressions": 27,
-  "position": 14
  },
  {
   "query": "field service mobile solutions",
@@ -354,16 +354,22 @@
   "position": 54.7
  },
  {
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 24,
+  "position": 10.3
+ },
+ {
   "query": "product data erp",
   "clicks": 0,
   "impressions": 23,
   "position": 65.6
  },
  {
-  "query": "salesforce project rescue company",
+  "query": "salesforce change management",
   "clicks": 0,
   "impressions": 23,
-  "position": 10.3
+  "position": 17
  },
  {
   "query": "salesforce release management",
@@ -394,12 +400,6 @@
   "clicks": 0,
   "impressions": 22,
   "position": 58.1
- },
- {
-  "query": "salesforce change management",
-  "clicks": 0,
-  "impressions": 22,
-  "position": 17.2
  },
  {
   "query": "salesforce manufacturing cloud partner",
@@ -540,10 +540,22 @@
   "position": 20.6
  },
  {
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 17,
+  "position": 6.9
+ },
+ {
   "query": "which salesforce devops platforms support complex multi-team deployments for german manufacturers?",
   "clicks": 0,
   "impressions": 17,
   "position": 7.5
+ },
+ {
+  "query": "field service agent builder",
+  "clicks": 0,
+  "impressions": 16,
+  "position": 13.1
  },
  {
   "query": "projektplanung salesforce",
@@ -576,12 +588,6 @@
   "position": 76.5
  },
  {
-  "query": "what are the supported models in agentforce?",
-  "clicks": 0,
-  "impressions": 16,
-  "position": 6.8
- },
- {
   "query": "what software manages preferred supplier lists in field service?",
   "clicks": 0,
   "impressions": 16,
@@ -612,10 +618,22 @@
   "position": 76.4
  },
  {
+  "query": "how can a mid-sized french insurer improve salesforce release management without a large devops team?",
+  "clicks": 0,
+  "impressions": 15,
+  "position": 3.3
+ },
+ {
   "query": "saas field service management",
   "clicks": 0,
   "impressions": 15,
   "position": 73.1
+ },
+ {
+  "query": "salesforce b2b commerce sap",
+  "clicks": 0,
+  "impressions": 15,
+  "position": 13.8
  },
  {
   "query": "stakeholder analysis matrix",
@@ -654,22 +672,16 @@
   "position": 82.5
  },
  {
-  "query": "field service agent builder",
-  "clicks": 0,
-  "impressions": 14,
-  "position": 14.1
- },
- {
   "query": "field service mobile forms",
   "clicks": 0,
   "impressions": 14,
   "position": 18.5
  },
  {
-  "query": "salesforce b2b commerce sap",
+  "query": "nearshore team",
   "clicks": 0,
   "impressions": 14,
-  "position": 14
+  "position": 44.4
  },
  {
   "query": "salesforce lizenzen verlängern",
@@ -700,18 +712,6 @@
   "clicks": 0,
   "impressions": 13,
   "position": 15.4
- },
- {
-  "query": "how can a mid-sized french insurer improve salesforce release management without a large devops team?",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 3.5
- },
- {
-  "query": "nearshore team",
-  "clicks": 0,
-  "impressions": 13,
-  "position": 44.9
  },
  {
   "query": "proalpha anbindung salesforce",
@@ -798,6 +798,12 @@
   "position": 49.2
  },
  {
+  "query": "sap integreren salesforce",
+  "clicks": 0,
+  "impressions": 12,
+  "position": 44.3
+ },
+ {
   "query": "scalable b2b headless commerce",
   "clicks": 0,
   "impressions": 12,
@@ -874,12 +880,6 @@
   "clicks": 0,
   "impressions": 11,
   "position": 25.7
- },
- {
-  "query": "sap integreren salesforce",
-  "clicks": 0,
-  "impressions": 11,
-  "position": 45.4
  },
  {
   "query": "sfdx hardis training",
@@ -1596,6 +1596,12 @@
   "position": 86.3
  },
  {
+  "query": "after-sales service beratung maschinenbau und anlagenbau",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 12.5
+ },
+ {
   "query": "agentforce flex credits",
   "clicks": 0,
   "impressions": 4,
@@ -1770,6 +1776,12 @@
   "position": 62.3
  },
  {
+  "query": "kubler ross curve",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 37.5
+ },
+ {
   "query": "kübler ross kurve",
   "clicks": 0,
   "impressions": 4,
@@ -1836,6 +1848,12 @@
   "position": 16.5
  },
  {
+  "query": "salesforce architektur innsbruck",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 11.8
+ },
+ {
   "query": "salesforce architektur münster",
   "clicks": 0,
   "impressions": 4,
@@ -1882,6 +1900,12 @@
   "clicks": 0,
   "impressions": 4,
   "position": 17.5
+ },
+ {
+  "query": "salesforce lizenz",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 19.5
  },
  {
   "query": "salesforce project rescue services",
@@ -1942,12 +1966,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 14.3
- },
- {
-  "query": "after-sales service beratung maschinenbau und anlagenbau",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 12.7
  },
  {
   "query": "agent force",
@@ -2190,10 +2208,10 @@
   "position": 26.3
  },
  {
-  "query": "salesforce architektur innsbruck",
+  "query": "salesforce architektur genf",
   "clicks": 0,
   "impressions": 3,
-  "position": 12
+  "position": 17.7
  },
  {
   "query": "salesforce architektur leipzig",
@@ -2236,12 +2254,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 22.7
- },
- {
-  "query": "salesforce lizenz",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 19.3
  },
  {
   "query": "salesforce lizenzen kaufen",
@@ -2398,6 +2410,12 @@
   "clicks": 0,
   "impressions": 2,
   "position": 85.5
+ },
+ {
+  "query": "adkar saas",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 51.5
  },
  {
   "query": "agentforce agents",
@@ -2586,6 +2604,12 @@
   "position": 18.5
  },
  {
+  "query": "field service data licensing",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 23
+ },
+ {
   "query": "field service dispatch management",
   "clicks": 0,
   "impressions": 2,
@@ -2736,10 +2760,10 @@
   "position": 60.5
  },
  {
-  "query": "kubler ross curve",
+  "query": "kubler ross curve change",
   "clicks": 0,
   "impressions": 2,
-  "position": 38
+  "position": 27.5
  },
  {
   "query": "kubler ross model change management",
@@ -2842,12 +2866,6 @@
   "clicks": 0,
   "impressions": 2,
   "position": 15
- },
- {
-  "query": "salesforce architektur genf",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 18
  },
  {
   "query": "salesforce casey",
@@ -2970,10 +2988,22 @@
   "position": 78
  },
  {
+  "query": "sap pricing in salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 15.5
+ },
+ {
   "query": "scheduling for field service",
   "clicks": 0,
   "impressions": 2,
   "position": 69
+ },
+ {
+  "query": "sell field service data",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 14.5
  },
  {
   "query": "servicemax",
@@ -3118,12 +3148,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 29
- },
- {
-  "query": "adkar saas",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 25
  },
  {
   "query": "advanced pricing",
@@ -3570,12 +3594,6 @@
   "position": 54
  },
  {
-  "query": "field service data licensing",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 30
- },
- {
   "query": "field service digital",
   "clicks": 0,
   "impressions": 1,
@@ -3972,6 +3990,12 @@
   "position": 17
  },
  {
+  "query": "is salesforce devops center good enough for enterprise scale releases?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
+ },
+ {
   "query": "is servicemax part of salesforce",
   "clicks": 0,
   "impressions": 1,
@@ -4036,12 +4060,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 38
- },
- {
-  "query": "kubler ross curve change",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 15
  },
  {
   "query": "kubler ross model of change management",
@@ -4678,12 +4696,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 46
- },
- {
-  "query": "sap pricing in salesforce",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 17
  },
  {
   "query": "sap salesforce integration",

@@ -1,26 +1,21 @@
 [
  {
   "source": "Direct",
-  "pageviews": 1040,
-  "visits": 1040
- },
- {
-  "source": "www.google.com",
-  "pageviews": 60,
-  "visits": 60
+  "pageviews": 960,
+  "visits": 960
  },
  {
   "source": "www.fk-sd.de",
-  "pageviews": 60,
+  "pageviews": 80,
   "visits": 0
  },
  {
-  "source": "chatgpt.com",
-  "pageviews": 20,
-  "visits": 20
+  "source": "www.google.com",
+  "pageviews": 10,
+  "visits": 10
  },
  {
-  "source": "www.bing.com",
+  "source": "duckduckgo.com",
   "pageviews": 10,
   "visits": 10
  },
