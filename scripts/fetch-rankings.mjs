@@ -228,16 +228,33 @@ for (const lang of ['de', 'en']) {
       return { error: err.message };
     }
   };
+  // AI answers that cite fk-sd.de although it is not in the organic top 30 (e.g. the AI
+  // Overview for "sfdx-hardis vs devops center" on 2026-12-29).
+  const outside = (r) => {
+    const { aiOutsideTop, aiModeOutsideTop, ...rest } = r;
+    const notRanked = !r.error && r.position == null;
+    return {
+      ...rest,
+      ...(notRanked && r.aiCited ? { aiOutsideTop: true } : {}),
+      ...(notRanked && r.aiMode?.cited ? { aiModeOutsideTop: true } : {}),
+    };
+  };
   const fullRow = async (keyword) => {
     const [row, aiMode] = await Promise.all([serpRow(keyword), aiModeRow(keyword)]);
-    return { ...row, aiMode, ...(aiMode.cited && !row.error && row.position == null ? { aiModeOutsideTop: true } : {}) };
+    return outside({ ...row, aiMode });
   };
-  // A few keywords at a time: resolving the goto links adds seconds per call, and the run
-  // already took over an hour one keyword after the other.
-  const PARALLEL = 4;
-  for (let i = 0; i < list.length; i += PARALLEL) {
-    rows.push(...(await Promise.all(list.slice(i, i + PARALLEL).map(fullRow))));
-  }
+  // Several keywords at a time from one queue: resolving the goto links adds up to 40 s per
+  // call and a failing call waits up to 85 s between retries. Batches of 4 waited for their
+  // slowest keyword and took 98 minutes on 2026-12-29; a pool of 8 workers keeps all busy.
+  const WORKERS = 8;
+  let next = 0;
+  const worker = async () => {
+    while (next < list.length) {
+      const i = next++;
+      rows[i] = await fullRow(list[i]);
+    }
+  };
+  await Promise.all(Array.from({ length: WORKERS }, worker));
   // Second pass for keywords that failed even after the retries.
   for (const [i, row] of rows.entries()) {
     if (!row.error && !row.aiMode?.error) continue;
@@ -247,9 +264,7 @@ for (const lang of ['de', 'en']) {
       rows[i] = { ...again, aiMode: row.aiMode };
     }
     if (rows[i].aiMode?.error) rows[i].aiMode = await aiModeRow(row.keyword);
-    const r = rows[i];
-    delete r.aiModeOutsideTop;
-    if (r.aiMode?.cited && !r.error && r.position == null) r.aiModeOutsideTop = true;
+    rows[i] = outside(rows[i]);
   }
   languages[lang] = rows;
 

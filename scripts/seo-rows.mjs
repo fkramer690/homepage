@@ -46,6 +46,7 @@ const keywords = LANGS.flatMap((lang) =>
     aiOverview: r.aiOverview === undefined ? null : r.aiOverview ? 'ja' : 'nein',
     aiCited: r.aiCited === undefined ? null : r.aiCited ? 'ja' : 'nein',
     aiPage: r.aiCitedUrls?.length ? path(r.aiCitedUrls[0]) : null,
+    aiOutsideTop: r.aiOutsideTop ? 'ja' : null,
     // Google AI Mode for the same keyword (runs from 2026-12-29 on): cited page, and whether
     // it is a page outside the organic top 30.
     aiMode: !r.aiMode || r.aiMode.error ? null : r.aiMode.cited ? 'ja' : r.aiMode.mentioned ? 'genannt' : 'nein',
