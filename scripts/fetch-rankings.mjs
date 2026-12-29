@@ -1,6 +1,7 @@
 // Weekly Google rankings and search volumes for the keywords in seo/keywords.json,
-// whether Google shows an AI Overview and cites fk-sd.de in it, and every keyword
-// fk-sd.de ranks for (DataForSEO Labs). Printed as JSON; used by .github/workflows/rankings.yml.
+// whether Google shows an AI Overview and cites fk-sd.de in it, whether Google AI Mode
+// cites fk-sd.de for the same keyword (and which page), and every keyword fk-sd.de ranks
+// for (DataForSEO Labs). Printed as JSON; used by .github/workflows/rankings.yml.
 import { readFile } from 'node:fs/promises';
 
 const login = process.env.DATAFORSEO_LOGIN;
@@ -77,6 +78,40 @@ const PLATFORMS = {
   reddit: 'www.reddit.com', youtube: 'www.youtube.com', linkedin: 'www.linkedin.com', facebook: 'www.facebook.com',
   medium: 'medium.com', instagram: 'www.instagram.com', tiktok: 'www.tiktok.com', x: 'x.com', quora: 'www.quora.com',
 };
+// The sources an AI Overview or AI Mode answer cites: the references and links of its
+// elements. Since 2026-12-29 DataForSEO follows Google's goto redirects when asked
+// (resolve_goto_urls, no extra cost), so `url` is the real page. Before that every source
+// read google.com (AI Overview citations of fk-sd.de could not be counted from 2026-11 on).
+// A link DataForSEO could not resolve keeps its google.com URL; it is counted in
+// quality.gotoLeft and falls back to the reference's own `domain` field.
+let gotoLeft = 0;
+function aiSourceList(element) {
+  const seen = new Map();
+  for (const part of element?.items ?? []) {
+    for (const ref of [...(part.references ?? []), ...(part.links ?? [])]) {
+      const host = hostOf(ref?.url);
+      const google = GOOGLE_HOST.test(host);
+      if (google) gotoLeft++;
+      const domain = (google ? hostOf(ref?.domain) || hostOf(ref?.source) : host).replace(/^www\./, '');
+      if (!domain || GOOGLE_HOST.test(domain)) continue;
+      const url = google ? null : ref.url;
+      const key = url ?? domain;
+      if (!seen.has(key)) seen.set(key, { url, domain });
+    }
+  }
+  return [...seen.values()];
+}
+const summarise = (element) => {
+  const sources = aiSourceList(element);
+  const domains = [...new Set(sources.map((s) => s.domain))];
+  return {
+    domains,
+    cited: domains.some((d) => isOwn(d)),
+    citedUrls: [...new Set(sources.filter((s) => isOwn(s.domain) && s.url).map((s) => s.url))],
+  };
+};
+const NAMES = /fk-sd\.de|FK Solution Design|Fabian Kramer/i;
+
 const googleSamples = [];
 const droppedSamples = [];
 let googleDropped = 0;
@@ -120,7 +155,11 @@ for (const lang of ['de', 'en']) {
   const serpRow = async (keyword) => {
     try {
       const [serp] = await call('serp/google/organic/live/advanced', [
-        { keyword, location_code: LOCATION, language_code: lang, depth: DEPTH, load_async_ai_overview: true },
+        {
+          keyword, location_code: LOCATION, language_code: lang, depth: DEPTH, load_async_ai_overview: true,
+          // Off by default for Live organic tasks; adds a few seconds per call, no cost.
+          resolve_goto_urls: true,
+        },
       ]);
       const items = serp?.items ?? [];
       const rawOrganic = items.filter((i) => i.type === 'organic');
@@ -143,11 +182,8 @@ for (const lang of ['de', 'en']) {
       const index = organic.findIndex((i) => isOwn(i.domain));
       const hit = organic[index];
       const aiOverview = items.find((i) => i.type === 'ai_overview');
-      const aiSources = [
-        ...new Set(
-          [...JSON.stringify(aiOverview ?? {}).matchAll(/"domain":"([^"]+)"/g)].map((m) => m[1].replace(/^www\./, '')),
-        ),
-      ];
+      const overview = summarise(aiOverview);
+      const aiSources = overview.domains;
       const questions = items.filter((i) => i.type === 'people_also_ask').flatMap((i) => i.items ?? []);
       return {
         keyword,
@@ -156,8 +192,10 @@ for (const lang of ['de', 'en']) {
         ...(volumes[keyword.toLowerCase()] ?? volumes[keyword] ?? {}),
         // The element can be present without content when no overview loaded.
         aiOverview: aiSources.length > 0 || Boolean(aiOverview?.markdown),
-        aiCited: aiSources.some((d) => isOwn(d)),
+        aiCited: overview.cited,
         aiSources: aiSources.slice(0, 5),
+        aiAllSources: aiSources,
+        aiCitedUrls: overview.citedUrls,
         questions: questions.map((q) => q.title).filter(Boolean).slice(0, 4),
         top3: organic.slice(0, 3).map((i) => i.domain),
         ...(dropped ? { googleDropped: dropped } : {}),
@@ -167,12 +205,51 @@ for (const lang of ['de', 'en']) {
       return { keyword, error: err.message };
     }
   };
-  for (const keyword of list) rows.push(await serpRow(keyword));
+  // Google AI Mode for the same keyword (0.004 USD per call): does it cite fk-sd.de, which
+  // page, and does it pick a page that is not in the organic top 30?
+  const aiModeRow = async (keyword) => {
+    try {
+      const [serp] = await call('serp/google/ai_mode/live/advanced', [
+        { keyword, location_code: LOCATION, language_code: lang, resolve_goto_urls: true },
+      ]);
+      const answer = (serp?.items ?? []).find((i) => i.type === 'ai_overview');
+      if (!answer) return { shown: false, cited: false, mentioned: false, sources: [], allSources: [], citedUrls: [] };
+      const s = summarise(answer);
+      return {
+        shown: true,
+        cited: s.cited,
+        mentioned: NAMES.test(answer.markdown ?? ''),
+        sources: s.domains.slice(0, 5),
+        allSources: s.domains,
+        citedUrls: s.citedUrls,
+      };
+    } catch (err) {
+      console.error(`ai mode "${keyword}" (${lang}) failed: ${err.message}`);
+      return { error: err.message };
+    }
+  };
+  const fullRow = async (keyword) => {
+    const [row, aiMode] = await Promise.all([serpRow(keyword), aiModeRow(keyword)]);
+    return { ...row, aiMode, ...(aiMode.cited && !row.error && row.position == null ? { aiModeOutsideTop: true } : {}) };
+  };
+  // A few keywords at a time: resolving the goto links adds seconds per call, and the run
+  // already took over an hour one keyword after the other.
+  const PARALLEL = 4;
+  for (let i = 0; i < list.length; i += PARALLEL) {
+    rows.push(...(await Promise.all(list.slice(i, i + PARALLEL).map(fullRow))));
+  }
   // Second pass for keywords that failed even after the retries.
   for (const [i, row] of rows.entries()) {
-    if (!row.error) continue;
+    if (!row.error && !row.aiMode?.error) continue;
     await new Promise((r) => setTimeout(r, 30000));
-    rows[i] = await serpRow(row.keyword);
+    if (row.error) {
+      const again = await serpRow(row.keyword);
+      rows[i] = { ...again, aiMode: row.aiMode };
+    }
+    if (rows[i].aiMode?.error) rows[i].aiMode = await aiModeRow(row.keyword);
+    const r = rows[i];
+    delete r.aiModeOutsideTop;
+    if (r.aiMode?.cited && !r.error && r.position == null) r.aiModeOutsideTop = true;
   }
   languages[lang] = rows;
 
@@ -193,10 +270,35 @@ for (const lang of ['de', 'en']) {
 }
 
 const failed = Object.values(languages).flat().filter((r) => r.error).map((r) => r.keyword);
+const aiModeFailed = Object.values(languages).flat().filter((r) => r.aiMode?.error).map((r) => r.keyword);
+
+// Share of voice: how many keywords cite each domain and each fk-sd.de page, per feature.
+function citations(pick) {
+  const rows = Object.values(languages).flat().map(pick).filter((x) => x && !x.error);
+  const domains = new Map();
+  const pages = new Map();
+  for (const r of rows) {
+    for (const d of r.domains) domains.set(d, (domains.get(d) ?? 0) + 1);
+    for (const u of r.citedUrls) pages.set(u, (pages.get(u) ?? 0) + 1);
+  }
+  const sorted = (m, n) => [...m].sort((a, b) => b[1] - a[1]).slice(0, n);
+  return { answers: rows.length, cited: rows.filter((r) => r.cited).length, domains: sorted(domains, 25), pages: sorted(pages, 50) };
+}
+const citationSummary = {
+  aiOverview: citations((r) => (r.aiOverview ? { domains: r.aiAllSources ?? [], citedUrls: r.aiCitedUrls ?? [], cited: r.aiCited } : null)),
+  aiMode: citations((r) => (r.aiMode?.shown ? { domains: r.aiMode.allSources, citedUrls: r.aiMode.citedUrls, cited: r.aiMode.cited } : null)),
+};
+// The full source lists were only needed for the counts above.
+for (const r of Object.values(languages).flat()) {
+  delete r.aiAllSources;
+  if (r.aiMode) delete r.aiMode.allSources;
+}
 console.error(`google.com links resolved: ${googleResolved}, dropped: ${googleDropped}`);
 for (const s of droppedSamples) console.error(`  dropped "${s.keyword}" #${s.rank}: ${s.url} | ${s.breadcrumb} | ${s.websiteName} (${s.title})`);
 for (const s of googleSamples) console.error(`  e.g. "${s.keyword}" #${s.rank}: ${s.url} | ${s.breadcrumb} (${s.title})`);
 console.error(`failed keywords: ${failed.length ? failed.join(', ') : 'none'}`);
+console.error(`ai mode failed: ${aiModeFailed.length ? aiModeFailed.join(', ') : 'none'}; unresolved goto links: ${gotoLeft}`);
+console.error(`AI Overview cites fk-sd.de for ${citationSummary.aiOverview.cited}/${citationSummary.aiOverview.answers}, AI Mode for ${citationSummary.aiMode.cited}/${citationSummary.aiMode.answers}`);
 console.error(`cost of this run ${cost.toFixed(4)} USD`);
 console.log(JSON.stringify({
   generatedAt: new Date().toISOString(),
@@ -209,7 +311,9 @@ console.log(JSON.stringify({
   cost: Number(cost.toFixed(4)),
   // Data quality of this run: Google's own links removed from the organic list, and
   // keywords whose SERP could not be fetched. A run with failures is not comparable.
-  quality: { googleResolved, googleDropped, googleSamples, droppedSamples, failed },
+  quality: { googleResolved, googleDropped, googleSamples, droppedSamples, failed, aiModeFailed, gotoLeft },
+  // Since 2026-12-29: AI Overview and AI Mode sources with the real target URLs.
+  citations: citationSummary,
   ...languages,
   ranked,
 }, null, 2));
