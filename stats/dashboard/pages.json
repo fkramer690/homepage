@@ -1,88 +1,88 @@
 [
  {
-  "page": "/en/blog/",
-  "pageviews": 60,
-  "visits": 10
- },
- {
   "page": "/",
+  "pageviews": 60,
+  "visits": 60
+ },
+ {
+  "page": "/blog/",
   "pageviews": 30,
-  "visits": 30
+  "visits": 20
  },
  {
-  "page": "/en/blog/salesforce-architect-vs-system-integrator/",
-  "pageviews": 20,
-  "visits": 10
- },
- {
-  "page": "/en/blog/einstein-trust-layer-what-it-protects/",
+  "page": "/en/blog/salesforce-uat-business-acceptance-testing/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/en/blog/field-service-on-call-shifts/",
+  "page": "/blog/account-manager-targets-vertriebsziele/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/en/blog/what-is-agentforce/",
+  "page": "/blog/manufacturing-cloud-weltweit-ausrollen/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/blog/stakeholder-analyse/",
+  "page": "/en/blog/salesforce-forward-deployed-engineer/",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
+  "page": "/blog/b2b-shop-kennzahlen-nach-go-live/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/blog/data-360-kosten-fuer-ki-agenten/",
+  "page": "/masterclass/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/en/masterclass/ai-salesforce/",
+  "page": "/en/blog/salesforce-ui-testing-ai-agent/",
+  "pageviews": 20,
+  "visits": 10
+ },
+ {
+  "page": "/en/blog/manufacturing-cloud-global-rollout/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/en/blog/salesforce-winter-27-what-changes-for-your-pipeline/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/multilingual-agentforce-agents-export-dealers/",
+  "page": "/blog/commerce-extensions-eigenentwicklung/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/ai-coding-costs-salesforce-project/",
+  "page": "/masterclass/devops-release-management/daten-und-konfiguration/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/blog/copado-gearset-provar-ki-agenten/",
+  "page": "/en/blog/asset-service-lifecycle-management-add-on/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "page": "/en/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/leistungen/salesforce-projekt-retten/",
+  "page": "/en/blog/salesforce-center-of-excellence-cadence/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/servicemax-asset-360-salesforce-field-service/",
+  "page": "/en/blog/change-management-communication-plan/",
   "pageviews": 10,
   "visits": 10
- },
- {
-  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/en/blog/change-curve/",
-  "pageviews": 10,
-  "visits": 0
  },
  {
   "page": "/impressum/",
@@ -90,12 +90,12 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
+  "page": "/blog/altes-erp-ohne-api-ki-agenten/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/blog/revenue-cloud-billing-oder-sap-rechnung/",
+  "page": "/en/blog/field-service-management-software-selection/",
   "pageviews": 10,
   "visits": 10
  }
