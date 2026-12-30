@@ -26946,8 +26946,15 @@
   "day": "2026-12-29",
   "query": "what is the agent context engine in salesforce data 360?",
   "clicks": 0,
+  "impressions": 10,
+  "position": 8.4
+ },
+ {
+  "day": "2026-12-29",
+  "query": "what does a typical salesforce devops rollout look like?",
+  "clicks": 0,
   "impressions": 9,
-  "position": 8.3
+  "position": 9.2
  },
  {
   "day": "2026-12-29",
@@ -26965,10 +26972,10 @@
  },
  {
   "day": "2026-12-29",
-  "query": "what does a typical salesforce devops rollout look like?",
+  "query": "salesforce change management",
   "clicks": 0,
   "impressions": 8,
-  "position": 10.1
+  "position": 12.8
  },
  {
   "day": "2026-12-29",
@@ -26976,13 +26983,6 @@
   "clicks": 0,
   "impressions": 7,
   "position": 6.7
- },
- {
-  "day": "2026-12-29",
-  "query": "salesforce change management",
-  "clicks": 0,
-  "impressions": 7,
-  "position": 12.7
  },
  {
   "day": "2026-12-29",
@@ -27000,6 +27000,13 @@
  },
  {
   "day": "2026-12-29",
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 6,
+  "position": 5
+ },
+ {
+  "day": "2026-12-29",
   "query": "sfdx-hardis vs devops center",
   "clicks": 0,
   "impressions": 6,
@@ -27007,31 +27014,31 @@
  },
  {
   "day": "2026-12-29",
-  "query": "field service lizenzen salesforce",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 5.6
- },
- {
-  "day": "2026-12-29",
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 5,
-  "position": 4.6
- },
- {
-  "day": "2026-12-29",
   "query": "what llms does agentforce use and can enterprises bring their own model?",
   "clicks": 0,
-  "impressions": 5,
-  "position": 5.4
+  "impressions": 6,
+  "position": 5.8
  },
  {
   "day": "2026-12-29",
   "query": "change curve",
   "clicks": 0,
-  "impressions": 4,
-  "position": 37
+  "impressions": 5,
+  "position": 41.2
+ },
+ {
+  "day": "2026-12-29",
+  "query": "change management curve",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 30.6
+ },
+ {
+  "day": "2026-12-29",
+  "query": "field service lizenzen salesforce",
+  "clicks": 0,
+  "impressions": 5,
+  "position": 5.6
  },
  {
   "day": "2026-12-29",
@@ -27084,6 +27091,20 @@
  },
  {
   "day": "2026-12-29",
+  "query": "sap order in mulesoft",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 10.8
+ },
+ {
+  "day": "2026-12-29",
+  "query": "what are the supported models in agentforce?",
+  "clicks": 0,
+  "impressions": 4,
+  "position": 7
+ },
+ {
+  "day": "2026-12-29",
   "query": "agentforce kosten",
   "clicks": 0,
   "impressions": 3,
@@ -27095,13 +27116,6 @@
   "clicks": 0,
   "impressions": 3,
   "position": 28
- },
- {
-  "day": "2026-12-29",
-  "query": "change management curve",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 19.7
  },
  {
   "day": "2026-12-29",
@@ -27175,13 +27189,6 @@
  },
  {
   "day": "2026-12-29",
-  "query": "sap order in mulesoft",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 10
- },
- {
-  "day": "2026-12-29",
   "query": "scheduling for field service",
   "clicks": 0,
   "impressions": 3,
@@ -27196,10 +27203,24 @@
  },
  {
   "day": "2026-12-29",
+  "query": "automated release management for salesforce devops",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 19.5
+ },
+ {
+  "day": "2026-12-29",
   "query": "b2b headless platform",
   "clicks": 0,
   "impressions": 2,
   "position": 58.5
+ },
+ {
+  "day": "2026-12-29",
+  "query": "change kurve",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 80
  },
  {
   "day": "2026-12-29",
@@ -27214,6 +27235,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 23.5
+ },
+ {
+  "day": "2026-12-29",
+  "query": "chnage curve",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 58.5
  },
  {
   "day": "2026-12-29",
@@ -27280,6 +27308,27 @@
  },
  {
   "day": "2026-12-29",
+  "query": "how do you deploy salesforce cpq or revenue cloud configuration between orgs?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "day": "2026-12-29",
+  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10.5
+ },
+ {
+  "day": "2026-12-29",
+  "query": "salesforce custom development nearshore",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 64.5
+ },
+ {
+  "day": "2026-12-29",
   "query": "salto vs gearset",
   "clicks": 0,
   "impressions": 2,
@@ -27291,6 +27340,13 @@
   "clicks": 0,
   "impressions": 2,
   "position": 35
+ },
+ {
+  "day": "2026-12-29",
+  "query": "fk solution",
+  "clicks": 1,
+  "impressions": 1,
+  "position": 1
  },
  {
   "day": "2026-12-29",
@@ -27308,6 +27364,20 @@
  },
  {
   "day": "2026-12-29",
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 16
+ },
+ {
+  "day": "2026-12-29",
+  "query": "can a new salesforce partner take over an existing implementation?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 20
+ },
+ {
+  "day": "2026-12-29",
   "query": "change curve model",
   "clicks": 0,
   "impressions": 1,
@@ -27322,13 +27392,6 @@
  },
  {
   "day": "2026-12-29",
-  "query": "change kurve",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 74
- },
- {
-  "day": "2026-12-29",
   "query": "change management beispiel(e)",
   "clicks": 0,
   "impressions": 1,
@@ -27336,10 +27399,17 @@
  },
  {
   "day": "2026-12-29",
-  "query": "chnage curve",
+  "query": "change management curve model",
   "clicks": 0,
   "impressions": 1,
-  "position": 59
+  "position": 38
+ },
+ {
+  "day": "2026-12-29",
+  "query": "change management graph",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 11
  },
  {
   "day": "2026-12-29",
@@ -27368,6 +27438,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 31
+ },
+ {
+  "day": "2026-12-29",
+  "query": "field service agent builder",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 5
  },
  {
   "day": "2026-12-29",
@@ -27420,10 +27497,17 @@
  },
  {
   "day": "2026-12-29",
-  "query": "how do you handle a salesforce release when you have urgent hotfixes that need to go out at the same time as a planned release?",
+  "query": "how do i switch salesforce consulting partners without disrupting our business?",
   "clicks": 0,
   "impressions": 1,
-  "position": 11
+  "position": 19
+ },
+ {
+  "day": "2026-12-29",
+  "query": "how to change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 7
  },
  {
   "day": "2026-12-29",
@@ -27462,10 +27546,31 @@
  },
  {
   "day": "2026-12-29",
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 33
+ },
+ {
+  "day": "2026-12-29",
   "query": "nearshore teamerweiterung",
   "clicks": 0,
   "impressions": 1,
   "position": 53
+ },
+ {
+  "day": "2026-12-29",
+  "query": "nearshore teams",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
+ },
+ {
+  "day": "2026-12-29",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 87
  },
  {
   "day": "2026-12-29",
@@ -27525,10 +27630,24 @@
  },
  {
   "day": "2026-12-29",
+  "query": "salesforce devops for finance",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 74
+ },
+ {
+  "day": "2026-12-29",
   "query": "salesforce dx mcp server",
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "day": "2026-12-29",
+  "query": "salesforce field service für handwerks- und energieunternehmen: wer setzt das um?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 1
  },
  {
   "day": "2026-12-29",
@@ -27602,6 +27721,13 @@
  },
  {
   "day": "2026-12-29",
+  "query": "the change curve",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 42
+ },
+ {
+  "day": "2026-12-29",
   "query": "web-change-management",
   "clicks": 0,
   "impressions": 1,
@@ -27627,5 +27753,33 @@
   "clicks": 0,
   "impressions": 1,
   "position": 55
+ },
+ {
+  "day": "2026-12-30",
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "day": "2026-12-30",
+  "query": "kubler ross change",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 52
+ },
+ {
+  "day": "2026-12-30",
+  "query": "kubler ross change curve model",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 45
+ },
+ {
+  "day": "2026-12-30",
+  "query": "kübler-ross change curve model",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 47
  }
 ]

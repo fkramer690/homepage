@@ -25,13 +25,13 @@
   "visits": 20
  },
  {
-  "browser": "Safari",
+  "browser": "ChromeMobile",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "browser": "ChromeMobile",
-  "pageviews": 10,
-  "visits": 10
+  "browser": "Safari",
+  "pageviews": 20,
+  "visits": 20
  }
 ]
