@@ -40,12 +40,12 @@
   "visits": 20
  },
  {
-  "page": "/en/masterclass/ai-salesforce/",
+  "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/multilingual-agentforce-agents-export-dealers/",
+  "page": "/en/masterclass/ai-salesforce/",
   "pageviews": 10,
   "visits": 10
  },
@@ -53,6 +53,11 @@
   "page": "/en/blog/ai-coding-costs-salesforce-project/",
   "pageviews": 10,
   "visits": 10
+ },
+ {
+  "page": "/en/",
+  "pageviews": 10,
+  "visits": 0
  },
  {
   "page": "/blog/copado-gearset-provar-ki-agenten/",
@@ -78,11 +83,6 @@
   "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
   "pageviews": 10,
   "visits": 10
- },
- {
-  "page": "/en/blog/change-curve/",
-  "pageviews": 10,
-  "visits": 0
  },
  {
   "page": "/impressum/",

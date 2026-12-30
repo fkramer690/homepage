@@ -16,7 +16,7 @@
  {
   "url": "https://www.fk-sd.de/blog/account-forecasting-absatzprognose-vertrieb/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -556,7 +556,7 @@
   "url": "https://www.fk-sd.de/blog/flex-credits-agentforce-kosten-pro-aktion/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-11-10",
+  "lastCrawl": "2026-12-30",
   "googleCanonical": null
  },
  {
@@ -653,7 +653,7 @@
  {
   "url": "https://www.fk-sd.de/blog/ki-generierten-salesforce-code-pruefen/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -1842,8 +1842,8 @@
  },
  {
   "url": "https://www.fk-sd.de/en/blog/change-curve/",
-  "verdict": "PASS",
-  "coverage": "Submitted and indexed",
+  "verdict": "NEUTRAL",
+  "coverage": "Crawled - currently not indexed",
   "lastCrawl": "2026-12-20",
   "googleCanonical": null
  },
@@ -2109,7 +2109,7 @@
  {
   "url": "https://www.fk-sd.de/en/blog/fit-gap-analysis-salesforce/",
   "verdict": "NEUTRAL",
-  "coverage": "Discovered - currently not indexed",
+  "coverage": "URL is unknown to Google",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -2753,7 +2753,7 @@
  {
   "url": "https://www.fk-sd.de/en/blog/salesforce-renewal-negotiation/",
   "verdict": "NEUTRAL",
-  "coverage": "URL is unknown to Google",
+  "coverage": "Discovered - currently not indexed",
   "lastCrawl": null,
   "googleCanonical": null
  },
@@ -3433,7 +3433,7 @@
   "url": "https://www.fk-sd.de/en/services/make-or-buy-licences/",
   "verdict": "PASS",
   "coverage": "Submitted and indexed",
-  "lastCrawl": "2026-12-09",
+  "lastCrawl": "2026-12-29",
   "googleCanonical": null
  },
  {
