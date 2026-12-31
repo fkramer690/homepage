@@ -27847,6 +27847,13 @@
  },
  {
   "day": "2026-12-30",
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 3.7
+ },
+ {
+  "day": "2026-12-30",
   "query": "b2b headless platform",
   "clicks": 0,
   "impressions": 2,
@@ -27910,10 +27917,31 @@
  },
  {
   "day": "2026-12-30",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 86.5
+ },
+ {
+  "day": "2026-12-30",
+  "query": "salesforce architektur bern",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 13.5
+ },
+ {
+  "day": "2026-12-30",
   "query": "salesforce beratung maschinenbau",
   "clicks": 0,
   "impressions": 2,
   "position": 6.5
+ },
+ {
+  "day": "2026-12-30",
+  "query": "salesforce lizenzen",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 17
  },
  {
   "day": "2026-12-30",
@@ -27924,6 +27952,13 @@
  },
  {
   "day": "2026-12-30",
+  "query": "switch salesforce partner",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 16
+ },
+ {
+  "day": "2026-12-30",
   "query": "unsere entwickler wollen claude code oder github copilot nutzen. welche regeln brauchen wir, damit kein quellcode und keine zugangsdaten an ki-dienste abfließen?",
   "clicks": 0,
   "impressions": 2,
@@ -27931,10 +27966,17 @@
  },
  {
   "day": "2026-12-30",
-  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "query": "what are the supported models in agentforce?",
   "clicks": 0,
   "impressions": 2,
-  "position": 5
+  "position": 9
+ },
+ {
+  "day": "2026-12-30",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
  },
  {
   "day": "2026-12-30",
@@ -27952,6 +27994,13 @@
  },
  {
   "day": "2026-12-30",
+  "query": "after-sales service beratung maschinenbau und anlagenbau",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
+ },
+ {
+  "day": "2026-12-30",
   "query": "b2b plattform handel",
   "clicks": 0,
   "impressions": 1,
@@ -27963,6 +28012,20 @@
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "day": "2026-12-30",
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 16
+ },
+ {
+  "day": "2026-12-30",
+  "query": "can a new salesforce partner take over an existing implementation?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 19
  },
  {
   "day": "2026-12-30",
@@ -28022,6 +28085,13 @@
  },
  {
   "day": "2026-12-30",
+  "query": "field service agent builder",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "day": "2026-12-30",
   "query": "field service applications",
   "clicks": 0,
   "impressions": 1,
@@ -28075,6 +28145,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 75
+ },
+ {
+  "day": "2026-12-30",
+  "query": "garantieansprüche",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 17
  },
  {
   "day": "2026-12-30",
@@ -28141,6 +28218,13 @@
  },
  {
   "day": "2026-12-30",
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 30
+ },
+ {
+  "day": "2026-12-30",
   "query": "nearshore teamerweiterung",
   "clicks": 0,
   "impressions": 1,
@@ -28148,10 +28232,10 @@
  },
  {
   "day": "2026-12-30",
-  "query": "offline field service app",
+  "query": "nearshore teams",
   "clicks": 0,
   "impressions": 1,
-  "position": 88
+  "position": 44
  },
  {
   "day": "2026-12-30",
@@ -28176,10 +28260,10 @@
  },
  {
   "day": "2026-12-30",
-  "query": "salesforce architektur bern",
+  "query": "salesforce architektur innsbruck",
   "clicks": 0,
   "impressions": 1,
-  "position": 14
+  "position": 11
  },
  {
   "day": "2026-12-30",
@@ -28211,10 +28295,17 @@
  },
  {
   "day": "2026-12-30",
-  "query": "salesforce lizenzen",
+  "query": "salesforce field service für handwerks- und energieunternehmen: wer setzt das um?",
   "clicks": 0,
   "impressions": 1,
-  "position": 18
+  "position": 10
+ },
+ {
+  "day": "2026-12-30",
+  "query": "salesforce lizenzmanagement",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 13
  },
  {
   "day": "2026-12-30",
@@ -28253,6 +28344,41 @@
  },
  {
   "day": "2026-12-30",
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 9
+ },
+ {
+  "day": "2026-12-30",
+  "query": "salesforce release",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 27
+ },
+ {
+  "day": "2026-12-30",
+  "query": "salesforce release dates",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 28
+ },
+ {
+  "day": "2026-12-30",
+  "query": "salesforce release dates 2027",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 30
+ },
+ {
+  "day": "2026-12-30",
+  "query": "salesforce release schedule",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 27
+ },
+ {
+  "day": "2026-12-30",
   "query": "scheduling for field service",
   "clicks": 0,
   "impressions": 1,
@@ -28288,10 +28414,10 @@
  },
  {
   "day": "2026-12-30",
-  "query": "what is the agent context engine in salesforce data 360?",
+  "query": "welche verscheidenen salesforce lizenzen machen für service sinn?",
   "clicks": 0,
   "impressions": 1,
-  "position": 10
+  "position": 11
  },
  {
   "day": "2026-12-30",
@@ -28313,5 +28439,19 @@
   "clicks": 0,
   "impressions": 1,
   "position": 1
+ },
+ {
+  "day": "2026-12-31",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "day": "2026-12-31",
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 3
  }
 ]
