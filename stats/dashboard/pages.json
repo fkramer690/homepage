@@ -6,8 +6,8 @@
  },
  {
   "page": "/",
-  "pageviews": 50,
-  "visits": 50
+  "pageviews": 60,
+  "visits": 60
  },
  {
   "page": "/en/blog/salesforce-architect-vs-system-integrator/",
@@ -16,6 +16,11 @@
  },
  {
   "page": "/en/blog/field-service-on-call-shifts/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/blog/stakeholder-analyse/",
   "pageviews": 20,
   "visits": 20
  },
@@ -30,22 +35,22 @@
   "visits": 20
  },
  {
-  "page": "/blog/stakeholder-analyse/",
-  "pageviews": 20,
-  "visits": 20
- },
- {
   "page": "/blog/data-360-kosten-fuer-ki-agenten/",
   "pageviews": 20,
   "visits": 20
  },
  {
-  "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
+  "page": "/blog/agentforce-vibes-claude-code-copilot-vergleich/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/masterclass/ai-salesforce/",
+  "page": "/en/blog/asset-service-lifecycle-management-add-on/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/field-service-mehrtaegige-einsaetze-inbetriebnahme/",
   "pageviews": 10,
   "visits": 10
  },
@@ -60,12 +65,7 @@
   "visits": 0
  },
  {
-  "page": "/blog/copado-gearset-provar-ki-agenten/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/en/blog/sandbox-customer-data-ai-coding-agents/",
+  "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
   "pageviews": 10,
   "visits": 10
  },
@@ -75,27 +75,27 @@
   "visits": 10
  },
  {
-  "page": "/en/blog/servicemax-asset-360-salesforce-field-service/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
   "page": "/impressum/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/en/blog/salesforce-document-builder-limits-workarounds/",
+  "page": "/blog/copado-gearset-provar-ki-agenten/",
   "pageviews": 10,
   "visits": 10
  },
  {
-  "page": "/blog/revenue-cloud-billing-oder-sap-rechnung/",
+  "page": "/blog/angebot-zu-sales-agreement-produktkonfigurator/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/leistungen/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/vibe-coding-salesforce-prototyp-produktion/",
   "pageviews": 10,
   "visits": 10
  }
