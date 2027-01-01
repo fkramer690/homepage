@@ -10,12 +10,7 @@
   "visits": 60
  },
  {
-  "page": "/blog/data-360-kosten-fuer-ki-agenten/",
-  "pageviews": 20,
-  "visits": 20
- },
- {
-  "page": "/blog/stakeholder-analyse/",
+  "page": "/en/blog/field-service-on-call-shifts/",
   "pageviews": 20,
   "visits": 20
  },
@@ -30,9 +25,24 @@
   "visits": 20
  },
  {
-  "page": "/en/blog/field-service-on-call-shifts/",
+  "page": "/blog/data-360-kosten-fuer-ki-agenten/",
   "pageviews": 20,
   "visits": 20
+ },
+ {
+  "page": "/blog/stakeholder-analyse/",
+  "pageviews": 20,
+  "visits": 20
+ },
+ {
+  "page": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/blog/visual-remote-assistant-fernhilfe-statt-einsatz/",
+  "pageviews": 10,
+  "visits": 10
  },
  {
   "page": "/en/blog/change-curve/",
@@ -50,9 +60,9 @@
   "visits": 10
  },
  {
-  "page": "/en/",
+  "page": "/blog/botsitting-salesforce-projekt-tools/",
   "pageviews": 10,
-  "visits": 0
+  "visits": 10
  },
  {
   "page": "/en/blog/ai-coding-costs-salesforce-project/",
@@ -70,27 +80,12 @@
   "visits": 10
  },
  {
-  "page": "/blog/botsitting-salesforce-projekt-tools/",
+  "page": "/en/",
   "pageviews": 10,
-  "visits": 10
+  "visits": 0
  },
  {
-  "page": "/en/blog/salesforce-global-template-country-deviations/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/en/blog/salesforce-release-schedule-what-it-checks/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/blog/nearshore-teams-salesforce-acht-entwickler/",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "page": "/en/blog/pay-per-use-machines-revenue-cloud/",
   "pageviews": 10,
   "visits": 10
  },
@@ -98,5 +93,10 @@
   "page": "/masterclass/ki-salesforce/",
   "pageviews": 10,
   "visits": 0
+ },
+ {
+  "page": "/blog/nearshore-teams-salesforce-acht-entwickler/",
+  "pageviews": 10,
+  "visits": 10
  }
 ]

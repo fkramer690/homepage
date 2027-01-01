@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2027-01-01T04:51:39.544Z",
+  "generatedAt": "2027-01-01T13:37:04.827Z",
   "range": {
     "start": "2026-12-02",
     "end": "2027-01-01"
   },
   "browsers": [
     {
-      "count": 280,
+      "count": 300,
       "dimensions": {
         "userAgentBrowser": "Unknown"
       },
       "sum": {
-        "visits": 280
+        "visits": 300
       }
     },
     {
@@ -71,12 +71,12 @@
   ],
   "countries": [
     {
-      "count": 240,
+      "count": 260,
       "dimensions": {
         "countryName": "US"
       },
       "sum": {
-        "visits": 240
+        "visits": 260
       }
     },
     {
@@ -386,16 +386,25 @@
       "sum": {
         "visits": 10
       }
+    },
+    {
+      "count": 20,
+      "dimensions": {
+        "date": "2027-01-01"
+      },
+      "sum": {
+        "visits": 20
+      }
     }
   ],
   "devices": [
     {
-      "count": 550,
+      "count": 570,
       "dimensions": {
         "deviceType": "desktop"
       },
       "sum": {
-        "visits": 470
+        "visits": 490
       }
     },
     {
@@ -430,16 +439,7 @@
     {
       "count": 20,
       "dimensions": {
-        "requestPath": "/blog/data-360-kosten-fuer-ki-agenten/"
-      },
-      "sum": {
-        "visits": 20
-      }
-    },
-    {
-      "count": 20,
-      "dimensions": {
-        "requestPath": "/blog/stakeholder-analyse/"
+        "requestPath": "/en/blog/field-service-on-call-shifts/"
       },
       "sum": {
         "visits": 20
@@ -466,10 +466,37 @@
     {
       "count": 20,
       "dimensions": {
-        "requestPath": "/en/blog/field-service-on-call-shifts/"
+        "requestPath": "/blog/data-360-kosten-fuer-ki-agenten/"
       },
       "sum": {
         "visits": 20
+      }
+    },
+    {
+      "count": 20,
+      "dimensions": {
+        "requestPath": "/blog/stakeholder-analyse/"
+      },
+      "sum": {
+        "visits": 20
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "requestPath": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "requestPath": "/blog/visual-remote-assistant-fernhilfe-statt-einsatz/"
+      },
+      "sum": {
+        "visits": 10
       }
     },
     {
@@ -502,10 +529,10 @@
     {
       "count": 10,
       "dimensions": {
-        "requestPath": "/en/"
+        "requestPath": "/blog/botsitting-salesforce-projekt-tools/"
       },
       "sum": {
-        "visits": 0
+        "visits": 10
       }
     },
     {
@@ -538,43 +565,16 @@
     {
       "count": 10,
       "dimensions": {
-        "requestPath": "/blog/botsitting-salesforce-projekt-tools/"
+        "requestPath": "/en/"
       },
       "sum": {
-        "visits": 10
+        "visits": 0
       }
     },
     {
       "count": 10,
       "dimensions": {
-        "requestPath": "/en/blog/salesforce-global-template-country-deviations/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/en/blog/salesforce-release-schedule-what-it-checks/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/blog/nearshore-teams-salesforce-acht-entwickler/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "requestPath": "/en/blog/salesforce-dx-mcp-server-end-of-life/"
+        "requestPath": "/en/blog/pay-per-use-machines-revenue-cloud/"
       },
       "sum": {
         "visits": 10
@@ -588,16 +588,25 @@
       "sum": {
         "visits": 0
       }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "requestPath": "/blog/nearshore-teams-salesforce-acht-entwickler/"
+      },
+      "sum": {
+        "visits": 10
+      }
     }
   ],
   "referers": [
     {
-      "count": 500,
+      "count": 520,
       "dimensions": {
         "refererHost": ""
       },
       "sum": {
-        "visits": 500
+        "visits": 520
       }
     },
     {
@@ -682,7 +691,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-03",
-        "requestPath": "/en/masterclass/change-management/"
+        "requestPath": "/blog/data-360-kosten-fuer-ki-agenten/"
       },
       "sum": {
         "visits": 10
@@ -692,7 +701,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-03",
-        "requestPath": "/blog/data-360-kosten-fuer-ki-agenten/"
+        "requestPath": "/en/masterclass/change-management/"
       },
       "sum": {
         "visits": 10
@@ -722,20 +731,20 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-04",
-        "requestPath": "/en/blog/einstein-trust-layer-what-it-protects/"
+        "requestPath": "/en/blog/salesforce-architect-vs-system-integrator/"
       },
       "sum": {
-        "visits": 10
+        "visits": 0
       }
     },
     {
       "count": 10,
       "dimensions": {
         "date": "2026-12-04",
-        "requestPath": "/en/blog/salesforce-architect-vs-system-integrator/"
+        "requestPath": "/en/blog/einstein-trust-layer-what-it-protects/"
       },
       "sum": {
-        "visits": 0
+        "visits": 10
       }
     },
     {
@@ -762,7 +771,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-08",
-        "requestPath": "/en/blog/field-service-on-call-shifts/"
+        "requestPath": "/en/blog/what-is-agentforce/"
       },
       "sum": {
         "visits": 10
@@ -772,7 +781,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-08",
-        "requestPath": "/en/blog/what-is-agentforce/"
+        "requestPath": "/en/blog/field-service-on-call-shifts/"
       },
       "sum": {
         "visits": 10
@@ -812,7 +821,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-10",
-        "requestPath": "/en/blog/salesforce-global-template-country-deviations/"
+        "requestPath": "/blog/salesforce-berechtigungskonzept-permission-sets/"
       },
       "sum": {
         "visits": 10
@@ -822,7 +831,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-10",
-        "requestPath": "/blog/salesforce-berechtigungskonzept-permission-sets/"
+        "requestPath": "/en/blog/salesforce-global-template-country-deviations/"
       },
       "sum": {
         "visits": 10
@@ -862,16 +871,6 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-13",
-        "requestPath": "/masterclass/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-13",
         "requestPath": "/blog/change-kurve/"
       },
       "sum": {
@@ -891,8 +890,8 @@
     {
       "count": 10,
       "dimensions": {
-        "date": "2026-12-15",
-        "requestPath": "/en/blog/salesforce-document-builder-limits-workarounds/"
+        "date": "2026-12-13",
+        "requestPath": "/masterclass/"
       },
       "sum": {
         "visits": 10
@@ -909,6 +908,16 @@
       }
     },
     {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-15",
+        "requestPath": "/en/blog/salesforce-document-builder-limits-workarounds/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
       "count": 20,
       "dimensions": {
         "date": "2026-12-16",
@@ -916,16 +925,6 @@
       },
       "sum": {
         "visits": 20
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-16",
-        "requestPath": "/blog/nearshore-teams-salesforce-acht-entwickler/"
-      },
-      "sum": {
-        "visits": 10
       }
     },
     {
@@ -951,6 +950,16 @@
     {
       "count": 10,
       "dimensions": {
+        "date": "2026-12-16",
+        "requestPath": "/blog/nearshore-teams-salesforce-acht-entwickler/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
         "date": "2026-12-17",
         "requestPath": "/en/masterclass/revenue-cloud/from-cpq-to-revenue-cloud/"
       },
@@ -962,7 +971,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-19",
-        "requestPath": "/blog/pay-per-use-maschinen-revenue-cloud/"
+        "requestPath": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/"
       },
       "sum": {
         "visits": 10
@@ -972,7 +981,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-19",
-        "requestPath": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/"
+        "requestPath": "/blog/pay-per-use-maschinen-revenue-cloud/"
       },
       "sum": {
         "visits": 10
@@ -1042,7 +1051,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-24",
-        "requestPath": "/en/blog/salesforce-adoption-sales-team/"
+        "requestPath": "/en/blog/why-devops-matters-salesforce-enterprise/"
       },
       "sum": {
         "visits": 10
@@ -1052,7 +1061,7 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-24",
-        "requestPath": "/en/blog/why-devops-matters-salesforce-enterprise/"
+        "requestPath": "/en/blog/salesforce-adoption-sales-team/"
       },
       "sum": {
         "visits": 10
@@ -1112,16 +1121,6 @@
       "count": 10,
       "dimensions": {
         "date": "2026-12-26",
-        "requestPath": "/salesforce-field-service-berater/"
-      },
-      "sum": {
-        "visits": 10
-      }
-    },
-    {
-      "count": 10,
-      "dimensions": {
-        "date": "2026-12-26",
         "requestPath": "/blog/salesforce-akzeptanz-vertrieb/"
       },
       "sum": {
@@ -1133,6 +1132,16 @@
       "dimensions": {
         "date": "2026-12-26",
         "requestPath": "/masterclass/ki-salesforce/teamarbeit-und-delivery/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2026-12-26",
+        "requestPath": "/salesforce-field-service-berater/"
       },
       "sum": {
         "visits": 10
@@ -1203,6 +1212,26 @@
       "dimensions": {
         "date": "2026-12-31",
         "requestPath": "/en/blog/revenue-cloud-product-names-rlm-rca/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2027-01-01",
+        "requestPath": "/en/blog/agentforce-eu-data-residency-models/"
+      },
+      "sum": {
+        "visits": 10
+      }
+    },
+    {
+      "count": 10,
+      "dimensions": {
+        "date": "2027-01-01",
+        "requestPath": "/en/blog/aiforce-salesforce-in-claude-and-slack/"
       },
       "sum": {
         "visits": 10
@@ -1528,6 +1557,16 @@
       },
       "sum": {
         "visits": 10
+      }
+    },
+    {
+      "count": 20,
+      "dimensions": {
+        "date": "2027-01-01",
+        "refererHost": ""
+      },
+      "sum": {
+        "visits": 20
       }
     }
   ]
