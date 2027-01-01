@@ -132,16 +132,16 @@
   "position": 6.3
  },
  {
-  "query": "fk solution design gmbh",
-  "clicks": 0,
-  "impressions": 3,
-  "position": 1
- },
- {
   "query": "change-kurve y-achse, kompetenz, energie",
   "clicks": 0,
   "impressions": 3,
   "position": 3
+ },
+ {
+  "query": "fk solution design gmbh",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 1
  },
  {
   "query": "agentforce llm models reside in uae on hyperforce",
@@ -168,6 +168,30 @@
   "position": 9
  },
  {
+  "query": "4-seiten-analyse nach stakeholder meetings",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 2
+ },
+ {
+  "query": "brauch salesforce voice flex credits",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
+  "query": "scheduling console salesforce",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
   "query": "暴食后第二天轻断食有用吗",
   "clicks": 0,
   "impressions": 2,
@@ -180,37 +204,7 @@
   "position": 8
  },
  {
-  "query": "4-seiten-analyse nach stakeholder meetings",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "brauch salesforce voice flex credits",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
   "query": "salesforce well architected framework architect agent",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 7
- },
- {
-  "query": "scheduling console salesforce",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "sfdx-hardis vs salesforce devops center lifecycle center comparison 2026",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 2
- },
- {
-  "query": "salesforce agent context engine",
   "clicks": 0,
   "impressions": 2,
   "position": 7
@@ -222,28 +216,10 @@
   "position": 7.5
  },
  {
-  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "query": "salesforce agent context engine",
   "clicks": 0,
   "impressions": 2,
-  "position": 8
- },
- {
-  "query": "sfdx hardis badges",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 10
- },
- {
-  "query": "what is an fk in salesforce?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 8
- },
- {
-  "query": "sfdxhardis training",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 5
+  "position": 7
  },
  {
   "query": "comparison between change management models lewin kotter adkar",
@@ -258,10 +234,10 @@
   "position": 2
  },
  {
-  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+  "query": "sfdxhardis training",
   "clicks": 0,
   "impressions": 2,
-  "position": 4
+  "position": 5
  },
  {
   "query": "change kurve team",
@@ -270,10 +246,40 @@
   "position": 6
  },
  {
+  "query": "salesforce: wir nutzen contracts, preisbücher und accounts. kann ich in einem contract für einen account, der einem preisbuch zugeordnet ist, ein produkt als sonderpreis führen, dass nicht im preisbuch steht?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 4
+ },
+ {
+  "query": "findest du eine abbildung einer change kurve mit netten icons als erklärung",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "what is an fk in salesforce?",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 8
+ },
+ {
+  "query": "sfdx hardis badges",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
+ },
+ {
   "query": "uat salesforce",
   "clicks": 0,
   "impressions": 2,
   "position": 8
+ },
+ {
+  "query": "mcp server personenbezogene daten",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 28
  },
  {
   "query": "was ist salesforce b2b ecommerce lwr?",
@@ -292,11 +298,5 @@
   "clicks": 0,
   "impressions": 2,
   "position": 6
- },
- {
-  "query": "mcp server personenbezogene daten",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 28
  }
 ]

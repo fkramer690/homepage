@@ -1,13 +1,13 @@
 [
  {
-  "country": "CN",
-  "pageviews": 520,
-  "visits": 520
+  "country": "US",
+  "pageviews": 240,
+  "visits": 240
  },
  {
-  "country": "US",
-  "pageviews": 230,
-  "visits": 230
+  "country": "CN",
+  "pageviews": 120,
+  "visits": 120
  },
  {
   "country": "DE",
@@ -36,11 +36,6 @@
  },
  {
   "country": "GB",
-  "pageviews": 10,
-  "visits": 10
- },
- {
-  "country": "FR",
   "pageviews": 10,
   "visits": 10
  },
