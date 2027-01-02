@@ -29016,6 +29016,27 @@
  },
  {
   "day": "2027-01-01",
+  "query": "what is the agent context engine in salesforce data 360?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 10
+ },
+ {
+  "day": "2027-01-01",
+  "query": "what llms does agentforce use and can enterprises bring their own model?",
+  "clicks": 0,
+  "impressions": 3,
+  "position": 2.7
+ },
+ {
+  "day": "2027-01-01",
+  "query": "field service data",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 18
+ },
+ {
+  "day": "2027-01-01",
   "query": "field service delivery",
   "clicks": 0,
   "impressions": 2,
@@ -29058,6 +29079,13 @@
  },
  {
   "day": "2027-01-01",
+  "query": "offline field service app",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 80
+ },
+ {
+  "day": "2027-01-01",
   "query": "salesforce consultancy nearshore",
   "clicks": 0,
   "impressions": 2,
@@ -29076,6 +29104,20 @@
   "clicks": 0,
   "impressions": 2,
   "position": 23
+ },
+ {
+  "day": "2027-01-01",
+  "query": "salesforce project rescue",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 5
+ },
+ {
+  "day": "2027-01-01",
+  "query": "salesforce project rescue company",
+  "clicks": 0,
+  "impressions": 2,
+  "position": 10
  },
  {
   "day": "2027-01-01",
@@ -29100,17 +29142,10 @@
  },
  {
   "day": "2027-01-01",
-  "query": "what is the agent context engine in salesforce data 360?",
+  "query": "what are the supported models in agentforce?",
   "clicks": 0,
   "impressions": 2,
-  "position": 10
- },
- {
-  "day": "2027-01-01",
-  "query": "what llms does agentforce use and can enterprises bring their own model?",
-  "clicks": 0,
-  "impressions": 2,
-  "position": 1
+  "position": 4
  },
  {
   "day": "2027-01-01",
@@ -29125,6 +29160,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 10
+ },
+ {
+  "day": "2027-01-01",
+  "query": "bytte salesforce partner",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 15
  },
  {
   "day": "2027-01-01",
@@ -29174,6 +29216,13 @@
   "clicks": 0,
   "impressions": 1,
   "position": 34
+ },
+ {
+  "day": "2027-01-01",
+  "query": "field service agent builder",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 6
  },
  {
   "day": "2027-01-01",
@@ -29268,6 +29317,13 @@
  },
  {
   "day": "2027-01-01",
+  "query": "nearshore team",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 37
+ },
+ {
+  "day": "2027-01-01",
   "query": "nearshore teamerweiterung",
   "clicks": 0,
   "impressions": 1,
@@ -29275,10 +29331,10 @@
  },
  {
   "day": "2027-01-01",
-  "query": "offline field service app",
+  "query": "nearshore teams",
   "clicks": 0,
   "impressions": 1,
-  "position": 75
+  "position": 42
  },
  {
   "day": "2027-01-01",
@@ -29310,6 +29366,20 @@
  },
  {
   "day": "2027-01-01",
+  "query": "salesforce architektur bern",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 12
+ },
+ {
+  "day": "2027-01-01",
+  "query": "salesforce architektur salzburg",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 16
+ },
+ {
+  "day": "2027-01-01",
   "query": "salesforce beratung maschinenbau",
   "clicks": 0,
   "impressions": 1,
@@ -29338,6 +29408,13 @@
  },
  {
   "day": "2027-01-01",
+  "query": "salesforce cpq vs billing platform cpq, do i need both?",
+  "clicks": 0,
+  "impressions": 1,
+  "position": 4
+ },
+ {
+  "day": "2027-01-01",
   "query": "salesforce manufacturing cloud pricing",
   "clicks": 0,
   "impressions": 1,
@@ -29356,13 +29433,6 @@
   "clicks": 0,
   "impressions": 1,
   "position": 42
- },
- {
-  "day": "2027-01-01",
-  "query": "salesforce project rescue",
-  "clicks": 0,
-  "impressions": 1,
-  "position": 6
  },
  {
   "day": "2027-01-01",

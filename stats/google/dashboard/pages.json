@@ -44,7 +44,7 @@
  {
   "page": "https://www.fk-sd.de/en/blog/agentforce-llm-choice-bring-your-own/",
   "clicks": 1,
-  "impressions": 333,
+  "impressions": 337,
   "position": 6.4
  },
  {
@@ -66,16 +66,16 @@
   "position": 49.8
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
+  "clicks": 3,
+  "impressions": 217,
+  "position": 7.9
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/b2b-commerce-product-data-pim-erp/",
   "clicks": 2,
   "impressions": 217,
   "position": 31.4
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/",
-  "clicks": 3,
-  "impressions": 216,
-  "position": 7.9
  },
  {
   "page": "https://www.fk-sd.de/en/blog/field-service-multiday-jobs-crews-commissioning/",
@@ -104,7 +104,7 @@
  {
   "page": "https://www.fk-sd.de/leistungen/salesforce-architektur/",
   "clicks": 0,
-  "impressions": 160,
+  "impressions": 162,
   "position": 16.8
  },
  {
@@ -170,8 +170,8 @@
  {
   "page": "https://www.fk-sd.de/leistungen/projektsteuerung-nearshore/",
   "clicks": 0,
-  "impressions": 99,
-  "position": 50.9
+  "impressions": 101,
+  "position": 50.6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/sfdx-hardis-open-source-salesforce-devops/",
@@ -212,14 +212,14 @@
  {
   "page": "https://www.fk-sd.de/en/blog/switching-salesforce-implementation-partner/",
   "clicks": 0,
-  "impressions": 87,
+  "impressions": 88,
   "position": 16.6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/field-service-mobile-app-offline-data/",
   "clicks": 0,
-  "impressions": 85,
-  "position": 65.2
+  "impressions": 86,
+  "position": 65.4
  },
  {
   "page": "https://www.fk-sd.de/en/blog/meshmesh-salesforce-before-you-connect/",
@@ -258,22 +258,22 @@
   "position": 9
  },
  {
+  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
+  "clicks": 0,
+  "impressions": 75,
+  "position": 8.1
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/gearset-copado-alternatives/",
   "clicks": 0,
-  "impressions": 72,
-  "position": 16.2
+  "impressions": 73,
+  "position": 16
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-editions-core-advanced-max/",
   "clicks": 0,
   "impressions": 72,
   "position": 28.2
- },
- {
-  "page": "https://www.fk-sd.de/en/services/salesforce-project-rescue/",
-  "clicks": 0,
-  "impressions": 72,
-  "position": 8.1
  },
  {
   "page": "https://www.fk-sd.de/blog/nearshore-teams-salesforce-acht-entwickler/",
@@ -408,6 +408,12 @@
   "position": 39.3
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
+  "clicks": 0,
+  "impressions": 47,
+  "position": 20.6
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/agentforce-sap-order-status-mulesoft/",
   "clicks": 0,
   "impressions": 46,
@@ -418,12 +424,6 @@
   "clicks": 0,
   "impressions": 46,
   "position": 37.8
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-cpq-vs-revenue-cloud-differences/",
-  "clicks": 0,
-  "impressions": 46,
-  "position": 20.9
  },
  {
   "page": "https://www.fk-sd.de/en/blog/salesforce-manufacturing-cloud-is-it-worth-it/",
@@ -462,6 +462,12 @@
   "position": 21.4
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/ai-native-salesforce-delivery-process/",
+  "clicks": 0,
+  "impressions": 41,
+  "position": 5.5
+ },
+ {
   "page": "https://www.fk-sd.de/blog/kommunikationsplan-change-management/",
   "clicks": 0,
   "impressions": 40,
@@ -472,12 +478,6 @@
   "clicks": 0,
   "impressions": 40,
   "position": 60.8
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/ai-native-salesforce-delivery-process/",
-  "clicks": 0,
-  "impressions": 40,
-  "position": 5.4
  },
  {
   "page": "https://www.fk-sd.de/en/blog/how-to-choose-a-salesforce-implementation-partner/",
@@ -516,6 +516,12 @@
   "position": 40.2
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-field-service-master-data/",
+  "clicks": 1,
+  "impressions": 38,
+  "position": 32.6
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/stakeholder-analysis/",
   "clicks": 0,
   "impressions": 37,
@@ -528,10 +534,16 @@
   "position": 11.9
  },
  {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-field-service-master-data/",
-  "clicks": 1,
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#definitions-data-package-graph-and-memories",
+  "clicks": 0,
   "impressions": 36,
-  "position": 33.4
+  "position": 8.6
+ },
+ {
+  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#what-problem-does-the-agent-context-engine-solve",
+  "clicks": 0,
+  "impressions": 36,
+  "position": 8.6
  },
  {
   "page": "https://www.fk-sd.de/en/services/change-management-salesforce/",
@@ -550,18 +562,6 @@
   "clicks": 0,
   "impressions": 35,
   "position": 12.8
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#definitions-data-package-graph-and-memories",
-  "clicks": 0,
-  "impressions": 35,
-  "position": 8.5
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/salesforce-agent-context-engine-explained/#what-problem-does-the-agent-context-engine-solve",
-  "clicks": 0,
-  "impressions": 35,
-  "position": 8.5
  },
  {
   "page": "https://www.fk-sd.de/en/blog/manufacturing-cloud-service-vs-service-cloud/",
@@ -678,6 +678,12 @@
   "position": 9.2
  },
  {
+  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
+  "clicks": 0,
+  "impressions": 26,
+  "position": 17.2
+ },
+ {
   "page": "https://www.fk-sd.de/en/blog/flex-credits-agentforce-cost-per-action/",
   "clicks": 0,
   "impressions": 26,
@@ -718,12 +724,6 @@
   "clicks": 0,
   "impressions": 25,
   "position": 11.2
- },
- {
-  "page": "https://www.fk-sd.de/en/blog/field-service-ai-agents-what-works-today/",
-  "clicks": 0,
-  "impressions": 25,
-  "position": 17.6
  },
  {
   "page": "https://www.fk-sd.de/en/blog/what-is-agentforce/",
@@ -1158,6 +1158,12 @@
   "position": 8.3
  },
  {
+  "page": "https://www.fk-sd.de/blog/salesforce-akzeptanz-vertrieb/",
+  "clicks": 1,
+  "impressions": 12,
+  "position": 13.3
+ },
+ {
   "page": "https://www.fk-sd.de/blog/salesforce-berechtigungskonzept-permission-sets/",
   "clicks": 0,
   "impressions": 12,
@@ -1204,12 +1210,6 @@
   "clicks": 0,
   "impressions": 12,
   "position": 20.2
- },
- {
-  "page": "https://www.fk-sd.de/blog/salesforce-akzeptanz-vertrieb/",
-  "clicks": 1,
-  "impressions": 11,
-  "position": 13.2
  },
  {
   "page": "https://www.fk-sd.de/blog/manufacturing-cloud-funktionen-ueberblick/",
