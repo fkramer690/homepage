@@ -370,5 +370,11 @@
   "inIndex": 567,
   "crawledPages": 73,
   "crawlErrors": 0
+ },
+ {
+  "day": "2027-01-01",
+  "inIndex": 567,
+  "crawledPages": 55,
+  "crawlErrors": 0
  }
 ]

@@ -1,13 +1,13 @@
 [
  {
-  "page": "/en/blog/",
-  "pageviews": 60,
-  "visits": 10
- },
- {
   "page": "/",
   "pageviews": 60,
   "visits": 60
+ },
+ {
+  "page": "/en/blog/",
+  "pageviews": 50,
+  "visits": 10
  },
  {
   "page": "/en/blog/field-service-on-call-shifts/",
@@ -16,11 +16,6 @@
  },
  {
   "page": "/en/blog/einstein-trust-layer-what-it-protects/",
-  "pageviews": 20,
-  "visits": 20
- },
- {
-  "page": "/en/blog/what-is-agentforce/",
   "pageviews": 20,
   "visits": 20
  },
@@ -35,6 +30,11 @@
   "visits": 20
  },
  {
+  "page": "/en/blog/salesforce-adoption-sales-team/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
   "page": "/blog/sfdx-hardis-einfuehrung-salesforce-devops/",
   "pageviews": 10,
   "visits": 10
@@ -43,11 +43,6 @@
   "page": "/blog/visual-remote-assistant-fernhilfe-statt-einsatz/",
   "pageviews": 10,
   "visits": 10
- },
- {
-  "page": "/en/blog/change-curve/",
-  "pageviews": 10,
-  "visits": 0
  },
  {
   "page": "/impressum/",
@@ -90,13 +85,18 @@
   "visits": 10
  },
  {
-  "page": "/masterclass/ki-salesforce/",
-  "pageviews": 10,
-  "visits": 0
- },
- {
   "page": "/blog/nearshore-teams-salesforce-acht-entwickler/",
   "pageviews": 10,
   "visits": 10
+ },
+ {
+  "page": "/en/blog/salesforce-dx-mcp-server-end-of-life/",
+  "pageviews": 10,
+  "visits": 10
+ },
+ {
+  "page": "/masterclass/ki-salesforce/",
+  "pageviews": 10,
+  "visits": 0
  }
 ]

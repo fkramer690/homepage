@@ -1,8 +1,8 @@
 [
  {
   "country": "US",
-  "pageviews": 260,
-  "visits": 260
+  "pageviews": 250,
+  "visits": 250
  },
  {
   "country": "CN",
@@ -11,7 +11,7 @@
  },
  {
   "country": "DE",
-  "pageviews": 110,
+  "pageviews": 90,
   "visits": 80
  },
  {
@@ -25,11 +25,6 @@
   "visits": 40
  },
  {
-  "country": "IN",
-  "pageviews": 20,
-  "visits": 10
- },
- {
   "country": "FI",
   "pageviews": 20,
   "visits": 20
@@ -38,6 +33,11 @@
   "country": "GB",
   "pageviews": 10,
   "visits": 10
+ },
+ {
+  "country": "IN",
+  "pageviews": 10,
+  "visits": 0
  },
  {
   "country": "EG",
